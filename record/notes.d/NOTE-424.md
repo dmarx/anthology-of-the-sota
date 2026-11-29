@@ -1,6 +1,9 @@
 ---
+number: 424
 status: Skimmed
-paper: LIT-tmpilnw1
+formerly:
+- NOTE-tmpovz7x
+paper: LIT-862
 title: 'Understanding AI from the Inside'
 version: 1
 date: '2026-11-26'
@@ -12,7 +15,7 @@ summary: >-
   the safety verdicts and the conclusion. The method chapters were skimmed.
 ---
 
-# NOTE-tmpovz7x: Understanding AI from the Inside
+# NOTE-424: Understanding AI from the Inside
 
 **This note is `Skimmed`, not `Read`.** The v2 HTML is about 5,300 lines of
 body before the references. These parts were read verbatim: the abstract,

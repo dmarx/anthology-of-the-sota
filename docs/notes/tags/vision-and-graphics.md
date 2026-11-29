@@ -4,7 +4,7 @@
 
 **vision-and-graphics**.
 
-52 of 422 NOTE documents. Back to the [full index](../README.md).
+52 of 424 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

@@ -4,7 +4,7 @@
 
 **adaptation-and-tuning**.
 
-48 of 422 NOTE documents. Back to the [full index](../README.md).
+49 of 424 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -56,3 +56,4 @@
 | [NOTE-392](../../../record/notes.d/NOTE-392.md) | GraphToken | A per-task GNN encoder that writes soft tokens for a frozen LLM solves GraphQA's counting and degree tasks almost perfectly. It is weak on listing a node's neighbours. Its prompting baselines come from a different model's averages over encodings. Read in full, with the appendix probe tables scanned. | Read |
 | [NOTE-395](../../../record/notes.d/NOTE-395.md) | Graph foundation models are already here | A position paper: graph foundation models transfer when they share a "graph vocabulary" of structural units, and the paper organizes existing principles and models under that idea. No experiments. Main text read. Appendices A–E (dataset and model lists, feature alignment, further discussion) not read. | Skimmed |
 | [NOTE-404](../../../record/notes.d/NOTE-404.md) | GraphCL | SimCLR-style contrastive pre-training for graph-level GNNs with four graph augmentations. Augmentation is necessary and its best choice depends on the domain; gains are modest and mixed in transfer. Main text and all tables read; Appendices A–G, including the mutual-information derivation and node-classification results, not read. | Skimmed |
+| [NOTE-424](../../../record/notes.d/NOTE-424.md) | Understanding AI from the Inside | A survey of mechanistic interpretability for transformers that asks whether understanding makes models safer, calls the assumption untested, and does not test it. Read at v2: introduction, the behavioural-evaluation case, limitations, the SAE checklist, the evaluation framework's own caveats, the safety verdicts and the conclusion. The method chapters were skimmed. | Skimmed |

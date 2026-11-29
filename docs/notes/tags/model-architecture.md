@@ -4,7 +4,7 @@
 
 **model-architecture**.
 
-76 of 422 NOTE documents. Back to the [full index](../README.md).
+76 of 424 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

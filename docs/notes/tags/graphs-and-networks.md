@@ -4,7 +4,7 @@
 
 **graphs-and-networks**.
 
-48 of 422 NOTE documents. Back to the [full index](../README.md).
+48 of 424 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

@@ -4,7 +4,7 @@
 
 **concept-geometry**.
 
-13 of 422 NOTE documents. Back to the [full index](../README.md).
+15 of 424 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -21,3 +21,5 @@
 | [NOTE-332](../../../record/notes.d/NOTE-332.md) | Arora et al.: RAND-WALK and PMI in low dimensions | A random-walk generative model with isotropic word vectors predicts PMI ≈ ⟨v, v'⟩/d in low dimensions, justifies GloVe's biases and CBOW's averaging, and explains why analogies survive large fitting error: isotropy denoises the offset. Its assumptions are checked loosely on one corpus. Read in full, with the main-text proofs. | Read |
 | [NOTE-353](../../../record/notes.d/NOTE-353.md) v2 | Rarely categorical, highly separable representations along the cortical hierarchy | In 14,000+ IBL Neuropixels units (4,617 passing a ΔR² ≥ 0.015 selectivity threshold), the clustering of 8-D encoding-model selectivity vectors beats a covariance-matched Gaussian null in only a handful of the ~20 testable cortical regions (VISp, AUDp, SSp-ul at Bonferroni p < 0.05; clustering z falls with hierarchy position, ρ = −0.62). Pooled modules and the whole cortex do cluster (whole-cortex z = 8.0). Among the 16 regions with enough trials, once the 16 task conditions are merged into pairwise-decodable "independent" ones (M_IC from 5 to 16, rising with hierarchy, ρ = 0.77), ≥ 95% of random balanced dichotomies are linearly decodable above a shuffle null in every region except gustatory cortex (≈0.82). | Read |
 | [NOTE-355](../../../record/notes.d/NOTE-355.md) | Topos and Stacks of Deep Neural Networks | The authors claim that every DNN architecture defines a Grothendieck topos of sheaves over a site built from its graph, that backpropagation is a flow of morphisms in that topos, and that layer invariances (CNN translations, LSTM structure) are stacks, and they conjecture that these stacks explain generalization and support a homological notion of "semantic information". | Skimmed |
+| [NOTE-423](../../../record/notes.d/NOTE-423.md) | Sparse Autoencoders Trained on the Same Data Learn Different Features | SAEs differing only in initialization seed share 42% of latents at 32K on Pythia 160M and 30% at 131K on Llama 3 8B, by Hungarian matching with a 0.7 cosine threshold. Overlap falls with width and k, rises with training length, and is higher for L1-ReLU than TopK. Read in full at arXiv v2, appendix captions included. The figures could not be inspected. | Read |
+| [NOTE-424](../../../record/notes.d/NOTE-424.md) | Understanding AI from the Inside | A survey of mechanistic interpretability for transformers that asks whether understanding makes models safer, calls the assumption untested, and does not test it. Read at v2: introduction, the behavioural-evaluation case, limitations, the SAE checklist, the evaluation framework's own caveats, the safety verdicts and the conclusion. The method chapters were skimmed. | Skimmed |

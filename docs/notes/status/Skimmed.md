@@ -6,7 +6,7 @@
 
 **Skimmed** — abstract, figures and selected sections; honest, useful, and explicitly not enough to source a practice from.
 
-18 of 422 NOTE documents. Back to the [full index](../README.md).
+19 of 424 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -28,3 +28,4 @@
 | [NOTE-417](../../../record/notes.d/NOTE-417.md) | Graph networks | A position paper and a formalism: a GN block updates edges, nodes and a global attribute in turn, and MPNNs, non-local networks and self-attention are configurations of it. There are no experiments. Skimmed: abstract, §3 (the GN block), §4.2.1 (MPNN as a GN) and §5 (discussion, limits) read, the rest of §2 and §4 skimmed, the appendix not read. | Skimmed |
 | [NOTE-420](../../../record/notes.d/NOTE-420.md) | GSN | Substructure counts as node or edge features make message passing strictly more expressive than 1-WL at linear training cost. Training error follows how uniquely the counts identify nodes and test error does not; rings generalize on molecules. Main text read in full; the appendices with the proofs and hyperparameters were not. | Skimmed |
 | [NOTE-422](../../../record/notes.d/NOTE-422.md) | GraphCast | A graph-network weather model on an icosahedral multi-mesh beats ECMWF's deterministic HRES on 90% of 1,380 targets at 0.25°. Main text read in full; of the 100-page supplement, the graph construction (3.3, 3.5), training (4) and ablations (7.3) were read and the rest skimmed. | Skimmed |
+| [NOTE-424](../../../record/notes.d/NOTE-424.md) | Understanding AI from the Inside | A survey of mechanistic interpretability for transformers that asks whether understanding makes models safer, calls the assumption untested, and does not test it. Read at v2: introduction, the behavioural-evaluation case, limitations, the SAE checklist, the evaluation framework's own caveats, the safety verdicts and the conclusion. The method chapters were skimmed. | Skimmed |

@@ -1745,6 +1745,9 @@
     "ARXIV/2501.15619": {
       "title": "GaussianToken: An Effective Image Tokenizer with 2D Gaussian Splatting"
     },
+    "ARXIV/2501.16615": {
+      "title": "Sparse Autoencoders Trained on the Same Data Learn Different Features"
+    },
     "ARXIV/2501.18512": {
       "title": "Streaming DiLoCo with overlapping communication: Towards a Distributed Free Lunch"
     },
@@ -2203,6 +2206,9 @@
     },
     "ARXIV/2610.02188": {
       "title": "DMAD: Distribution Matching as Adversarial Distillation for Fast Visual Generation"
+    },
+    "ARXIV/2611.08438": {
+      "title": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety"
     }
   }
 }

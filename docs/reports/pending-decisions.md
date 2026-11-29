@@ -5,11 +5,11 @@
 
 `Proposed` and `Deferred` both describe an open question. Neither says *since when*, and that is the signal: a decision proposed last week is pending; the same one a year later was either overdue or settled in code and never written back.
 
-**302 document(s) awaiting a decision.**
+**303 document(s) awaiting a decision.**
 
 ## SOTAs
 
-189 of the 302.
+190 of the 303.
 
 | Open since | Status | Code | Cited | Unack. | Title |
 |---|---|---|--:|--:|---|
@@ -122,6 +122,7 @@
 | 2026-09-22 | Proposed | [SOTA-322](../../record/practices.d/SOTA-322.md) | 0 | 0 | Trade attention heads for depth: more heads conditions the attention block, and the layers you drop cost nothing |
 | 2026-09-23 | Proposed | [SOTA-333](../../record/practices.d/SOTA-333.md) | 41 | 0 | For autoregressive generation of continuous sequences, train with an independent noise level per token and condition the rollout on slightly noised history |
 | 2026-09-23 | Proposed | [SOTA-338](../../record/practices.d/SOTA-338.md) | 8 | 0 | Train the GAN discriminator on frozen multi-scale pretrained features with fixed random channel and scale mixing |
+| 2026-09-23 | Proposed | [SOTA-344](../../record/practices.d/SOTA-344.md) | 5 | 0 | Train sparse autoencoders with a TopK activation instead of an L1 penalty, and prevent dead latents with transposed-decoder initialization and an auxiliary loss |
 | 2026-09-23 | Proposed | [SOTA-353](../../record/practices.d/SOTA-353.md) | 5 | 0 | Train a head that predicts the model's own accuracy on each output, against the metric you care about, and use it to rank samples and filter predictions |
 | 2026-09-23 | Proposed | [SOTA-332](../../record/practices.d/SOTA-332.md) | 4 | 0 | When an implicit representation will be supervised through its derivatives, use sine activations with the SIREN initialization rather than a ReLU network |
 | 2026-09-23 | Proposed | [SOTA-335](../../record/practices.d/SOTA-335.md) | 4 | 0 | When generated content must move continuously, as in video or animation, build the generator alias-free: treat features as continuous signals and low-pass filter around every nonlinearity |
@@ -129,7 +130,6 @@
 | 2026-09-23 | Proposed | [SOTA-375](../../record/practices.d/SOTA-375.md) | 4 | 0 | When training with sampled negatives, draw them from the unigram distribution raised to the 3/4 power, not from the unigram or uniform distribution |
 | 2026-09-23 | Proposed | [SOTA-334](../../record/practices.d/SOTA-334.md) | 3 | 0 | In a style-modulated generator, demodulate the convolution weights instead of instance-normalizing the activations |
 | 2026-09-23 | Proposed | [SOTA-342](../../record/practices.d/SOTA-342.md) | 3 | 0 | Report a sparse autoencoder's fidelity as downstream loss in compute-equivalent terms, not as fraction of loss recovered against zero ablation |
-| 2026-09-23 | Proposed | [SOTA-344](../../record/practices.d/SOTA-344.md) | 3 | 0 | Train sparse autoencoders with a TopK activation instead of an L1 penalty, and prevent dead latents with transposed-decoder initialization and an auxiliary loss |
 | 2026-09-23 | Proposed | [SOTA-347](../../record/practices.d/SOTA-347.md) | 3 | 0 | To write many facts into a model's weights, update a range of early-to-mid MLP layers jointly in one batched solve (MEMIT), choosing the range by measured edit success rather than causal tracing |
 | 2026-09-23 | Proposed | [SOTA-354](../../record/practices.d/SOTA-354.md) | 3 | 0 | When unlabelled inputs vastly outnumber labelled ones, retrain from scratch on the labelled data mixed with the model's own high-confidence predictions for unlabelled inputs, under augmentation that stops it copying them |
 | 2026-09-23 | Proposed | [SOTA-378](../../record/practices.d/SOTA-378.md) | 3 | 0 | Compare, project and orthogonalize a language model's concept directions after whitening by the unembedding covariance, not by raw cosine |
@@ -199,13 +199,14 @@
 | 2026-10-22 | Proposed | [SOTA-457](../../record/practices.d/SOTA-457.md) | 3 | 0 | In a message-passing GNN for graph-level prediction, try a virtual node connected to every node, and keep it only if validation favors it |
 | 2026-10-22 | Proposed | [SOTA-453](../../record/practices.d/SOTA-453.md) | 2 | 0 | Before crediting a knowledge-graph embedding score function, train the baselines with the same loss, negative sampling and embedding size |
 | 2026-10-22 | Proposed | [SOTA-454](../../record/practices.d/SOTA-454.md) | 1 | 1 | When putting a graph into a frozen LLM prompt to ask about a node's neighbours or degree, write each node followed by its neighbours, with integer ids, not a flat edge list or named-entity relations |
+| 2026-11-26 | Proposed | [SOTA-461](../../record/practices.d/SOTA-461.md) | 4 | 0 | Before resting a claim on a particular sparse-autoencoder latent, train a second seed and check that the latent recurs |
 | 2026-11-28 | Deferred | [SOTA-460](../../record/practices.d/SOTA-460.md) | 1 | 0 | Retrain a deployed text-quality scorer on fresh outcomes, and monitor the prevalence of the features it rewards, because steering toward a predictive feature can erase its predictive value |
 | 2026-11-28 | Deferred | [SOTA-458](../../record/practices.d/SOTA-458.md) | 0 | 0 | When outcome labels are few and strongly clustered by batch, train and evaluate a text scorer on comparisons within a batch, not on per-item labels pooled across batches |
 | 2026-11-28 | Deferred | [SOTA-459](../../record/practices.d/SOTA-459.md) | 0 | 0 | To steer generation with a learned critic, rerank several candidate outputs and veto on outcome signals the critic was not trained on, rather than optimizing the generator against the critic |
 
 ## THEORYs
 
-82 of the 302.
+82 of the 303.
 
 | Open since | Status | Code | Cited | Unack. | Title |
 |---|---|---|--:|--:|---|
@@ -294,7 +295,7 @@
 
 ## LITs
 
-28 of the 302.
+28 of the 303.
 
 | Open since | Status | Code | Cited | Unack. | Title |
 |---|---|---|--:|--:|---|
@@ -329,7 +330,7 @@
 
 ## ADRs
 
-3 of the 302.
+3 of the 303.
 
 | Open since | Status | Code | Cited | Unack. | Title |
 |---|---|---|--:|--:|---|

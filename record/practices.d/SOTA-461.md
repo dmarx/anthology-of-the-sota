@@ -1,5 +1,8 @@
 ---
+number: 461
 status: Proposed
+formerly:
+- SOTA-tmprih86
 promote_when: >-
   A second group measures cross-seed overlap at a width of at least 131K
   latents on a model of at least 7B parameters, with training length
@@ -15,18 +18,18 @@ tags:
 - analysis-and-evaluation
 date: '2026-11-26'
 source:
-- LIT-tmplifgh
+- LIT-863
 introduced_by:
-- LIT-tmplifgh
+- LIT-863
 consensus: unreplicated
 consensus_note: >-
-  One group's measurement. The survey LIT-tmpilnw1 repeats it as a
+  One group's measurement. The survey LIT-862 repeats it as a
   reporting recommendation, which is adoption, not a second test. Earlier
   reports of high stability used smaller L1-ReLU SAEs, a different regime,
   and are reconciled with this result rather than contradicting it.
 implementations: []
 summary: >-
-  Paulo and Belrose (2025), [LIT-tmplifgh](../literature.d/LIT-tmplifgh.md) — SAEs differing only in seed
+  Paulo and Belrose (2025), [LIT-863](../literature.d/LIT-863.md) — SAEs differing only in seed
   share 42% of latents at 32K on Pythia 160M and 30% at 131K on Llama 3 8B.
   About 35% of latents appear in none of eight other seeds, many of them
   interpretable. If a finding names a specific latent, match a second seed's
@@ -34,11 +37,11 @@ summary: >-
   shared.
 ---
 
-# SOTA-tmprih86: Before resting a claim on a particular sparse-autoencoder latent, train a second seed and check that the latent recurs
+# SOTA-461: Before resting a claim on a particular sparse-autoencoder latent, train a second seed and check that the latent recurs
 
 ## Source
 
-Paulo and Belrose (2025), [LIT-tmplifgh](../literature.d/LIT-tmplifgh.md). Read as [NOTE-tmpf455e](../notes.d/NOTE-tmpf455e.md).
+Paulo and Belrose (2025), [LIT-863](../literature.d/LIT-863.md). Read as [NOTE-423](../notes.d/NOTE-423.md).
 
 ## When this applies
 
@@ -61,7 +64,7 @@ It does not apply to aggregate claims about reconstruction or sparsity.
   rests on is shared. If it is an orphan, the claim is about one training
   run, and the write-up should say so
 
-The evidence is [LIT-tmplifgh](../literature.d/LIT-tmplifgh.md), which isolated the seed by holding the data
+The evidence is [LIT-863](../literature.d/LIT-863.md), which isolated the seed by holding the data
 and its order fixed. Two SAEs with 2¹⁵ latents on Pythia 160M share 42% of
 latents. At 131K latents on Llama 3 8B they share 30%. Against eight other
 seeds, about 35% of a base SAE's latents recur in none of them, and the

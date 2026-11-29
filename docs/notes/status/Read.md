@@ -6,7 +6,7 @@
 
 **Read** — the full text, closely enough to state its assumptions and results exactly — the only status that licenses a claims table.
 
-404 of 422 NOTE documents. Back to the [full index](../README.md).
+405 of 424 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -414,3 +414,4 @@
 | [NOTE-418](../../../record/notes.d/NOTE-418.md) | node2vec | A two-parameter biased random walk generalizes DeepWalk. With p and q tuned on labels it gains 22% Macro-F1 on BlogCatalog and Wikipedia and 1.3% on PPI, and node-pair features from it beat link-prediction heuristics. Read in full. | Read |
 | [NOTE-419](../../../record/notes.d/NOTE-419.md) | Open Graph Benchmark | Fifteen larger graph datasets with application-driven splits and fixed evaluators. Wherever the authors re-ran a model on a random split of the same proportions, it scored higher, by 1.8 to 27 points, and its train–test gap almost closed. Read in full, including Appendix A. | Read |
 | [NOTE-421](../../../record/notes.d/NOTE-421.md) | Deep Graph Infomax | Contrasting node embeddings against a graph summary, with feature-shuffled graphs as negatives, trains GNN encoders without labels to linear-probe accuracy near supervised GCN on the citation graphs. An untrained encoder is nearly as good on Reddit and PPI. Read in full, appendices included. | Read |
+| [NOTE-423](../../../record/notes.d/NOTE-423.md) | Sparse Autoencoders Trained on the Same Data Learn Different Features | SAEs differing only in initialization seed share 42% of latents at 32K on Pythia 160M and 30% at 131K on Llama 3 8B, by Hungarian matching with a 0.7 cosine threshold. Overlap falls with width and k, rises with training length, and is higher for L1-ReLU than TopK. Read in full at arXiv v2, appendix captions included. The figures could not be inspected. | Read |

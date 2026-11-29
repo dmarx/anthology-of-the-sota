@@ -6,7 +6,7 @@
 
 **Analysis and evaluation** — how to find out whether something worked — what to measure, what a measurement cannot tell you, and which comparisons are unsound; theory, interpretability and debugging belong here too.
 
-75 of 460 SOTA documents. Back to the [full index](../README.md).
+76 of 461 SOTA documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -85,3 +85,4 @@
 | [SOTA-458](../../../record/practices.d/SOTA-458.md) | When outcome labels are few and strongly clustered by batch, train and evaluate a text scorer on comparisons within a batch, not on per-item labels pooled across batches |  | Deferred |
 | [SOTA-459](../../../record/practices.d/SOTA-459.md) | To steer generation with a learned critic, rerank several candidate outputs and veto on outcome signals the critic was not trained on, rather than optimizing the generator against the critic |  | Deferred |
 | [SOTA-460](../../../record/practices.d/SOTA-460.md) | Retrain a deployed text-quality scorer on fresh outcomes, and monitor the prevalence of the features it rewards, because steering toward a predictive feature can erase its predictive value |  | Deferred |
+| [SOTA-461](../../../record/practices.d/SOTA-461.md) | Before resting a claim on a particular sparse-autoencoder latent, train a second seed and check that the latent recurs | Paulo and Belrose (2025), [LIT-863](../../../record/literature.d/LIT-863.md) — SAEs differing only in seed share 42% of latents at 32K on Pythia 160M and 30% at 131K on Llama 3 8B. About 35% of latents appear in none of eight other seeds, many of them interpretable. If a finding names a specific latent, match a second seed's dictionary with the Hungarian algorithm and report whether that latent is shared. | Proposed |

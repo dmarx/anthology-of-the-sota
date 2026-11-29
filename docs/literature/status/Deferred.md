@@ -6,7 +6,7 @@
 
 **Unreviewed** — in the corpus, not yet read closely enough to place.
 
-27 of 796 LIT documents. Back to the [full index](../README.md).
+27 of 798 LIT documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

@@ -4,7 +4,7 @@
 
 **analysis-and-evaluation**.
 
-152 of 422 NOTE documents. Back to the [full index](../README.md).
+154 of 424 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -160,3 +160,5 @@
 | [NOTE-407](../../../record/notes.d/NOTE-407.md) | NLGraph | An instruction-tuned GPT-3 solves simple graph problems stated in prose well above chance. On harder ones, exemplars and chain of thought stop helping, and on chain graphs whose endpoints are rarely mentioned the model loses about half its accuracy. Main text and appendices read. The GPT-3.5/GPT-4 case tables were skimmed. | Read |
 | [NOTE-413](../../../record/notes.d/NOTE-413.md) | Over-squashing: width, depth and topology | Width raises sensitivity everywhere and does not target the starved pairs. Depth near the distance over-squashes, and depth far beyond it vanishes the gradients. Commute time bounds the obstruction from both sides, which is why rewiring that lowers effective resistance helps. Main text and experimental appendices read, proofs not checked. | Read |
 | [NOTE-419](../../../record/notes.d/NOTE-419.md) | Open Graph Benchmark | Fifteen larger graph datasets with application-driven splits and fixed evaluators. Wherever the authors re-ran a model on a random split of the same proportions, it scored higher, by 1.8 to 27 points, and its train–test gap almost closed. Read in full, including Appendix A. | Read |
+| [NOTE-423](../../../record/notes.d/NOTE-423.md) | Sparse Autoencoders Trained on the Same Data Learn Different Features | SAEs differing only in initialization seed share 42% of latents at 32K on Pythia 160M and 30% at 131K on Llama 3 8B, by Hungarian matching with a 0.7 cosine threshold. Overlap falls with width and k, rises with training length, and is higher for L1-ReLU than TopK. Read in full at arXiv v2, appendix captions included. The figures could not be inspected. | Read |
+| [NOTE-424](../../../record/notes.d/NOTE-424.md) | Understanding AI from the Inside | A survey of mechanistic interpretability for transformers that asks whether understanding makes models safer, calls the assumption untested, and does not test it. Read at v2: introduction, the behavioural-evaluation case, limitations, the SAE checklist, the evaluation framework's own caveats, the safety verdicts and the conclusion. The method chapters were skimmed. | Skimmed |

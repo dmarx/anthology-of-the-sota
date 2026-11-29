@@ -1,6 +1,9 @@
 ---
+number: 423
 status: Read
-paper: LIT-tmplifgh
+formerly:
+- NOTE-tmpf455e
+paper: LIT-863
 title: 'Sparse Autoencoders Trained on the Same Data Learn Different Features'
 version: 1
 date: '2026-11-26'
@@ -12,9 +15,9 @@ summary: >-
   appendix captions included. The figures could not be inspected.
 ---
 
-<!-- inactive-ok-file: SOTA-tmprih86, SOTA-344 — Proposed, named in Bearing on the record as the practice this reading files and the one it adds a condition to -->
+<!-- inactive-ok-file: SOTA-461, SOTA-344 — Proposed, named in Bearing on the record as the practice this reading files and the one it adds a condition to -->
 
-# NOTE-tmpf455e: Sparse Autoencoders Trained on the Same Data Learn Different Features
+# NOTE-423: Sparse Autoencoders Trained on the Same Data Learn Different Features
 
 Read in full from arXiv v2 (29 January 2025): all eight sections and the
 captions of Figures A1–A3. The plots themselves did not render in the HTML
@@ -96,7 +99,7 @@ applied to dictionary latents. The architectures compared are TopK from Gao
 et al. ([LIT-571](../literature.d/LIT-571.md)), L1-ReLU, and Gated SAEs. It answers prior reports of
 over 90% stability (Braun et al., 2024, and an anonymous ICLR 2025
 submission) by showing those used smaller ReLU SAEs. It is the work the
-survey [LIT-tmpilnw1](../literature.d/LIT-tmpilnw1.md) cites in §6.5.4.
+survey [LIT-862](../literature.d/LIT-862.md) cites in §6.5.4.
 
 ## Recommendations
 
@@ -114,7 +117,7 @@ survey [LIT-tmpilnw1](../literature.d/LIT-tmpilnw1.md) cites in §6.5.4.
 
 ## Bearing on the record
 
-R1 is filed as [SOTA-tmprih86](../practices.d/SOTA-tmprih86.md), `Proposed`. R2 is consistent with [SOTA-310](../practices.d/SOTA-310.md) and adds
+R1 is filed as [SOTA-461](../practices.d/SOTA-461.md), `Proposed`. R2 is consistent with [SOTA-310](../practices.d/SOTA-310.md) and adds
 a second route to it. R3 is recorded as a condition on [SOTA-344](../practices.d/SOTA-344.md), whose
 recommendation and status are unchanged: the reconstruction frontier it
 rests on is not in dispute here.

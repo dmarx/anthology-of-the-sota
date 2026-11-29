@@ -6,7 +6,7 @@
 
 **Representation learning** — how learned systems come to represent their data — self-supervised, contrastive and masked-prediction objectives, word, node and knowledge-graph embeddings learned from co-occurrence, what the learned representations keep and compress, and whether they converge across models.
 
-45 of 779 LIT documents. Back to the [full index](../README.md).
+45 of 796 LIT documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

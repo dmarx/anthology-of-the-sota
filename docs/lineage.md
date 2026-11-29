@@ -36,7 +36,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models
 
 - [LIT-077](../record/literature.d/LIT-077.md) — Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models *(Active)*
-  - [LIT-471](../record/literature.d/LIT-471.md) — Are Emergent Abilities of Large Language Models a Mirage? *(Active)* — also extends LIT-470
+  - [LIT-471](../record/literature.d/LIT-471.md) — Are Emergent Abilities of Large Language Models a Mirage? *(Active)* — also corrects LIT-470
 - [LIT-470](../record/literature.d/LIT-470.md) — Emergent Abilities of Large Language Models *(Active)*
 
 ### From Coordination of groups of mobile autonomous agents using nearest neighbor rules
@@ -262,7 +262,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
     - [LIT-200](../record/literature.d/LIT-200.md) — PowLU: An Activation Function for Stable Pre-Training of LLMs *(Active)*
 - [LIT-666](../record/literature.d/LIT-666.md) — Sparse Distributed Memory *(Active)*
   - [LIT-669](../record/literature.d/LIT-669.md) — Sparse Distributed Memory and Related Models *(Active)*
-    - [LIT-641](../record/literature.d/LIT-641.md) — Attention Approximates Sparse Distributed Memory *(Active)* — also extends LIT-666
+    - [LIT-641](../record/literature.d/LIT-641.md) — Attention Approximates Sparse Distributed Memory *(Active)* — also carries further LIT-666
 - alongside: [LIT-008](../record/literature.d/LIT-008.md) — Attention Is All You Need *(Active)*
 - alongside: [LIT-020](../record/literature.d/LIT-020.md) — Pay Less Attention with Lightweight and Dynamic Convolutions *(Active)*
 - alongside: [LIT-023](../record/literature.d/LIT-023.md) — Root Mean Square Layer Normalization *(Active)*
@@ -353,7 +353,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [LIT-758](../record/literature.d/LIT-758.md) — Net2Net: Accelerating Learning via Knowledge Transfer *(Active)*
   - [LIT-749](../record/literature.d/LIT-749.md) — bert2BERT: Towards Reusable Pretrained Language Models *(Active)*
-    - [LIT-765](../record/literature.d/LIT-765.md) — Scaling Smart: Accelerating Large Language Model Pre-training with Small Model Initialization *(Active)* — also extends LIT-758
+    - [LIT-765](../record/literature.d/LIT-765.md) — Scaling Smart: Accelerating Large Language Model Pre-training with Small Model Initialization *(Active)* — also carries further LIT-758
 
 ## numerics-and-precision
 
@@ -511,15 +511,15 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [LIT-009](../record/literature.d/LIT-009.md) — Large Batch Training of Convolutional Networks *(Active)*
   - [LIT-686](../record/literature.d/LIT-686.md) — On the distance between two neural networks and the stability of learning *(Active)*
 - [LIT-360](../record/literature.d/LIT-360.md) — Neural Tangent Kernel: Convergence and Generalization in Neural Networks *(Active)*
-  - [LIT-557](../record/literature.d/LIT-557.md) — Tensor Programs II: Neural Tangent Kernel for Any Architecture *(Active)* — also extends LIT-558
+  - [LIT-557](../record/literature.d/LIT-557.md) — Tensor Programs II: Neural Tangent Kernel for Any Architecture *(Active)* — also carries further LIT-558
     - [LIT-556](../record/literature.d/LIT-556.md) — Tensor Programs III: Neural Matrix Laws *(Active)*
       - [LIT-548](../record/literature.d/LIT-548.md) — Feature Learning in Infinite-Width Neural Networks *(Active)*
         - [LIT-148](../record/literature.d/LIT-148.md) — Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer *(Active)*
           - [LIT-149](../record/literature.d/LIT-149.md) — u-µP: The Unit-Scaled Maximal Update Parametrization *(Active)*
           - [LIT-150](../record/literature.d/LIT-150.md) — Don't be lazy: CompleteP enables compute-efficient deep transformers *(Active)*
-            - [LIT-462](../record/literature.d/LIT-462.md) — Spectral Condition for μP under Width-Depth Scaling *(Active)* — also extends LIT-437
-        - [LIT-437](../record/literature.d/LIT-437.md) — A Spectral Condition for Feature Learning *(Active)* — also extends LIT-686
-          - [LIT-436](../record/literature.d/LIT-436.md) — Scalable Optimization in the Modular Norm *(Active)* — also extends LIT-686
+            - [LIT-462](../record/literature.d/LIT-462.md) — Spectral Condition for μP under Width-Depth Scaling *(Active)* — also carries further LIT-437
+        - [LIT-437](../record/literature.d/LIT-437.md) — A Spectral Condition for Feature Learning *(Active)* — also corrects LIT-686
+          - [LIT-436](../record/literature.d/LIT-436.md) — Scalable Optimization in the Modular Norm *(Active)* — also carries further LIT-686
             - [LIT-438](../record/literature.d/LIT-438.md) — Modular Duality in Deep Learning *(Active)*
 - [LIT-558](../record/literature.d/LIT-558.md) — Tensor Programs I: Wide Feedforward or Recurrent Neural Networks of Any Architecture are Gaussian Processes *(Active)*
 - alongside: [LIT-001](../record/literature.d/LIT-001.md) — Adam: A Method for Stochastic Optimization *(Active)*
@@ -529,8 +529,8 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [LIT-028](../record/literature.d/LIT-028.md) — Scaling Laws for Neural Language Models *(Active)*
   - [LIT-443](../record/literature.d/LIT-443.md) — Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training *(Active)*
   - [LIT-445](../record/literature.d/LIT-445.md) — How Does Critical Batch Size Scale in Pre-training? *(Active)*
-  - [LIT-688](../record/literature.d/LIT-688.md) — Reconciling Kaplan and Chinchilla Scaling Laws *(Active)* — also extends LIT-068
-  - [LIT-690](../record/literature.d/LIT-690.md) — Resolving Discrepancies in Compute-Optimal Scaling of Language Models *(Active)* — also extends LIT-068
+  - [LIT-688](../record/literature.d/LIT-688.md) — Reconciling Kaplan and Chinchilla Scaling Laws *(Active)* — also carries further LIT-068
+  - [LIT-690](../record/literature.d/LIT-690.md) — Resolving Discrepancies in Compute-Optimal Scaling of Language Models *(Active)* — also carries further LIT-068
 - [LIT-068](../record/literature.d/LIT-068.md) — Training Compute-Optimal Large Language Models *(Active)*
 - alongside: [LIT-617](../record/literature.d/LIT-617.md) — Scaling Language Models: Methods, Analysis & Insights from Training Gopher *(Active)*
 - alongside: [LIT-685](../record/literature.d/LIT-685.md) — Sub-Scaling Laws: On the Role of Data Density and Training Strategies in LLMs *(Active)*
@@ -568,7 +568,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [LIT-758](../record/literature.d/LIT-758.md) — Net2Net: Accelerating Learning via Knowledge Transfer *(Active)*
   - [LIT-749](../record/literature.d/LIT-749.md) — bert2BERT: Towards Reusable Pretrained Language Models *(Active)*
-    - [LIT-765](../record/literature.d/LIT-765.md) — Scaling Smart: Accelerating Large Language Model Pre-training with Small Model Initialization *(Active)* — also extends LIT-758
+    - [LIT-765](../record/literature.d/LIT-765.md) — Scaling Smart: Accelerating Large Language Model Pre-training with Small Model Initialization *(Active)* — also carries further LIT-758
 
 ## vision-and-graphics
 
@@ -629,9 +629,9 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [LIT-062](../record/literature.d/LIT-062.md) — High-Resolution Image Synthesis with Latent Diffusion Models *(Active)*
   - [LIT-566](../record/literature.d/LIT-566.md) — SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis *(Active)*
   - [LIT-621](../record/literature.d/LIT-621.md) — Align your Latents: High-Resolution Video Synthesis with Latent Diffusion Models *(Active)*
-    - [LIT-625](../record/literature.d/LIT-625.md) — Stable Video Diffusion: Scaling Latent Video Diffusion Models to Large Datasets *(Active)* — also extends LIT-062
+    - [LIT-625](../record/literature.d/LIT-625.md) — Stable Video Diffusion: Scaling Latent Video Diffusion Models to Large Datasets *(Active)* — also carries further LIT-062
   - [LIT-633](../record/literature.d/LIT-633.md) — AnimateDiff: Animate Your Personalized Text-to-Image Diffusion Models without Specific Tuning *(Active)*
-  - [LIT-635](../record/literature.d/LIT-635.md) — Emu Video: Factorizing Text-to-Video Generation by Explicit Image Conditioning *(Active)* — also extends LIT-689
+  - [LIT-635](../record/literature.d/LIT-635.md) — Emu Video: Factorizing Text-to-Video Generation by Explicit Image Conditioning *(Active)* — also carries further LIT-689
 - [LIT-067](../record/literature.d/LIT-067.md) — Progressive Distillation for Fast Sampling of Diffusion Models *(Active)*
 - [LIT-070](../record/literature.d/LIT-070.md) — Hierarchical Text-Conditional Image Generation with CLIP Latents *(Active)*
   - [LIT-632](../record/literature.d/LIT-632.md) — Make-A-Video: Text-to-Video Generation without Text-Video Data *(Active)*
@@ -642,7 +642,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
   - [LIT-790](../record/literature.d/LIT-790.md) — Simplifying, Stabilizing and Scaling Continuous-Time Consistency Models *(Active)*
 - [LIT-169](../record/literature.d/LIT-169.md) — Direct Preference Optimization: Your Language Model is Secretly a Reward Model *(Active)*
   - [LIT-774](../record/literature.d/LIT-774.md) — Diffusion Model Alignment Using Direct Preference Optimization *(Active)*
-    - [LIT-624](../record/literature.d/LIT-624.md) — Step-Video-T2V Technical Report: The Practice, Challenges, and Future of Video Foundation Model *(Active)* — also extends LIT-448
+    - [LIT-624](../record/literature.d/LIT-624.md) — Step-Video-T2V Technical Report: The Practice, Challenges, and Future of Video Foundation Model *(Active)* — also carries further LIT-448
     - [LIT-773](../record/literature.d/LIT-773.md) — Improving Video Generation with Human Feedback *(Active)*
 - [LIT-216](../record/literature.d/LIT-216.md) — Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture *(Active)*
   - [LIT-215](../record/literature.d/LIT-215.md) — V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning *(Active)*
@@ -660,7 +660,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
     - [LIT-231](../record/literature.d/LIT-231.md) — Hyper-ES: Effective Evolution Strategies for LLM Reasoning via Descent Direction Merging *(Active)*
     - [LIT-234](../record/literature.d/LIT-234.md) — Beyond the Best Guess: Improving LLM Solution Coverage with Evolution Strategies *(Active)*
     - [LIT-237](../record/literature.d/LIT-237.md) — Evolutionary Strategies lead to Catastrophic Forgetting in LLMs *(Active)*
-      - [LIT-238](../record/literature.d/LIT-238.md) — Overcoming Forgetting in LLM Fine-Tuning with Evolution Strategies *(Active)* — also extends LIT-235
+      - [LIT-238](../record/literature.d/LIT-238.md) — Overcoming Forgetting in LLM Fine-Tuning with Evolution Strategies *(Active)* — also carries further LIT-235
     - [LIT-240](../record/literature.d/LIT-240.md) — ESSAM: A Novel Competitive Evolution Strategies Approach to Reinforcement Learning for Memory Efficient LLMs Fine-Tuning *(Active)*
     - [LIT-473](../record/literature.d/LIT-473.md) — Quantized Evolution Strategies: High-precision Fine-tuning of Quantized LLMs at Low-precision Cost *(Active)*
 - [LIT-434](../record/literature.d/LIT-434.md) — Deep reinforcement learning from human preferences *(Active)*
@@ -675,44 +675,44 @@ Grouped by `tags`, which every line holds in common — a line about two things 
   - [LIT-036](../record/literature.d/LIT-036.md) — Denoising Diffusion Probabilistic Models *(Active)*
     - [LIT-446](../record/literature.d/LIT-446.md) — Variational Diffusion Models *(Active)*
       - [LIT-677](../record/literature.d/LIT-677.md) — Diffusion Models With Learned Adaptive Noise *(Active)*
-      - [LIT-692](../record/literature.d/LIT-692.md) — Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation *(Active)* — also extends LIT-660
-        - [LIT-449](../record/literature.d/LIT-449.md) — Scaling Rectified Flow Transformers for High-Resolution Image Synthesis *(Active)* — also extends LIT-447, LIT-636
+      - [LIT-692](../record/literature.d/LIT-692.md) — Understanding Diffusion Objectives as the ELBO with Simple Data Augmentation *(Active)* — also carries further LIT-660
+        - [LIT-449](../record/literature.d/LIT-449.md) — Scaling Rectified Flow Transformers for High-Resolution Image Synthesis *(Active)* — also carries further LIT-447, LIT-636
           - [LIT-573](../record/literature.d/LIT-573.md) — FLUX.1 Kontext: Flow Matching for In-Context Image Generation and Editing in Latent Space *(Active)*
             - [LIT-572](../record/literature.d/LIT-572.md) — FLUX.2: Analyzing and Enhancing the Latent Space of FLUX – Representation Comparison *(Active)*
           - [LIT-618](../record/literature.d/LIT-618.md) — LTX-Video: Realtime Video Latent Diffusion *(Active)*
-          - [LIT-619](../record/literature.d/LIT-619.md) — Wan: Open and Advanced Large-Scale Video Generative Models *(Active)* — also extends LIT-448, LIT-623
-            - [LIT-629](../record/literature.d/LIT-629.md) — Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion *(Active)* — also extends LIT-631
-          - [LIT-620](../record/literature.d/LIT-620.md) — HunyuanVideo: A Systematic Framework For Large Video Generative Models *(Active)* — also extends LIT-623
-          - [LIT-626](../record/literature.d/LIT-626.md) — Movie Gen: A Cast of Media Foundation Models *(Active)* — also extends LIT-062, LIT-630, LIT-635
+          - [LIT-619](../record/literature.d/LIT-619.md) — Wan: Open and Advanced Large-Scale Video Generative Models *(Active)* — also carries further LIT-448, LIT-623
+            - [LIT-629](../record/literature.d/LIT-629.md) — Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion *(Active)* — also carries further LIT-631
+          - [LIT-620](../record/literature.d/LIT-620.md) — HunyuanVideo: A Systematic Framework For Large Video Generative Models *(Active)* — also carries further LIT-623
+          - [LIT-626](../record/literature.d/LIT-626.md) — Movie Gen: A Cast of Media Foundation Models *(Active)* — also carries further LIT-062, LIT-630, LIT-635
           - [LIT-634](../record/literature.d/LIT-634.md) — Open-Sora 2.0: Training a Commercial-Level Video Generation Model in $200k *(Active)*
-        - [LIT-678](../record/literature.d/LIT-678.md) — Diffusion Meets Flow Matching: Two Sides of the Same Coin *(Active)* — also extends LIT-038, LIT-630
+        - [LIT-678](../record/literature.d/LIT-678.md) — Diffusion Meets Flow Matching: Two Sides of the Same Coin *(Active)* — also carries further LIT-038, LIT-630
     - [LIT-627](../record/literature.d/LIT-627.md) — Video Diffusion Models *(Active)*
-      - [LIT-637](../record/literature.d/LIT-637.md) — Imagen Video: High Definition Video Generation with Diffusion Models *(Active)* — also extends LIT-067
+      - [LIT-637](../record/literature.d/LIT-637.md) — Imagen Video: High Definition Video Generation with Diffusion Models *(Active)* — also carries further LIT-067
     - [LIT-643](../record/literature.d/LIT-643.md) — One-step Diffusion with Distribution Matching Distillation *(Active)*
       - [LIT-646](../record/literature.d/LIT-646.md) — Improved Distribution Matching Distillation for Fast Image Synthesis *(Active)*
-        - [LIT-631](../record/literature.d/LIT-631.md) — From Slow Bidirectional to Fast Autoregressive Video Diffusion Models *(Active)* — also extends LIT-643
+        - [LIT-631](../record/literature.d/LIT-631.md) — From Slow Bidirectional to Fast Autoregressive Video Diffusion Models *(Active)* — also carries further LIT-643
       - [LIT-770](../record/literature.d/LIT-770.md) — DMAD: Distribution Matching as Adversarial Distillation for Fast Visual Generation *(Active)*
-      - [LIT-783](../record/literature.d/LIT-783.md) — Large Scale Diffusion Distillation via Score-Regularized Continuous-Time Consistency *(Active)* — also extends LIT-790
-    - [LIT-699](../record/literature.d/LIT-699.md) — Diffusion Models Beat GANs on Image Synthesis *(Active)* — also extends LIT-439
+      - [LIT-783](../record/literature.d/LIT-783.md) — Large Scale Diffusion Distillation via Score-Regularized Continuous-Time Consistency *(Active)* — also carries further LIT-790
+    - [LIT-699](../record/literature.d/LIT-699.md) — Diffusion Models Beat GANs on Image Synthesis *(Active)* — also carries further LIT-439
       - [LIT-693](../record/literature.d/LIT-693.md) — Classifier-Free Diffusion Guidance *(Active)*
     - [LIT-710](../record/literature.d/LIT-710.md) — Efficient Diffusion Training via Min-SNR Weighting Strategy *(Active)*
 - [LIT-448](../record/literature.d/LIT-448.md) — Scalable Diffusion Models with Transformers *(Active)*
-  - [LIT-622](../record/literature.d/LIT-622.md) — CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer *(Active)* — also extends LIT-623
-  - [LIT-652](../record/literature.d/LIT-652.md) — Video generation models as world simulators *(Active)* — also extends LIT-648
+  - [LIT-622](../record/literature.d/LIT-622.md) — CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer *(Active)* — also carries further LIT-623
+  - [LIT-652](../record/literature.d/LIT-652.md) — Video generation models as world simulators *(Active)* — also carries further LIT-648
   - [LIT-658](../record/literature.d/LIT-658.md) — FiT: Flexible Vision Transformer for Diffusion Model *(Active)*
 - [LIT-499](../record/literature.d/LIT-499.md) — Neural Discrete Representation Learning *(Active)*
   - [LIT-496](../record/literature.d/LIT-496.md) — Taming Transformers for High-Resolution Image Synthesis *(Active)*
     - [LIT-494](../record/literature.d/LIT-494.md) — GaussianToken: An Effective Image Tokenizer with 2D Gaussian Splatting *(Active)*
     - [LIT-498](../record/literature.d/LIT-498.md) — MaskGIT: Masked Generative Image Transformer *(Active)*
     - [LIT-500](../record/literature.d/LIT-500.md) — Vector-quantized Image Modeling with Improved VQGAN *(Active)*
-      - [LIT-497](../record/literature.d/LIT-497.md) — Autoregressive Model Beats Diffusion: Llama for Scalable Image Generation *(Active)* — also extends LIT-496
+      - [LIT-497](../record/literature.d/LIT-497.md) — Autoregressive Model Beats Diffusion: Llama for Scalable Image Generation *(Active)* — also carries further LIT-496
 - [LIT-553](../record/literature.d/LIT-553.md) — Cold Diffusion: Inverting Arbitrary Image Transforms Without Noise *(Active)*
   - [LIT-555](../record/literature.d/LIT-555.md) — Warm Diffusion: Recipe for Blur-Noise Mixture Diffusion Models *(Active)*
 - [LIT-561](../record/literature.d/LIT-561.md) — A Style-Based Generator Architecture for Generative Adversarial Networks *(Active)*
   - [LIT-560](../record/literature.d/LIT-560.md) — Analyzing and Improving the Image Quality of StyleGAN *(Active)*
     - [LIT-559](../record/literature.d/LIT-559.md) — Alias-Free Generative Adversarial Networks *(Active)*
 - [LIT-588](../record/literature.d/LIT-588.md) — Learning Transferable Visual Models From Natural Language Supervision *(Active)*
-  - [LIT-706](../record/literature.d/LIT-706.md) — Scaling Language-Image Pre-training via Masking *(Active)* — also extends LIT-601
+  - [LIT-706](../record/literature.d/LIT-706.md) — Scaling Language-Image Pre-training via Masking *(Active)* — also carries further LIT-601
   - [LIT-782](../record/literature.d/LIT-782.md) — Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation *(Active)*
 - [LIT-601](../record/literature.d/LIT-601.md) — Masked Autoencoders Are Scalable Vision Learners *(Active)*
 - [LIT-605](../record/literature.d/LIT-605.md) — Sigmoid Loss for Language Image Pre-Training *(Active)*
@@ -734,13 +734,13 @@ Grouped by `tags`, which every line holds in common — a line about two things 
   - [LIT-796](../record/literature.d/LIT-796.md) — InstaFlow: One Step is Enough for High-Quality Diffusion-Based Text-to-Image Generation *(Active)*
 - [LIT-644](../record/literature.d/LIT-644.md) — Building Normalizing Flows with Stochastic Interpolants *(Active)*
   - [LIT-645](../record/literature.d/LIT-645.md) — Stochastic Interpolants: A Unifying Framework for Flows and Diffusions *(Active)*
-    - [LIT-447](../record/literature.d/LIT-447.md) — SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers *(Active)* — also extends LIT-448
+    - [LIT-447](../record/literature.d/LIT-447.md) — SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers *(Active)* — also carries further LIT-448
     - [LIT-775](../record/literature.d/LIT-775.md) — Inductive Moment Matching *(Active)*
     - [LIT-793](../record/literature.d/LIT-793.md) — Flow map matching with stochastic interpolants: A mathematical framework for consistency models *(Active)*
 - [LIT-648](../record/literature.d/LIT-648.md) — Improving Image Generation with Better Captions *(Active)*
 - [LIT-660](../record/literature.d/LIT-660.md) — simple diffusion: End-to-end diffusion for high resolution images *(Active)*
 - [LIT-689](../record/literature.d/LIT-689.md) — Common Diffusion Noise Schedules and Sample Steps are Flawed *(Active)*
-  - [LIT-687](../record/literature.d/LIT-687.md) — Fine-Tuning Image-Conditional Diffusion Models is Easier than You Think *(Active)* — also extends LIT-691
+  - [LIT-687](../record/literature.d/LIT-687.md) — Fine-Tuning Image-Conditional Diffusion Models is Easier than You Think *(Active)* — also corrects LIT-691
 - [LIT-691](../record/literature.d/LIT-691.md) — Repurposing Diffusion-Based Image Generators for Monocular Depth Estimation *(Active)*
 - [LIT-772](../record/literature.d/LIT-772.md) — Neural Ordinary Differential Equations *(Active)*
   - [LIT-780](../record/literature.d/LIT-780.md) — FFJORD: Free-form Continuous Dynamics for Scalable Reversible Generative Models *(Active)*
@@ -772,10 +772,10 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [LIT-130](../record/literature.d/LIT-130.md) — Olmo 3 *(Active)*
 - [LIT-161](../record/literature.d/LIT-161.md) — Mamba: Linear-Time Sequence Modeling with Selective State Spaces *(Active)*
   - [LIT-162](../record/literature.d/LIT-162.md) — Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality *(Active)*
-    - [LIT-137](../record/literature.d/LIT-137.md) — Gated Delta Networks: Improving Mamba2 with Delta Rule *(Active)* — also extends LIT-195
+    - [LIT-137](../record/literature.d/LIT-137.md) — Gated Delta Networks: Improving Mamba2 with Delta Rule *(Active)* — also carries further LIT-195
       - [LIT-133](../record/literature.d/LIT-133.md) — Kimi Linear: An Expressive, Efficient Attention Architecture *(Active)*
-        - [LIT-802](../record/literature.d/LIT-802.md) — Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention *(Active)* — also extends LIT-137
-      - [LIT-799](../record/literature.d/LIT-799.md) — Olmo Hybrid: From Theory to Practice and Back *(Active)* — also extends LIT-130
+        - [LIT-802](../record/literature.d/LIT-802.md) — Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention *(Active)* — also carries further LIT-137
+      - [LIT-799](../record/literature.d/LIT-799.md) — Olmo Hybrid: From Theory to Practice and Back *(Active)* — also carries further LIT-130
     - [LIT-165](../record/literature.d/LIT-165.md) — Mamba-3: Improved Sequence Modeling using State Space Principles *(Active)*
 - [LIT-195](../record/literature.d/LIT-195.md) — Parallelizing Linear Transformers with the Delta Rule over Sequence Length *(Active)*
 - [LIT-207](../record/literature.d/LIT-207.md) — The Impact of Positional Encoding on Length Generalization in Transformers *(Active)*
@@ -794,7 +794,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [LIT-580](../record/literature.d/LIT-580.md) — How Powerful are Graph Neural Networks? *(Active)*
   - [LIT-838](../record/literature.d/LIT-838.md) — A Fair Comparison of Graph Neural Networks for Graph Classification *(Active)*
 - [LIT-602](../record/literature.d/LIT-602.md) — GloVe: Global Vectors for Word Representation *(Active)*
-  - [LIT-607](../record/literature.d/LIT-607.md) — Improving Distributional Similarity with Lessons Learned from Word Embeddings *(Active)* — also extends LIT-608, LIT-612
+  - [LIT-607](../record/literature.d/LIT-607.md) — Improving Distributional Similarity with Lessons Learned from Word Embeddings *(Active)* — also carries further LIT-612; also corrects LIT-608
 - [LIT-604](../record/literature.d/LIT-604.md) — Efficient Estimation of Word Representations in Vector Space *(Active)*
   - [LIT-603](../record/literature.d/LIT-603.md) — Distributed Representations of Words and Phrases and their Compositionality *(Active)*
 - [LIT-608](../record/literature.d/LIT-608.md) — Don't count, predict! A systematic comparison of context-counting vs. context-predicting semantic vectors *(Active)*

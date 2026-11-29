@@ -95,6 +95,9 @@
     "ARXIV/1608.03983": {
       "title": "SGDR: Stochastic Gradient Descent with Warm Restarts"
     },
+    "ARXIV/1608.04468": {
+      "title": "Unbiased Learning-to-Rank with Biased Feedback"
+    },
     "ARXIV/1609.02907": {
       "title": "Semi-Supervised Classification with Graph Convolutional Networks"
     },
@@ -419,6 +422,9 @@
     "ARXIV/1911.11763": {
       "title": "SuperGlue: Learning Feature Matching with Graph Neural Networks"
     },
+    "ARXIV/1912.02164": {
+      "title": "Plug and Play Language Models: A Simple Approach to Controlled Text Generation"
+    },
     "ARXIV/1912.04958": {
       "title": "Analyzing and Improving the Image Quality of StyleGAN"
     },
@@ -548,6 +554,9 @@
     "ARXIV/2009.03300": {
       "title": "Measuring Massive Multitask Language Understanding"
     },
+    "ARXIV/2009.06367": {
+      "title": "GeDi: Generative Discriminator Guided Sequence Generation"
+    },
     "ARXIV/2009.10685": {
       "title": "Tensor Programs III: Neural Matrix Laws"
     },
@@ -656,6 +665,9 @@
     "ARXIV/2104.04473": {
       "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM"
     },
+    "ARXIV/2104.05218": {
+      "title": "FUDGE: Controlled Text Generation With Future Discriminators"
+    },
     "ARXIV/2104.07857": {
       "title": "ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning"
     },
@@ -664,6 +676,9 @@
     },
     "ARXIV/2104.14294": {
       "title": "Emerging Properties in Self-Supervised Vision Transformers"
+    },
+    "ARXIV/2105.03023": {
+      "title": "DExperts: Decoding-Time Controlled Text Generation with Experts and Anti-Experts"
     },
     "ARXIV/2105.04906": {
       "title": "VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning"
@@ -1187,6 +1202,9 @@
     "ARXIV/2305.16381": {
       "title": "DPOK: Reinforcement Learning for Fine-tuning Text-to-Image Diffusion Models"
     },
+    "ARXIV/2305.17493": {
+      "title": "The Curse of Recursion: Training on Generated Data Makes Models Forget"
+    },
     "ARXIV/2305.18290": {
       "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model"
     },
@@ -1204,6 +1222,9 @@
     },
     "ARXIV/2306.04529": {
       "title": "Git-Theta: A Git Extension for Collaborative Development of Machine Learning Models"
+    },
+    "ARXIV/2306.05685": {
+      "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena"
     },
     "ARXIV/2306.10209": {
       "title": "ZeRO++: Extremely Efficient Collective Communication for Giant Model Training"
@@ -1244,6 +1265,9 @@
     "ARXIV/2308.04079": {
       "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering"
     },
+    "ARXIV/2308.10248": {
+      "title": "Steering Language Models With Activation Engineering"
+    },
     "ARXIV/2308.12108": {
       "title": "The Local Learning Coefficient: A Singularity-Aware Complexity Measure"
     },
@@ -1280,6 +1304,9 @@
     "ARXIV/2310.00149": {
       "title": "One for All: Towards Training One Graph Model for All Classification Tasks"
     },
+    "ARXIV/2310.01405": {
+      "title": "Representation Engineering: A Top-Down Approach to AI Transparency"
+    },
     "ARXIV/2310.01798": {
       "title": "Large Language Models Cannot Self-Correct Reasoning Yet"
     },
@@ -1309,6 +1336,9 @@
     },
     "ARXIV/2310.10537": {
       "title": "Microscaling Data Formats for Deep Learning"
+    },
+    "ARXIV/2310.12036": {
+      "title": "A General Theoretical Paradigm to Understand Learning from Human Preferences"
     },
     "ARXIV/2310.12109": {
       "title": "Monarch Mixer: A Simple Sub-Quadratic GEMM-Based Architecture"
@@ -1376,6 +1406,9 @@
     "ARXIV/2312.06662": {
       "title": "Photorealistic Video Generation with Diffusion Models"
     },
+    "ARXIV/2312.06681": {
+      "title": "Steering Llama 2 via Contrastive Activation Addition"
+    },
     "ARXIV/2312.11805": {
       "title": "Gemini: A Family of Highly Capable Multimodal Models"
     },
@@ -1394,8 +1427,14 @@
     "ARXIV/2401.08740": {
       "title": "SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers"
     },
+    "ARXIV/2401.10020": {
+      "title": "Self-Rewarding Language Models"
+    },
     "ARXIV/2401.13782": {
       "title": "Position: AI/ML Influencers Have a Place in the Academic Process"
+    },
+    "ARXIV/2402.01306": {
+      "title": "KTO: Model Alignment as Prospect Theoretic Optimization"
     },
     "ARXIV/2402.02216": {
       "title": "Position: Graph Foundation Models are Already Here"
@@ -1433,6 +1472,9 @@
     "ARXIV/2403.06925": {
       "title": "Transformers Learn Low Sensitivity Functions: Investigations and Implications"
     },
+    "ARXIV/2403.07691": {
+      "title": "ORPO: Monolithic Preference Optimization without Reference Model"
+    },
     "ARXIV/2403.16952": {
       "title": "Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance"
     },
@@ -1462,6 +1504,9 @@
     },
     "ARXIV/2405.07987": {
       "title": "The Platonic Representation Hypothesis"
+    },
+    "ARXIV/2405.14734": {
+      "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward"
     },
     "ARXIV/2405.14813": {
       "title": "Scalable Optimization in the Modular Norm"

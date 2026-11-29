@@ -6,8 +6,10 @@
 
 **Not yet judged** — probably right, not yet worth asserting; usually a question of adoption rather than correctness.
 
-0 of 457 SOTA documents. Back to the [full index](../README.md).
+3 of 460 SOTA documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [SOTA-458](../../../record/practices.d/SOTA-458.md) | When outcome labels are few and strongly clustered by batch, train and evaluate a text scorer on comparisons within a batch, not on per-item labels pooled across batches |  | Deferred |
+| [SOTA-459](../../../record/practices.d/SOTA-459.md) | To steer generation with a learned critic, rerank several candidate outputs and veto on outcome signals the critic was not trained on, rather than optimizing the generator against the critic |  | Deferred |
+| [SOTA-460](../../../record/practices.d/SOTA-460.md) | Retrain a deployed text-quality scorer on fresh outcomes, and monitor the prevalence of the features it rewards, because steering toward a predictive feature can erase its predictive value |  | Deferred |

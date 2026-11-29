@@ -33,7 +33,7 @@ source:
 - LIT-487
 explains:
 - SOTA-298
-- SOTA-tmpukaps
+- SOTA-460
 summary: >-
   Corpus et al. (2025), [LIT-487](../literature.d/LIT-487.md) — length, readability and lexical
   variety predicted petition success, an AI drafting tool moved all three in
@@ -42,7 +42,7 @@ summary: >-
   features' predictive strength weakened or reversed.
 ---
 
-<!-- inactive-ok-file: SOTA-tmpukaps — Deferred; listed as a practice this theory explains, filed with it as untested -->
+<!-- inactive-ok-file: SOTA-460 — Deferred; listed as a practice this theory explains, filed with it as untested -->
 
 <!-- inactive-ok-file: SOTA-298 — Proposed, filed in this same
      contribution; this theory declares `explains:` on it, so the citation is
@@ -65,7 +65,7 @@ Corpus et al. (2025), [LIT-487](../literature.d/LIT-487.md) — read as [NOTE-23
 | practice | what it says to do | what this says is going on |
 |---|---|---|
 | [SOTA-298](../practices.d/SOTA-298.md) | measure a writing assistant by the outcome, not by the text features that used to predict it | the features are not a cheaper measurement of the same thing; their correlation with the outcome was partly a fact about the population, and the tool changes the population |
-| [SOTA-tmpukaps](../practices.d/SOTA-tmpukaps.md) | retrain a deployed text-quality scorer on fresh outcomes and monitor the prevalence of the features it rewards | a scorer steering toward its own predictive features makes them common, and common features stop predicting, so the scorer goes stale by being used |
+| [SOTA-460](../practices.d/SOTA-460.md) | retrain a deployed text-quality scorer on fresh outcomes and monitor the prevalence of the features it rewards | a scorer steering toward its own predictive features makes them common, and common features stop predicting, so the scorer goes stale by being used |
 
 ## The account
 

@@ -1,5 +1,8 @@
 ---
+number: 460
 status: Deferred
+formerly:
+- SOTA-tmpukaps
 promote_when: A deployment that steers text toward a learned scorer tracks, over successive
   retrainings, the prevalence of the scorer's top features and the scorer's calibration against
   fresh outcomes, and reports whether predictive value decays as prevalence rises.
@@ -22,7 +25,7 @@ explained_by:
 
 <!-- inactive-ok-file: THEORY-051 — Proposed; cited as the explanation this Deferred practice rests on, and named as Proposed in the body -->
 
-# SOTA-tmpukaps: Retrain a deployed text-quality scorer on fresh outcomes, and monitor the prevalence of the features it rewards, because steering toward a predictive feature can erase its predictive value
+# SOTA-460: Retrain a deployed text-quality scorer on fresh outcomes, and monitor the prevalence of the features it rewards, because steering toward a predictive feature can erase its predictive value
 
 ## Source
 

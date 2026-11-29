@@ -1,5 +1,8 @@
 ---
+number: 459
 status: Deferred
+formerly:
+- SOTA-tmpitgz2
 promote_when: A deployment that steers by reranking with a learned critic reports the downstream
   outcome itself — not the critic's score — against an unreranked arm, and separately against
   a generator fine-tuned on the same critic, with the veto signals' rates reported for each.
@@ -23,7 +26,7 @@ introduced_by:
 - LIT-389
 ---
 
-# SOTA-tmpitgz2: To steer generation with a learned critic, rerank several candidate outputs and veto on outcome signals the critic was not trained on, rather than optimizing the generator against the critic
+# SOTA-459: To steer generation with a learned critic, rerank several candidate outputs and veto on outcome signals the critic was not trained on, rather than optimizing the generator against the critic
 
 ## Source
 

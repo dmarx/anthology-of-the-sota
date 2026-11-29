@@ -5,11 +5,11 @@
 
 `Proposed` and `Deferred` both describe an open question. Neither says *since when*, and that is the signal: a decision proposed last week is pending; the same one a year later was either overdue or settled in code and never written back.
 
-**282 document(s) awaiting a decision.**
+**302 document(s) awaiting a decision.**
 
 ## SOTAs
 
-186 of the 282.
+189 of the 302.
 
 | Open since | Status | Code | Cited | Unack. | Title |
 |---|---|---|--:|--:|---|
@@ -199,10 +199,13 @@
 | 2026-10-22 | Proposed | [SOTA-457](../../record/practices.d/SOTA-457.md) | 3 | 0 | In a message-passing GNN for graph-level prediction, try a virtual node connected to every node, and keep it only if validation favors it |
 | 2026-10-22 | Proposed | [SOTA-453](../../record/practices.d/SOTA-453.md) | 2 | 0 | Before crediting a knowledge-graph embedding score function, train the baselines with the same loss, negative sampling and embedding size |
 | 2026-10-22 | Proposed | [SOTA-454](../../record/practices.d/SOTA-454.md) | 1 | 1 | When putting a graph into a frozen LLM prompt to ask about a node's neighbours or degree, write each node followed by its neighbours, with integer ids, not a flat edge list or named-entity relations |
+| 2026-11-28 | Deferred | [SOTA-460](../../record/practices.d/SOTA-460.md) | 1 | 0 | Retrain a deployed text-quality scorer on fresh outcomes, and monitor the prevalence of the features it rewards, because steering toward a predictive feature can erase its predictive value |
+| 2026-11-28 | Deferred | [SOTA-458](../../record/practices.d/SOTA-458.md) | 0 | 0 | When outcome labels are few and strongly clustered by batch, train and evaluate a text scorer on comparisons within a batch, not on per-item labels pooled across batches |
+| 2026-11-28 | Deferred | [SOTA-459](../../record/practices.d/SOTA-459.md) | 0 | 0 | To steer generation with a learned critic, rerank several candidate outputs and veto on outcome signals the critic was not trained on, rather than optimizing the generator against the critic |
 
 ## THEORYs
 
-82 of the 282.
+82 of the 302.
 
 | Open since | Status | Code | Cited | Unack. | Title |
 |---|---|---|--:|--:|---|
@@ -224,9 +227,9 @@
 | 2026-09-20 | Proposed | [THEORY-036](../../record/theory.d/THEORY-036.md) | 4 | 0 | Representations converge across architectures, objectives and modalities, and the endpoint is a model of what generated the data |
 | 2026-09-20 | Proposed | [THEORY-029](../../record/theory.d/THEORY-029.md) | 3 | 0 | A model of bounded capacity allocates it across datasets like a knapsack, so the optimum jumps rather than sliding |
 | 2026-09-21 | Proposed | [THEORY-041](../../record/theory.d/THEORY-041.md) | 11 | 0 | Left unconstrained, a transformer's matrices drift into a badly conditioned, rank-deficient shape, and the norms are the part nothing was managing |
+| 2026-09-21 | Proposed | [THEORY-051](../../record/theory.d/THEORY-051.md) | 11 | 0 | A text feature predicts success partly by being uncommon, so a tool that gives it to everyone destroys its predictive value |
 | 2026-09-21 | Proposed | [THEORY-059](../../record/theory.d/THEORY-059.md) | 11 | 0 | A low-rank branch corrects quantization because weight spectra are steep and quantization-error spectra are flat |
 | 2026-09-21 | Proposed | [THEORY-060](../../record/theory.d/THEORY-060.md) | 9 | 0 | Calibration error and refinement error have separate minimizers during training, so the loss minimum is optimal for neither |
-| 2026-09-21 | Proposed | [THEORY-051](../../record/theory.d/THEORY-051.md) | 8 | 0 | A text feature predicts success partly by being uncommon, so a tool that gives it to everyone destroys its predictive value |
 | 2026-09-21 | Proposed | [THEORY-058](../../record/theory.d/THEORY-058.md) | 5 | 0 | Apparent compression in the information plane is saturating activations collapsing into extreme bins, not information being discarded |
 | 2026-09-21 | Proposed | [THEORY-045](../../record/theory.d/THEORY-045.md) | 4 | 0 | How much of parameter space behaves like your trained network is a description length, and the better-generalizing network occupies more of it |
 | 2026-09-21 | Proposed | [THEORY-052](../../record/theory.d/THEORY-052.md) | 4 | 0 | Synthesis requires equivariant representations and discriminative pretraining rewards invariant ones, which is why a generative prior groups objects it was never shown |
@@ -291,7 +294,7 @@
 
 ## LITs
 
-11 of the 282.
+28 of the 302.
 
 | Open since | Status | Code | Cited | Unack. | Title |
 |---|---|---|--:|--:|---|
@@ -306,10 +309,27 @@
 | 2026-09-25 | Deferred | [LIT-716](../../record/literature.d/LIT-716.md) | 1 | 0 | The Impact of Generative AI on Social Media: An Experimental Study |
 | 2026-09-25 | Deferred | [LIT-718](../../record/literature.d/LIT-718.md) | 1 | 0 | Automated decision-making as domination |
 | 2026-09-25 | Deferred | [LIT-719](../../record/literature.d/LIT-719.md) | 1 | 0 | Discovering cognitive strategies with tiny recurrent neural networks |
+| 2026-11-28 | Deferred | [LIT-859](../../record/literature.d/LIT-859.md) | 3 | 0 | Unbiased Learning-to-Rank with Biased Feedback |
+| 2026-11-28 | Deferred | [LIT-846](../../record/literature.d/LIT-846.md) | 1 | 0 | Learning classifiers from only positive and unlabeled data |
+| 2026-11-28 | Deferred | [LIT-847](../../record/literature.d/LIT-847.md) | 1 | 0 | Modeling delayed feedback in display advertising |
+| 2026-11-28 | Deferred | [LIT-845](../../record/literature.d/LIT-845.md) | 0 | 0 | Steering Language Models With Activation Engineering |
+| 2026-11-28 | Deferred | [LIT-848](../../record/literature.d/LIT-848.md) | 0 | 0 | Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena |
+| 2026-11-28 | Deferred | [LIT-849](../../record/literature.d/LIT-849.md) | 0 | 0 | Representation Engineering: A Top-Down Approach to AI Transparency |
+| 2026-11-28 | Deferred | [LIT-850](../../record/literature.d/LIT-850.md) | 0 | 0 | Self-Rewarding Language Models |
+| 2026-11-28 | Deferred | [LIT-851](../../record/literature.d/LIT-851.md) | 0 | 0 | KTO: Model Alignment as Prospect Theoretic Optimization |
+| 2026-11-28 | Deferred | [LIT-852](../../record/literature.d/LIT-852.md) | 0 | 0 | A General Theoretical Paradigm to Understand Learning from Human Preferences |
+| 2026-11-28 | Deferred | [LIT-853](../../record/literature.d/LIT-853.md) | 0 | 0 | Steering Llama 2 via Contrastive Activation Addition |
+| 2026-11-28 | Deferred | [LIT-854](../../record/literature.d/LIT-854.md) | 0 | 0 | FUDGE: Controlled Text Generation With Future Discriminators |
+| 2026-11-28 | Deferred | [LIT-855](../../record/literature.d/LIT-855.md) | 0 | 0 | SimPO: Simple Preference Optimization with a Reference-Free Reward |
+| 2026-11-28 | Deferred | [LIT-856](../../record/literature.d/LIT-856.md) | 0 | 0 | GeDi: Generative Discriminator Guided Sequence Generation |
+| 2026-11-28 | Deferred | [LIT-857](../../record/literature.d/LIT-857.md) | 0 | 0 | The Curse of Recursion: Training on Generated Data Makes Models Forget |
+| 2026-11-28 | Deferred | [LIT-858](../../record/literature.d/LIT-858.md) | 0 | 0 | Plug and Play Language Models: A Simple Approach to Controlled Text Generation |
+| 2026-11-28 | Deferred | [LIT-860](../../record/literature.d/LIT-860.md) | 0 | 0 | ORPO: Monolithic Preference Optimization without Reference Model |
+| 2026-11-28 | Deferred | [LIT-861](../../record/literature.d/LIT-861.md) | 0 | 0 | DExperts: Decoding-Time Controlled Text Generation with Experts and Anti-Experts |
 
 ## ADRs
 
-3 of the 282.
+3 of the 302.
 
 | Open since | Status | Code | Cited | Unack. | Title |
 |---|---|---|--:|--:|---|
@@ -321,4 +341,4 @@ The citation count is the second axis, and it flips the priority: an old proposa
 
 This count and the reference-status report's will differ, and that is not an off-by-one. That report covers documents something actually **cites** and hasn't acknowledged; this one covers every **undecided** document. One here is missing from there for exactly one of two reasons: nothing cites it, or every citation carries an `inactive-ok` annotation.
 
-**Cited nowhere at all** (19): [ADR-012](../../record/decisions.d/ADR-012.md), [SOTA-175](../../record/practices.d/SOTA-175.md), [SOTA-220](../../record/practices.d/SOTA-220.md), [SOTA-287](../../record/practices.d/SOTA-287.md), [SOTA-293](../../record/practices.d/SOTA-293.md), [SOTA-300](../../record/practices.d/SOTA-300.md), [SOTA-316](../../record/practices.d/SOTA-316.md), [SOTA-322](../../record/practices.d/SOTA-322.md), [SOTA-385](../../record/practices.d/SOTA-385.md), [SOTA-387](../../record/practices.d/SOTA-387.md), [SOTA-391](../../record/practices.d/SOTA-391.md), [SOTA-393](../../record/practices.d/SOTA-393.md), [SOTA-396](../../record/practices.d/SOTA-396.md), [SOTA-439](../../record/practices.d/SOTA-439.md), [THEORY-116](../../record/theory.d/THEORY-116.md), [THEORY-121](../../record/theory.d/THEORY-121.md), [THEORY-127](../../record/theory.d/THEORY-127.md), [THEORY-128](../../record/theory.d/THEORY-128.md), [THEORY-129](../../record/theory.d/THEORY-129.md) — these are the cheapest to close, since nothing depends on the answer.
+**Cited nowhere at all** (35): [ADR-012](../../record/decisions.d/ADR-012.md), [SOTA-175](../../record/practices.d/SOTA-175.md), [SOTA-220](../../record/practices.d/SOTA-220.md), [SOTA-287](../../record/practices.d/SOTA-287.md), [SOTA-293](../../record/practices.d/SOTA-293.md), [SOTA-300](../../record/practices.d/SOTA-300.md), [SOTA-316](../../record/practices.d/SOTA-316.md), [SOTA-322](../../record/practices.d/SOTA-322.md), [SOTA-385](../../record/practices.d/SOTA-385.md), [SOTA-387](../../record/practices.d/SOTA-387.md), [SOTA-391](../../record/practices.d/SOTA-391.md), [SOTA-393](../../record/practices.d/SOTA-393.md), [SOTA-396](../../record/practices.d/SOTA-396.md), [SOTA-439](../../record/practices.d/SOTA-439.md), [THEORY-116](../../record/theory.d/THEORY-116.md), [THEORY-121](../../record/theory.d/THEORY-121.md), [THEORY-127](../../record/theory.d/THEORY-127.md), [THEORY-128](../../record/theory.d/THEORY-128.md), [THEORY-129](../../record/theory.d/THEORY-129.md), [LIT-845](../../record/literature.d/LIT-845.md), [LIT-848](../../record/literature.d/LIT-848.md), [LIT-849](../../record/literature.d/LIT-849.md), [LIT-850](../../record/literature.d/LIT-850.md), [LIT-851](../../record/literature.d/LIT-851.md), [LIT-852](../../record/literature.d/LIT-852.md), [LIT-853](../../record/literature.d/LIT-853.md), [LIT-854](../../record/literature.d/LIT-854.md), [LIT-855](../../record/literature.d/LIT-855.md), [LIT-856](../../record/literature.d/LIT-856.md), [LIT-857](../../record/literature.d/LIT-857.md), [LIT-858](../../record/literature.d/LIT-858.md), [LIT-860](../../record/literature.d/LIT-860.md), [LIT-861](../../record/literature.d/LIT-861.md), [SOTA-458](../../record/practices.d/SOTA-458.md), [SOTA-459](../../record/practices.d/SOTA-459.md) — these are the cheapest to close, since nothing depends on the answer.

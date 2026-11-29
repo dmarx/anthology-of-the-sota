@@ -181,7 +181,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [SOTA-169](../record/practices.d/SOTA-169.md) — Widen the residual stream into several streams and constrain the mixing between them *(Proposed, emerging)*
   - [SOTA-137](../record/practices.d/SOTA-137.md) — Widen the residual stream into several streams with freely learned mixing (hyper-connections) *(Superseded, unassessed)*
-    - [SOTA-136](../record/practices.d/SOTA-136.md) — Widen the residual stream into several streams mixed by doubly-stochastic matrices (manifold-constrained hyper-connections) *(Proposed, contested)* — also extends SOTA-169
+    - [SOTA-136](../record/practices.d/SOTA-136.md) — Widen the residual stream into several streams mixed by doubly-stochastic matrices (manifold-constrained hyper-connections) *(Proposed, contested)* — also carries further SOTA-169
 - alongside: [SOTA-133](../record/practices.d/SOTA-133.md) — Replace fixed residual accumulation with learned attention over preceding layers *(Active, emerging)*
 
 ### From Make the feed-forward layers a sparse mixture of experts once the model is large enough to be compute-bound
@@ -284,7 +284,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Tiling size should match hardware SRAM size
 
 - [SOTA-086](../record/practices.d/SOTA-086.md) — Tiling size should match hardware SRAM size *(Active, unassessed)*
-  - [SOTA-087](../record/practices.d/SOTA-087.md) — Recompute attention during backward pass instead of storing it *(Active, unassessed)* — also extends SOTA-249
+  - [SOTA-087](../record/practices.d/SOTA-087.md) — Recompute attention during backward pass instead of storing it *(Active, unassessed)* — also carries further SOTA-249
   - [SOTA-107](../record/practices.d/SOTA-107.md) — Keep sequence lengths multiple of 128 for best performance *(Rejected, unassessed)*
 - [SOTA-249](../record/practices.d/SOTA-249.md) — Recompute activations from a sqrt(n) subset of checkpoints when activation memory is the binding constraint *(Active, universal)*
 - alongside: [SOTA-108](../record/practices.d/SOTA-108.md) — Pad attention masks to block boundaries for better hardware utilization *(Rejected, unassessed)*
@@ -315,7 +315,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Scale batch size with model size but sub-linearly
 
 - [SOTA-062](../record/practices.d/SOTA-062.md) — Scale batch size with model size but sub-linearly *(Superseded, unassessed)*
-  - [SOTA-258](../record/practices.d/SOTA-258.md) — Scale batch size with the token budget, not with compute or model size *(Active, emerging)* — also extends SOTA-097
+  - [SOTA-258](../record/practices.d/SOTA-258.md) — Scale batch size with the token budget, not with compute or model size *(Active, emerging)* — also corrects SOTA-097
 - [SOTA-097](../record/practices.d/SOTA-097.md) — Optimal batch size scales approximately with compute budget - `B ∝ C^(1/4)` *(Superseded, unassessed)*
   - [SOTA-198](../record/practices.d/SOTA-198.md) — Measure the gradient noise scale instead of sweeping batch size, and expect it to grow during the run *(Active, emerging)*
 
@@ -349,6 +349,6 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [SOTA-360](../record/practices.d/SOTA-360.md) — Score a density ratio against sampled negatives instead of reconstructing the target *(Active, universal)*
   - [SOTA-359](../record/practices.d/SOTA-359.md) — Supervise vision from the caption, and match image to caption rather than predicting its words *(Active, converged)*
     - [SOTA-376](../record/practices.d/SOTA-376.md) — Score each image-text pair independently with a sigmoid, so the loss needs no global normalization *(Active, emerging)*
-    - [SOTA-429](../record/practices.d/SOTA-429.md) — Drop half the image patches when training a CLIP-style model, spend the saving on more pairs and a larger batch, and unmask only for a short final tune *(Proposed, unassessed)* — also extends SOTA-372
+    - [SOTA-429](../record/practices.d/SOTA-429.md) — Drop half the image patches when training a CLIP-style model, spend the saving on more pairs and a larger batch, and unmask only for a short final tune *(Proposed, unassessed)* — also carries further SOTA-372
   - [SOTA-363](../record/practices.d/SOTA-363.md) — Decouple the negative set from the batch with a queue, and keep the encoder that fills it slow *(Active, emerging)*
 - [SOTA-372](../record/practices.d/SOTA-372.md) — Run the encoder on visible tokens only and push the mask tokens into a small decoder you discard *(Active, converged)*

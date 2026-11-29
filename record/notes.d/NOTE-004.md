@@ -11,7 +11,7 @@ summary: >-
   Model shape, not only model size, determines downstream fine-tuning quality — and the widely adopted T5-Base and T5-Large configurations are Pareto-inefficient. Read in full for [#114](https://github.com/dmarx/anthology-of-the-sota/issues/114) after its LIT note was found to describe a different paper.
 ---
 
-# NOTE-tay: Scale Efficiently
+# NOTE-004: Scale Efficiently
 
 ## Contribution
 

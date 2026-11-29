@@ -224,7 +224,7 @@ still favours the baseline and the six added tasks are still six added tasks —
 but `promote_when` excluded "further results from the same group", and an
 overlapping group is nearer to that than to what it asked for.
 
-<!-- inactive-ok-block: SOTA-154, THEORY-006 — both Proposed; the
+<!-- inactive-ok-block: THEORY-006 — both Proposed; the
      paragraph says the explanation this reading files is the one that
      practice lacked, which is a claim about both documents' standing -->
 **It supplies the explanation [SOTA-154](../practices.d/SOTA-154.md) never had.** Nothing in the record

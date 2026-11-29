@@ -171,7 +171,7 @@ This practice is about networks that were **trained separately**. If the weight
 vectors you want to average share an optimization trajectory, there is no
 permutation to undo and no alignment to run.
 
-<!-- inactive-ok: SOTA-408 SOTA-407 SOTA-409 — Proposed or Active, and named as the cases this practice does not cover. What they do without alignment is the assertion, not their status. -->
+<!-- inactive-ok: SOTA-408 — Proposed or Active, and named as the cases this practice does not cover. What they do without alignment is the assertion, not their status. -->
 Three such cases are filed here. [SOTA-408](SOTA-408.md) averages points visited along one
 SGD trajectory. [SOTA-407](SOTA-407.md) interpolates a zero-shot model with the model
 obtained by fine-tuning *from* it. [SOTA-409](SOTA-409.md) averages the members of a

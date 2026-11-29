@@ -301,7 +301,7 @@ prior tasks individually rather than averaged and finds the degradation is
 largely **transient** — HellaSwag falls 8% over 300 iterations and returns to
 baseline by the end — that GRPO forgets too on the right target task, and that
 the whole effect is controllable.
-<!-- inactive-ok-block: THEORY-008, SOTA-213 — both Proposed, filed
+<!-- inactive-ok-block: SOTA-213 — both Proposed, filed
      in this same change and named as the account of this drift and the
      condition it puts on running this practice -->
 [THEORY-008](../theory.d/THEORY-008.md) says why the drift is mostly invisible to the training

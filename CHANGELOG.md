@@ -6,6 +6,72 @@ in `.github/workflows/docs.yml` moves them here.
 
 <!-- luria-insert-here -->
 
+## 2026-11-30
+
+### Added
+
+- Seventeen papers on steering generation, filed `Deferred` (seeded from their abstracts,
+  not read) as gaps found while surveying the record for ways to steer text with a learned
+  critic: classifier- and expert-guided decoding (PPLM, FUDGE, GeDi, DExperts), DPO's
+  successors (IPO, KTO, ORPO, SimPO), self-rewarding models, LLM-as-a-judge, activation
+  steering (ActAdd, CAA, representation engineering), model collapse, and learning from
+  biased, positive-only and delayed feedback. Two KDD papers had no retrievable abstract
+  and are seeded from their title and venue: [LIT-846](record/literature.d/LIT-846.md), [LIT-847](record/literature.d/LIT-847.md).
+- Three `Deferred` practices drawn from that survey: rerank candidates with a critic and
+  veto on outcomes it wasn't trained on; train a scorer on within-batch comparisons when
+  labels are few and batch-clustered; retrain a deployed scorer and watch the prevalence of
+  what it rewards ([SOTA-458](record/practices.d/SOTA-458.md), [SOTA-459](record/practices.d/SOTA-459.md), [SOTA-460](record/practices.d/SOTA-460.md)).
+
+### Changed
+
+- CI runs luria **1.13.0** (was 1.0.0): every `dmarx/luria/actions/*` step and
+  `pip-spec`/`pip install` pin in `docs.yml` and `pages.yml`, matching nucleation.
+  The upgrade's `luria repair` removed stale `inactive-ok` acknowledgements for
+  eleven documents whose cited entries are in force again.
+
+### Fixed
+
+- Four documents whose body heading still carried a template placeholder
+  (`ADR-NNN:` in [ADR-014](record/decisions.d/ADR-014.md), [ADR-015](record/decisions.d/ADR-015.md) and [ADR-016](record/decisions.d/ADR-016.md); `NOTE-tay:` in [NOTE-004](record/notes.d/NOTE-004.md)), which
+  luria 1.13 reports as a title/heading mismatch.
+
+### Added
+
+- [LIT-863](record/literature.d/LIT-863.md), Sparse Autoencoders Trained on the Same Data Learn Different
+  Features (arXiv 2501.16615): SAEs that differ only in initialization seed
+  share 42% of latents at 32K on Pythia 160M and 30% at 131K on Llama 3 8B.
+  About 35% of a base SAE's latents recur in none of eight other seeds.
+  Read in full at arXiv v2 as [NOTE-423](record/notes.d/NOTE-423.md). The note records that the
+  abstract's "controlling for sparsity" TopK claim is not described in the
+  body, and that overlap rises with training length, against the paper's
+  "diverge with scale".
+- [SOTA-461](record/practices.d/SOTA-461.md), `Proposed`: before resting a claim on a particular SAE
+  latent, train a second seed and check that the latent recurs. It is held
+  at `Proposed` until a downstream test shows the check changes
+  conclusions.
+
+### Changed
+
+- [SOTA-344](record/practices.d/SOTA-344.md) gains a condition: TopK latents are less seed-stable than
+  L1-ReLU latents. The recommendation and status are unchanged.
+- [LIT-862](record/literature.d/LIT-862.md) now points to [LIT-863](record/literature.d/LIT-863.md) as the primary evidence for its
+  §6.5.4.
+
+### Added
+
+- [LIT-862](record/literature.d/LIT-862.md), Understanding AI from the Inside (arXiv 2611.08438): a
+  27-author survey of mechanistic interpretability for AI safety. It asks
+  whether understanding a model makes it safer, calls the assumption
+  largely untested, and concludes that interpretability is one layer of
+  defence in depth. It reports no experiments of its own. Its
+  five-dimension evaluation framework is proposed and not applied. The note
+  flags two uncited sentences (circuits "typically explain 60–80%" of
+  behavioural variance, and safety training having made backdoors harder)
+  and records that its SAE checklist agrees with [SOTA-310](record/practices.d/SOTA-310.md) and [SOTA-345](record/practices.d/SOTA-345.md)
+  without adding evidence to either. Read with [NOTE-424](record/notes.d/NOTE-424.md), which is
+  `Skimmed`: the framing, limitations, SAE and evaluation caveats, safety
+  verdicts and conclusion were read, and the method chapters were not.
+
 ## 2026-10-26
 
 ### Added

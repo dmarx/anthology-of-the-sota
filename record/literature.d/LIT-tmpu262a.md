@@ -46,8 +46,7 @@ summary: >-
 Press and Wolf (2016), Tel-Aviv University, [ARXIV-1608.05859](https://arxiv.org/abs/1608.05859), submitted
 20 August 2016. Read here at v3 (21 February 2017), the EACL 2017 version.
 Developed concurrently with Inan, Khosravi and Socher (arXiv 1611.01462),
-who reached the same tie from a different argument and are not in the
-record.
+who reached the same tie from a different argument ([LIT-tmpqodqx](LIT-tmpqodqx.md)).
 
 ## Key takeaways
 

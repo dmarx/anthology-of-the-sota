@@ -160,7 +160,7 @@ usual untied form, and confirm Goldberg and Levy's argument that its two
 matrices must differ. The NMT experiments segment with joint BPE as in
 Sennrich et al. ([LIT-003](../literature.d/LIT-003.md)). Inan, Khosravi and Socher reached the same tie
 concurrently, from a loss framework built on distillation's soft targets
-([LIT-680](../literature.d/LIT-680.md)). Their paper is not in the record. The tie was then adopted
+([LIT-680](../literature.d/LIT-680.md)). Their paper is [LIT-tmpqodqx](../literature.d/LIT-tmpqodqx.md). The tie was then adopted
 broadly, and three adopters in the record state it without measuring it:
 Gemma ([LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md)), Falcon-H1-Tiny ([LIT-119](../literature.d/LIT-119.md)), and the T5 baseline of
 Narang et al. ([LIT-711](../literature.d/LIT-711.md)), which ties and then tests untying.

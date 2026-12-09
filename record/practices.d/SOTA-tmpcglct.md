@@ -16,21 +16,24 @@ tags:
 - representation-and-encoding
 date: '2026-12-09'
 source:
-# LIT-tmpu262a is the original controlled comparison (word-level LSTMs).
+# LIT-tmpu262a and LIT-tmpqodqx are the two original controlled
+# comparisons, concurrent, both word-level LSTMs.
 # LIT-tmpq7bt1 repeats it on a transformer decoder at 125M and 350M, and
 # is the only arm that spends the saving. LIT-711's Table 1 has the one
 # equal-parameter comparison, inside the decoder of an encoder-decoder.
 - LIT-tmpu262a
+- LIT-tmpqodqx
 - LIT-tmpq7bt1
 - LIT-711
 introduced_by:
-# Inan, Khosravi and Socher (arXiv 1611.01462) reached the same tie
-# concurrently and are not in the record.
+# Introduced concurrently: Press and Wolf (arXiv v1 2016-08-20) and Inan,
+# Khosravi and Socher (arXiv v1 2016-11-04), from different arguments.
 - LIT-tmpu262a
+- LIT-tmpqodqx
 implementations: []
 consensus: emerging
 consensus_note: >-
-  Three groups, three architectures, all at 350M parameters or fewer, every
+  Four groups, three architectures, all at 350M parameters or fewer, every
   arm a single run. They agree in direction: tying costs between nothing
   and 0.6 benchmark points, and saves 12–25% of a small model's parameters.
   Shipped models split (Gemma ties, LLaMA-2 does not), which is not
@@ -73,7 +76,8 @@ saving is worth having, and the evidence below says it costs little.
 
 ## The evidence
 
-**Press and Wolf measured it first, on recurrent language models.**
+**Press and Wolf, and concurrently Inan et al., measured it on recurrent
+language models.**
 [LIT-tmpu262a](../literature.d/LIT-tmpu262a.md) tied the input embedding to the softmax matrix of the
 Zaremba et al. LSTMs on Penn Treebank, at the original hyperparameters.
 
@@ -82,15 +86,38 @@ Zaremba et al. LSTMs on Penn Treebank, at the original hyperparameters.
 | Small, no dropout | 114.5 | 112.4 | 4.65M → 2.65M |
 | Large, dropout | 78.4 | 74.3 | 66M → 51M |
 | Large, Bayesian dropout and weight decay | 75.2 | 73.2 | 66M → 51M |
-| Recurrent highway network | 68.5 | 66.0 | 32M → 24M |
+| Recurrent highway network¹ | 68.5 | 66.0 | 32M → 24M |
 
 Six of seven pairs lowered test perplexity. Training perplexity rose in
 every dropout pair, which is why the paper reads the gain as
 regularization. In attention NMT, tying the decoder's two embeddings to
 the encoder's over a joint BPE vocabulary cut parameters by about 52% at
 equal or better BLEU. The same tie is harmful in word2vec skip-gram, where
-the two matrices have different jobs. All of this is 66M parameters or
-fewer, word-level, one run per arm, and the vocabulary is never varied.
+the two matrices have different jobs.
+
+¹ Inan et al. print the same tied highway-network row and attribute it to
+Zilly et al., "developed following our work". Neither paper describes
+training it.
+
+**Inan et al. ran the tie as one arm of a two-by-two design.**
+[LIT-tmpqodqx](../literature.d/LIT-tmpqodqx.md) crosses the tie with an augmented loss of its own (below) on
+variational-dropout LSTMs, embedding width equal to hidden width, and adds
+WikiText-2, a corpus with a 33k vocabulary against PTB's 10k. Test
+perplexity, untied against tied, without the augmented loss (Table 1):
+
+| Corpus | Width | Untied | Tied |
+|---|---|---|---|
+| PTB | 200 | 87.3 | 85.1 |
+| PTB | 650 | 77.7 | 73.9 |
+| PTB | 1500 (66M → 51M) | 72.6 | 69.0 |
+| WikiText-2 | 200 | 105.9 | 100.5 |
+| WikiText-2 | 650 | 95.3 | 87.7 |
+
+On halves of WikiText-2, each about PTB's training size, the tie gained
+6.1 and 7.7 (Table 2), against 2.2 on PTB. Single runs, no training
+perplexity, and the 200-unit PTB arms other than the baseline were
+retrained from their own final weights (footnote 4). Both papers are 66M
+parameters or fewer, word-level and one run per arm.
 
 **MobileLLM repeated it on a transformer decoder.** [LIT-tmpq7bt1](../literature.d/LIT-tmpq7bt1.md)'s Table 1
 ablates the tie on a 30-layer, d = 512 model with a 32k vocabulary,
@@ -143,9 +170,11 @@ paper reports on early loss is 0.002–0.007.
   unties costs nothing at fine-tuning time. That is a different budget
   from a decoder, which keeps both ends. [LIT-681](../literature.d/LIT-681.md) found untied embeddings
   did not help a one-day BERT either.
-- **Vocabulary is fixed in every study.** PTB's 10k, MobileLLM's 32k,
-  T5's 32k. None varies the vocabulary with the tie, so none says whether
-  the case for tying grows with V, as the parameter argument implies.
+- **No study varies the vocabulary within one corpus.** PTB's 10k,
+  WikiText-2's 33k, MobileLLM's 32k, T5's 32k. Inan et al.'s tie gains
+  more on WikiText-2 than on PTB, including at PTB's training-set size,
+  which is consistent with the case growing with V, as the parameter
+  argument implies, but confounded with the corpus.
 
 ## What this does not say
 
@@ -153,7 +182,21 @@ It does not say tied embeddings learn better representations. Press and
 Wolf compare the matrices on word-similarity benchmarks and find the tied
 one closer to the untied output embedding than to the input one, and
 Chung et al. find the untied output embedding worse at lexical similarity.
-Neither result is a claim about the model's quality. It also does not say
+Neither result is a claim about the model's quality.
+
+It does not say why the tie works. Press and Wolf read it as
+regularization, from training perplexity that rises while test perplexity
+falls. Inan et al. derive the tie from an augmented loss, a KL term
+pulling the output distribution toward softmax(Lᵀu/τ) over the target
+word's embedding u, which extends distillation's soft targets ([LIT-680](../literature.d/LIT-680.md))
+with the model's own embedding table as teacher. In the high-temperature
+limit, and only under that loss, the output matrix's column space equals
+the embedding's (W = LᵀA), and they argue the tie is "not simply a kind of
+regularization". That claim is untested: they report no training
+perplexity, and their tied-only arm is trained on plain cross-entropy.
+The two accounts are compatible, and no experiment separates them.
+
+It also does not say
 that large models should untie: the record has no measurement there in
 either direction.
 

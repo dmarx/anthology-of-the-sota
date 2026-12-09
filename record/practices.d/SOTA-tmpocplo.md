@@ -51,6 +51,8 @@ summary: >-
   (3:1, window 1,024). The cost is at long context: in [LIT-801](../literature.d/LIT-801.md)'s 7–8B
   models, three-in-four windows cost 1.1 HELMET points after extension,
   and about 9 combined with GQA.
+extended_by:
+- SOTA-tmphnsqo
 ---
 
 # SOTA-tmpocplo: Interleave sliding-window and global softmax attention layers, about one global in four to six, to shrink the KV cache; and pay for it at long context, more so with GQA

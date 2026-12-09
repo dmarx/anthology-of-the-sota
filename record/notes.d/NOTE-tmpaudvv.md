@@ -176,24 +176,24 @@ within a point.
 
 ## Connections
 
-The source models are RoBERTa (LIT-671) and GPT-2 (LIT-733), and the
-from-scratch comparison includes BERT-base-Chinese from BERT (LIT-670).
+The source models are RoBERTa ([LIT-671](../literature.d/LIT-671.md)) and GPT-2 ([LIT-733](../literature.d/LIT-733.md)), and the
+from-scratch comparison includes BERT-base-Chinese from BERT ([LIT-670](../literature.d/LIT-670.md)).
 The method generalizes Tran's (2020) RAMEN mapping from one nearest
 subword to k with a temperature, and its baseline is de Vries and
 Nissim's (2021) GPT-2 recycling. Neither is in the record, and nor are
-fastText, MUSE or XLM-R. Zero-Shot Tokenizer Transfer (LIT-tmph0tqc), by
+fastText, MUSE or XLM-R. Zero-Shot Tokenizer Transfer ([LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md)), by
 the same first author two years later, files WECHSEL as one of the
 heuristics a hypernetwork replaces and cites it, but its tables run FOCUS
-and FVT, not WECHSEL. The dynamic-tokenization paper (LIT-tmpp6nq0) uses
-that hypernetwork. Kaplan et al. (LIT-412) build a new token's embedding
+and FVT, not WECHSEL. The dynamic-tokenization paper ([LIT-tmpp6nq0](../literature.d/LIT-tmpp6nq0.md)) uses
+that hypernetwork. Kaplan et al. ([LIT-412](../literature.d/LIT-412.md)) build a new token's embedding
 from the model's own hidden state rather than from an outside embedding
 space, for words added to a frozen model. Two other embedding
 initializers, arXiv 2305.14481 (FOCUS) and arXiv 2402.09977 (Fast
 Vocabulary Transfer), were filed alongside this paper. The recipe has the
-same shape as sparse upcycling (LIT-227) and HyperCloning (LIT-765): reuse
+same shape as sparse upcycling ([LIT-227](../literature.d/LIT-227.md)) and HyperCloning ([LIT-765](../literature.d/LIT-765.md)): reuse
 a paid-for checkpoint and initialize the changed part from it rather than
 at random. Tying, which decides whether initializing the input embedding
-also initializes the output layer, is Press and Wolf (LIT-tmpu262a).
+also initializes the output layer, is Press and Wolf ([LIT-tmpu262a](../literature.d/LIT-tmpu262a.md)).
 
 ## Recommendations
 
@@ -217,7 +217,7 @@ also initializes the output layer, is Press and Wolf (LIT-tmpu262a).
 
 ## Bearing on the record
 
-**SOTA-247** (adding a word to a frozen model from its detokenized
+**[SOTA-247](../practices.d/SOTA-247.md)** (adding a word to a frozen model from its detokenized
 representation). Its baseline is mean-of-pieces initialization, which it
 reports degrades Llama2-7B. WECHSEL has no mean-of-pieces arm, so it is
 neither evidence for nor against that claim. Its setting differs on both
@@ -227,10 +227,10 @@ different contrast, informed against random, and a measured decay of
 that contrast with training. Its only near-mean initializer is the
 fallback for tokens with no n-gram, a random draw centred on the source
 mean, and that is not evaluated separately. The setting where an
-initialization matters most is SOTA-247's, with no training, and WECHSEL's
+initialization matters most is [SOTA-247](../practices.d/SOTA-247.md)'s, with no training, and WECHSEL's
 decoder is unusable there (step-0 perplexity 1.7e3 at best).
 
-**SOTA-007** (BPE, and its claim that the tokenizer "cannot be revised
+**[SOTA-007](../practices.d/SOTA-007.md)** (BPE, and its claim that the tokenizer "cannot be revised
 without further training at no cost"). This is supporting evidence with
 a price attached. The decoder needs training: step-0 perplexity is 1.7e3
 in French. An encoder fine-tuned on the task with no continued
@@ -243,23 +243,23 @@ continued training is far longer than ZeTT's 800M tokens, on a different
 model and task. The sentence should say "one published route", and name
 heuristic initialization as the other.
 
-**SOTA-294** (fit the tokenizer to a narrow corpus). WECHSEL assumes the
+**[SOTA-294](../practices.d/SOTA-294.md)** (fit the tokenizer to a narrow corpus). WECHSEL assumes the
 premise, that a tokenizer fitted to English is inefficient for another
 language, and does not test it. No arm keeps the English tokenizer. It
 is adoption of a target-fitted tokenizer, not evidence for one.
 
-**SOTA-tmpcglct** (tie the output projection to the input embedding). The
+**[SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)** (tie the output projection to the input embedding). The
 paper does not mention the output side. Both models tie by default, so
 the result is for a tied model and says nothing about tying.
 
-**SOTA-438 and SOTA-209** (initialize a wider or sparse model from a
+**[SOTA-438](../practices.d/SOTA-438.md) and [SOTA-209](../practices.d/SOTA-209.md)** (initialize a wider or sparse model from a
 smaller dense checkpoint). Same family, a different axis: reuse the
 inner weights and initialize what changed from the old model rather than
-at random. Like SOTA-438's HyperCloning, the headline saving does not
+at random. Like [SOTA-438](../practices.d/SOTA-438.md)'s HyperCloning, the headline saving does not
 charge the source model's pretraining. It is not evidence for either
 practice, which are about width and experts within one language.
 
-**THEORY-021** (the model builds a latent vocabulary not tied to the
+**[THEORY-021](../theory.d/THEORY-021.md)** (the model builds a latent vocabulary not tied to the
 tokenizer). Not tested here. That the copied inner layers work with a new
 vocabulary once the embeddings are placed sensibly is consistent with it,
 and nothing in the paper isolates what the inner layers carry.

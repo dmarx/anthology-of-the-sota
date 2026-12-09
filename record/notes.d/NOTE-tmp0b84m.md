@@ -14,6 +14,7 @@ summary: >-
   acceptance rule unstated, batch above 1 only simulated. Read in full at
   arXiv v3, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-157, SOTA-229, SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmp0b84m: Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads
 
@@ -157,7 +158,7 @@ pruning (1.5× to 2.2×) rather than in the heads.
    mask that lets each node see only its ancestors and position indices
    set by depth. The target's logits at each node both check the draft
    and feed the heads for the next step
-5. **Accept.** Either the rejection rule of LIT-376 and LIT-375, or typical
+5. **Accept.** Either the rejection rule of [LIT-376](../literature.d/LIT-376.md) and [LIT-375](../literature.d/LIT-375.md), or typical
    acceptance: take the greedy first token unconditionally, then accept a
    drafted token x when p_original(x | prefix) > min(ε, δ·exp(−H(p_original(·|prefix)))).
    Keep the longest accepted prefix across all candidates
@@ -186,7 +187,7 @@ pruning (1.5× to 2.2×) rather than in the heads.
 
 ## Connections
 
-The loop is speculative decoding as LIT-376 and LIT-375 defined it, and
+The loop is speculative decoding as [LIT-376](../literature.d/LIT-376.md) and [LIT-375](../literature.d/LIT-375.md) defined it, and
 their rejection rule is Medusa's exact mode; their method with untrained
 small drafters is its baseline. The heads come from Stern et al.'s
 blockwise parallel decoding (2018), not in the record. Tree verification
@@ -196,17 +197,17 @@ Typical acceptance adapts the truncation sampling of Hewitt et al.
 (2022), not in the record. Medusa-2 trains through QLoRA and LoRA, and
 its warm-up follows Kumar et al. on feature distortion.
 
-Gloeckle et al.'s multi-token prediction (LIT-163), filed as the source
-of SOTA-162, trains independent heads on a shared trunk during
+Gloeckle et al.'s multi-token prediction ([LIT-163](../literature.d/LIT-163.md)), filed as the source
+of [SOTA-162](../practices.d/SOTA-162.md), trains independent heads on a shared trunk during
 pretraining. Medusa trains the same shape of heads after the fact, on one
 GPU. Later drafters in the record are measured against Medusa or name it.
-EAGLE-3 (LIT-185) descends from EAGLE, which arXiv 2401.15077 (filed
+EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) descends from EAGLE, which arXiv 2401.15077 (filed
 concurrently) proposes and compares with Medusa. DiffuSpec
-(LIT-tmpjs8q8) quotes Medusa's 2.02× on Vicuna-33B as a published number,
+([LIT-tmpjs8q8](../literature.d/LIT-tmpjs8q8.md)) quotes Medusa's 2.02× on Vicuna-33B as a published number,
 which is not the 2.35× in this paper's Table 1, and on a different target
-from its own. SpecDiff (LIT-tmpltvjx), DFlash (LIT-tmpeien5) and TiDAR
-(LIT-tmps4rqw) cite Medusa and do not run it, and SpecDiff-2
-(LIT-tmp3f6sn) and LIT-tmpu956o compare no Medusa-style drafter.
+from its own. SpecDiff ([LIT-tmpltvjx](../literature.d/LIT-tmpltvjx.md)), DFlash ([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)) and TiDAR
+([LIT-tmps4rqw](../literature.d/LIT-tmps4rqw.md)) cite Medusa and do not run it, and SpecDiff-2
+([LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md)) and [LIT-tmpu956o](../literature.d/LIT-tmpu956o.md) compare no Medusa-style drafter.
 
 ## Recommendations
 
@@ -229,12 +230,12 @@ from its own. SpecDiff (LIT-tmpltvjx), DFlash (LIT-tmpeien5) and TiDAR
 
 ## Bearing on the record
 
-**SOTA-227 (draft and accept-reject): evidence, with two additions.** The
+**[SOTA-227](../practices.d/SOTA-227.md) (draft and accept-reject): evidence, with two additions.** The
 practice admits "any model that exposes logits over the same vocabulary"
 as the draft, and Medusa's heads qualify; Medusa-1 under the reused rule
 is an instance. Two of its conditions want this paper. "Lossy
 relaxations exist, and are a different practice" cites only
-LIT-tmpu956o; typical acceptance is the relaxation that shipped widely,
+[LIT-tmpu956o](../literature.d/LIT-tmpu956o.md); typical acceptance is the relaxation that shipped widely,
 and it fixes the first token to the greedy choice, so at any temperature
 above 0 it is not the target's sampler. And "Count target evaluations
 only where a verify pass costs one decoding step" now has a measured
@@ -244,7 +245,7 @@ neither of its sources addresses keeping a drafter matched to the target.
 Medusa's self-distillation addresses the training-time half: regenerate
 the training data with the target.
 
-**SOTA-229 (scale the drafter's data): contradicts one sentence, no
+**[SOTA-229](../practices.d/SOTA-229.md) (scale the drafter's data): contradicts one sentence, no
 bearing on the claim.** The practice says the top-layer feature is
 information-equivalent to the next token's logits and "predicting the
 next-next token from it is asking for information it provably does not
@@ -254,16 +255,16 @@ with a tree. Medusa-1's tokens per step are not reported; at the
 1.2× step cost Table 1 measures for Medusa-2's same tree, 2.18× would
 mean about 2.6 tokens per step, by the record's arithmetic. Information-equivalence to the
 logits does not make the feature empty about later tokens; the logit
-vector is itself a rich summary. NOTE-163 says only that it makes the
+vector is itself a rich summary. [NOTE-163](NOTE-163.md) says only that it makes the
 prediction "hard", which Medusa is consistent with. On the data-scaling
 claim Medusa has nothing: it trains on 60k–100k conversations and varies
 no data volume. It does not predict features, so it is not the EAGLE-1
 objective the practice diagnoses either. Medusa-2's gain from adapting
 the backbone (2.18× → 2.83× at 7B) is consistent with the practice's
 reading that a frozen top layer is the limit, but it buys that gain by
-changing the target, which SOTA-229's drafters do not.
+changing the target, which [SOTA-229](../practices.d/SOTA-229.md)'s drafters do not.
 
-**SOTA-162 (MTP heads, drafts as a by-product): evidence that weakens the
+**[SOTA-162](../practices.d/SOTA-162.md) (MTP heads, drafts as a by-product): evidence that weakens the
 inference motive.** The practice's "the extra heads are a draft model you
 did not have to train separately" presents the draft as something MTP
 pretraining gives for free. Medusa shows the same kind of heads can be
@@ -276,25 +277,25 @@ backbone adapt to the heads raises the speedup to 2.83×, at the cost of
 changing the model and with a recipe whose omission cost 0.25 MT-Bench
 points.
 
-**SOTA-tmpo8yhr (one-pass diffusion drafter): its mechanism predates it.**
+**[SOTA-tmpo8yhr](../practices.d/SOTA-tmpo8yhr.md) (one-pass diffusion drafter): its mechanism predates it.**
 The practice's "Why" is that "the drafting cost stops depending on the
 draft length" because the drafter fills the block in one pass. Medusa did
 that in 2024, conditioned on the target's hidden state, with zero extra
 passes: the heads ride on the target's own verification pass. What the
 diffusion drafters add over Medusa is that tokens in a block are drafted
 jointly rather than independently, and from several layers rather than
-the last. The practice's controlled evidence (LIT-tmpeien5, Table 9)
+the last. The practice's controlled evidence ([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md), Table 9)
 compares block diffusion against autoregressive drafting, not against
 independent one-pass heads, so it does not show that the diffusion part
 beats Medusa at matched size and data. None of the diffusion papers runs
 Medusa. Its `promote_when` asks for a comparison with an autoregressive
 drafter; a comparison with Medusa-style heads is the other one missing.
 
-**SOTA-157 (masked diffusion LM): no bearing.**
+**[SOTA-157](../practices.d/SOTA-157.md) (masked diffusion LM): no bearing.**
 
 **Adoption.** TensorRT-LLM and TGI support Medusa by the paper's own
 account (§4), which is adoption, not a measurement at batch above 1
-(DP-005).
+([DP-005](../../docs/design-principles.md#dp-5)).
 
 ## Limitations
 
@@ -328,7 +329,7 @@ account (§4), which is adoption, not a measurement at batch above 1
 - Which acceptance rule and temperature produced Figure 3 and Table 1, and
   does Medusa-1 keep 2.18× under exact rejection sampling at
   temperature 1?
-- Do pretrained MTP heads (LIT-163) draft better than post-hoc Medusa
+- Do pretrained MTP heads ([LIT-163](../literature.d/LIT-163.md)) draft better than post-hoc Medusa
   heads on the same target?
 - At matched size, data and conditioning, does a one-pass diffusion
   drafter beat independent one-pass heads?

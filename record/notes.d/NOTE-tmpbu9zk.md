@@ -160,11 +160,8 @@ the same rule; both are the paper's baseline. The drafters are MDLM
 ([LIT-702](../literature.d/LIT-702.md)) and SEDD ([LIT-701](../literature.d/LIT-701.md)). The paper repeats SEDD's "32× fewer function
 evaluations" for comparable perplexity as a motivation. It cites
 multi-token prediction ([LIT-163](../literature.d/LIT-163.md)) as a related way to sample blocks and does
-not compare against it. Medusa, Hydra, EAGLE, EAGLE-2, lookahead decoding,
-prompt-lookup decoding, SpecInfer and the Spec-Bench suite are cited and
-not in the record. EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) postdates v1 and is not cited. The
-Vicuna drafter is aligned by distillation after Zhou et al. (DistillSpec),
-not in the record. It is the first of several papers on diffusion drafters
+not compare against it. Medusa ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md)), EAGLE ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md)) and EAGLE-2 ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)) are cited; Hydra, lookahead decoding, prompt-lookup decoding, SpecInfer and the Spec-Bench suite are cited and not in the record. EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) postdates v1 and is not cited. The
+Vicuna drafter is aligned by distillation after Zhou et al. (DistillSpec, [LIT-tmpjaeqc](../literature.d/LIT-tmpjaeqc.md)). It is the first of several papers on diffusion drafters
 filed together; the others are 2510.02358, 2602.06036, 2511.00606,
 2511.08923, 2610.31819 and 2607.12422, each read separately.
 

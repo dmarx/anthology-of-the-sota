@@ -22,6 +22,7 @@ extends:
 - LIT-376
 compared_against:
 - LIT-376
+- LIT-tmpxdztf
 summary: >-
   Li et al. (2025), [ARXIV-2510.02358](https://arxiv.org/abs/2510.02358). Use an off-the-shelf diffusion LM
   (Dream-7B) as the drafter for an autoregressive target (Qwen2.5-32B): one
@@ -114,3 +115,5 @@ comparable". "A robust alternative to autoregressive drafters" rests on one
 autoregressive drafter, at 7B for a 32B target, with its draft length
 unreported. Hyperparameters were chosen from sensitivity sweeps on the same
 benchmark (§5.3).
+
+Its EAGLE row ([LIT-tmpxdztf](LIT-tmpxdztf.md)) is copied from published Vicuna-33B numbers, 2.76×, which the paper itself calls not directly comparable with its Qwen2.5-32B runs.

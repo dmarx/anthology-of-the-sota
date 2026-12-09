@@ -33,6 +33,8 @@ summary: >-
   the hypernetwork's own training, about 3.1B tokens and three days on a
   TPU v4-32. Single runs, and the inference speedups are computed from
   sequence length, not timed.
+compared_against:
+- LIT-tmpoinog
 ---
 <!-- inactive-ok-file: SOTA-247, SOTA-tmpcglct — Proposed; cited as related work, its status noted where it bears -->
 
@@ -140,3 +142,5 @@ the hypernetwork's training (Appendix B). It says nothing about whether a
 language model should tie ([SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)). Nor does it say anything about
 choosing a vocabulary size to train with. Its one vocabulary-size sweep is
 over target tokenizers for a model already trained.
+
+FOCUS ([LIT-tmpoinog](LIT-tmpoinog.md)) is one of its baselines: with no further training it scores 55.6 against the hypernetwork's 73.0 on Mistral-7B's English average, and 68.6 against 71.2 on XLM-R XNLI.

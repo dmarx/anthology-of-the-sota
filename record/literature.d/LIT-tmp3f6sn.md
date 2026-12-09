@@ -22,6 +22,8 @@ keywords:
 implementations: []
 compared_against:
 - LIT-376
+- LIT-tmpjaeqc
+- LIT-tmpxdztf
 summary: >-
   Sandler, Christopher et al. (2025), [ARXIV-2511.00606](https://arxiv.org/abs/2511.00606). A 7B masked-diffusion
   model, fine-tuned to the target, drafts 16 or 32 tokens in one denoising
@@ -166,3 +168,5 @@ bars are reported. The evaluation script runs one example at a time
 up to K × γ = 256 drafted tokens per pass, and the paper calls that
 overhead "negligible". That is plausible at batch 1 on a memory-bound
 70B model, and it is not measured anywhere else.
+
+Its alignment baseline is DistillSpec ([LIT-tmpjaeqc](LIT-tmpjaeqc.md)), whose distillation it reports beating, and its EAGLE arm is EAGLE ([LIT-tmpxdztf](LIT-tmpxdztf.md)): on Qwen2.5-72B at temperature 0, EAGLE averages 2.24× against SpecDiff-2's 4.29×, with drafters of unmatched size.

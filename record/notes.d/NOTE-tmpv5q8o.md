@@ -13,6 +13,7 @@ summary: >-
   evidence is attention patterns on two inputs and an eigenvalue statistic,
   and the composition figure was later corrected for a bug.
 ---
+<!-- inactive-ok-file: THEORY-073 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpv5q8o: A Mathematical Framework for Transformer Circuits
 
@@ -204,7 +205,7 @@ earlier X, and copies it.
 ## Connections
 
 The Distill Circuits thread on InceptionV1 is the project this one adapts,
-and it is not in the record. The logit lens (LIT-570) is the nearest
+and it is not in the record. The logit lens ([LIT-570](../literature.d/LIT-570.md)) is the nearest
 earlier work: it reads the residual stream at each layer through the
 unembedding, and this paper keeps the linearity and multiplies it out
 instead. Dong et al.'s path analysis of self-attention and the multi-way
@@ -213,18 +214,18 @@ Kobayashi et al. introduced value-norm weighting of attention
 independently. The relative-position construction for a one-layer
 previous-token head with sinusoidal embeddings, a rotation of the
 sinusoidal dimensions, resembles the construction the RoPE analysis
-(LIT-210) gives for high-frequency positional heads.
+([LIT-210](../literature.d/LIT-210.md)) gives for high-frequency positional heads.
 
-Later work in the record builds on it. Hoogland et al. (LIT-543) watch a
+Later work in the record builds on it. Hoogland et al. ([LIT-543](../literature.d/LIT-543.md)) watch a
 two-layer attention-only model pass through bigrams, previous-token heads
 and the induction circuit in one run, scored with this paper's composition
-measure. von Oswald et al. (LIT-533) offer induction heads as a special
+measure. von Oswald et al. ([LIT-533](../literature.d/LIT-533.md)) offer induction heads as a special
 case of their gradient-descent account of in-context learning, through a
 copying layer. Gloeckle et al.
-(LIT-163) find on small algorithmic tasks that multi-token prediction
-favours induction heads. The constant-depth lower bounds of LIT-464 extend
+([LIT-163](../literature.d/LIT-163.md)) find on small algorithmic tasks that multi-token prediction
+favours induction heads. The constant-depth lower bounds of [LIT-464](../literature.d/LIT-464.md) extend
 one-layer impossibility results that include induction. The spectral
-reading of attention sinks (LIT-tmpfwtc6) starts from this paper's account
+reading of attention sinks ([LIT-tmpfwtc6](../literature.d/LIT-tmpfwtc6.md)) starts from this paper's account
 of the residual stream as a channel with separate subspaces. The induction
 heads paper of Olsson et al., which was this paper's promised sequel, is
 not in the record.
@@ -253,34 +254,34 @@ not in the record.
 
 **Practices: none sourced, none contradicted.** This is a method paper on
 toy models with no controlled comparison, so it cannot source a practice.
-No practice in the record is about how to read attention heads. SOTA-310
+No practice in the record is about how to read attention heads. [SOTA-310](../practices.d/SOTA-310.md)
 (report a mechanistic explanation as one of many) is the nearest. This
 paper is an example of the single-explanation report that practice was
 written against, not evidence for or against it. Its own correction does
 show how a summary statistic can produce the explanation it is used to
 find: the buggy composition measure picked out the induction circuit more
-cleanly than the right one did. SOTA-162 says small algorithmic tasks
+cleanly than the right one did. [SOTA-162](../practices.d/SOTA-162.md) says small algorithmic tasks
 suggest that "multi-token prediction favours induction heads". That rests
-on LIT-163, and nothing here bears on it beyond defining the term.
+on [LIT-163](../literature.d/LIT-163.md), and nothing here bears on it beyond defining the term.
 
-**Theories: an earlier observation, not a test.** THEORY-019 explains
-attention sinks as softmax mass with nowhere to go, from LIT-191 (2023).
+**Theories: an earlier observation, not a test.** [THEORY-019](../theory.d/THEORY-019.md) explains
+attention sinks as softmax mass with nowhere to go, from [LIT-191](../literature.d/LIT-191.md) (2023).
 This paper saw the behaviour two years earlier in a two-layer model:
 induction heads with no match attend to the first token and "do nothing",
 heads use punctuation and special tokens as a default, and the value
 vectors at default positions are small. The first token was a special start
 token, so the observation does not separate position from content, which
-LIT-191's linebreak substitution does. It is consistent with THEORY-019 and
-adds a diagnostic, value-weighted patterns, not evidence. THEORY-073
+[LIT-191](../literature.d/LIT-191.md)'s linebreak substitution does. It is consistent with [THEORY-019](../theory.d/THEORY-019.md) and
+adds a diagnostic, value-weighted patterns, not evidence. [THEORY-073](../theory.d/THEORY-073.md)
 (training stages marked by changes in degeneracy) sorts its stages by
 bigrams, previous-token heads and the induction circuit. That is this
-paper's taxonomy, and THEORY-073 credits the depth ladder to Olsson et al.
+paper's taxonomy, and [THEORY-073](../theory.d/THEORY-073.md) credits the depth ladder to Olsson et al.
 
 **LIT notes.** It is evidence for nothing the record holds, and it supplies
-the origin of terms several notes use without citing it: LIT-543 and
-NOTE-287 (composition scores, the bigram and skip-trigram ladder), and
-LIT-tmpfwtc6 with NOTE-tmp50ji0 (the residual stream as a channel, which
-that note says is "not in the record"). For Primer (LIT-709) the record says
+the origin of terms several notes use without citing it: [LIT-543](../literature.d/LIT-543.md) and
+[NOTE-287](NOTE-287.md) (composition scores, the bigram and skip-trigram ladder), and
+[LIT-tmpfwtc6](../literature.d/LIT-tmpfwtc6.md) with [NOTE-tmp50ji0](NOTE-tmp50ji0.md) (the residual stream as a channel, which
+that note says is "not in the record"). For Primer ([LIT-709](../literature.d/LIT-709.md)) the record says
 MDHA "has no practice" and gives it no mechanism. This paper offers one,
 untested: a depthwise convolution over the last three positions lets one
 layer express an induction head without K-composition.

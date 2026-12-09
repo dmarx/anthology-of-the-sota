@@ -33,7 +33,7 @@ compared_against:
 - LIT-702
 - LIT-701
 summary: >-
-  Arriola et al. (2025), ARXIV-2503.09573, ICLR 2025. BD3-LM: a language
+  Arriola et al. (2025), [ARXIV-2503.09573](https://arxiv.org/abs/2503.09573), ICLR 2025. BD3-LM: a language
   model autoregressive over blocks of tokens, with masked diffusion inside
   each block, trained in one pass over a clean and a noised copy of the
   sequence under a block-causal mask. At 110M parameters, single runs, its
@@ -50,9 +50,9 @@ summary: >-
 # LIT-tmpyzx4l: Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models
 
 Arriola, Gokaslan, Chiu, Yang, Qi, Han, Sahoo and Kuleshov (2025), Cornell
-Tech, Stanford and Cohere, ARXIV-2503.09573, submitted 12 March 2025, v3
+Tech, Stanford and Cohere, [ARXIV-2503.09573](https://arxiv.org/abs/2503.09573), submitted 12 March 2025, v3
 17 May 2025, published at ICLR 2025. Code and weights released. The
-group is MDLM's. Read in full at v3: NOTE-tmp58w8i.
+group is MDLM's. Read in full at v3: [NOTE-tmp58w8i](../notes.d/NOTE-tmp58w8i.md).
 
 ## Key takeaways
 
@@ -118,7 +118,7 @@ group is MDLM's. Read in full at v3: NOTE-tmp58w8i.
 
 **Filed as the origin of the block-causal masked-diffusion design that the
 record's diffusion drafters and hybrids build on, not as a recommendation
-to generate with it.** It extends MDLM, LIT-702: it takes MDLM's
+to generate with it.** It extends MDLM, [LIT-702](LIT-702.md): it takes MDLM's
 masked-diffusion objective, its SUBS parameterization, its backbone,
 recipe and evaluation protocol, and makes the objective conditional on
 earlier blocks. It also contradicts one reading of MDLM. MDLM showed the
@@ -127,16 +127,16 @@ shows the schedule still changes the trained model, through the variance
 of the training estimate. At block 4 that is 29.21 against 30.18
 perplexity, and at full sequence length 0.2 points.
 
-**It compares against MDLM (LIT-702) and SEDD (LIT-701) on the same 110M
+**It compares against MDLM ([LIT-702](LIT-702.md)) and SEDD ([LIT-701](LIT-701.md)) on the same 110M
 backbone**, and beats both on in-distribution likelihood at every block
 size it reports: LM1B ≤28.23 against ≤31.78 and ≤32.68. It also beats them
 on generative perplexity, 25.7 against 46.8 and 52.0. Both baselines were
 retrained with sequence wrapping (Suppl. C.1), so the LM1B numbers are not
-the ones LIT-702 and LIT-701 report. The OpenWebText AR row, 17.54, is
+the ones [LIT-702](LIT-702.md) and [LIT-701](LIT-701.md) report. The OpenWebText AR row, 17.54, is
 the MDLM paper's own number, where the AR arm ran half the optimizer
 steps. The text does not say it was retrained.
 
-**What the abstract compresses** (DP-010). "Improving inference
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "Improving inference
 efficiency with KV caching and parallel token sampling" has no measurement
 behind it. Every sampled model in Table 7 except SSD-LM uses one network
 call per token, and no sampling time is reported. The limitations
@@ -147,13 +147,13 @@ gap. Every comparison is one run at 110M parameters, against an AR model
 that is better on every in-distribution number.
 
 **What it bears on.** Against the "rather than autoregressively" half of
-SOTA-157 it is weak evidence, at 110M and from MDLM's group: moving the
+[SOTA-157](../practices.d/SOTA-157.md) it is weak evidence, at 110M and from MDLM's group: moving the
 model toward autoregression improves likelihood at every step and never
-gets there. It changes SOTA-157's adoption-cost list. A diffusion model
+gets there. It changes [SOTA-157](../practices.d/SOTA-157.md)'s adoption-cost list. A diffusion model
 that is causal over blocks keeps a KV cache and generates to arbitrary
 length, so how much of the registry carries over depends on the block
-size. It is not a source of SOTA-254 or SOTA-232: nothing here varies
-unique data or starts from an AR checkpoint. TiDAR (LIT-tmps4rqw) builds
+size. It is not a source of [SOTA-254](../practices.d/SOTA-254.md) or [SOTA-232](../practices.d/SOTA-232.md): nothing here varies
+unique data or starts from an AR checkpoint. TiDAR ([LIT-tmps4rqw](LIT-tmps4rqw.md)) builds
 its hybrid by modifying this architecture and runs it as a same-recipe
-baseline. DFlash (LIT-tmpeien5) names it as the precedent for its
+baseline. DFlash ([LIT-tmpeien5](LIT-tmpeien5.md)) names it as the precedent for its
 one-step block drafter.

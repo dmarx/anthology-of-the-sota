@@ -27,7 +27,7 @@ implementations:
 compared_against:
 - LIT-tmph0tqc
 summary: >-
-  Dobler and de Melo (2023), ARXIV-2305.14481, EMNLP 2023. Give XLM-R base
+  Dobler and de Melo (2023), [ARXIV-2305.14481](https://arxiv.org/abs/2305.14481), EMNLP 2023. Give XLM-R base
   a 50k language-specific vocabulary in place of its 250k one. Copy the
   embeddings of tokens the two vocabularies share, and set each new token to
   a sparsemax-weighted mean of the shared tokens' embeddings, weighted by
@@ -43,9 +43,9 @@ summary: >-
 # LIT-tmpoinog: FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models
 
 Konstantin Dobler and Gerard de Melo (2023), Hasso Plattner Institute and
-University of Potsdam, ARXIV-2305.14481, submitted 23 May 2023. EMNLP 2023
+University of Potsdam, [ARXIV-2305.14481](https://arxiv.org/abs/2305.14481), submitted 23 May 2023. EMNLP 2023
 main conference. The record read arXiv v2 (6 November 2023). Code and
-checkpoints on GitHub. Read in full: NOTE-tmp39oie.
+checkpoints on GitHub. Read in full: [NOTE-tmp39oie](../notes.d/NOTE-tmp39oie.md).
 
 ## Key takeaways
 
@@ -104,7 +104,7 @@ checkpoints on GitHub. Read in full: NOTE-tmp39oie.
 
 **Filed as the record's reference for the similarity-weighted heuristic
 that later tokenizer-transfer work measures itself against.** It is the
-method Zero-Shot Tokenizer Transfer (LIT-tmph0tqc) was compared with most
+method Zero-Shot Tokenizer Transfer ([LIT-tmph0tqc](LIT-tmph0tqc.md)) was compared with most
 widely. That paper's hypernetwork beat FOCUS with no further training on
 XLM-R XNLI, 71.2 against 68.6 (original 72.6), and by far more on
 Mistral-7B, 73.0 against 55.6, with FOCUS at 0.0 pass@1 on Python. After
@@ -114,7 +114,7 @@ point for an encoder that will then be trained for billions of tokens, and
 a poor one for a decoder used as it is. WECHSEL (arXiv 2112.06598) and Fast
 Vocabulary Transfer (arXiv 2402.09977) are filed alongside it.
 
-**What the abstract compresses** (DP-010). "Outperforms random
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "Outperforms random
 initialization and previous work in language modeling and on a range of
 downstream tasks" is clearest in language modeling only before training
 (Table 4). Over training, the paper's own §4 says WECHSEL "catches up", and
@@ -128,7 +128,7 @@ does not say any 12.8B-token run was repeated, so each pretrained model is
 one run.
 
 **The claim about unseen languages rests on loss at initialization alone.**
-Four or five languages (see NOTE-tmp39oie on Scottish Gaelic) get only the
+Four or five languages (see [NOTE-tmp39oie](../notes.d/NOTE-tmp39oie.md) on Scottish Gaelic) get only the
 Table 4 number, with no further training and no downstream task. The
 authors' Limitations section says more evaluation on unseen languages and
 scripts is "needed to substantiate" it.

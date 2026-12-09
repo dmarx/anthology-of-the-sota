@@ -207,11 +207,8 @@ for its "lossless" claim. The conditioning comes from the EAGLE line, and
 EAGLE-3 ([LIT-185](../literature.d/LIT-185.md), read as [NOTE-163](NOTE-163.md)) is the only method compared: DFlash
 keeps its multi-layer feature fusion and direct token prediction, moves the
 fusion from the input into every layer's keys and values, and replaces
-training-time test with anchor sampling. Medusa, EAGLE-1 and EAGLE-2 are
-cited and not compared. The diffusion side cites LLaDA ([LIT-217](../literature.d/LIT-217.md)) as the
-first diffusion LM at scale, and block diffusion (Arriola et al., arXiv
-2503.09573), Fast-dLLM v2 and SDAR as its precedents. None of those three
-is in the record. The targets are Qwen3 ([LIT-182](../literature.d/LIT-182.md)), Qwen3.5, LLaMA-3.1 and
+training-time test with anchor sampling. Medusa ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md)), EAGLE-1 ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md)) and EAGLE-2 ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)) are cited and not compared. The diffusion side cites LLaDA ([LIT-217](../literature.d/LIT-217.md)) as the
+first diffusion LM at scale, and block diffusion ([LIT-tmpyzx4l](../literature.d/LIT-tmpyzx4l.md)), Fast-dLLM v2 and SDAR as its precedents; the last two are not in the record. The targets are Qwen3 ([LIT-182](../literature.d/LIT-182.md)), Qwen3.5, LLaMA-3.1 and
 GPT-OSS.
 
 The sibling diffusion-drafter papers being filed alongside this one are

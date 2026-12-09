@@ -16,6 +16,7 @@ summary: >-
   arXiv v2, appendix included, with Figures 1, 2, 5 and 6 read from the
   rendered PDF.
 ---
+<!-- inactive-ok-file: SOTA-157, SOTA-229, SOTA-420, SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmplwwrm: DistillSpec: Improving Speculative Decoding via Knowledge Distillation
 
@@ -31,7 +32,7 @@ only as their captions describe them.
 ## Contribution
 
 A controlled study of how to train the drafter for speculative decoding.
-LIT-376 had made any logit-exposing model a valid drafter and tied its
+[LIT-376](../literature.d/LIT-376.md) had made any logit-exposing model a valid drafter and tied its
 value to one quantity, the acceptance rate. This paper trains a small
 drafter to raise that rate by knowledge distillation from the target,
 and varies the training data (fixed set, drafter-generated,
@@ -44,7 +45,7 @@ rate, which is measured on the target's samples.
 
 **A drafter is a student graded on agreement with its teacher, not on the
 task.** The token acceptance rate is one minus the total variation
-distance between the two next-token distributions (LIT-376's Corollary
+distance between the two next-token distributions ([LIT-376](../literature.d/LIT-376.md)'s Corollary
 3.6). So the drafter's job is distributional alignment along the
 sequences that will actually be verified. The paper concludes two things
 from that. A fixed dataset is the wrong place to measure alignment,
@@ -183,9 +184,9 @@ weakly correlated (Figure 5a).
 
 ## Connections
 
-The algorithm and the acceptance-equals-1-minus-TVD identity are LIT-376's;
-Chen et al. (LIT-375) is cited as the concurrent origin. The KD framing is
-Hinton et al.'s (LIT-680), but with the opposite goal for the temperature:
+The algorithm and the acceptance-equals-1-minus-TVD identity are [LIT-376](../literature.d/LIT-376.md)'s;
+Chen et al. ([LIT-375](../literature.d/LIT-375.md)) is cited as the concurrent origin. The KD framing is
+Hinton et al.'s ([LIT-680](../literature.d/LIT-680.md)), but with the opposite goal for the temperature:
 student and teacher are both fixed at 1, because the drafter has to match
 the distribution the target actually samples from. The recipes come from
 sequence-level KD (Kim and Rush), ImitKD, f-Distill and on-policy GKD
@@ -195,9 +196,9 @@ changes to the verification side. Online speculative decoding (arXiv
 2310.07177) is the concurrent work on distilling drafters under a moving
 query distribution.
 
-Later work in the record uses it. SpecDiff (LIT-tmpltvjx) aligns its
+Later work in the record uses it. SpecDiff ([LIT-tmpltvjx](../literature.d/LIT-tmpltvjx.md)) aligns its
 Vicuna-33B diffusion drafter by distillation after this paper. SpecDiff-2
-(LIT-tmp3f6sn) runs a DistillSpec-style objective as its alignment
+([LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md)) runs a DistillSpec-style objective as its alignment
 baseline (its Figure 12, Qwen2.5-14B, 40K steps), +48% τ against +65% for
 its own streak-distillation, single runs, with distillation prompts from
 the evaluation benchmark. Its argument against this objective, that a
@@ -231,18 +232,18 @@ target's features instead of distilling a separate model.
 
 ## Bearing on the record
 
-**SOTA-227: evidence, for a condition it does not state.** SOTA-227 says the
+**[SOTA-227](../practices.d/SOTA-227.md): evidence, for a condition it does not state.** [SOTA-227](../practices.d/SOTA-227.md) says the
 drafter is "evaluated on measured `alpha` and `c` rather than on its
 benchmark scores". This paper's Figure 5a is the record's one measurement
 of why: drafters with better GSM8K accuracy are not reliably the better
-drafters. SOTA-227 also says alpha "drifts" with a target that keeps being
+drafters. [SOTA-227](../practices.d/SOTA-227.md) also says alpha "drifts" with a target that keeps being
 post-trained. It does not yet say that the drafter itself can be trained
 for alpha, at 2–24% wall-clock gain and no cost to exactness. That belongs
 in its conditions or in a practice of its own. It is the first paper in the
 record to measure drafter training with everything else held fixed.
 
-**SOTA-229: evidence for the data half, nothing on the feature half.**
-SOTA-229 attributes EAGLE's flat returns to data to its feature-prediction
+**[SOTA-229](../practices.d/SOTA-229.md): evidence for the data half, nothing on the feature half.**
+[SOTA-229](../practices.d/SOTA-229.md) attributes EAGLE's flat returns to data to its feature-prediction
 objective. DistillSpec's drafter predicts tokens and reads no target
 features, so it cannot test that account. It does show that a token-level
 drafter can plateau for a different reason: under SupervisedKD on a fixed
@@ -252,9 +253,9 @@ steps (Figure C.12, C.14). That is evidence that fresh data keeps paying,
 the practice's instruction, at 77M. It is also a second, unexamined cause
 of a plateau. A comparison of feature-prediction and token-prediction
 drafters is only an attribution to the objective if the data source is
-the same in both arms. SOTA-229's account does not say whether it was.
+the same in both arms. [SOTA-229](../practices.d/SOTA-229.md)'s account does not say whether it was.
 
-**SOTA-162: no direct bearing, one implication to record.** SOTA-162 sells
+**[SOTA-162](../practices.d/SOTA-162.md): no direct bearing, one implication to record.** [SOTA-162](../practices.d/SOTA-162.md) sells
 multi-token-prediction heads as "a draft model ... you did not have to
 train separately". Heads trained on the pretraining corpus are, in this
 paper's taxonomy, drafters fitted on a fixed dataset with hard labels, the
@@ -263,7 +264,7 @@ need alignment the way a separate drafter does is not tested here or
 anywhere in the record. "Free" holds for the training run. It is not shown
 to hold for alignment.
 
-**SOTA-tmpo8yhr: controlled evidence for the confound its promote_when
+**[SOTA-tmpo8yhr](../practices.d/SOTA-tmpo8yhr.md): controlled evidence for the confound its promote_when
 names, and a qualification of one instruction.** The practice requires the
 same training data in both arms before a drafter comparison counts, and
 says the comparisons against EAGLE-family checkpoints "trained on other
@@ -275,13 +276,13 @@ stated). That is the same
 order, on other models, as the 0.6-token gap in the practice's one matched
 architecture comparison (4.2 against 4.8). Three of the practice's
 corroborating comparisons have an autoregressive arm that was not aligned
-to its target: LIT-tmpltvjx's GPT-2 drafter, LIT-tmpjs8q8's Qwen2.5-7B
-drafter and LIT-tmp3f6sn's SpS. This paper is the evidence that such an
+to its target: [LIT-tmpltvjx](../literature.d/LIT-tmpltvjx.md)'s GPT-2 drafter, [LIT-tmpjs8q8](../literature.d/LIT-tmpjs8q8.md)'s Qwen2.5-7B
+drafter and [LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md)'s SpS. This paper is the evidence that such an
 arm is handicapped: by 2–24% in wall clock at T5 scale, against a
 baseline that was at least fine-tuned on the task, which theirs were
 not. The practice also says to
 "train it on the target's own regenerated responses", as DFlash
-(LIT-tmpeien5) does with per-position cross-entropy. That is SeqKD here:
+([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)) does with per-position cross-entropy. That is SeqKD here:
 better than a fixed set, and below white-box distillation on two of four
 tasks. Since DFlash's drafter shares the target's output head, training
 against the target's logits costs little. The practice's instruction is
@@ -289,11 +290,11 @@ supported by this paper's control in its direction and not in its choice
 of labels.
 
 **Whether this supplies the controlled evidence the diffusion drafters
-lack.** In part. LIT-tmpltvjx distils its Vicuna drafter on target
-outputs and never ablates the step. LIT-tmpeien5 trains on
-target-regenerated responses and does not ablate the source. LIT-tmpjs8q8
+lack.** In part. [LIT-tmpltvjx](../literature.d/LIT-tmpltvjx.md) distils its Vicuna drafter on target
+outputs and never ablates the step. [LIT-tmpeien5](../literature.d/LIT-tmpeien5.md) trains on
+target-regenerated responses and does not ablate the source. [LIT-tmpjs8q8](../literature.d/LIT-tmpjs8q8.md)
 trains nothing: Dream-7B is used unchanged, so it has no alignment to
-ablate. LIT-tmp3f6sn does ablate alignment against none (its Table 3 and
+ablate. [LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md) does ablate alignment against none (its Table 3 and
 Figure 7) and runs this paper's objective as a baseline. What it does not
 vary is the data source or the labels. DistillSpec holds drafter, target,
 steps and γ fixed and varies exactly those, so it is controlled evidence
@@ -305,15 +306,15 @@ autoregressive factorization, which a one-pass diffusion drafter does not
 have. It supports the direction of those papers' alignment step. It does
 not measure it for them.
 
-**SOTA-420: different method, consistent with its scope note.** SOTA-420
+**[SOTA-420](../practices.d/SOTA-420.md): different method, consistent with its scope note.** [SOTA-420](../practices.d/SOTA-420.md)
 covers classifier distillation at a raised temperature and says it covers
 nothing sequence-level. This paper keeps both temperatures at 1 on
 purpose, unablated, because a drafter must match the distribution the
-target samples from. It is not evidence about SOTA-420's temperature
+target samples from. It is not evidence about [SOTA-420](../practices.d/SOTA-420.md)'s temperature
 advice. It is a case where raising the temperature would have been wrong
 for a different objective.
 
-**SOTA-157: no bearing.** It is about training the served model as a
+**[SOTA-157](../practices.d/SOTA-157.md): no bearing.** It is about training the served model as a
 masked diffusion LM.
 
 ## Limitations
@@ -340,7 +341,7 @@ masked diffusion LM.
 
 ## Open questions
 
-- Does drafter distillation still pay at batch above 1, where SOTA-227's
+- Does drafter distillation still pay at batch above 1, where [SOTA-227](../practices.d/SOTA-227.md)'s
   premise of idle compute weakens?
 - Does it pay for a drafter that reads the target's features (the EAGLE
   line), or for a one-pass diffusion drafter, where Theorem 4.1 does not

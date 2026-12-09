@@ -118,8 +118,13 @@ close it. That half of the recommendation is well supported, at GPT-2 scale.
 
 **Rather than autoregressively.** Neither paper supports it, and one argues
 the other way. MDLM retrains an autoregressive baseline on its own backbone
-and data, which makes it the only same-architecture comparison in the record
-from a group other than LLaDA's. AR wins in-domain: LM1B 22.32 against ≤27.04
+and data, which makes it one of two same-architecture comparisons in the
+record from a group other than LLaDA's, both from MDLM's group. The second,
+Block Diffusion ([LIT-tmpyzx4l](../literature.d/LIT-tmpyzx4l.md)), moves the same 110M backbone toward AR
+block by block and likelihood improves at every step without reaching it:
+LM1B ≤31.78 → ≤28.23 against AR 22.83, OpenWebText ≤22.98 → ≤20.73
+against 17.54, part of the trend being the bound tightening as blocks
+shrink. AR wins in-domain: LM1B 22.32 against ≤27.04
 at 33B tokens and 20.86 against ≤23.00 at 327B; OpenWebText 17.54 against
 ≤23.21. That is with the AR arm trained for **half the optimizer steps**,
 because "matched tokens" counts only the masked tokens a diffusion model is

@@ -98,9 +98,19 @@ gracefully, not free.
 from it, deliberately. Deleting a layer at inference to measure sensitivity
 and deleting one to ship a smaller model are different claims: the second
 needs a quality target, a comparison against a pruning method that repairs
-what it removes, and a measurement nobody in this line ran. The record holds
-no layer-pruning practice, and this document is not an argument for adding
-one.
+what it removes, and a measured saving. Two pruning papers have since run
+thin versions of each, and neither changes the refusal. [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md) drops
+the layers whose input and output are most alike (a deep block, 9 of 32 in
+Llama2-7B) with no repair, keeps 93% of MMLU above chance, and measures
+1.19× throughput once, on a quantized model; its baselines are copied from
+another paper, and summarisation collapses to near zero at that ratio.
+[LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md) removes a contiguous deep block and heals it with QLoRA on
+164M–328M tokens: Llama-2-70B keeps MMLU to about 40% of layers removed,
+but GSM8K falls from the first layer removed, held-out loss rises
+throughout, and nothing is timed. Both find the last layer fragile, and
+both put the most removable block in the deep half rather than the middle.
+The record holds no layer-pruning practice, and this document is not an
+argument for adding one: what survives deletion is short-answer recall.
 
 **Aggregate, not per-token.** The paper's own limitation: the pattern
 describes aggregate trends, and individual tokens may take different paths

@@ -13,6 +13,7 @@ summary: >-
   tasks, mean of 3 runs, no variance. The size saving is a parameter count
   and the speedup's measurement is not described.
 ---
+<!-- inactive-ok-file: SOTA-247, SOTA-293, SOTA-294, SOTA-420, SOTA-tmpcglct — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmprjj66: Fast Vocabulary Transfer for Language Model Compression
 
@@ -134,13 +135,13 @@ whose input embeddings differ from the teacher's would distil poorly
 
 VIPI (Samenko et al. 2021) is the method FVT simplifies and DistilBERT
 (Sanh et al. 2019) is the distillation recipe; neither is in the record.
-The general idea of distillation is Hinton et al. (LIT-680), whose
-temperature recipe SOTA-420 files; this paper uses the DistilBERT variant
+The general idea of distillation is Hinton et al. ([LIT-680](../literature.d/LIT-680.md)), whose
+temperature recipe [SOTA-420](../practices.d/SOTA-420.md) files; this paper uses the DistilBERT variant
 and varies nothing about it. The in-domain MLM epoch is task-adaptive
-pretraining in the sense of Gururangan et al. (LIT-034, SOTA-033), though
+pretraining in the sense of Gururangan et al. ([LIT-034](../literature.d/LIT-034.md), [SOTA-033](../practices.d/SOTA-033.md)), though
 the paper credits Samenko et al. for it. Later work in the record treats
-FVT as the heuristic baseline: Zero-Shot Tokenizer Transfer (LIT-tmph0tqc)
-and dynamic tokenization (LIT-tmpp6nq0) both beat it with a hypernetwork,
+FVT as the heuristic baseline: Zero-Shot Tokenizer Transfer ([LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md))
+and dynamic tokenization ([LIT-tmpp6nq0](../literature.d/LIT-tmpp6nq0.md)) both beat it with a hypernetwork,
 zero-shot. The sibling initializers WECHSEL (arXiv 2112.06598) and FOCUS
 (arXiv 2305.14481) are not compared here.
 
@@ -151,7 +152,7 @@ zero-shot. The sibling initializers WECHSEL (arXiv 2112.06598) and FOCUS
   embeddings of its pieces under the old tokenizer, not at random.
   *Topic:* representation-and-encoding. *Status:* standard as a baseline.
   *Strength:* moderate (C1). *Applies when:* the model will be trained on
-  in-domain text after the swap; for a frozen model see SOTA-247
+  in-domain text after the swap; for a frozen model see [SOTA-247](../practices.d/SOTA-247.md)
 - **R2** — To compress an encoder for one specialized domain, fit a smaller
   tokenizer to the domain text and transfer with R1; expect the most from
   the most specialized text. *Strength:* weak for the speed (C3), strong
@@ -165,50 +166,50 @@ zero-shot. The sibling initializers WECHSEL (arXiv 2112.06598) and FOCUS
 
 ## Bearing on the record
 
-**SOTA-247** (add a word to a frozen model from its own detokenized
+**[SOTA-247](../practices.d/SOTA-247.md)** (add a word to a frozen model from its own detokenized
 representation). Not evidence for or against it: a different setting.
-SOTA-247's summary says mean-embedding initialization "degrades the model"
+[SOTA-247](../practices.d/SOTA-247.md)'s summary says mean-embedding initialization "degrades the model"
 on a frozen Llama2-7B. Here the same rule, followed by one MLM epoch and
 fine-tuning, stays within 0.03–1.56 F1 of the original on BERT-base at full
 vocabulary size and beats random rows everywhere. The two agree once the
 condition is stated: the mean is a poor frozen embedding and a sound
-starting point for training. SOTA-247's consensus note already qualifies
-the claim with FVT's zero-shot XLM-R result from LIT-tmph0tqc. Its body
+starting point for training. [SOTA-247](../practices.d/SOTA-247.md)'s consensus note already qualifies
+the claim with FVT's zero-shot XLM-R result from [LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md). Its body
 sentence "Mean-embedding initialization fails both" carries no such
 condition and should say "on the frozen model".
 
-**SOTA-007** (BPE). Two sentences bear. "A tokeniser trained on one
+**[SOTA-007](../practices.d/SOTA-007.md)** (BPE). Two sentences bear. "A tokeniser trained on one
 distribution is systematically inefficient on another" is measured here:
 an in-domain tokenizer shortens medical text by 32%, legal by 15% and news
 by 11% (Table 1). And "The cheapest published route trains a model-specific
 hypernetwork" is not right as worded. FVT has no training of its own: it is
 cheaper, and with one epoch of in-domain MLM it nearly recovers the
-original on an encoder. The hypernetwork (LIT-tmph0tqc) is the best route
+original on an encoder. The hypernetwork ([LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md)) is the best route
 when nothing is trained afterwards. The sentence "cannot be revised without
 further training at no cost" stands; this paper revises the tokenizer with
 further training at small cost. That is evidence, on one 108M encoder.
 
-**SOTA-294** (fit the tokenizer to a narrow corpus). Adjacent, not support.
-SOTA-294 trains from scratch on a narrow corpus. This paper adapts a
+**[SOTA-294](../practices.d/SOTA-294.md)** (fit the tokenizer to a narrow corpus). Adjacent, not support.
+[SOTA-294](../practices.d/SOTA-294.md) trains from scratch on a narrow corpus. This paper adapts a
 pretrained model, and its in-domain tokenizers are smaller than the
 original by up to 75% at a cost under one point on two of three tasks. It
-does not run the arm SOTA-294's `promote_when` asks for.
+does not run the arm [SOTA-294](../practices.d/SOTA-294.md)'s `promote_when` asks for.
 
-**SOTA-293** (count embedding parameters). Consistent: the whole of
+**[SOTA-293](../practices.d/SOTA-293.md)** (count embedding parameters). Consistent: the whole of
 FVT's size reduction is embedding rows, 21% of BERT-base, and the paper
 reports the all-in model size.
 
-**SOTA-033** (continued pretraining before fine-tuning). Adoption, not
+**[SOTA-033](../practices.d/SOTA-033.md)** (continued pretraining before fine-tuning). Adoption, not
 evidence. The MLM epoch is kept on the strength of unreported preliminary
 experiments.
 
-**SOTA-420** (distillation temperature). No bearing: the distillation
+**[SOTA-420](../practices.d/SOTA-420.md)** (distillation temperature). No bearing: the distillation
 recipe is DistilBERT's and nothing in it is varied.
 
-**SOTA-tmpcglct** (tying). No bearing. The output side is never discussed,
+**[SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)** (tying). No bearing. The output side is never discussed,
 and the downstream tasks discard BERT's tied MLM head.
 
-**LIT-tmph0tqc, LIT-tmpp6nq0.** Both measure FVT zero-shot as a baseline,
+**[LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md), [LIT-tmpp6nq0](../literature.d/LIT-tmpp6nq0.md).** Both measure FVT zero-shot as a baseline,
 where this paper always trains after it. Their FVT numbers are therefore
 lower bounds on what the method gives in the setting it was designed for.
 

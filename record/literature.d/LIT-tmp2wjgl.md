@@ -26,7 +26,7 @@ implementations: []
 extends:
 - LIT-114
 summary: >-
-  Men, Xu, Zhang et al. (2024), ARXIV-2403.03853. Score each layer of a
+  Men, Xu, Zhang et al. (2024), [ARXIV-2403.03853](https://arxiv.org/abs/2403.03853). Score each layer of a
   trained model by one minus the cosine similarity of its input and output
   on a calibration set (Block Influence), then delete the lowest-scoring
   layers with no fine-tuning. On Llama2-7B, removing 9 of 32 layers (27.1%
@@ -37,10 +37,11 @@ summary: >-
   to 0.67. The one timing is 1.19× throughput for 9 layers removed
   from a GPTQ model; "~25% less computation" is a parameter count.
 ---
+<!-- inactive-ok-file: SOTA-190, THEORY-096 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmp2wjgl: ShortGPT: Layers in Large Language Models are More Redundant Than You Expect
 
-Men, Xu, Zhang, Wang, Lin, Lu, Han and Chen (2024), ARXIV-2403.03853,
+Men, Xu, Zhang, Wang, Lin, Lu, Han and Chen (2024), [ARXIV-2403.03853](https://arxiv.org/abs/2403.03853),
 submitted 6 March 2024; read at v3 (11 October 2024). Baichuan Inc. and
 ISCAS. No code is linked in the paper.
 
@@ -132,26 +133,26 @@ ISCAS. No code is linked in the paper.
 ## Standing in the anthology
 
 **Filed as the first layer-pruning method in the record that is compared
-against other pruning methods and timed.** THEORY-020 declines to recommend pruning
+against other pruning methods and timed.** [THEORY-020](../theory.d/THEORY-020.md) declines to recommend pruning
 because no paper in its line compared against a pruning method or
 measured anything a deployment decides on. This one does both, thinly.
 The baselines are another paper's numbers, LLM-Pruner runs without its
 repair, the timing is one configuration of a quantized model with its
 batch and sequence length unreported, and every number is one run.
-Read in full: NOTE-tmpniwa2.
+Read in full: [NOTE-tmpniwa2](../notes.d/NOTE-tmpniwa2.md).
 
-It extends Xiong et al. (LIT-114) the way the record's other
+It extends Xiong et al. ([LIT-114](LIT-114.md)) the way the record's other
 pre-norm papers do, by taking a result proved at initialization and
 deriving a consequence for depth. Xiong et al.'s Lemma 1 bounds the
 expected squared norm of a Pre-LN hidden state between (1 + L/2)d and
 (1 + 3L/2)d. Appendix A takes that bound, assumes each sublayer adds an
 O(1) update, and concludes that a deep layer's output is nearly parallel
-to its input. That is the same mechanism THEORY-096 holds from LIT-639,
+to its input. That is the same mechanism [THEORY-096](../theory.d/THEORY-096.md) holds from [LIT-639](LIT-639.md),
 derived by a different route. The paper says itself (§2.2) that the
 argument predicts the last layer should be the most redundant, and it is
 one of the least.
 
-**What the abstract omits** (DP-010). "Superior performance over previous
+**What the abstract omits** ([DP-010](../../docs/design-principles.md#dp-10)). "Superior performance over previous
 state-of-the-art pruning methods" rests on a table whose baselines are
 copied, and on a fair-protocol table where SliceGPT is ahead at 7B and at
 70B, 20%. "Maintains approximately 90% performance" counts two benchmarks
@@ -165,8 +166,8 @@ on 7B models.
 
 **What it does not move.** Nothing here trains a model; every result is
 a cut made to a finished checkpoint. So it says nothing about whether
-those layers were worth training, and nothing about SOTA-190's advice
+those layers were worth training, and nothing about [SOTA-190](../practices.d/SOTA-190.md)'s advice
 to scale depth first. Figure 2's pre-norm against post-norm similarity
-does not bear on SOTA-032. Its post-norm run diverged, and the paper
+does not bear on [SOTA-032](../practices.d/SOTA-032.md). Its post-norm run diverged, and the paper
 reads the higher pre-norm similarity as a source of redundancy, not as a
 reason to change the placement.

@@ -30,7 +30,7 @@ implementations:
 - github.com/saprmarks/feature-circuits
 summary: >-
   Marks, Rager, Michaud, Belinkov, Bau and Mueller (ICLR 2025),
-  ARXIV-2403.19647. Circuits whose nodes are sparse-autoencoder features and
+  [ARXIV-2403.19647](https://arxiv.org/abs/2403.19647). Circuits whose nodes are sparse-autoencoder features and
   SAE error terms, found by linear approximations to activation patching
   (attribution patching, and integrated gradients where it underestimates).
   On Pythia-70M and Gemma-2-2B subject-verb agreement, about 100 and 500
@@ -42,11 +42,12 @@ summary: >-
   to 50.0 (Gemma), and to 89.0 and 92.9 after retraining the probe head.
   One dataset, single runs, no error bars.
 ---
+<!-- inactive-ok-file: SOTA-342, SOTA-461 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpbjetx: Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models
 
 Marks, Rager, Michaud, Belinkov, Bau and Mueller (2024), Northeastern,
-MIT, Technion and independent — ARXIV-2403.19647, submitted 28 March 2024,
+MIT, Technion and independent — [ARXIV-2403.19647](https://arxiv.org/abs/2403.19647), submitted 28 March 2024,
 ICLR 2025. Read at v3 (27 March 2025); earlier versions were not
 compared. Code, data and the Pythia SAEs are released.
 
@@ -119,12 +120,12 @@ compared. Code, data and the Pythia SAEs are released.
 
 **Filed as the method paper for circuits over SAE features, and as the
 first circuit-discovery paper in the record.** The record held SAE training
-and evaluation (LIT-571), the case against SAE probes (LIT-568), SAE seed
-instability (LIT-863), the identifiability result for circuits (LIT-504)
-and a survey (LIT-862), but no paper that builds a causal graph over SAE
-features. Read in full: NOTE-tmptss75.
+and evaluation ([LIT-571](LIT-571.md)), the case against SAE probes ([LIT-568](LIT-568.md)), SAE seed
+instability ([LIT-863](LIT-863.md)), the identifiability result for circuits ([LIT-504](LIT-504.md))
+and a survey ([LIT-862](LIT-862.md)), but no paper that builds a causal graph over SAE
+features. Read in full: [NOTE-tmptss75](../notes.d/NOTE-tmptss75.md).
 
-**A demonstration, not a controlled result** (DP-010). The abstract says
+**A demonstration, not a controlled result** ([DP-010](../../docs/design-principles.md#dp-10)). The abstract says
 the circuits "enable detailed understanding". The circuits that were
 understood in detail recover 21% of the behaviour, and faithfulness is
 measured with the first third of each circuit left out. The 100-against-1,500
@@ -141,7 +142,7 @@ then fills.
 an annotator could label were usable for an edit where neurons were not.
 Random features had no effect, and neurons chosen with labels the method
 was not allowed did worse. That is a downstream task where SAE features
-beat a neuron baseline. SOTA-345 explicitly leaves this kind of task open
+beat a neuron baseline. [SOTA-345](../practices.d/SOTA-345.md) explicitly leaves this kind of task open
 ("circuit analysis, steering or unlearning"). The paper does not compare
 against a probe on raw activations given the same human prior. CBP is the
 nearest such baseline, and it was close on Pythia and ahead on Gemma
@@ -150,8 +151,8 @@ before retraining.
 **What it is evidence for elsewhere.** Its own SAE tables (Appendix B.1)
 report fidelity as percent of cross-entropy recovered against zero
 ablation, 88–99% across sites, next to absolute CE increases up to 0.58
-nats. That is the reporting SOTA-342 advises against, and the tables
+nats. That is the reporting [SOTA-342](../practices.d/SOTA-342.md) advises against, and the tables
 illustrate why. Its narratives rest on single latents from one SAE per
-site, the case SOTA-461 was written for. Its circuits are presented as the
-mechanism without alternatives counted, the case SOTA-310 addresses. The
+site, the case [SOTA-461](../practices.d/SOTA-461.md) was written for. Its circuits are presented as the
+mechanism without alternatives counted, the case [SOTA-310](../practices.d/SOTA-310.md) addresses. The
 reading note says how each is affected.

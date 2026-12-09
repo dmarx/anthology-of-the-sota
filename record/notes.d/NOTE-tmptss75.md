@@ -15,6 +15,7 @@ summary: >-
   concept-bottleneck probe beats it until the head is retrained. Read in
   full at arXiv v3, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-342, SOTA-344, SOTA-430, SOTA-461, THEORY-113 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmptss75: Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models
 
@@ -188,17 +189,17 @@ and pass-through tricks (Appendix A.3) that make the gradients exact.
 
 The indirect-effect framing is causal mediation analysis as Vig et al.
 (2020) and Finlayson et al. (2021) applied it to neurons. The same
-tradition produced causal tracing in ROME (LIT-578), from two authors shared
+tradition produced causal tracing in ROME ([LIT-578](../literature.d/LIT-578.md)), from two authors shared
 with this paper (Bau and Belinkov). Attribution patching is Nanda (2022), Syed et al. (2023)
 and Kramár et al. (2024); integrated gradients is Sundararajan et al.
 (2017); none of the four is in the record. The record's integrated-gradients
-material (LIT-724, THEORY-113) is about input attribution maps, where the
+material ([LIT-724](../literature.d/LIT-724.md), [THEORY-113](../theory.d/THEORY-113.md)) is about input attribution maps, where the
 path runs from a baseline input. Here the path runs between two activation
 values inside the model, so those failure accounts do not carry over
 directly. The SAE recipe follows Bricken et al. (2023), not in the record.
-Scaling SAEs is cited to Gao et al. (LIT-571). The Gemma SAEs are Gemma
-Scope on Gemma 2 (LIT-tmpycr7b). SAE training data and the clustering
-corpus are the Pile (LIT-426). Mean position-specific ablation follows the
+Scaling SAEs is cited to Gao et al. ([LIT-571](../literature.d/LIT-571.md)). The Gemma SAEs are Gemma
+Scope on Gemma 2 ([LIT-tmpycr7b](../literature.d/LIT-tmpycr7b.md)). SAE training data and the clustering
+corpus are the Pile ([LIT-426](../literature.d/LIT-426.md)). Mean position-specific ablation follows the
 indirect-object-identification circuit of Wang et al. (2023), arXiv
 2211.00593, filed concurrently. Behaviour clustering follows Michaud et
 al.'s quantization model (2023), not in the record. SHIFT is modelled on
@@ -231,29 +232,29 @@ adapted from Yan et al. (2023).
 **The thread is new.** Before this filing the record had no paper that
 builds circuits over SAE features, and no practice about circuit discovery
 or attribution patching. The nearest documents are about SAEs as objects
-(LIT-571, LIT-863), SAEs as probes (LIT-568) and the identifiability of
-circuit explanations (LIT-504). The concurrent filings 2211.00593 (IOI) and
+([LIT-571](../literature.d/LIT-571.md), [LIT-863](../literature.d/LIT-863.md)), SAEs as probes ([LIT-568](../literature.d/LIT-568.md)) and the identifiability of
+circuit explanations ([LIT-504](../literature.d/LIT-504.md)). The concurrent filings 2211.00593 (IOI) and
 the 2021 transformer-circuits framework are the head-level circuit work
 this paper positions itself against. Neither the framework nor arXiv
 2407.21787 or 2102.11174 is cited.
 
-**SOTA-342: illustration, from the reporting it advises against.**
+**[SOTA-342](../practices.d/SOTA-342.md): illustration, from the reporting it advises against.**
 Appendix B.1 reports each Pythia SAE's fidelity as percent of cross-entropy
 recovered against zero ablation, 88–99%, beside the absolute increase. The
 two disagree in places. Resid 3 recovers 95% at +0.58 nats and Resid 5
 recovers 92% at +0.55. MLP 5 recovers 97% at +0.15 and MLP 2 88% at +0.11.
 Every residual SAE costs between 0.24 and 0.58 nats while "recovering"
-92–97%. That is SOTA-342's point in a second paper's numbers. It does not
+92–97%. That is [SOTA-342](../practices.d/SOTA-342.md)'s point in a second paper's numbers. It does not
 meet the practice's `promote_when`: these are SAEs at different sites, so
 the zero-ablation denominators differ, and nobody compares two SAEs for one
 site. It is adoption of the old metric, not evidence for the new one.
 
-**SOTA-461: the case the practice was written for, run before the check
+**[SOTA-461](../practices.d/SOTA-461.md): the case the practice was written for, run before the check
 existed.** The circuit narratives rest on particular latents from one SAE
 per site, such as Gemma Scope's resid 12/13561, the NP number tracker of
-Figure 15. No second seed was trained. LIT-863 found that 30–42% of
-latents recur across seeds, and NOTE-423 notes that all Gemma Scope SAEs
-probably share a seed. The paper's v1 predates LIT-863 by ten months, so
+Figure 15. No second seed was trained. [LIT-863](../literature.d/LIT-863.md) found that 30–42% of
+latents recur across seeds, and [NOTE-423](NOTE-423.md) notes that all Gemma Scope SAEs
+probably share a seed. The paper's v1 predates [LIT-863](../literature.d/LIT-863.md) by ten months, so
 this is not a fault of the paper. It is a reason to read the §3.3
 mechanisms as about these dictionaries. SHIFT's result is aggregate (55 or
 43 features, with a random-feature control) and is less exposed than the
@@ -262,38 +263,38 @@ downstream test its `promote_when` asks for, whether a circuit claim
 resting on an orphan latent fails to replicate, could be run on this
 paper's released circuits.
 
-**SOTA-310: applies, and the paper does not do what it asks.** The circuits
+**[SOTA-310](../practices.d/SOTA-310.md): applies, and the paper does not do what it asks.** The circuits
 are presented as how the models solve agreement ("Our circuits depict
 interpretable algorithms"). Thresholds were chosen by hand, and no
 alternative circuit or explanation was enumerated. The 85% feature overlap
 between the RC and PP circuits is evidence the circuit is stable across
-two tasks, not that it is the only admissible one. Under SOTA-310 the
+two tasks, not that it is the only admissible one. Under [SOTA-310](../practices.d/SOTA-310.md) the
 honest reading is "an explanation", and the paper's 21% faithfulness for
-the interpreted circuits makes the point concrete. No change to SOTA-310.
+the interpreted circuits makes the point concrete. No change to [SOTA-310](../practices.d/SOTA-310.md).
 
-**SOTA-345: incomplete, not contradicted.** Its condition says the
+**[SOTA-345](../practices.d/SOTA-345.md): incomplete, not contradicted.** Its condition says the
 probing result "does not rule out SAEs for circuit analysis, steering or
 unlearning". This paper is that kind of task, and it is the first
 downstream result in the record where SAE features beat a neuron baseline. It does not
-compare against SOTA-345's baseline, logistic regression on raw
+compare against [SOTA-345](../practices.d/SOTA-345.md)'s baseline, logistic regression on raw
 activations given equivalent help. The closest it has, CBP, a probe on 20
 hand-chosen concept directions, matched SHIFT on Pythia (worst group 67.7
 against 76.0) and beat it on Gemma before retraining (86.7 against 50.0).
 So the evidence for SAEs here is weaker than the gap to neurons suggests.
 The condition could name the paper and say that.
 
-**SOTA-344: no bearing.** The Pythia SAEs are L1-ReLU with resampling,
-the recipe SOTA-344 recommends replacing, and nothing in this paper
+**[SOTA-344](../practices.d/SOTA-344.md): no bearing.** The Pythia SAEs are L1-ReLU with resampling,
+the recipe [SOTA-344](../practices.d/SOTA-344.md) recommends replacing, and nothing in this paper
 compares recipes. Its "% alive" column (12–45% firing within one
 512-token batch) is not a dead-latent rate and should not be read as one.
 
-**LIT-862: a number against an unsupported sentence.** The survey's §7.3
+**[LIT-862](../literature.d/LIT-862.md): a number against an unsupported sentence.** The survey's §7.3
 says a circuit "typically explains 60–80% of behavioural variance", and
-LIT-862 already flags that as uncited. This paper's annotated circuits
+[LIT-862](../literature.d/LIT-862.md) already flags that as uncited. This paper's annotated circuits
 recover 0.21 of a logit-difference metric. The metric differs, so it is
 not a refutation, but it is a published counterexample to "typically".
 
-**LIT-574: contrast, not contradiction.** Hase et al. found that where
+**[LIT-574](../literature.d/LIT-574.md): contrast, not contradiction.** Hase et al. found that where
 causal tracing localizes a fact does not predict where editing it works.
 Here, the features a circuit localizes are the ones whose ablation
 changes the behaviour, and random features change nothing. The edit is
@@ -301,7 +302,7 @@ different (ablating a spurious signal in a probe, not rewriting a fact),
 and the selection is by human judgement over the circuit, not by effect
 size alone.
 
-**THEORY-113, THEORY-114, THEORY-115, SOTA-430: nothing.** They concern
+**[THEORY-113](../theory.d/THEORY-113.md), [THEORY-114](../theory.d/THEORY-114.md), [THEORY-115](../theory.d/THEORY-115.md), [SOTA-430](../practices.d/SOTA-430.md): nothing.** They concern
 input-attribution maps. This paper's integrated gradients runs between
 activations inside the model, and none of their accounts is tested here.
 
@@ -340,7 +341,7 @@ dataset.
 ## Open questions
 
 - Do the agreement circuits survive a second SAE seed, and do the named
-  features recur? That is SOTA-461's test, and the released code and SAEs
+  features recur? That is [SOTA-461](../practices.d/SOTA-461.md)'s test, and the released code and SAEs
   make it cheap
 - How much of the faithfulness in Figure 3 is carried by error nodes at
   equal node budgets?

@@ -172,7 +172,7 @@ off-by-one ([LIT-413](../literature.d/LIT-413.md)) appears in one footnote as a 
 not need a sink. LASER ([LIT-518](../literature.d/LIT-518.md)) is cited as the nearest spectral work,
 which decomposes weight matrices by their own SVD where this paper uses
 the unembedding's. The framing of the residual stream as a channel with
-differentiated subspaces is Elhage et al.'s (not in the record).
+differentiated subspaces is Elhage et al.'s ([LIT-tmp5kwmu](../literature.d/LIT-tmp5kwmu.md)).
 
 Not cited and contemporaneous: Sun et al.'s massive activations
 ([LIT-190](../literature.d/LIT-190.md)), thirteen days later, which find large input-independent

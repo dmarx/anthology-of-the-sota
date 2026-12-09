@@ -34,6 +34,8 @@ summary: >-
   slower than EAGLE-2 (2.61× against 3.03×), and the abstract's "1.75x over
   existing speculative decoding approaches" is one cell against the weakest
   baseline.
+compared_against:
+- LIT-tmpxdztf
 ---
 
 # LIT-tmpltvjx: Speculative Diffusion Decoding: Accelerating Language Generation through Diffusion
@@ -80,7 +82,8 @@ drafter's seat of speculative decoding.
   16-bit): 2.61× against EAGLE's 2.73× and EAGLE-2's 3.03×, at acceptance
   0.76 against 0.80 and 0.84. The text calls this "70–85%" of their speed;
   the table gives 96% and 86%. The 141M drafter is a seventh the size of
-  the 990M EAGLE head. It uses 34% fewer FLOPs per draft than EAGLE-2 and
+  the 990M EAGLE drafter, of which 0.56B is trainable by EAGLE's own count
+([LIT-tmpxdztf](LIT-tmpxdztf.md)); the rest is the target's frozen embedding and head. It uses 34% fewer FLOPs per draft than EAGLE-2 and
   2.75× more than EAGLE. The "Overall Speedup" column, where SpecDiff's
   2.61× appears level with EAGLE-2's 2.60×, sets SpecDiff's MT-Bench figure
   against the baselines' averages over all Spec-Bench tasks

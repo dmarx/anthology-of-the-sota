@@ -151,6 +151,13 @@ every one of those has a selection step. **Coverage you cannot select from is
 not coverage you can spend**, so `pass@k` overstates what post-training took
 away as well as what it left.
 
+[LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md) measures the size of the gap where selection is real: on MATH
+with Llama-3-8B, coverage at 10,000 samples is 98.44% and the best of
+majority voting and an off-the-shelf reward model reaches 41.41%, flat from
+about 100 samples. Its own SWE-bench headline is the unbounded metric —
+pass@250 under the benchmark's grading tests (56%) against a system that
+submitted one patch per issue (43%).
+
 Where the deployment has a submission or verification budget, report `n@k` at
 that budget beside `pass@k`. The gap between them is the part of the problem
 that is yours rather than the model's.

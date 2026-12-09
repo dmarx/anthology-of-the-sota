@@ -27,7 +27,7 @@ implementations: []
 compared_against:
 - LIT-468
 summary: >-
-  Brown et al. (2024), ARXIV-2407.21787. Draw up to 10,000 independent
+  Brown et al. (2024), [ARXIV-2407.21787](https://arxiv.org/abs/2407.21787). Draw up to 10,000 independent
   samples per problem (250 on SWE-bench Lite) and measure coverage, the
   fraction of problems with at least one correct sample. Coverage rises
   smoothly with the number of samples on five tasks, for thirteen models
@@ -41,11 +41,12 @@ summary: >-
   Llama-3-8B-Instruct the selected answer ends near 41% while coverage
   reaches 98.44%. One pool of samples per configuration.
 ---
+<!-- inactive-ok-file: SOTA-284 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmp3tk47: Large Language Monkeys: Scaling Inference Compute with Repeated Sampling
 
 Brown, Juravsky, Ehrlich, Clark, Le, Ré and Mirhoseini (2024), Stanford,
-Oxford and Google DeepMind. ARXIV-2407.21787, submitted 31 July 2024;
+Oxford and Google DeepMind. [ARXIV-2407.21787](https://arxiv.org/abs/2407.21787), submitted 31 July 2024;
 read at v3 (30 December 2024). Samples and code are released.
 
 ## Key takeaways
@@ -53,7 +54,7 @@ read at v3 (30 December 2024). Samples and code are released.
 - **Two quantities, and the paper measures mostly one** (§1, §2).
   *Coverage* is the fraction of problems for which any sample is correct.
   *Precision* is whether the correct sample can be picked out. Coverage is
-  computed as pass@k with the unbiased estimator of LIT-388, from one pool
+  computed as pass@k with the unbiased estimator of [LIT-388](LIT-388.md), from one pool
   of N samples per problem
 - **The tasks and their selectors** (§2, Appendix A, B): 128 random test
   problems each from GSM8K and MATH, judged by the reference answer; 130
@@ -111,19 +112,19 @@ read at v3 (30 December 2024). Samples and code are released.
 ## Standing in the anthology
 
 **Filed as the record's first paper about spending inference compute by
-sampling more, and read mainly for its bound.** LIT-650 says the record
+sampling more, and read mainly for its bound.** [LIT-650](LIT-650.md) says the record
 had "no test-time-compute cluster", and that was still true until this
 filing. This note is a start on one, not a cluster.
 
 **The sentence that travels is measured against the wrong baseline**
-(DP-010). The abstract's "56% with 250 samples, outperforming the
+([DP-010](../../docs/design-principles.md#dp-10)). The abstract's "56% with 250 samples, outperforming the
 single-sample state-of-the-art of 43%" compares pass@250 with the
 grading tests as selector against a system that submitted one patch per
 issue. The abstract's next clause, "where answers can be automatically
 verified, these increases in coverage directly translate into improved
 performance", holds for the Lean proofs. For CodeContests and SWE-bench
 the "verifier" was the benchmark's hidden grader, which a deployed system
-does not have. LIT-650's `n@k` names the distinction, and SOTA-210 already
+does not have. [LIT-650](LIT-650.md)'s `n@k` names the distinction, and [SOTA-210](../practices.d/SOTA-210.md) already
 says pass@k is an upper bound. This paper's headline is an instance of
 that bound, reported as a result.
 
@@ -132,12 +133,12 @@ detail.** Coverage and selected accuracy diverge by more than 50 points on
 MATH, and the gap grows with the number of samples. That is the paper's
 best-evidenced result: four panels, one pool of 10,000 samples per
 problem, 100 resamples per point. Figure 7 also shows reward-model
-best-of-N falling past its peak. That is the overoptimization shape LIT-795
+best-of-N falling past its peak. That is the overoptimization shape [LIT-795](LIT-795.md)
 measured, seen here with a fixed generator and an off-the-shelf reward
 model. The text never mentions it.
 
 **Its measurement of self-consistency at scale is the reason for the
-`compared_against`.** Figure 7 runs LIT-468's majority vote to 10,000
+`compared_against`.** Figure 7 runs [LIT-468](LIT-468.md)'s majority vote to 10,000
 samples, beside a reward model and against coverage. Wang et al. advised
 five or ten paths. Here the vote keeps improving to about 100 samples and
 then stops, and on MATH it stops far below what the pile
@@ -145,7 +146,7 @@ contains. Figure 8 shows why. On many problems the correct answer is a
 small fraction of samples, and the vote returns the commoner wrong one.
 
 **What it does not move.** The FLOP comparison is the second measurement
-LIT-650 asked for before filing a model-size-versus-samples practice, and
+[LIT-650](LIT-650.md) asked for before filing a model-size-versus-samples practice, and
 it is not quite the one asked for. It trades model size against samples
 at inference, not training compute against sampling. It scores coverage
 under oracle verifiers on three of four tasks, not `n@k`. And it finds
@@ -153,9 +154,9 @@ the smaller model wins on three tasks and loses on competitive
 programming, which is AlphaCode's task. It is evidence that the answer
 depends on the task, not that either allocation is right.
 
-The word *coverage* means different things here and in LIT-474. There it
+The word *coverage* means different things here and in [LIT-474](LIT-474.md). There it
 is the mass a model puts on good responses, a property of one
 distribution. Here it is the empirical rate at which a benchmark's
-problems get any correct sample. SOTA-284 rests on the first. What this
+problems get any correct sample. [SOTA-284](../practices.d/SOTA-284.md) rests on the first. What this
 paper adds to it is a second instance of that practice's condition that
 a learned scorer, not an exact verifier, stops best-of-N from scaling.

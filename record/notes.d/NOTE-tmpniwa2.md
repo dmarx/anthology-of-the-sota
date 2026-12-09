@@ -13,6 +13,7 @@ summary: >-
   protocol, loses at 7B and at 70B, 20%. One timing: 1.19× throughput for 9
   of 32 layers. Single runs. Read in full at arXiv v3, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-190, SOTA-403, SOTA-411, THEORY-096 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpniwa2: ShortGPT: Layers in Large Language Models are More Redundant Than You Expect
 
@@ -194,16 +195,16 @@ ones.
 The method's nearest ancestor is LaCo (layer merging), and the baselines
 are LLM-Pruner and SliceGPT. None of the three is in the record. The
 repair in §4.6 follows Chen et al.'s LLM-Streamline, also not in the
-record. The pre-norm argument rests on Xiong et al. (LIT-114), and its
-mechanism is the one LIT-639 gives a rate for and THEORY-096 holds. The
-quantization experiments use GPTQ (LIT-081), the practice SOTA-185. The
-non-transformer models are Mamba (LIT-161) and RWKV (LIT-430), here RWKV-v5
-rather than the version that paper describes. MMLU is LIT-390.
+record. The pre-norm argument rests on Xiong et al. ([LIT-114](../literature.d/LIT-114.md)), and its
+mechanism is the one [LIT-639](../literature.d/LIT-639.md) gives a rate for and [THEORY-096](../theory.d/THEORY-096.md) holds. The
+quantization experiments use GPTQ ([LIT-081](../literature.d/LIT-081.md)), the practice [SOTA-185](../practices.d/SOTA-185.md). The
+non-transformer models are Mamba ([LIT-161](../literature.d/LIT-161.md)) and RWKV ([LIT-430](../literature.d/LIT-430.md)), here RWKV-v5
+rather than the version that paper describes. MMLU is [LIT-390](../literature.d/LIT-390.md).
 
 The later frozen-model studies in the record find the same fragile ends:
-LIT-417 on GPT-2 and Pythia, LIT-tmp5deos on Llama2 up to 70B. Neither
+[LIT-417](../literature.d/LIT-417.md) on GPT-2 and Pythia, [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md) on Llama2 up to 70B. Neither
 chooses layers by a score, and both delete or rewire a central or single
-layer rather than a deep block. SOTA-318 finds the opposite pattern for
+layer rather than a deep block. [SOTA-318](../practices.d/SOTA-318.md) finds the opposite pattern for
 a different cut: under low-rank compression, the first and last blocks
 give way and the middle resists. Rank and presence are different
 questions, so the two do not conflict.
@@ -229,12 +230,12 @@ questions, so the two do not conflict.
 
 ## Bearing on the record
 
-**THEORY-020: evidence for its finding, and the first partial answer to
+**[THEORY-020](../theory.d/THEORY-020.md): evidence for its finding, and the first partial answer to
 its refusal.** The finding, first and last layers fragile and the middle
 tolerant, appears here on Llama2 and Baichuan2 at 7B, by single-layer
 removal (Figure 1) and by BI (Figure 4), from a third group. This paper
 adds that the fragility of the last layer is in its FFN (Table 1).
-THEORY-020 declines a pruning practice because shipping a smaller model
+[THEORY-020](../theory.d/THEORY-020.md) declines a pruning practice because shipping a smaller model
 "needs a quality target, a comparison against a pruning method that
 repairs what it removes, and a measurement nobody in this line ran."
 ShortGPT runs a version of each. The quality target is about 90% of a
@@ -248,8 +249,8 @@ And generation fails at the ratio the paper recommends. So the refusal to
 mark a pruning practice `Active` stands. The sentence "a measurement
 nobody in this line ran" no longer does.
 
-**THEORY-020's "counted in layers, not as a share": weak contradiction.**
-THEORY-020 reads LIT-tmp5deos's Figure 12 as Llama2 7B, 13B and 70B
+**[THEORY-020](../theory.d/THEORY-020.md)'s "counted in layers, not as a share": weak contradiction.**
+[THEORY-020](../theory.d/THEORY-020.md) reads [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md)'s Figure 12 as Llama2 7B, 13B and 70B
 tolerating the same share of layers skipped. In Table 8, at matched shares
 of Llama-2 removed by BI, the larger models keep more. At 25%, above-chance
 retention on the five tasks is about 71% at 7B, 84% at 13B and 80% at 70B
@@ -262,7 +263,7 @@ the tolerated share was flat under central skipping and rose from 7B to
 13B under BI removal, and nothing in the record compares the two rules at
 matched size.
 
-**LIT-tmp5deos: qualifies "skipping degrades fast, not gracefully".** There
+**[LIT-tmp5deos](../literature.d/LIT-tmp5deos.md): qualifies "skipping degrades fast, not gracefully".** There
 5 skipped of 32 cost about 40% of a chance-normalized median. Here 9
 removed of 32 keep 93% of above-chance MMLU and about 60% of above-chance
 HellaSwag and PIQA. The two papers remove different layers (a central
@@ -274,26 +275,26 @@ about 28%. Both papers find multi-step and generative tasks failing
 first, GSM8K there and XSum here. This paper times what that one computes
 and finds 28% of layers removed buys 1.19× throughput, not 1.39×.
 
-**THEORY-096: relevant to its promote_when, does not meet it.** The
+**[THEORY-096](../theory.d/THEORY-096.md): relevant to its promote_when, does not meet it.** The
 promote_when asks for the per-layer change in a trained Pre-LN network,
 at two depths, with a fitted exponent. Figure 4 gives per-layer cosine
 similarity in two trained 32-layer models, and Figure 2 in one model
 during training. Similarity rises with depth until the last two layers,
-the direction THEORY-096 predicts. But it is one depth, cosine rather than
+the direction [THEORY-096](../theory.d/THEORY-096.md) predicts. But it is one depth, cosine rather than
 the normalized-state difference, no exponent, and the last layer breaks
 the pattern. Appendix A is a second derivation at initialization from the
 same kind of assumption, which promote_when says explicitly would not
 count. One measurement here cuts against the account's premise: Figure
 4's hidden-state norm grows about tenfold over the second half of
 Llama2-7B, far faster than √k, so trained later blocks write larger
-updates. That is the compensation THEORY-096's limitations say a model
+updates. That is the compensation [THEORY-096](../theory.d/THEORY-096.md)'s limitations say a model
 could learn, and the cosine still stays high.
 
-**SOTA-185: adoption, nothing more.** GPTQ is used as given. Table 5
+**[SOTA-185](../practices.d/SOTA-185.md): adoption, nothing more.** GPTQ is used as given. Table 5
 shows that layer removal after GPTQ costs more MMLU than either alone,
 which is a fact about combining the two, not about GPTQ.
 
-**SOTA-032, SOTA-190, SOTA-403, SOTA-411: not moved.** Every
+**[SOTA-032](../practices.d/SOTA-032.md), [SOTA-190](../practices.d/SOTA-190.md), [SOTA-403](../practices.d/SOTA-403.md), [SOTA-411](../practices.d/SOTA-411.md): not moved.** Every
 result is a cut to a finished model. Figure 2's post-norm run diverged,
 so it compares nothing about placement. Whether a trained model's deep
 layers can be removed afterwards says nothing about whether training
@@ -329,7 +330,7 @@ one.
   is the closest tested rule. It removes the last layer first, which
   Table 1 says is the wrong one
 - With every method repaired by the same budget, does layer removal still
-  beat width pruning? That is the comparison THEORY-020 asks for
+  beat width pruning? That is the comparison [THEORY-020](../theory.d/THEORY-020.md) asks for
 - What is the throughput and memory saving at a stated batch and
   sequence length, unquantized, and how does it compare with a smaller
   model trained from scratch at the same cost?

@@ -13,6 +13,7 @@ summary: >-
   batch, run count and the temperature-1 verification rule are not given.
   Read in full at arXiv v2, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-157, SOTA-229, SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpjr1uy: EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees
 
@@ -175,25 +176,24 @@ or 48 by target size.
 
 ## Connections
 
-The verification framework is Leviathan et al.'s (LIT-376) and Chen et
-al.'s (LIT-375). §2.1 restates their accept-reject rule and cites
-LIT-376's proof of exactness, and their standard speculative sampling is
+The verification framework is Leviathan et al.'s ([LIT-376](../literature.d/LIT-376.md)) and Chen et
+al.'s ([LIT-375](../literature.d/LIT-375.md)). §2.1 restates their accept-reject rule and cites
+[LIT-376](../literature.d/LIT-376.md)'s proof of exactness, and their standard speculative sampling is
 the SpS baseline here. The drafter is EAGLE's (arXiv 2401.15077, filed
 concurrently), and Medusa (arXiv 2401.10774, filed concurrently) is a
 temperature-0 baseline. Tree-structured verification comes from SpecInfer
 and Sequoia, neither in the record. Partly dynamic trees came before it:
 BiLD and Kangaroo stop the draft early on low confidence, and GLIDE with
 CAPE adds candidates when the top token is uncertain (§6). Hydra,
-Lookahead, PLD and Spec-Bench are not in the record. DistillSpec (arXiv
-2310.08461, filed concurrently) is cited in related work only.
+Lookahead, PLD and Spec-Bench are not in the record. DistillSpec ([LIT-tmpjaeqc](../literature.d/LIT-tmpjaeqc.md)) is cited in related work only.
 
-Later papers measure against it. EAGLE-3 (LIT-185) reports about 1.4× over
-EAGLE-2. SpecDiff (LIT-tmpltvjx) is slower than EAGLE-2 at Vicuna 33B,
-2.61× against 3.03×. SpecDiff-2 (LIT-tmp3f6sn) is faster at 70B with a 7B
+Later papers measure against it. EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) reports about 1.4× over
+EAGLE-2. SpecDiff ([LIT-tmpltvjx](../literature.d/LIT-tmpltvjx.md)) is slower than EAGLE-2 at Vicuna 33B,
+2.61× against 3.03×. SpecDiff-2 ([LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md)) is faster at 70B with a 7B
 drafter, about seven times EAGLE-2's, and slower at LLaMA-2-13B. Its
 EAGLE-2 figure on LLaMA-2-70B at temperature 0, 3.48× over three
 benchmarks, sits close to this paper's own 3.51× on MT-bench. DFlash
-(LIT-tmpeien5) does not run EAGLE-2, but its "EAGLE-3 with a 60-token
+([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)) does not run EAGLE-2, but its "EAGLE-3 with a 60-token
 tree" uses the budget and top-k this paper sets for an 8B target, at
 depth 7 rather than 6.
 
@@ -210,60 +210,60 @@ depth 7 rather than 6.
   paper shows it once
 - **R3** — Report the number of tokens verified per cycle beside any
   speedup. *Strength:* not from this paper. It is what C3 lacks, and
-  LIT-tmpeien5 shows that number decides the sign of the speedup under load
+  [LIT-tmpeien5](../literature.d/LIT-tmpeien5.md) shows that number decides the sign of the speedup under load
 
 ## Bearing on the record
 
-**SOTA-227 (draft and accept-reject).** Use, and the record's second
+**[SOTA-227](../practices.d/SOTA-227.md) (draft and accept-reject).** Use, and the record's second
 measurement of an adaptive draft. Its condition "`gamma` fixed per loop
-leaves something on the table" cites LIT-376's estimate and one
+leaves something on the table" cites [LIT-376](../literature.d/LIT-376.md)'s estimate and one
 diffusion-drafter measurement at batch 1. This paper adapts the draft's
 shape rather than its length, over a fixed drafter, and gains 16–64% over
 a static tree on MT-bench, with the caveat that the budgets differ. It is
-also not independent evidence for the practice's guarantee. SOTA-227
+also not independent evidence for the practice's guarantee. [SOTA-227](../practices.d/SOTA-227.md)
 already says a draft chosen by beam search with a proxy `q` keeps the
 guarantee only at temperature 0. EAGLE-2's tree is chosen by top-k on
 value, which is the same kind of selection, and this paper states no
 multi-candidate rule for temperature 1. Its batch condition gains a
 mechanism rather than a measurement. This paper verifies 48–60 tokens per
-cycle and never leaves batch 1. The tree that LIT-tmpeien5 measured
+cycle and never leaves batch 1. The tree that [LIT-tmpeien5](../literature.d/LIT-tmpeien5.md) measured
 falling to 0.5–0.6× at concurrency 32 uses this paper's budget and
 top-k for an 8B target.
 
-**SOTA-229 (scale the drafter's data).** Background, not evidence. EAGLE-2
+**[SOTA-229](../practices.d/SOTA-229.md) (scale the drafter's data).** Background, not evidence. EAGLE-2
 leaves EAGLE's feature-prediction objective and data untouched, so it says
 nothing about whether that objective caps data scaling. It is the first
 paper in the line to point at drafter data, guessing in §5.1 that a gap on
 QA and summarization comes from SFT-only data. Its own 68M baseline
-contradicts that guess on Natural Questions. SOTA-229's "about 1.4× over
+contradicts that guess on Natural Questions. [SOTA-229](../practices.d/SOTA-229.md)'s "about 1.4× over
 EAGLE-2" compares EAGLE-3 with EAGLE's drafter on EAGLE-2's tree. It
 isolates the drafter change only if EAGLE-3 drafts with the same dynamic
-tree. The record's reading of EAGLE-3 (NOTE-163) does not say, and it
+tree. The record's reading of EAGLE-3 ([NOTE-163](NOTE-163.md)) does not say, and it
 should be checked.
 
-**SOTA-162 (multi-token-prediction heads).** Indirect, and a qualification.
+**[SOTA-162](../practices.d/SOTA-162.md) (multi-token-prediction heads).** Indirect, and a qualification.
 Its double motive includes "the extra heads are a draft model for
 speculative decoding you did not have to train separately". Medusa's heads,
 trained on a frozen target, run at 1.76–2.07× mean here at temperature 0,
 with τ about 2.4, against 3.39–4.04× for EAGLE-2 on the same devices.
 Hydra's sequentially dependent heads sit between, at 2.55–2.69×. Medusa
-heads are not LIT-163's pretrained MTP heads, and the baselines ran at
-default settings, so this is no comparison of SOTA-162's heads. It does say
+heads are not [LIT-163](../literature.d/LIT-163.md)'s pretrained MTP heads, and the baselines ran at
+default settings, so this is no comparison of [SOTA-162](../practices.d/SOTA-162.md)'s heads. It does say
 a free drafter is not a good one by default. Adopters in the record that
 draft with their MTP head turn it into an EAGLE-style drafter first
-(LIT-131), which fits.
+([LIT-131](../literature.d/LIT-131.md)), which fits.
 
-**SOTA-tmpo8yhr (one-pass diffusion drafter).** EAGLE-2 is the
+**[SOTA-tmpo8yhr](../practices.d/SOTA-tmpo8yhr.md) (one-pass diffusion drafter).** EAGLE-2 is the
 autoregressive baseline two of its corroborating papers lost or won
-against: SpecDiff (LIT-tmpltvjx) below it at 33B, SpecDiff-2
-(LIT-tmp3f6sn) above it at 70B with a drafter about seven times larger.
+against: SpecDiff ([LIT-tmpltvjx](../literature.d/LIT-tmpltvjx.md)) below it at 33B, SpecDiff-2
+([LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md)) above it at 70B with a drafter about seven times larger.
 Neither is matched in drafter size or training data. The practice's
 `promote_when` already sets those comparisons aside. This paper adds that
 EAGLE-2's speed depends on a large verify budget, so a diffusion drafter
 verifying a single 16-token block against it compares a tree against a
 chain as well as two drafters.
 
-**SOTA-157 (masked diffusion LM).** No bearing.
+**[SOTA-157](../practices.d/SOTA-157.md) (masked diffusion LM).** No bearing.
 
 **Theories.** No `THEORY` in the record explains why tree drafts or
 drafter calibration work. C2 is the explanation this method stands on, and
@@ -292,7 +292,7 @@ it is shown once.
   16–39% at temperature 0 remains?
 - Does the dynamic tree keep its gain at batch above 1, or does its
   48–60-token budget make it the first thing to lose under load, as
-  LIT-tmpeien5's 60-token tree did?
+  [LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)'s 60-token tree did?
 - Is the drafter calibrated at 70B, on code, and at temperature 1?
 - What verification rule makes a top-k tree exact under sampling, and
   where is it proved?

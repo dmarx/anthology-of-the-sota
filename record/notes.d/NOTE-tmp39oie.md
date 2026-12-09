@@ -13,6 +13,7 @@ summary: >-
   WECHSEL and of the original vocabulary. No arm copies the overlap and
   fills the rest naively. Read in full at arXiv v2, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-tmpcglct — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmp39oie: FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models
 
@@ -160,17 +161,17 @@ tokens. Tran (2020) used sparsemax in a similar way. Ostendorff and Rehm
 space, on German decoders. The random-mapping baseline is Zoph et al.
 (2016), and the embedding-only warm-up is de Vries and Nissim (2021).
 
-Zero-Shot Tokenizer Transfer (LIT-tmph0tqc) later measured FOCUS as a
+Zero-Shot Tokenizer Transfer ([LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md)) later measured FOCUS as a
 baseline with no further training, which this paper never does. On XLM-R
 XNLI with 50k language-specific tokenizers FOCUS was 68.6 against the
 original 72.6, the hypernetwork's 71.2, and 68.4 for FVT, the plain mean
 of a token's pieces (arXiv 2402.09977, filed alongside). On Mistral-7B it
 was 55.6 against 76.9, and its error correlated with token overlap
-at r² = 0.58 (NOTE-tmpjemuv). So FOCUS's own evidence, which is always
+at r² = 0.58 ([NOTE-tmpjemuv](NOTE-tmpjemuv.md)). So FOCUS's own evidence, which is always
 after billions of tokens of training, and ZeTT's, which is the
 zero-shot case, cover different regimes.
 
-The size argument is the one Chung et al. (LIT-tmpdm53d) make about
+The size argument is the one Chung et al. ([LIT-tmpdm53d](../literature.d/LIT-tmpdm53d.md)) make about
 multilingual encoders: XLM-R base's 250k × 768 embedding is about 192M of
 its 278M parameters. That is why a 50k vocabulary gives 124M. Chung et al.
 attack it by decoupling the embeddings, and FOCUS by specializing the
@@ -201,7 +202,7 @@ vocabulary to one language.
 
 ## Bearing on the record
 
-**SOTA-247** recommends adding a word to a *frozen decoder* from the
+**[SOTA-247](../practices.d/SOTA-247.md)** recommends adding a word to a *frozen decoder* from the
 model's own detokenized representation, and its baseline is
 mean-embedding initialization, the mean of the word's sub-token
 embeddings, which its consensus note says degrades the model on
@@ -209,27 +210,27 @@ Llama2-7B. This paper bears on that claim only indirectly. It runs no
 mean-of-pieces arm. Its own initialization is a mean, but of *shared
 vocabulary tokens chosen by similarity*, not of the new token's pieces.
 Its model is never frozen. It is neither evidence for nor contradiction of
-SOTA-247. The one thing it adds is that a convex combination of existing
+[SOTA-247](../practices.d/SOTA-247.md). The one thing it adds is that a convex combination of existing
 embeddings lands near the space the network reads (loss 4.0–8.2 against
 22–25 random), which is the premise both methods share. The mean-of-pieces
-comparison on XLM-R that SOTA-247's consensus note already cites is
-LIT-tmph0tqc's FVT row, not this paper.
+comparison on XLM-R that [SOTA-247](../practices.d/SOTA-247.md)'s consensus note already cites is
+[LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md)'s FVT row, not this paper.
 
-**SOTA-007** says the tokenizer "cannot be revised without further training
+**[SOTA-007](../practices.d/SOTA-007.md)** says the tokenizer "cannot be revised without further training
 at no cost" and points to the hypernetwork route. This paper is evidence
 for the first half on an encoder. No arm is evaluated downstream without
 training, and every downstream number follows 12.8B tokens of MLM. It adds
-something SOTA-007 lacks. With that training, a revised vocabulary at
+something [SOTA-007](../practices.d/SOTA-007.md) lacks. With that training, a revised vocabulary at
 least matched the original given the same training on Arabic, Swahili,
 Hausa and isiXhosa (+0.0 to +1.4 points), lost on German XNLI (−0.6), and
 made the model 55% smaller. That is one model of 278M and one run per arm.
-SOTA-007 also calls the hypernetwork "the cheapest published route". By
+[SOTA-007](../practices.d/SOTA-007.md) also calls the hypernetwork "the cheapest published route". By
 compute FOCUS is cheaper: one fastText run per target tokenizer, against
 about 3.1B tokens of hypernetwork training per base model. By loss without
-training it is worse (LIT-tmph0tqc). "Cheapest" should become "best
+training it is worse ([LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md)). "Cheapest" should become "best
 measured".
 
-**SOTA-033** recommends continued pretraining before fine-tuning, on domain
+**[SOTA-033](../practices.d/SOTA-033.md)** recommends continued pretraining before fine-tuning, on domain
 data. The original-vocabulary arms here are evidence for the same move
 along a different axis, language. Off the shelf against LAPT, XNLI averages
 74.2 against 75.5 and NER on four languages 87.1 against 88.3, with the
@@ -237,20 +238,20 @@ largest gains in the smaller languages (Swahili XNLI +3.3, isiXhosa NER
 +2.8). German QA fell 0.8. It is evidence, one run per arm, and it is not
 the paper's subject.
 
-**SOTA-294** fits a small tokenizer to a narrow corpus and trains from
+**[SOTA-294](../practices.d/SOTA-294.md)** fits a small tokenizer to a narrow corpus and trains from
 scratch. This paper fits a tokenizer to one language and *transfers* a
 trained model to it. The two agree in direction, that a vocabulary fitted
 to the data beats a general one, and they are not the same practice. No
 contradiction.
 
-**SOTA-tmpcglct** (tying) is not moved. XLM-R ties its MLM head, the paper
+**[SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)** (tying) is not moved. XLM-R ties its MLM head, the paper
 never mentions the output side, and every downstream result discards that
 head.
 
 **No practice in the record covers R1 or R2.** R2's comparison against
 extension is the better-controlled of the two (C5). R1's downstream margin
 over the alternatives is about a point, from single pretraining runs on one
-encoder. LIT-tmph0tqc shows the heuristic does badly with no training on a
+encoder. [LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md) shows the heuristic does badly with no training on a
 decoder.
 
 ## Limitations
@@ -288,5 +289,5 @@ decoder.
 - Does the advantage over keeping the original vocabulary survive repeated
   pretraining runs? Most gaps are under one fine-tuning sd
 - On a decoder, how does FOCUS plus a few hundred million tokens compare
-  with SOTA-247's read-out for adding words, rather than replacing the
+  with [SOTA-247](../practices.d/SOTA-247.md)'s read-out for adding words, rather than replacing the
   vocabulary?

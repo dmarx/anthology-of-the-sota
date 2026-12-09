@@ -119,21 +119,21 @@ February 2023, and a correction to one figure.
 **Filed as the founding paper of the transformer-circuits line, and as the
 source of vocabulary the record already uses without a citation.** Residual
 stream as a channel, QK and OV circuits, composition, previous-token and
-induction heads all start here. Hoogland et al. (LIT-543) track a two-layer
+induction heads all start here. Hoogland et al. ([LIT-543](LIT-543.md)) track a two-layer
 attention-only transformer through bigrams, n-grams, previous-token heads
 and the induction circuit. Three of those stages are this paper's levels
 (zero-layer bigrams, previous-token heads, induction by K-composition),
 learned in one run, and the composition scores they track are this paper's
 measure, the one whose first implementation was wrong. The spectral reading
-of the attention sink (LIT-tmpfwtc6) uses this paper's subspace framing of
+of the attention sink ([LIT-tmpfwtc6](LIT-tmpfwtc6.md)) uses this paper's subspace framing of
 the residual stream. The induction-heads paper of Olsson et al., which
 tests whether these heads drive in-context learning in larger models, is
 not in the record. Three papers filed with this one continue the thread:
-indirect object identification in GPT-2 small (ARXIV-2211.00593), sparse
-feature circuits (ARXIV-2403.19647), and linear transformers read as fast
-weight programmers (ARXIV-2102.11174).
+indirect object identification in GPT-2 small ([ARXIV-2211.00593](https://arxiv.org/abs/2211.00593)), sparse
+feature circuits ([ARXIV-2403.19647](https://arxiv.org/abs/2403.19647)), and linear transformers read as fast
+weight programmers ([ARXIV-2102.11174](https://arxiv.org/abs/2102.11174)).
 
-It extends the logit lens (LIT-570). nostalgebraist applied the unembedding
+It extends the logit lens ([LIT-570](LIT-570.md)). nostalgebraist applied the unembedding
 to the intermediate residual stream to read the model's prediction at each
 layer. This paper says it makes "a similar observation", that the stream is
 a linear sum, and then treats the stream as a sum to expand rather than an
@@ -146,10 +146,10 @@ layers with no MLPs. MLPs hold two-thirds of a standard transformer's
 parameters, and the paper calls its lack of traction on them "a major
 weakness of our work". There
 is no baseline and no seed variance. One two-layer model is reverse
-engineered. Under DP-006 that is enough to file the paper and not enough to
+engineered. Under [DP-006](../../docs/design-principles.md#dp-6) that is enough to file the paper and not enough to
 source a practice. It sources none.
 
-**What the introduction says and the body does not show** (DP-010). The
+**What the introduction says and the body does not show** ([DP-010](../../docs/design-principles.md#dp-10)). The
 introduction says induction heads "can explain in-context learning in these
 small models". No in-context-learning measurement appears in the paper. The
 body shows that the heads exist and that the mechanism fits, and defers
@@ -161,9 +161,9 @@ compositional algorithms "can also be detected directly from the weights",
 and the one figure that detected them was the one with the bug.
 
 **What it does not move.** It sources no practice, and it neither supports
-nor contradicts SOTA-310, which asks that a mechanistic explanation be
+nor contradicts [SOTA-310](../practices.d/SOTA-310.md), which asks that a mechanistic explanation be
 reported as one of many. The induction account here is a single
 explanation of the kind that practice is about. It is checked by an
 eigenvalue statistic that the authors say is not "a dispositive proof" and
 by attention patterns on two inputs, and no rival account is tested. Read in full:
-NOTE-tmpv5q8o.
+[NOTE-tmpv5q8o](../notes.d/NOTE-tmpv5q8o.md).

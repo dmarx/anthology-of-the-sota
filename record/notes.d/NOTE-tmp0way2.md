@@ -192,11 +192,8 @@ et al. ([LIT-375](../literature.d/LIT-375.md)) is the other origin the paper cit
 formulation is MDLM's ([LIT-702](../literature.d/LIT-702.md)) and Shi et al.'s, the latter not in the
 record. DiffuLLaMA comes from converting LLaMA-2 to diffusion ([LIT-381](../literature.d/LIT-381.md)).
 DiffuCoder (arXiv 2506.20639) is not in the record. The direct
-predecessor is arXiv 2408.05636, filed concurrently. EAGLE and EAGLE-2
-are baselines and not in the record. EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) was attempted and
-dropped as not reproducible, with no detail. DistillSpec (arXiv
-2310.08461) is the alignment baseline in Appendix A.5 and not in the
-record. Targets are Qwen2.5 ([LIT-406](../literature.d/LIT-406.md)) and LLaMA-2. The benchmarks are
+predecessor is arXiv 2408.05636, filed concurrently. EAGLE ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md)) and EAGLE-2 ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)) are baselines. EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) was attempted and
+dropped as not reproducible, with no detail. DistillSpec ([LIT-tmpjaeqc](../literature.d/LIT-tmpjaeqc.md)) is the alignment baseline in Appendix A.5. Targets are Qwen2.5 ([LIT-406](../literature.d/LIT-406.md)) and LLaMA-2. The benchmarks are
 MATH ([LIT-411](../literature.d/LIT-411.md)), HumanEval ([LIT-388](../literature.d/LIT-388.md)) and GPQA ([LIT-416](../literature.d/LIT-416.md)).
 
 ## Recommendations

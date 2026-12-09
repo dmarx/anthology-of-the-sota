@@ -181,26 +181,26 @@ end-of-sequence token or entropy collapse.
 
 ## Connections
 
-It extends MDLM (LIT-702), from the same group, whose objective, SUBS
+It extends MDLM ([LIT-702](../literature.d/LIT-702.md)), from the same group, whose objective, SUBS
 parameterization, backbone, recipe and evaluation it takes, and which it
 generalizes: MDLM is the L′ = L member of this family. It compares against
-MDLM and SEDD (LIT-701), both retrained, and beats both on likelihood and
+MDLM and SEDD ([LIT-701](../literature.d/LIT-701.md)), both retrained, and beats both on likelihood and
 generative perplexity. The schedule search follows the variance argument
-of variational diffusion models (LIT-446), adapted because that paper's
+of variational diffusion models ([LIT-446](../literature.d/LIT-446.md)), adapted because that paper's
 variance term does not cover variance across batches, and the evaluation
-uses LIT-446's low-discrepancy sampler. The standard schedules compared in
-Table 8 come from MaskGIT (LIT-498). The backbone is the diffusion
-transformer (LIT-448) with RoPE (LIT-045). The kernel baseline is
-FlashAttention (LIT-074), and the paper's FlexAttention kernel is
+uses [LIT-446](../literature.d/LIT-446.md)'s low-discrepancy sampler. The standard schedules compared in
+Table 8 come from MaskGIT ([LIT-498](../literature.d/LIT-498.md)). The backbone is the diffusion
+transformer ([LIT-448](../literature.d/LIT-448.md)) with RoPE ([LIT-045](../literature.d/LIT-045.md)). The kernel baseline is
+FlashAttention ([LIT-074](../literature.d/LIT-074.md)), and the paper's FlexAttention kernel is
 FlexAttention (Dong et al., not in the record). D3PM, SSD-LM, AR-Diffusion
 and Zheng et al.'s first-hitting sampler are not in the record. Diffusion
-Forcing (LIT-554) is cited as block-wise diffusion applied to decision
+Forcing ([LIT-554](../literature.d/LIT-554.md)) is cited as block-wise diffusion applied to decision
 traces and video. Among the ways AR models parallelize, it cites
-multi-token prediction (LIT-163) and Medusa (arXiv 2401.10774, being
+multi-token prediction ([LIT-163](../literature.d/LIT-163.md)) and Medusa (arXiv 2401.10774, being
 filed concurrently), and compares with neither. It does not cite LLaDA
-(LIT-217), which appeared a month earlier.
+([LIT-217](../literature.d/LIT-217.md)), which appeared a month earlier.
 
-**TiDAR (LIT-tmps4rqw) builds on it in two ways.** Its architecture
+**TiDAR ([LIT-tmps4rqw](../literature.d/LIT-tmps4rqw.md)) builds on it in two ways.** Its architecture
 modifies this one by keeping only the last block bidirectional and the
 prefix causal, so that one forward pass gives next-token logits for
 checking the previous draft and diffusion logits for the next one. It
@@ -215,7 +215,7 @@ against 45.45, 48.94 against 45.68). That points the same way as this
 paper's finding that small blocks prefer heavy masking, and reaches past
 it: this paper's best range at block 4 stops at 0.95.
 
-**DFlash (LIT-tmpeien5) cites it as a precedent** for its drafter, a
+**DFlash ([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)) cites it as a precedent** for its drafter, a
 small block-diffusion model. What it keeps is the block: a masked block
 filled conditioned on a clean prefix whose keys and values are read
 from a cache, which is Eq. 7 here. What it changes is everything that
@@ -224,7 +224,7 @@ injected into every layer, not the drafter's own. There is one denoising
 step, not 5K per block. Training masks the block after a sampled anchor
 token rather than drawing a random mask rate, and DFlash's Table 13
 reports anchors beating standard block masking. DFlash does not compare
-against BD3-LM. The PEFT drafter of LIT-tmpp518a also trains a
+against BD3-LM. The PEFT drafter of [LIT-tmpp518a](../literature.d/LIT-tmpp518a.md) also trains a
 BD3LM-style objective, through a LoRA adapter on the verifier itself.
 
 Under the addendum's questions, this is not a speculative-decoding paper.
@@ -257,7 +257,7 @@ structure.
 
 ## Bearing on the record
 
-**SOTA-157 (train as masked diffusion rather than autoregressively).**
+**[SOTA-157](../practices.d/SOTA-157.md) (train as masked diffusion rather than autoregressively).**
 Weak evidence against the "rather than autoregressively" half, adding to
 MDLM's: same group, same 110M backbone, single runs. It moves the model
 toward AR one step at a time, and likelihood improves at every step
@@ -265,37 +265,37 @@ without reaching AR: LM1B ≤31.78 (MDLM) → ≤30.60 → ≤29.83 → ≤28.23
 against AR's 22.83, and OpenWebText ≤22.98 → ≤20.73 against 17.54. The
 caveat is that the bound itself tightens as blocks shrink (Suppl. B.5),
 so the trend is partly measurement, and the OpenWebText AR number is
-carried over from MDLM's half-the-steps run. SOTA-157's sentence that
+carried over from MDLM's half-the-steps run. [SOTA-157](../practices.d/SOTA-157.md)'s sentence that
 MDLM is "the only same-architecture comparison in the record from a group
 other than LLaDA's" is now one of two, both from this group. The paper
-also corrects SOTA-157's adoption-cost list. A block-causal diffusion
+also corrects [SOTA-157](../practices.d/SOTA-157.md)'s adoption-cost list. A block-causal diffusion
 model keeps a KV cache across blocks and generates to any length, so
 the list's placing of speculative decoding and KV-cache compression under
 "does not carry over" is true of full-sequence diffusion and not of the
 family. Contradiction of
 the practice's title, then, weak. Evidence about its scope, moderate.
 
-**SOTA-254 (masked diffusion when the corpus is fixed).** Not a source,
+**[SOTA-254](../practices.d/SOTA-254.md) (masked diffusion when the corpus is fixed).** Not a source,
 and not a test. Every model here sees 60–73 epochs (LM1B about 0.9B
 unique tokens, OpenWebText about 8.7B), and AR is better at every
 comparison. But the arms are not swept over epochs, the AR arms' step
 counts are not stated, and the paper does not place itself relative to
-LIT-442's crossover. The sentence that "a masked diffusion model pays
+[LIT-442](../literature.d/LIT-442.md)'s crossover. The sentence that "a masked diffusion model pays
 sampling costs an autoregressive one does not" stands. Block diffusion
 restores the cache, but Table 7 runs it at one call per token, like AR,
 and reports no time.
 
-**SOTA-232 (convert an AR model to diffusion).** Not a source: every
+**[SOTA-232](../practices.d/SOTA-232.md) (convert an AR model to diffusion).** Not a source: every
 BD3-LM starts from a diffusion model at full block size, not from an AR
-checkpoint. It bears on SOTA-232's reason. SOTA-232 says the return on
+checkpoint. It bears on [SOTA-232](../practices.d/SOTA-232.md)'s reason. [SOTA-232](../practices.d/SOTA-232.md) says the return on
 converting is infilling, and block diffusion gives most of that up,
 since blocks are generated left to right. The authors say so: blocks
 "may face the same speed and controllability constraints as AR" (§7).
-The record's AR-to-block-diffusion conversions, TiDAR (LIT-tmps4rqw) and
-the PEFT drafter of LIT-tmpp518a, convert for speed, not infilling.
+The record's AR-to-block-diffusion conversions, TiDAR ([LIT-tmps4rqw](../literature.d/LIT-tmps4rqw.md)) and
+the PEFT drafter of [LIT-tmpp518a](../literature.d/LIT-tmpp518a.md), convert for speed, not infilling.
 
-**LIT-217 (LLaDA) and LIT-702 (MDLM).** No bearing on LLaDA's
-results, which this paper neither cites nor tests at its scale. LIT-217's
+**[LIT-217](../literature.d/LIT-217.md) (LLaDA) and [LIT-702](../literature.d/LIT-702.md) (MDLM).** No bearing on LLaDA's
+results, which this paper neither cites nor tests at its scale. [LIT-217](../literature.d/LIT-217.md)'s
 standing paragraph says speculative decoding and KV-cache compression
 "exist because generation is left-to-right and cached". This paper is the
 design that makes a diffusion model left-to-right and cached at the block
@@ -306,16 +306,16 @@ about 1 perplexity point at block 4, but 0.2 at full sequence length,
 which is MDLM's own setting. So MDLM's practical conclusion survives for
 MDLM.
 
-**SOTA-289 (uniform-state diffusion for small sampling budgets).** BD3-LM
-uses the plain masked sampler that never remasks, the property SOTA-289
+**[SOTA-289](../practices.d/SOTA-289.md) (uniform-state diffusion for small sampling budgets).** BD3-LM
+uses the plain masked sampler that never remasks, the property [SOTA-289](../practices.d/SOTA-289.md)
 names as masked diffusion's limit at small budgets. It does not test a
 small budget. Every sample uses as many calls as tokens.
 
-**The speculative-decoding practices.** SOTA-227 (Active) and SOTA-229:
+**The speculative-decoding practices.** [SOTA-227](../practices.d/SOTA-227.md) (Active) and [SOTA-229](../practices.d/SOTA-229.md):
 no bearing. There is no target, drafter or acceptance rule, and nothing
-about feature objectives or data scaling. SOTA-162 (Active): no
+about feature objectives or data scaling. [SOTA-162](../practices.d/SOTA-162.md) (Active): no
 bearing. Multi-token prediction is cited and not compared.
-SOTA-tmpo8yhr: lineage, not evidence. The one-pass drafter it recommends
+[SOTA-tmpo8yhr](../practices.d/SOTA-tmpo8yhr.md): lineage, not evidence. The one-pass drafter it recommends
 uses this paper's block structure through DFlash, but nothing here
 measures drafting, and there is no EAGLE-family baseline.
 
@@ -355,5 +355,5 @@ measures drafting, and there is no EAGLE-family baseline.
   differences are larger than 0.2 points?
 - Does a clipped schedule help MDLM itself at full block size by more
   than Table 2's 0.06 points?
-- Where does block diffusion sit relative to LIT-442's AR–diffusion
+- Where does block diffusion sit relative to [LIT-442](../literature.d/LIT-442.md)'s AR–diffusion
   crossover when data is repeated 60–73 times, as it is here?

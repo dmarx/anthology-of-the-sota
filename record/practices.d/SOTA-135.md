@@ -39,8 +39,11 @@ extended_by:
 Yang et al. (2024), [LIT-137](../literature.d/LIT-137.md) — Gated DeltaNet.
 
 A linear-attention layer keeps a fixed-size state and has to manage it. A
-decay gate, as in Mamba2, lets the state forget fast; the delta rule, as in
-DeltaNet, overwrites one key's association without disturbing the others.
+decay gate, as in Mamba2, lets the state forget fast; the delta rule,
+introduced for linear attention by Schlag et al. ([LIT-tmpazhvc](../literature.d/LIT-tmpazhvc.md)) and
+parallelised as DeltaNet, replaces the value stored under the current key
+and leaves associations under keys orthogonal to it untouched — with
+overlapping keys it changes them in proportion to the overlap.
 The gated delta rule does both in one recurrence, and a chunkwise parallel
 algorithm keeps it hardware-efficient. At 1.3B parameters on 100B tokens
 it consistently beat both parents on language modelling, commonsense
@@ -74,7 +77,8 @@ Qwen3.8-27B ([LIT-135](../literature.d/LIT-135.md)).
 
 ## Sequence
 
-DeltaNet and Mamba2 → the gated delta rule (this practice) → Kimi Delta
+The delta rule ([LIT-tmpazhvc](../literature.d/LIT-tmpazhvc.md)), parallelised as DeltaNet ([LIT-195](../literature.d/LIT-195.md)), and
+Mamba2 → the gated delta rule (this practice) → Kimi Delta
 Attention ([LIT-133](../literature.d/LIT-133.md)), which replaces the scalar decay with a channel-wise
 one and is what Kimi K3 uses. Each keeps the delta update; the variation is
 in how the state forgets.

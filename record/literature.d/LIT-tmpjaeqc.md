@@ -27,7 +27,7 @@ extends:
 compared_against:
 - LIT-tmp3f6sn
 summary: >-
-  Zhou, Lyu et al. (ICLR 2024), ARXIV-2310.08461. Distil the draft model
+  Zhou, Lyu et al. (ICLR 2024), [ARXIV-2310.08461](https://arxiv.org/abs/2310.08461). Distil the draft model
   on the target's logits before speculative decoding, which stays exactly
   lossless. With a 77M T5-Small drafter for a 3B T5-XL target on one TPUv4
   at batch 1, greedy, γ = 7, the wall-clock speedup over plain decoding
@@ -44,13 +44,13 @@ summary: >-
 # LIT-tmpjaeqc: DistillSpec: Improving Speculative Decoding via Knowledge Distillation
 
 Zhou, Lyu, Rawat, Menon, Rostamizadeh, Kumar, Kagy and Agarwal (2023),
-Google Research and Google DeepMind, ARXIV-2310.08461, submitted 12
+Google Research and Google DeepMind, [ARXIV-2310.08461](https://arxiv.org/abs/2310.08461), submitted 12
 October 2023 and read at v2 (31 March 2024). Published at ICLR 2024.
 
 ## Key takeaways
 
 - **Lossless, and what it changes is the drafter.** The verification is
-  Leviathan et al.'s accept-reject rule from LIT-376, unchanged.
+  Leviathan et al.'s accept-reject rule from [LIT-376](LIT-376.md), unchanged.
   "DistillSpec enhances SD efficiency without any quality loss compared to
   the target model" (§4). The drafter is a separate, ordinary small model,
   fine-tuned before deployment to minimize a divergence from the target's
@@ -111,26 +111,26 @@ October 2023 and read at v2 (31 March 2024). Published at ICLR 2024.
 ## Standing in the anthology
 
 **Filed as the record's controlled evidence about training a drafter.**
-It extends LIT-376: Leviathan et al. made "any model that exposes logits"
+It extends [LIT-376](LIT-376.md): Leviathan et al. made "any model that exposes logits"
 a valid drafter, chosen on acceptance rate, and this paper trains the
 drafter for that acceptance rate. It takes Leviathan's Corollary 3.6
 (acceptance is one minus TVD) as its objective, and extends Leviathan's
-lenience function to three families. It extends LIT-680: this is Hinton's
+lenience function to three families. It extends [LIT-680](LIT-680.md): this is Hinton's
 teacher-student distillation with a different goal. The student is judged
 on agreement with the teacher, not on the task, and the temperatures are
 fixed at 1 because a raised temperature would train away from the
 distribution the target samples from (B.3; not ablated). Read in full:
-NOTE-tmplwwrm.
+[NOTE-tmplwwrm](../notes.d/NOTE-tmplwwrm.md).
 
-**Compared against later.** SpecDiff-2 (LIT-tmp3f6sn) runs DistillSpec-style
+**Compared against later.** SpecDiff-2 ([LIT-tmp3f6sn](LIT-tmp3f6sn.md)) runs DistillSpec-style
 distillation as the alignment baseline for its diffusion drafter, at
 Qwen2.5-14B for 40K steps, and reports +65% block efficiency for its
 streak-distillation against +48% for DistillSpec. That is one run per arm,
 with distillation prompts drawn from the evaluation benchmark. SpecDiff
-(LIT-tmpltvjx) aligns its Vicuna drafter by distillation after this paper
+([LIT-tmpltvjx](LIT-tmpltvjx.md)) aligns its Vicuna drafter by distillation after this paper
 and does not ablate the step.
 
-**What the abstract omits** (DP-010). "10–45% speedups over standard SD" is
+**What the abstract omits** ([DP-010](../../docs/design-principles.md#dp-10)). "10–45% speedups over standard SD" is
 the difference of two speedup multiples, chosen per bar at the best KD
 method and block size. As a wall-clock ratio against the same undistilled
 drafter it is 4–24% at those bars and 2–24% across Table C.1. "An average speedup of 26%" on 23

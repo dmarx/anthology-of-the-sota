@@ -86,6 +86,12 @@ It is sold as a *training* objective that improves the model and pays for
 itself, and adopted as an *inference* mechanism — models trained with 4-token
 prediction run up to **3× faster** at decode, because the extra heads are a
 draft model for speculative decoding you did not have to train separately.
+That argument is weaker than it sounds: heads of the same shape can be added
+to a frozen model after the fact in about five GPU-hours for about 2.2× at
+batch 1 (Medusa, [LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md)), and a head that does not see the token
+sampled at the previous position drafts worse than one that does (EAGLE,
+[LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md): 1.9× against 2.8× on Vicuna 7B). Whether pretrained heads
+draft better than post-hoc ones is untested.
 That mechanism is [SOTA-227](SOTA-227.md), filed under [#87](https://github.com/dmarx/anthology-of-the-sota/issues/87); when this practice was
 written the record held no document for it, so the sentence above rested on
 nothing a reader could follow.

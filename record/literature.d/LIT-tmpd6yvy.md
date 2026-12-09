@@ -23,7 +23,7 @@ keywords:
 - 'phase-transition'
 implementations: []
 summary: >-
-  Gromov, Tirumala et al. (ICLR 2025), ARXIV-2403.17887. Remove the
+  Gromov, Tirumala et al. (ICLR 2025), [ARXIV-2403.17887](https://arxiv.org/abs/2403.17887). Remove the
   contiguous block of n layers whose input and output are closest in angular
   distance, then "heal" with QLoRA on 164M or 328M tokens of C4. Seven
   open-weight models, 2.7B to 70B. MMLU and BoolQ hold until a
@@ -33,10 +33,11 @@ summary: >-
   fall from the first layer removed. One healing run per point, every value
   read from a plot, and no latency or memory measured.
 ---
+<!-- inactive-ok-file: SOTA-190, SOTA-322 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpd6yvy: The Unreasonable Ineffectiveness of the Deeper Layers
 
-Gromov, Tirumala, Shapourian, Glorioso and Roberts (2024), ARXIV-2403.17887,
+Gromov, Tirumala, Shapourian, Glorioso and Roberts (2024), [ARXIV-2403.17887](https://arxiv.org/abs/2403.17887),
 submitted 26 March 2024. v2 (3 March 2025) is the ICLR 2025 camera-ready,
 and its arXiv comment says it adds "additional experiments in an extended
 discussion", which is where the reasoning results sit. Meta FAIR, UMD,
@@ -52,7 +53,7 @@ Cisco, Zyphra, MIT. No code released.
   tried (A.1)
 - **A simpler variant** (§4.4). Drop the n layers just before the final
   layer, without measuring anything, and heal. Healing is mandatory here
-- **Healing** (§4, B.1). QLoRA (LIT-378): the pruned model quantized to 4
+- **Healing** (§4, B.1). QLoRA ([LIT-378](LIT-378.md)): the pruned model quantized to 4
   bits, LoRA adapters on the feed-forward modules only, 5,000 steps at
   batch 16 on C4. That is 164M tokens at 2,048 context for models of 7B or
   less, and 328M at 4,096 for 13B and up. LoRA rank is 64 except
@@ -124,9 +125,9 @@ Cisco, Zyphra, MIT. No code released.
 
 **Filed as the first paper in the record that prunes depth to keep the
 smaller model, repaired by a general-purpose fine-tune rather than a task
-one.** The two measurements already held are frozen interventions: LIT-417
+one.** The two measurements already held are frozen interventions: [LIT-417](LIT-417.md)
 deletes or swaps one layer at a time in GPT-2 and Pythia without
-fine-tuning, and LIT-tmp5deos applies block-wise rewirings to frozen Llama2
+fine-tuning, and [LIT-tmp5deos](LIT-tmp5deos.md) applies block-wise rewirings to frozen Llama2
 up to 70B, fine-tuning only in one appendix, on ARC's training set. This
 paper predates both, and no comparison between them has been run, so no
 relation is declared. It agrees with them that the final layer is
@@ -134,11 +135,11 @@ fragile. Its shallow-layer arm (Figure 11) is a block-level, healed
 version of their finding that early layers are the costly ones to remove:
 one 7B model, one run. It differs on where tolerance sits. Here the
 prunable block is in the deep half, ending just before the last layer,
-rather than in the middle. The sibling filing ARXIV-2403.03853 (Men et al.)
+rather than in the middle. The sibling filing [ARXIV-2403.03853](https://arxiv.org/abs/2403.03853) (Men et al.)
 is the concurrent paper §A.1 names as independent support. It is cited,
 not compared against.
 
-**What the abstract omits** (DP-010). "Minimal degradation of performance
+**What the abstract omits** ([DP-010](../../docs/design-principles.md#dp-10)). "Minimal degradation of performance
 until after a large fraction (up to half) of the layers are removed" is
 measured on MMLU and BoolQ. The paper's own §5 finds GSM8K and HellaSwag
 degrade "with any amount of pruning". C4 loss rises with every layer
@@ -153,12 +154,12 @@ similar healed curves are "strong evidence that the purpose of post-pruning
 finetuning is the healing of damage at the pruning interface and not the
 acquisition of additional knowledge" compares two pruning strategies. It
 does not compare healing with any knowledge-acquisition alternative, so it
-is not evidence for that claim. Read in full: NOTE-tmpo8jjs.
+is not evidence for that claim. Read in full: [NOTE-tmpo8jjs](../notes.d/NOTE-tmpo8jjs.md).
 
 **What it does not move.** The paper prunes depth from models trained at
 full depth. That says nothing about whether those layers were worth
-training. So SOTA-190 (spend parameters on depth first) and SOTA-322
+training. So [SOTA-190](../practices.d/SOTA-190.md) (spend parameters on depth first) and [SOTA-322](../practices.d/SOTA-322.md)
 (trade depth for heads before training) are untouched, and §4.1's own
 hypothesis is that deeper models "can afford to lose more layers in an
 absolute sense". The healing uses QLoRA with FFN-only adapters and ranks
-chosen by MMLU accuracy. It tests neither SOTA-230 nor SOTA-231.
+chosen by MMLU accuracy. It tests neither [SOTA-230](../practices.d/SOTA-230.md) nor [SOTA-231](../practices.d/SOTA-231.md).

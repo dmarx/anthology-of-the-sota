@@ -29,7 +29,7 @@ compared_against:
 - LIT-tmpjs8q8
 - LIT-tmp3f6sn
 summary: >-
-  Li et al. (2024), ARXIV-2401.15077. The draft is one decoder layer of
+  Li et al. (2024), [ARXIV-2401.15077](https://arxiv.org/abs/2401.15077). The draft is one decoder layer of
   0.24–0.99B trainable parameters, for 7B–70B targets. It reads the target's
   last hidden state together with the token sampled one step later, and it
   reuses the target's frozen embedding and LM head. It is trained on 68K
@@ -41,14 +41,17 @@ summary: >-
   from their reports. The shifted token is the ablated contribution, taking
   Vicuna 7B from 1.9× to 2.8×. Over a compiled gpt-fast baseline the gain is
   1.82×.
+extended_by:
+- LIT-Li-2025-185
 ---
+<!-- inactive-ok-file: SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpxdztf: EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty
 
 Li, Wei, Zhang and Zhang (2024), Peking University, Microsoft Research and
-University of Waterloo, ARXIV-2401.15077, submitted 26 January 2024, read at
+University of Waterloo, [ARXIV-2401.15077](https://arxiv.org/abs/2401.15077), submitted 26 January 2024, read at
 v3 (4 March 2025). Code at SafeAILab/EAGLE. The first of the EAGLE line,
-whose third version is LIT-185.
+whose third version is [LIT-185](LIT-185.md).
 
 ## Key takeaways
 
@@ -82,7 +85,7 @@ whose third version is LIT-185.
 - **Exact under sampling, by construction** (§2, §3.3, Appendix A.2). The
   draft is a fixed, hand-chosen tree of depth 5. It is verified in one
   target pass with tree attention, using multi-round speculative sampling
-  as in SpecInfer, a recursion of LIT-376's rule over a node's k children.
+  as in SpecInfer, a recursion of [LIT-376](LIT-376.md)'s rule over a node's k children.
   "EAGLE does not employ any relaxations and maintains the output
   distribution of the LLM unchanged." No output quality is measured, which
   the paper calls "unnecessary and meaningless" (§4)
@@ -94,7 +97,7 @@ whose third version is LIT-185.
   at 1, with HumanEval highest. Average acceptance length τ is 3.62–3.98 on
   MT-bench at temperature 0 and 3.17–3.46 at 1. On Mixtral 8x7B the result
   is 1.50× with τ 3.25 (Table 3)
-- **Against the trunk, run by the authors.** LIT-376's speculative sampling
+- **Against the trunk, run by the authors.** [LIT-376](LIT-376.md)'s speculative sampling
   used the 7B model of each family as the drafter, with the best draft
   length from 2 to 10. It gave no gain on 13B, 1.12× on Vicuna 33B and
   1.88× on LLaMA2-Chat 70B, against EAGLE's 3.01× on the same 70B. The
@@ -122,17 +125,17 @@ whose third version is LIT-185.
 ## Standing in the anthology
 
 **Filed as the missing middle of the speculative-decoding line.** It extends
-LIT-376 and LIT-375. It keeps their accept-reject rule unchanged on each
+[LIT-376](LIT-376.md) and [LIT-375](LIT-375.md). It keeps their accept-reject rule unchanged on each
 path, generalizes it to a tree of candidates by recursion, and replaces
 their separate small language model with a one-layer head that reads the
-target's own features. It also measures LIT-376's arrangement as a
+target's own features. It also measures [LIT-376](LIT-376.md)'s arrangement as a
 baseline: with the only drafter the LLaMA2 family offers, 7B, plain
-speculative sampling gave nothing on a 13B target and 1.88× on 70B. LIT-185
+speculative sampling gave nothing on a 13B target and 1.88× on 70B. [LIT-185](LIT-185.md)
 (EAGLE-3) is the same group's third version. It keeps this paper's
 single-layer head on frozen embeddings and output head, and drops the
 feature-regression loss that this paper introduced. The record held
-EAGLE-3 and its practice, SOTA-229, before it held the design they refine.
-That is DP-007's second shape again. Read in full: NOTE-tmpbte08.
+EAGLE-3 and its practice, [SOTA-229](../practices.d/SOTA-229.md), before it held the design they refine.
+That is [DP-007](../../docs/design-principles.md#dp-7)'s second shape again. Read in full: [NOTE-tmpbte08](../notes.d/NOTE-tmpbte08.md).
 
 **The contribution that is ablated is the shifted token, not the
 features.** The title's claim, that feature uncertainty is the obstacle,
@@ -143,10 +146,10 @@ to a draft of fixed small size, and the gain there is 1.5× to 1.9×. The
 data-source result (Table 6) is a single comparison of 2.78× against 2.88×.
 It is evidence that regenerating answers with the target bought little
 *for this drafter*. It is not evidence about the volume of data, which this
-paper never varies. That volume is what LIT-185 later found EAGLE could not
+paper never varies. That volume is what [LIT-185](LIT-185.md) later found EAGLE could not
 use.
 
-**What the abstract omits** (DP-010). The "2.7x–3.5x" for LLaMA2-Chat 70B
+**What the abstract omits** ([DP-010](../../docs/design-principles.md#dp-10)). The "2.7x–3.5x" for LLaMA2-Chat 70B
 spans four benchmarks and both temperatures. Its MT-bench figure is 3.01×
 greedy and 2.67× sampled. The conclusion's "On MT-bench, EAGLE is
 2.1x–3.8x faster" does not match the MT-bench numbers, which run
@@ -159,12 +162,12 @@ experiments, the number of prompts, the output length or more than one run.
 
 **Comparisons other papers make against it.** Three diffusion-drafter
 papers in the record put EAGLE in their tables, and none of the comparisons
-is matched. SpecDiff (LIT-tmpltvjx) collects EAGLE's 2.73× on Vicuna 33B
+is matched. SpecDiff ([LIT-tmpltvjx](LIT-tmpltvjx.md)) collects EAGLE's 2.73× on Vicuna 33B
 MT-Bench from Spec-Bench, against its own 2.61×. Its "990M EAGLE head"
 includes the target's frozen embedding and output head. This paper counts
-0.56B trainable at 33B. DiffuSpec (LIT-tmpjs8q8) lists EAGLE at 2.76× on
+0.56B trainable at 33B. DiffuSpec ([LIT-tmpjs8q8](LIT-tmpjs8q8.md)) lists EAGLE at 2.76× on
 Vicuna-33B from published numbers, beside its own result on a different
-target. SpecDiff-2 (LIT-tmp3f6sn) runs EAGLE from its implementation on two
+target. SpecDiff-2 ([LIT-tmp3f6sn](LIT-tmp3f6sn.md)) runs EAGLE from its implementation on two
 A100s at 2.24× and 2.86× (Qwen2.5-72B and LLaMA-2-70B, temperature 0),
 against its own 7B drafter. EAGLE's own 70B MT-bench figure, 3.01×, is in
 the range those reproductions find, on different hardware and benchmarks.

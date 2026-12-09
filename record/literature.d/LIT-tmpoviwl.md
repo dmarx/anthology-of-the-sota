@@ -24,7 +24,7 @@ keywords:
 implementations:
 - github.com/redwoodresearch/Easy-Transformer
 summary: >-
-  Wang, Variengien, Conmy, Shlegeris and Steinhardt (2022), ARXIV-2211.00593.
+  Wang, Variengien, Conmy, Shlegeris and Steinhardt (2022), [ARXIV-2211.00593](https://arxiv.org/abs/2211.00593).
   A circuit of 26 attention heads in 7 classes for completing "When Mary and
   John went to the store, John gave a drink to" with "Mary" in GPT-2 small,
   found by path patching from the logits backwards. One model, one task from
@@ -35,11 +35,12 @@ summary: >-
   Knocking out all three main name-mover heads costs only 5%, because other
   heads take over.
 ---
+<!-- inactive-ok-file: SOTA-342, SOTA-343, SOTA-378 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpoviwl: Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small
 
 Wang, Variengien, Conmy, Shlegeris and Steinhardt (2022), Redwood Research
-and UC Berkeley, ARXIV-2211.00593, submitted 1 November 2022. Code in the
+and UC Berkeley, [ARXIV-2211.00593](https://arxiv.org/abs/2211.00593), submitted 1 November 2022. Code in the
 Easy-Transformer repository.
 
 ## Key takeaways
@@ -124,27 +125,27 @@ what. The paper reports them as limitations of its own result, in the
 body.
 
 **The record's interpretability practices bear on it in three places.**
-SOTA-342 says not to normalize a sparse autoencoder's fidelity by zero
+[SOTA-342](../practices.d/SOTA-342.md) says not to normalize a sparse autoencoder's fidelity by zero
 ablation. This paper had already given up zero ablation for circuit
 scoring in 2022, and replaced it with a mean over a distribution chosen to
 remove task information. Its reason is a sentence and an unmeasured
-"noisy", so it is adoption, not evidence (DP-005). It also shows that
+"noisy", so it is adoption, not evidence ([DP-005](../../docs/design-principles.md#dp-5)). It also shows that
 "mean ablation" is not one baseline: the result depends on the reference
-distribution. SOTA-310 asks that a circuit passing its criteria be treated
-as one of many. That rests on LIT-504's enumeration in small MLPs, and
+distribution. [SOTA-310](../practices.d/SOTA-310.md) asks that a circuit passing its criteria be treated
+as one of many. That rests on [LIT-504](LIT-504.md)'s enumeration in small MLPs, and
 this paper is a transformer case from the circuit's own authors. It is
 not a count of alternatives. It shows a naive circuit passing faithfulness
 as well as the full one, and both failing completeness under search.
-SOTA-343 and SOTA-378 are not moved. The paper reads a head by projecting
+[SOTA-343](../practices.d/SOTA-343.md) and [SOTA-378](../practices.d/SOTA-378.md) are not moved. The paper reads a head by projecting
 its output onto the unembedding vectors of the two names, at the output
 rather than at an intermediate layer, and its footnote 1 says this ignores
 the final layer norm.
 
-**The most quoted numbers are the least tested** (DP-010). "26 heads" is
+**The most quoted numbers are the least tested** ([DP-010](../../docs/design-principles.md#dp-10)). "26 heads" is
 a count over classes whose functions §3.3 says were partly unvalidated
 "due to time constraints". The circuit gets 87% of the logit difference
 with every MLP left in place, and MLPs after layer 0 are jointly
 necessary. GPT-2 medium is given one preliminary paragraph, which finds
 the output heads do not all attend to the names.
 
-Read in full: NOTE-tmp1qclh.
+Read in full: [NOTE-tmp1qclh](../notes.d/NOTE-tmp1qclh.md).

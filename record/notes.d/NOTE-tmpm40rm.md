@@ -145,8 +145,7 @@ tokens from the target alone.
 The speculative decoding framework is Leviathan et al. ([LIT-376](../literature.d/LIT-376.md)) and Chen
 et al. ([LIT-375](../literature.d/LIT-375.md)), cited by the paper for it, though the paper uses only
 the greedy special case of their accept-reject rule. The adapter is LoRA
-([LIT-046](../literature.d/LIT-046.md)). The block-diffusion objective follows BD3LM (Arriola et al.,
-ICLR 2025, not in the record). The baseline FastMTP (arXiv 2509.18362) is
+([LIT-046](../literature.d/LIT-046.md)). The block-diffusion objective follows BD3LM ([LIT-tmpyzx4l](../literature.d/LIT-tmpyzx4l.md)). The baseline FastMTP (arXiv 2509.18362) is
 a multi-token prediction head in the line of [SOTA-162](../practices.d/SOTA-162.md) and [LIT-163](../literature.d/LIT-163.md), served
 through SGLang's EAGLE path ([LIT-185](../literature.d/LIT-185.md) is EAGLE-3). DFlash (arXiv 2602.06036,
 filed concurrently) and DART (arXiv 2601.19278) are named as the

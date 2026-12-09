@@ -15,6 +15,7 @@ summary: >-
   configuration, 128 to 300 problems per task. Read in full at arXiv v3,
   appendix included.
 ---
+<!-- inactive-ok-file: SOTA-284, SOTA-353, SOTA-411, SOTA-459 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpepyd0: Large Language Monkeys: Scaling Inference Compute with Repeated Sampling
 
@@ -165,7 +166,7 @@ standard deviation.
 
 - **Coverage** — the fraction of problems for which at least one of k
   samples is correct under the task's checker. Equal to pass@k. Not the
-  *coverage profile* of LIT-474, which is a property of one model's
+  *coverage profile* of [LIT-474](../literature.d/LIT-474.md), which is a property of one model's
   distribution
 - **Precision** — how often the correct samples can be identified among
   those generated. Measured only for GSM8K and MATH
@@ -178,16 +179,16 @@ standard deviation.
 
 ## Connections
 
-The metric and its estimator are LIT-388's pass@k. The precedent is
-AlphaCode (LIT-650): performance still rising at a million samples, and
+The metric and its estimator are [LIT-388](../literature.d/LIT-388.md)'s pass@k. The precedent is
+AlphaCode ([LIT-650](../literature.d/LIT-650.md)): performance still rising at a million samples, and
 `n@k` as the bounded version of pass@k. That paper also built
-CodeContests. Majority vote is self-consistency (LIT-468). Verifier-ranked
-best-of-N is LIT-389, which also built GSM8K. MATH is LIT-411. The
-models include Llama 3 (LIT-179), Gemma (LIT-tmpdxc9g) and a
-DeepSeek-Coder model the paper cites through DeepSeek-V2 (LIT-174).
+CodeContests. Majority vote is self-consistency ([LIT-468](../literature.d/LIT-468.md)). Verifier-ranked
+best-of-N is [LIT-389](../literature.d/LIT-389.md), which also built GSM8K. MATH is [LIT-411](../literature.d/LIT-411.md). The
+models include Llama 3 ([LIT-179](../literature.d/LIT-179.md)), Gemma ([LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md)) and a
+DeepSeek-Coder model the paper cites through DeepSeek-V2 ([LIT-174](../literature.d/LIT-174.md)).
 Pythia, SWE-bench, MiniF2F, ArmoRM and the shared-prefix kernels (§5;
 Hydragen is by the same authors) are not in the record. The training
-scaling laws it takes its framing from are LIT-028 and LIT-068. LIT-795
+scaling laws it takes its framing from are [LIT-028](../literature.d/LIT-028.md) and [LIT-068](../literature.d/LIT-068.md). [LIT-795](../literature.d/LIT-795.md)
 measured the shape seen in the reward-model curve here: proxy-scored
 best-of-N rising and then falling as N grows.
 
@@ -219,22 +220,22 @@ best-of-N rising and then falling as N grows.
 **Nothing in the record is about test-time compute allocation yet.**
 There is no paper on compute-optimal test-time scaling, and no practice
 on how to divide inference compute between sampling, search and model
-size. LIT-650 recorded the gap in words ("no test-time-compute cluster").
+size. [LIT-650](../literature.d/LIT-650.md) recorded the gap in words ("no test-time-compute cluster").
 The nearest neighbours are about other mechanisms: recurrent depth
-(LIT-683, SOTA-411), parallel test-time scaling inside a model report
-(LIT-128) and test-time training (SOTA-235). What the record does hold is
+([LIT-683](../literature.d/LIT-683.md), [SOTA-411](../practices.d/SOTA-411.md)), parallel test-time scaling inside a model report
+([LIT-128](../literature.d/LIT-128.md)) and test-time training ([SOTA-235](../practices.d/SOTA-235.md)). What the record does hold is
 the verifier side of the question, and that is where this paper bears.
 
-**SOTA-210 — evidence for its upper-bound section, and a worked
+**[SOTA-210](../practices.d/SOTA-210.md) — evidence for its upper-bound section, and a worked
 instance of it.** Its section "What pass@k is an upper bound on" rests
-on LIT-650's statement that pass@k = k@k. This paper shows the bound's
+on [LIT-650](../literature.d/LIT-650.md)'s statement that pass@k = k@k. This paper shows the bound's
 size where selection is real: on MATH, 98.44% coverage against 41.41%
 selected. It also reports its own headline in the unbounded metric: pass@250
 on SWE-bench against a one-submission SOTA. It does not touch the
 practice's main finding about RL, which compares base and tuned models on
 the same metric.
 
-**SOTA-280 — evidence that bounds it, not a contradiction.** The practice
+**[SOTA-280](../practices.d/SOTA-280.md) — evidence that bounds it, not a contradiction.** The practice
 says "start at five or ten paths" and its conditions say five or ten "is
 a rule of thumb without a scaling story". This paper supplies one for two
 models on GSM8K and MATH. The vote keeps improving to about 100 samples,
@@ -243,20 +244,20 @@ then stops, well short of coverage. Its account of why the method works
 model is right more often than any one wrong answer. Figure 8 is the
 other case: problems where the correct answer is rare and the vote
 returns a commoner wrong one, however many paths are drawn. This also
-partly answers NOTE-217's open question whether a weighted vote would do
+partly answers [NOTE-217](NOTE-217.md)'s open question whether a weighted vote would do
 better. Weighting by an outcome reward model did not (C8), and weighting
 by likelihood was not tested.
 
-**SOTA-284 and SOTA-459 — a second instance of their verifier
-condition.** SOTA-284 notes that with a learned scorer, LIT-795 found
-best-of-N quality peaks and falls as N grows. SOTA-459 advises small N
+**[SOTA-284](../practices.d/SOTA-284.md) and [SOTA-459](../practices.d/SOTA-459.md) — a second instance of their verifier
+condition.** [SOTA-284](../practices.d/SOTA-284.md) notes that with a learned scorer, [LIT-795](../literature.d/LIT-795.md) found
+best-of-N quality peaks and falls as N grows. [SOTA-459](../practices.d/SOTA-459.md) advises small N
 while the critic is weak. Figure 7 shows the same peak-and-decline with
 an off-the-shelf 8B reward model and a fixed generator, in all four
 panels, and the text does not mention it. It is evidence for both
-conditions, from a different setting than LIT-795's synthetic gold
+conditions, from a different setting than [LIT-795](../literature.d/LIT-795.md)'s synthetic gold
 labels.
 
-**LIT-650 — partly the second measurement it asked for.** AlphaCode's
+**[LIT-650](../literature.d/LIT-650.md) — partly the second measurement it asked for.** AlphaCode's
 note records the model-size-against-samples allocation as a candidate
 practice that "would promote with a second measurement of the
 training-versus-sampling trade-off on a different task". Figure 4 is a
@@ -272,11 +273,11 @@ and CodeContests gets the same fitted exponent (b = −0.11) at 8B and
 local slope at a given k, but neither paper measures the comparison the
 other makes.
 
-**SOTA-353 — a contrast, not evidence.** AlphaFold 3's confidence head,
+**[SOTA-353](../practices.d/SOTA-353.md) — a contrast, not evidence.** AlphaFold 3's confidence head,
 trained against the metric it is scored on, keeps improving selection up
 to 1,000 seeds. A general reward model applied to math stops at about
 100 and then declines. Nothing here compares the two, but the contrast
-is what SOTA-353's instruction to train the head against the real metric
+is what [SOTA-353](../practices.d/SOTA-353.md)'s instruction to train the head against the real metric
 predicts.
 
 **Adoption, evidence or contradiction.** Evidence: C8 is a controlled
@@ -284,7 +285,7 @@ comparison on shared sample pools. The coverage curves (C1) are
 measurement without a decision attached. The SWE-bench and cost
 comparisons (C3, C7) set a bound against a point estimate and are not
 evidence for any practice. Nothing in the record is contradicted. Two
-practices (SOTA-210, SOTA-280) and two conditions (SOTA-284, SOTA-459)
+practices ([SOTA-210](../practices.d/SOTA-210.md), [SOTA-280](../practices.d/SOTA-280.md)) and two conditions ([SOTA-284](../practices.d/SOTA-284.md), [SOTA-459](../practices.d/SOTA-459.md))
 are sharpened.
 
 ## Limitations

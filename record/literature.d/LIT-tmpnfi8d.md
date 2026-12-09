@@ -22,7 +22,7 @@ keywords:
 - 'wordpiece'
 implementations: []
 summary: >-
-  Gee, Zugarini, Rigutini and Torroni, ARXIV-2402.09977. Fit a smaller
+  Gee, Zugarini, Rigutini and Torroni, [ARXIV-2402.09977](https://arxiv.org/abs/2402.09977). Fit a smaller
   tokenizer to the task's own text, give each new token the mean of the old
   embeddings of its old-tokenizer pieces (FVT), then one epoch of in-domain
   MLM and fine-tuning. On BERT-base cased, three English tasks, mean of 3
@@ -33,16 +33,17 @@ summary: >-
   2.76× adds DistilBERT-style halving of the depth, and no row isolates
   the two.
 ---
+<!-- inactive-ok-file: SOTA-247, SOTA-tmpcglct — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpnfi8d: Fast Vocabulary Transfer for Language Model Compression
 
 Leonidas Gee, Andrea Zugarini, Leonardo Rigutini (Expert.ai and University
-of Siena) and Paolo Torroni (University of Bologna), ARXIV-2402.09977,
+of Siena) and Paolo Torroni (University of Bologna), [ARXIV-2402.09977](https://arxiv.org/abs/2402.09977),
 submitted 15 February 2024. The arXiv text names no venue. Later papers in
-the record cite it as Gee et al. 2022 (LIT-tmph0tqc), which points to an
+the record cite it as Gee et al. 2022 ([LIT-tmph0tqc](LIT-tmph0tqc.md)), which points to an
 earlier publication the arXiv version does not mention. The record read v1,
 whose only figures besides tables are a sketch, the sequence-length
-histograms and a replot of the ADE rows. Read in full: NOTE-tmprjj66.
+histograms and a replot of the ADE rows. Read in full: [NOTE-tmprjj66](../notes.d/NOTE-tmprjj66.md).
 
 ## Key takeaways
 
@@ -97,9 +98,9 @@ histograms and a replot of the ADE rows. Read in full: NOTE-tmprjj66.
 
 **Filed as the source of the mean-of-pieces initialization that later
 tokenizer-transfer papers use as their baseline.** Zero-Shot Tokenizer
-Transfer (LIT-tmph0tqc) runs FVT zero-shot on XLM-R and gets 68.4 average
+Transfer ([LIT-tmph0tqc](LIT-tmph0tqc.md)) runs FVT zero-shot on XLM-R and gets 68.4 average
 XNLI accuracy against the original's 72.6 and its own hypernetwork's 71.2.
-Dynamic tokenization (LIT-tmpp6nq0) runs it at word-level merging and gets
+Dynamic tokenization ([LIT-tmpp6nq0](LIT-tmpp6nq0.md)) runs it at word-level merging and gets
 68.2 against 71.1 on XNLI and 56.3 against 74.6 on UNER. Both of those
 apply FVT without the in-domain MLM epoch that this paper always uses, so
 they measure a different thing: FVT as a zero-shot initializer, where this
@@ -109,11 +110,11 @@ paper measures it as the starting point for training.
 comparison of the mean against random initialization, under training, on
 one 108M encoder. It is not a comparison against anything better than
 random, and it does not test a frozen model. So it does not bear on
-SOTA-247's finding that mean initialization fails on a frozen Llama2-7B.
+[SOTA-247](../practices.d/SOTA-247.md)'s finding that mean initialization fails on a frozen Llama2-7B.
 It does say the mean is a sound start when the model will be trained
 afterwards.
 
-**What the abstract compresses** (DP-010). "Marginally compromising on
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "Marginally compromising on
 performance" holds on ADE and LEDGAR, not on CoNLL03 (−1.71% to −3.65%
 relative F1 from VT alone, −5.4% to −7.0% with distillation). "Significant
 reduction in model size" is 0% at T100 and 15% at T25, a parameter count.
@@ -127,5 +128,5 @@ reported.
 
 **On tying.** BERT's MLM output layer is tied to its input embedding, and
 the paper says nothing about the output side. The downstream tasks discard
-that layer. Nothing here bears on SOTA-tmpcglct, or on how to initialize an
+that layer. Nothing here bears on [SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md), or on how to initialize an
 unembedding.

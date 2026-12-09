@@ -69,8 +69,13 @@ come from the answer distribution, not from the traces being any better.
   across samples. Arithmetic and multiple choice qualify; open-ended
   generation does not, and the paper does not claim it.
 - **Cost is linear in paths** and is the one limitation the authors name.
-  Five or ten is a rule of thumb without a scaling story — whether the
-  saturation point moves with task difficulty is not measured.
+  Five or ten is the source's rule of thumb. [LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md) carried majority
+  voting to 10,000 samples on 128-problem subsets of GSM8K and MATH with
+  Llama-3 8B and 70B: it stops improving at about 100 samples, and on MATH
+  with the 8B model it ends at 41.41% while 98.44% of problems have a
+  correct sample. Past the plateau more paths buy nothing; where the model
+  reaches the right answer in only a small share of samples, the vote
+  returns the commoner wrong one however many are drawn.
 - **Sampling must be diverse enough** to produce genuinely different paths,
   or this degenerates to greedy decoding at `N` times the price.
 - **It does not make the traces trustworthy.** The authors note models

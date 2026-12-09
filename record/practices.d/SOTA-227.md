@@ -145,7 +145,10 @@ per-token probabilities from both models at the same positions.
 **Acceptance is workload-dependent and drifts.** `alpha` is a property of the
 draft-target *pair* on *your* prompts. A draft that is not retrained alongside
 a target that keeps being post-trained will quietly get worse, and nothing in
-either paper addresses that.
+either paper addresses that. A drafter can be trained for `alpha`:
+distilling a 77M drafter on a 3B target's distributions over generated text
+raised the wall-clock speedup by 2–24% with exactness untouched
+([LIT-tmpjaeqc](../literature.d/LIT-tmpjaeqc.md), batch 1, one drafter per cell).
 
 **2022-2023 infrastructure.** T5-XXL and LaMDA in one paper, Chinchilla in the
 other. Neither interacts with paged attention ([SOTA-105](SOTA-105.md)) or continuous
@@ -157,7 +160,16 @@ the three.
 estimates up to ~60% further improvement from adapting it within a generation
 and does not pursue it. The one measurement in the record, with a diffusion
 drafter at batch 1, found adaptive length worth 0.10× over the best fixed
-length and 0.04× on its own ([LIT-tmpjs8q8](../literature.d/LIT-tmpjs8q8.md), Tables 2 and 5).
+length and 0.04× on its own ([LIT-tmpjs8q8](../literature.d/LIT-tmpjs8q8.md), Tables 2 and 5). EAGLE-2
+([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)) adapts the shape of the draft tree per context over a fixed
+drafter and gains 16–39% over a static tree at temperature 0 on MT-bench,
+batch 1, with the two trees' budgets unmatched.
+
+**A tree chosen by top-k on the draft's confidence is not a sample from
+it.** EAGLE-2 ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)) claims losslessness at temperature 1 without
+stating a multi-candidate acceptance rule; exactness is shown at
+temperature 0. A tree verify pass costs more than a step: 1.18–1.27× for
+Medusa's 64-node tree at batch 1 ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md), Table 1).
 
 **Lossy relaxations exist, and are a different practice.** Interpolating the
 target toward the draft is the per-token optimum under a total-variation
@@ -168,9 +180,19 @@ Nothing here recommends it.
 
 The record already held two refinements of a practice it did not hold:
 
-- **[LIT-185](../literature.d/LIT-185.md) (EAGLE-3)** is a method for driving the draft's cost toward the
-  `c ≈ 0` regime by making it a single decoder layer matched to the target's
-  structure. It is `Active` here, and read since ([NOTE-163](../notes.d/NOTE-163.md)).
+- **EAGLE ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md))** drove the draft's cost toward the `c ≈ 0`
+  regime by making it a single decoder layer over the target's features,
+  sharing the target's frozen embedding and output head (0.24–0.99B
+  trainable for 7B–70B targets). In its hands the family's own 7B model as
+  drafter gave nothing on a 13B target, 1.12× on 33B and 1.88× on 70B,
+  greedy, best of draft lengths 2–10. EAGLE-2 ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)) keeps that
+  drafter and shapes the draft tree per context; **[LIT-185](../literature.d/LIT-185.md) (EAGLE-3)**
+  keeps the layer and changes what it predicts and which features it reads.
+  It is `Active` here, and read since ([NOTE-163](../notes.d/NOTE-163.md)).
+- **Medusa ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md))** drafts with extra heads on the target's last
+  hidden state, verified as a tree in one pass. Its exact mode is this
+  practice's rule; its shipped "typical acceptance" is lossy and fixes the
+  first token to the greedy choice.
 - **[SOTA-162](SOTA-162.md)** trains auxiliary multi-token-prediction heads, and one of its
   two arguments is that "the extra heads are a draft model for speculative
   decoding you did not have to train separately" — a claim that had no

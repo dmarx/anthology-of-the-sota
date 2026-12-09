@@ -32,7 +32,7 @@ compared_against:
 - LIT-428
 - LIT-008
 summary: >-
-  Schlag, Irie and Schmidhuber (2021), ARXIV-2102.11174. Linear attention is
+  Schlag, Irie and Schmidhuber (2021), [ARXIV-2102.11174](https://arxiv.org/abs/2102.11174). Linear attention is
   an outer-product fast-weight memory, so with d_dot-dimensional keys it can
   store at most d_dot associations without crosstalk. The paper replaces the
   additive write with a delta rule: read the value stored under the key and
@@ -42,11 +42,14 @@ summary: >-
   for a softmax Transformer. Capacity is the stated motivation, but the gain
   also appears where capacity is not exceeded. The new feature map (DPFP)
   helps at small d_dot and is no better than the Performer at d_dot = 512.
+extended_by:
+- LIT-Peng-2025-173
+- LIT-Yang-2024-195
 ---
 
 # LIT-tmpazhvc: Linear Transformers Are Secretly Fast Weight Programmers
 
-Schlag, Irie and Schmidhuber, IDSIA (2021; ICML 2021), ARXIV-2102.11174,
+Schlag, Irie and Schmidhuber, IDSIA (2021; ICML 2021), [ARXIV-2102.11174](https://arxiv.org/abs/2102.11174),
 submitted 22 February 2021. Read at v3 (9 June 2021), appendix included.
 
 ## Key takeaways
@@ -120,34 +123,34 @@ submitted 22 February 2021. Read at v3 (9 June 2021), appendix included.
 
 **Filed as the origin of the record's delta-rule line, which until now
 began one step later.** The update rule that DeltaNet names is introduced
-here. LIT-195 made it parallel over sequence length and trained it at 1.3B.
-LIT-137 added Mamba2's decay gate, and that gated delta rule is SOTA-135.
-KDA (LIT-133), Gated DeltaNet-2 (LIT-802), Erase-then-Delta (LIT-177) and
-RWKV-7's generalised rule (LIT-173) change how it forgets or where it erases.
+here. [LIT-195](LIT-195.md) made it parallel over sequence length and trained it at 1.3B.
+[LIT-137](LIT-137.md) added Mamba2's decay gate, and that gated delta rule is [SOTA-135](../practices.d/SOTA-135.md).
+KDA ([LIT-133](LIT-133.md)), Gated DeltaNet-2 ([LIT-802](LIT-802.md)), Erase-then-Delta ([LIT-177](LIT-177.md)) and
+RWKV-7's generalised rule ([LIT-173](LIT-173.md)) change how it forgets or where it erases.
 Each keeps a read-then-correct write descended from Eq. 24. The record
-described the lineage as starting at "DeltaNet". It is the DP-007 gap that
-LIT-428 was filed to close, one step further on: agreement has no author,
-so the step everybody assumes went unfiled. Read in full: NOTE-tmppxydu.
+described the lineage as starting at "DeltaNet". It is the [DP-007](../../docs/design-principles.md#dp-7) gap that
+[LIT-428](LIT-428.md) was filed to close, one step further on: agreement has no author,
+so the step everybody assumes went unfiled. Read in full: [NOTE-tmppxydu](../notes.d/NOTE-tmppxydu.md).
 
-**It extends LIT-428 and measures against it.** It extends LIT-428 because
+**It extends [LIT-428](LIT-428.md) and measures against it.** It extends [LIT-428](LIT-428.md) because
 it keeps the Linear Transformer's architecture, its ELU+1 map and its CUDA
 kernel, and changes only how the state is written. The comparison with
-LIT-428 is the paper's main one. Its Linear Transformer is the sum-rule
+[LIT-428](LIT-428.md) is the paper's main one. Its Linear Transformer is the sum-rule
 baseline in Table 2 (38.3 and 33.0 test perplexity, against 35.5 and 31.5 with
 the delta rule) and the model that breaks above 260 when its state is
-carried across segments in Table 4. The softmax Transformer of LIT-008 is
+carried across segments in Table 4. The softmax Transformer of [LIT-008](LIT-008.md) is
 the reference it compares with in Tables 1 and 2. In the "big"
 configuration on WMT14 it scores 27.7 BLEU, which only the Performer at
 d_dot = 512 matches. On WikiText-103 it stays ahead of every linear model,
 29.6 at 90M against the Delta Net's 31.5.
 
-**The evidence is small and single** (DP-005, DP-010). Two model sizes,
+**The evidence is small and single** ([DP-005](../../docs/design-principles.md#dp-5), [DP-010](../../docs/design-principles.md#dp-10)). Two model sizes,
 40M and 90M, one dataset, one run per cell, no seeds or error bars. Within
 that, the delta-rule comparison is controlled: same architecture, recipe and
 parameter count up to the 16K or 33K of β. Every later claim about the delta
-rule at scale rests on LIT-195, LIT-137 and LIT-799, not on this paper.
+rule at scale rests on [LIT-195](LIT-195.md), [LIT-137](LIT-137.md) and [LIT-799](LIT-799.md), not on this paper.
 
-**The motivation and the evidence point different ways** (DP-010). The
+**The motivation and the evidence point different ways** ([DP-010](../../docs/design-principles.md#dp-10)). The
 abstract and §4.1 motivate the delta rule by overcapacity. Appendix D.3
 then shows the gain where capacity is not exceeded, and that more capacity
 does not help on language modelling. What the experiments support is that
@@ -156,8 +159,8 @@ the claim that it does so because of capacity.
 
 **Appendix B argues against the gate the record recommends.** It shows a
 global decay damaging an unrelated association, which is the mechanism
-SOTA-135 adds back. This is not a contradiction. The argument is two
-orthonormal keys and no experiment, and LIT-137 later measured the gated
+[SOTA-135](../practices.d/SOTA-135.md) adds back. This is not a contradiction. The argument is two
+orthonormal keys and no experiment, and [LIT-137](LIT-137.md) later measured the gated
 rule beating the ungated one at 1.3B. It is, however, the source of the
 sentence the record repeats, that the delta rule overwrites one association
 "without disturbing the others". That holds for keys orthogonal to the

@@ -13,6 +13,7 @@ summary: >-
   One healing run per point, values read from plots, no speed or memory
   measured. Read in full at arXiv v2, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-190, SOTA-322, SOTA-403, SOTA-411, THEORY-082 — Proposed/Rejected; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpo8jjs: The Unreasonable Ineffectiveness of the Deeper Layers
 
@@ -180,18 +181,18 @@ unpruned model's.
 
 ## Connections
 
-The healing step is QLoRA (LIT-378) on LoRA (LIT-046). The evaluations are
-MMLU (LIT-390), GSM8K (LIT-389) and HellaSwag (LIT-404). The paper
-motivates layer dropping from the logit and tuned lenses (LIT-569), whose
+The healing step is QLoRA ([LIT-378](../literature.d/LIT-378.md)) on LoRA ([LIT-046](../literature.d/LIT-046.md)). The evaluations are
+MMLU ([LIT-390](../literature.d/LIT-390.md)), GSM8K ([LIT-389](../literature.d/LIT-389.md)) and HellaSwag ([LIT-404](../literature.d/LIT-404.md)). The paper
+motivates layer dropping from the logit and tuned lenses ([LIT-569](../literature.d/LIT-569.md)), whose
 predictions converge with depth, and reads the trained affine probe the
 tuned lens needs as related to the final layer being unprunable. It
 explains the split between a sharp QA transition and a smooth loss by
-citing Schaeffer et al. (LIT-471): a discontinuous metric can show a jump
+citing Schaeffer et al. ([LIT-471](../literature.d/LIT-471.md)): a discontinuous metric can show a jump
 that a continuous one does not. The record's later measurements of the same
-robustness are frozen and come from other groups: LIT-417 (single-layer
-deletion and swapping in GPT-2 and Pythia) and LIT-tmp5deos (block
+robustness are frozen and come from other groups: [LIT-417](../literature.d/LIT-417.md) (single-layer
+deletion and swapping in GPT-2 and Pythia) and [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md) (block
 rewirings of Llama2 up to 70B). Men et al., the sibling filing
-ARXIV-2403.03853, appeared as this paper was being finished. Its
+[ARXIV-2403.03853](https://arxiv.org/abs/2403.03853), appeared as this paper was being finished. Its
 Block Influence score is close to this paper's similarity, and §A.1 cites
 its ~28% on Llama-2-7B as independent support. Neither paper measures the
 other's method. Layer dropout and early exit during pretraining are named
@@ -221,7 +222,7 @@ paper.
 
 ## Bearing on the record
 
-**THEORY-020 — corroboration, with one place to sharpen.** THEORY-020
+**[THEORY-020](../theory.d/THEORY-020.md) — corroboration, with one place to sharpen.** [THEORY-020](../theory.d/THEORY-020.md)
 holds that the first and last layers are fragile and the rest are not, and
 declines to recommend pruning. On fragility this paper is independent
 evidence at 2.7B–70B. Its shallow-layer arm reaches chance by about 5%
@@ -230,10 +231,10 @@ include the final layer are maximally distant in all seven models (C10).
 That is evidence. It is weak on the shallow side (one 7B plot) and
 indirect on the final layer (a distance, not a removal). One difference: here the most
 tolerant region is the deep half, ending one layer before the output,
-rather than the middle. THEORY-020's title says "middle layers", and its
+rather than the middle. [THEORY-020](../theory.d/THEORY-020.md)'s title says "middle layers", and its
 own body says the first and last are fragile. Under healing, with blocks,
 on these models, "everything but the first few and the last" is the more
-accurate reading. Of THEORY-020's correction, "counted in layers, not as a
+accurate reading. Of [THEORY-020](../theory.d/THEORY-020.md)'s correction, "counted in layers, not as a
 share of depth", this paper's Llama-2 curves are consistent with it. Llama-2
 at 32, 40 and 80 layers collapses at about the same fraction, so the number
 of layers tolerated grows with depth while the share does not. The four
@@ -241,7 +242,7 @@ of layers tolerated grows with depth while the share does not. The four
 family decides. The paper's own "more robust for the larger and deeper
 models" is a sentence, not a measurement (C2).
 
-**THEORY-020's refusal to recommend pruning stands, and its reason needs
+**[THEORY-020](../theory.d/THEORY-020.md)'s refusal to recommend pruning stands, and its reason needs
 updating.** It says pruning to ship "needs a quality target, a comparison
 against a pruning method that repairs what it removes, and a measurement
 nobody in this line ran". This paper supplies the repair and a quality
@@ -253,7 +254,7 @@ layer removed, healed or not (Figure 6 for GSM8K, where healing is not
 stated, and Figure 3). That is contradiction of any reading that the
 deep layers are free, and evidence for the refusal.
 
-**LIT-tmp5deos — corroboration on two points, nothing on latency.** That
+**[LIT-tmp5deos](../literature.d/LIT-tmp5deos.md) — corroboration on two points, nothing on latency.** That
 paper finds GSM8K failing first under every frozen rewiring of Llama2-7B.
 Here GSM8K fails first in Llama-2-70B after the most favourable block
 choice, with healing applied. Its Figure 12 has the Llama2 7B, 13B and 70B
@@ -266,34 +267,34 @@ skipping a central block. This one reports MMLU after removing the
 most-similar block, and MMLU is the benchmark least sensitive to removal
 here.
 
-**LIT-417 — corroboration of the shape, at larger scale and with repair.**
+**[LIT-417](../literature.d/LIT-417.md) — corroboration of the shape, at larger scale and with repair.**
 The fragile first layers and final layer agree. Lad et al. read
 robustness as growing with depth. This paper hypothesizes the same and
 does not show it.
 
-**THEORY-082 — a caution the paper does not take.** The paper reads QA
+**[THEORY-082](../theory.d/THEORY-082.md) — a caution the paper does not take.** The paper reads QA
 surviving deep-layer removal as evidence that knowledge is stored shallow
-(C9). THEORY-082 is the record's rejected localization claim: where a
+(C9). [THEORY-082](../theory.d/THEORY-082.md) is the record's rejected localization claim: where a
 method finds a fact is not where the fact can be edited. A deletion result
 is another indirect localization, and no experiment here tests storage.
 
-**LIT-471 — the paper's own framing of the cliff, and a sharper instance
+**[LIT-471](../literature.d/LIT-471.md) — the paper's own framing of the cliff, and a sharper instance
 of it.** MMLU and BoolQ are argmax-over-choices metrics, and BoolQ's floor
 is a constant answer. The cliff in QA with a straight line in loss is the
-shape LIT-471 describes, so the "phase transition" is at least partly a
+shape [LIT-471](../literature.d/LIT-471.md) describes, so the "phase transition" is at least partly a
 property of the metric. The paper says so in footnote 6.
 
-**What it does not move.** SOTA-190 (scale depth first) and SOTA-322 (trade
+**What it does not move.** [SOTA-190](../practices.d/SOTA-190.md) (scale depth first) and [SOTA-322](../practices.d/SOTA-322.md) (trade
 depth for heads) are about how to spend parameters before training. A
 trained model losing deep layers gracefully on MMLU does not show those
 layers were wasted in training. The paper's own §4.1 hypothesizes the
 opposite for deeper models, and the loss rises with every layer removed.
-SOTA-411 and SOTA-403 concern weights used repeatedly by design and are
-untouched. SOTA-230 and SOTA-231 are the QLoRA practices. The paper adopts
+[SOTA-411](../practices.d/SOTA-411.md) and [SOTA-403](../practices.d/SOTA-403.md) concern weights used repeatedly by design and are
+untouched. [SOTA-230](../practices.d/SOTA-230.md) and [SOTA-231](../practices.d/SOTA-231.md) are the QLoRA practices. The paper adopts
 the 4-bit base without comparison, which is adoption, and puts adapters on
-FFN modules only, contrary to SOTA-231, without measuring the choice. Its
-finding that lower rank helps (C11) is in a different regime from LIT-378's
-rank sweep, which SOTA-231 relies on: pretraining-scale learning rate,
+FFN modules only, contrary to [SOTA-231](../practices.d/SOTA-231.md), without measuring the choice. Its
+finding that lower rank helps (C11) is in a different regime from [LIT-378](../literature.d/LIT-378.md)'s
+rank sweep, which [SOTA-231](../practices.d/SOTA-231.md) relies on: pretraining-scale learning rate,
 off-distribution data, healing rather than instruction tuning. It does not
 contradict it. No practice in the record is about layer pruning, and none
 should be sourced from this paper alone. See R1's strength.

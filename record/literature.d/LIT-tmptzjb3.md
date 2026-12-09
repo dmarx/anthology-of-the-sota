@@ -26,7 +26,7 @@ compared_against:
 - LIT-376
 - LIT-375
 summary: >-
-  Li et al. (2024), ARXIV-2406.16858. EAGLE's drafter, unchanged and not
+  Li et al. (2024), [ARXIV-2406.16858](https://arxiv.org/abs/2406.16858). EAGLE's drafter, unchanged and not
   retrained, builds a different draft tree for each context. It expands and
   keeps the nodes whose product of draft confidences along the path is
   highest, because on Vicuna 7B that confidence tracks the acceptance rate.
@@ -40,11 +40,11 @@ summary: >-
 # LIT-tmptzjb3: EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees
 
 Li, Wei, Zhang and Zhang (2024), Peking University, Microsoft Research,
-Waterloo and the Vector Institute, ARXIV-2406.16858, submitted 24 June
+Waterloo and the Vector Institute, [ARXIV-2406.16858](https://arxiv.org/abs/2406.16858), submitted 24 June
 2024, read at v2 (30 June 2024). Code in the EAGLE repository. The second
 paper of the EAGLE line: EAGLE (arXiv 2401.15077, filed concurrently)
 built the drafter, this paper changes only how the drafter's output is
-arranged into a tree, and EAGLE-3 (LIT-185) later changes the drafter and
+arranged into a tree, and EAGLE-3 ([LIT-185](LIT-185.md)) later changes the drafter and
 uses this paper as its baseline.
 
 ## Key takeaways
@@ -104,19 +104,19 @@ uses this paper as its baseline.
 ## Standing in the anthology
 
 **Filed as the middle of the EAGLE line, and as the baseline later
-drafter papers measure against.** It extends LIT-376 and LIT-375: §2.1
+drafter papers measure against.** It extends [LIT-376](LIT-376.md) and [LIT-375](LIT-375.md): §2.1
 restates their draft-then-verify loop and accept-reject rule and says
 both EAGLE and EAGLE-2 "apply this framework". What it adds is a draft
 that is a context-dependent tree, not a chain. It is also measured against
 them: its "SpS" baseline is that standard speculative sampling, run through
 Hugging Face assisted generation with Vicuna-68M as the drafter, and it
 reaches 1.76–1.88× mean speedup at temperature 0 against EAGLE-2's
-3.39–4.04×. EAGLE-3 (LIT-185) reports "about 1.4×" over this paper's
-method. SpecDiff (LIT-tmpltvjx) loses to it at Vicuna 33B (2.61× against
-3.03×), and SpecDiff-2 (LIT-tmp3f6sn) beats it at 70B with a drafter about
-seven times larger. Read in full: NOTE-tmpjr1uy.
+3.39–4.04×. EAGLE-3 ([LIT-185](LIT-185.md)) reports "about 1.4×" over this paper's
+method. SpecDiff ([LIT-tmpltvjx](LIT-tmpltvjx.md)) loses to it at Vicuna 33B (2.61× against
+3.03×), and SpecDiff-2 ([LIT-tmp3f6sn](LIT-tmp3f6sn.md)) beats it at 70B with a drafter about
+seven times larger. Read in full: [NOTE-tmpjr1uy](../notes.d/NOTE-tmpjr1uy.md).
 
-**What the abstract compresses** (DP-010). "3.05x–4.26x" is the MT-bench
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "3.05x–4.26x" is the MT-bench
 range of Figures 1 and 2, the 70B and LLaMA3 targets included. Across all six tasks
 the range is 2.48–5.00×, and the introduction says "2.5x–5x". "20%–40%
 faster than EAGLE-1" fits temperature 0 at 7B–13B. At temperature 1 the
@@ -130,7 +130,7 @@ value, which is a deterministic selection, not a sample from the drafter.
 The rule that verifies such a tree under sampling is not stated in this
 paper; it is inherited from EAGLE. No quality check is run.
 
-**It moves SOTA-227's "fixed gamma" condition.** That practice says a
+**It moves [SOTA-227](../practices.d/SOTA-227.md)'s "fixed gamma" condition.** That practice says a
 fixed draft length leaves something on the table, and its only measurement
 of an adaptive draft is a diffusion drafter at batch 1. This paper is a
 second and larger one: a per-context draft shape over a fixed drafter. The

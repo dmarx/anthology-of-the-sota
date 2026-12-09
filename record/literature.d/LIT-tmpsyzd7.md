@@ -31,7 +31,7 @@ extends:
 compared_against:
 - LIT-670
 summary: >-
-  Minixhofer, Paischer and Rekabsaz (2021), ARXIV-2112.06598. Replace an
+  Minixhofer, Paischer and Rekabsaz (2021), [ARXIV-2112.06598](https://arxiv.org/abs/2112.06598). Replace an
   English model's tokenizer with a target-language one, copy every other
   weight, and set each new token's embedding to a softmax-weighted mean of
   its 10 most similar English token embeddings, with similarity taken from
@@ -50,9 +50,9 @@ summary: >-
 # LIT-tmpsyzd7: WECHSEL: Effective initialization of subword embeddings for cross-lingual transfer of monolingual language models
 
 Benjamin Minixhofer, Fabian Paischer and Navid Rekabsaz (2021), Johannes
-Kepler University Linz, ARXIV-2112.06598, submitted 13 December 2021. The
+Kepler University Linz, [ARXIV-2112.06598](https://arxiv.org/abs/2112.06598), submitted 13 December 2021. The
 record read arXiv v2 (4 May 2022). Code and models at
-github.com/cpjku/wechsel. Read in full: NOTE-tmpaudvv.
+github.com/cpjku/wechsel. Read in full: [NOTE-tmpaudvv](../notes.d/NOTE-tmpaudvv.md).
 
 ## Key takeaways
 
@@ -116,22 +116,22 @@ github.com/cpjku/wechsel. Read in full: NOTE-tmpaudvv.
 
 **Filed as the record's earliest method for giving a pretrained model a
 whole new tokenizer, and its only controlled measurement of that against
-training the same model from scratch.** It extends RoBERTa (LIT-671) and
-GPT-2 (LIT-733) in the most literal way: the experiments are those two
+training the same model from scratch.** It extends RoBERTa ([LIT-671](LIT-671.md)) and
+GPT-2 ([LIT-733](LIT-733.md)) in the most literal way: the experiments are those two
 English checkpoints with their inner weights copied unchanged and their
 embeddings replaced, and the method has nothing to transfer without them.
-It is compared against BERT (LIT-670) through BERT-base-Chinese, the one
+It is compared against BERT ([LIT-670](LIT-670.md)) through BERT-base-Chinese, the one
 released monolingual model that still beats it on a task, Chinese NER, by
-1.5 F1. The later Zero-Shot Tokenizer Transfer (LIT-tmph0tqc), by the same
+1.5 F1. The later Zero-Shot Tokenizer Transfer ([LIT-tmph0tqc](LIT-tmph0tqc.md)), by the same
 first author, lists WECHSEL among the heuristic initializations it
 replaces, but does not run it. Its baselines are FOCUS and FVT.
 
-**What the abstract compresses** (DP-010). "Outperforms models of
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "Outperforms models of
 comparable size trained from scratch with up to 64x less training effort"
 is one language, French, at the 25k-step checkpoint. There the NER score
 ties CamemBERT exactly (90.26 against 90.26) and NLI leads by 0.75. The
 64× is a ratio of target-language tokens, 419.4B against 6.55B. It leaves
-out the English pretraining that WECHSEL starts from, as SOTA-438's
+out the English pretraining that WECHSEL starts from, as [SOTA-438](../practices.d/SOTA-438.md)'s
 HyperCloning result does for its source model. The German 39× is the same
 calculation, and at that checkpoint German NER is below GBERT (89.05
 against 89.46). "Improves over proposed methods for cross-lingual
@@ -141,13 +141,13 @@ embeddings-only phase, so the early gap there is partly the schedule.
 Tran's method, which WECHSEL generalizes, is not run. Each pretraining
 arm is one run. The fine-tuning scores are averaged over three seeds.
 
-**What it bears on.** On SOTA-247's comparison it has nothing direct to
+**What it bears on.** On [SOTA-247](../practices.d/SOTA-247.md)'s comparison it has nothing direct to
 say. It has no mean-of-pieces arm, and its setting is a whole vocabulary
 replaced and then trained for 65.5B tokens, not words added to a frozen
 model. What it shows is that an informed initialization is worth 8–18
 points over random embeddings on copied inner layers at step 0 for an
 encoder, and under a point by
-the end of training. On SOTA-007's "cannot be revised without further
+the end of training. On [SOTA-007](../practices.d/SOTA-007.md)'s "cannot be revised without further
 training at no cost" it is supporting evidence with a price attached. A
 decoder starts at perplexity in the thousands. An encoder fine-tuned with
 no continued pretraining is within 3 points of CamemBERT in French and 11

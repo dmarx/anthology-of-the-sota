@@ -13,6 +13,7 @@ summary: >-
   movers costs only 5% because other heads compensate. One model, one
   templated task, no seeds. Read in full at arXiv v1, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-342, SOTA-343, SOTA-378, THEORY-023, THEORY-073 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmp1qclh: Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small
 
@@ -194,9 +195,9 @@ induction heads are tested by the prefix-matching and copying checks of
 Olsson et al. (2022). Neither is filed in the record yet. Path patching is
 offered as a generalization of the causal mediation analysis of Vig et al.
 (2020), and mean ablation as like the bias correction of Nanda and
-Lieberum (2022), the grokking analysis later published as LIT-085.
-LIT-504 asks, three years later and in small MLPs, whether criteria like
-this paper's pick out one circuit, and finds they do not. LIT-862 is a
+Lieberum (2022), the grokking analysis later published as [LIT-085](../literature.d/LIT-085.md).
+[LIT-504](../literature.d/LIT-504.md) asks, three years later and in small MLPs, whether criteria like
+this paper's pick out one circuit, and finds they do not. [LIT-862](../literature.d/LIT-862.md) is a
 2026 survey of the field this paper helped start.
 
 ## Recommendations
@@ -221,7 +222,7 @@ this paper's pick out one circuit, and finds they do not. LIT-862 is a
 **Nothing in the record is a circuit paper, and most of what this bears on
 is about how ablations are scored.** No practice or theory names it.
 
-**SOTA-342** (do not normalize SAE fidelity by zero ablation) is
+**[SOTA-342](../practices.d/SOTA-342.md)** (do not normalize SAE fidelity by zero ablation) is
 consistent with it, but the paper is not evidence for it. Here zero
 ablation is set aside for circuit knockouts as "an arbitrary value" that
 gave "noisy results in practice", with nothing measured, so this is
@@ -230,25 +231,25 @@ The practice's Conditions offer "a mean-ablation baseline" as a fallback
 anchor. This paper shows that a mean-ablation baseline is a choice of
 distribution. It mean-ablates over a three-name distribution and not over
 IOI sentences, because the IOI mean keeps task information, and it takes
-the mean per template. A mean-ablation anchor in SOTA-342 should say over
+the mean per template. A mean-ablation anchor in [SOTA-342](../practices.d/SOTA-342.md) should say over
 what.
 
-**SOTA-310** (a circuit that passes the criteria is one of many) is
-supported in a transformer, which its Conditions say the source LIT-504
-did not test. The support is of a different kind. LIT-504 counted
+**[SOTA-310](../practices.d/SOTA-310.md)** (a circuit that passes the criteria is one of many) is
+supported in a transformer, which its Conditions say the source [LIT-504](../literature.d/LIT-504.md)
+did not test. The support is of a different kind. [LIT-504](../literature.d/LIT-504.md) counted
 alternative explanations exhaustively. This paper counts none. It shows
 that its own criteria fail to separate two circuits: the naive circuit is
 as faithful as the full one, and both fail completeness under greedy
 search. Evidence for the practice's caution, not for its counts.
 
-**SOTA-343** (tuned lens) and **SOTA-378** (whitened concept directions)
+**[SOTA-343](../practices.d/SOTA-343.md)** (tuned lens) and **[SOTA-378](../practices.d/SOTA-378.md)** (whitened concept directions)
 are not moved. The paper projects head outputs onto the unembedding
 vectors of the two names, at the output, which is direct logit
 attribution rather than intermediate-layer reading. Its footnote 1 says
 this ignores the final layer norm and that approximations gave similar
 plots. It compares no concept directions.
 
-**LIT-417 and LIT-tmp5deos** read the survival of a model after a layer
+**[LIT-417](../literature.d/LIT-417.md) and [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md)** read the survival of a model after a layer
 is deleted as the middle layers being little load-bearing. This paper
 shows, for heads, a second reading those papers do not separate from the
 first: a component can carry a behaviour and still be deletable for a 5%
@@ -256,21 +257,21 @@ loss, because others take over. That is evidence that robustness to
 deletion is not a measure of a component's role, at head level, in one
 model. It does not test layers.
 
-**THEORY-023** sets the "circuit hypothesis", components with
+**[THEORY-023](../theory.d/THEORY-023.md)** sets the "circuit hypothesis", components with
 specialized roles, against iterative inference. This paper is an instance of the circuit
 hypothesis, and its own §3.4 and §4.1 find redundancy and compensation
 that a strict reading of it would not predict.
 
-**LIT-543 and THEORY-073** identify the induction circuit forming in
+**[LIT-543](../literature.d/LIT-543.md) and [THEORY-073](../theory.d/THEORY-073.md)** identify the induction circuit forming in
 training by attention scores of the kind Olsson et al. defined, prefix
-matching and previous-token matching among them (NOTE-287). Here two heads
+matching and previous-token matching among them ([NOTE-287](NOTE-287.md)). Here two heads
 that pass those signatures (Appendix H) serve a different function in IOI,
 a position signal for the S-inhibition heads, and §3.3 says how is not
 known. A head's signature on repeated random tokens does not fix what it
 does in a given task. This qualifies neither document's claims about
 formation.
 
-**THEORY-098** (attention cannot stay sharp out of distribution) is not
+**[THEORY-098](../theory.d/THEORY-098.md)** (attention cannot stay sharp out of distribution) is not
 tested here. The adversarial result in §4.4 breaks the circuit with a
 repeated name, a failure of the algorithm's duplicate detection, not of
 attention dispersing with more items.
@@ -278,7 +279,7 @@ attention dispersing with more items.
 **Candidate practices.** R1 is the only one with a comparison behind it:
 the same circuit passes random and class completeness tests and fails a
 greedy one. It is one circuit in one model, and it fits better as a
-condition on SOTA-310 than as a practice of its own. R4 is not warranted
+condition on [SOTA-310](../practices.d/SOTA-310.md) than as a practice of its own. R4 is not warranted
 from this paper. It needs a paper that compares ablation types and
 metrics, which the record does not hold.
 

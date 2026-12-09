@@ -85,7 +85,10 @@ sampled anchor positions inside each sequence.
 walltime formula charges `gamma*c` for drafting because the drafter runs
 `gamma` times. A one-pass drafter runs once per block, so the term becomes
 `c`, and drafting 16 tokens costs about what drafting one does. That is the
-whole mechanism, and the controlled comparison shows it directly.
+whole mechanism, and the controlled comparison shows it directly. It is not
+specific to diffusion: Medusa's heads ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md)) also draft a block
+without a serial pass per token, and no paper here compares a diffusion
+drafter with such heads.
 [LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)'s Table 9 trains four 5-layer drafters for Qwen3-4B on the same
 data at block size 8, and the block-diffusion drafter with key-value
 injection accepts **fewer** tokens per cycle than the autoregressive one
@@ -127,7 +130,10 @@ aligned 7B diffusion drafters to 70B targets and beat EAGLE-2 by 4.29×
 against 2.94× on Qwen2.5-72B, but with a drafter about seven times the size
 of EAGLE-2's, and lost at LLaMA-2-13B (3.22× against 3.48×). None of the
 three holds drafter size, data and conditioning fixed, which is why they
-corroborate the direction and do not carry the claim.
+corroborate the direction and do not carry the claim. In each the
+autoregressive drafter it beat was not aligned to its target, a handicap
+DistillSpec ([LIT-tmpjaeqc](../literature.d/LIT-tmpjaeqc.md)) puts at 2–24% of wall-clock speedup for a
+drafter of fixed size.
 
 ## Conditions
 

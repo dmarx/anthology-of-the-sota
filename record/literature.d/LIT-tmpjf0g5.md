@@ -27,7 +27,7 @@ extends:
 - LIT-376
 - LIT-375
 summary: >-
-  Cai et al. (2024), ARXIV-2401.10774. Put K extra heads on the target's
+  Cai et al. (2024), [ARXIV-2401.10774](https://arxiv.org/abs/2401.10774). Put K extra heads on the target's
   last hidden state, head k guessing the token k+1 ahead, and verify a
   64-node tree built from their top predictions in one target pass. At
   batch 1 against the default Hugging Face implementation, heads trained on
@@ -38,12 +38,13 @@ summary: >-
   one GPT-4-judged MT-Bench score for quality, temperature and acceptance
   rule of the headline numbers unstated, batch above 1 only simulated.
 ---
+<!-- inactive-ok-file: SOTA-229, SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpjf0g5: Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads
 
-Cai, Li, Geng, Peng, Lee, Chen and Dao (2024), ARXIV-2401.10774, ICML
+Cai, Li, Geng, Peng, Lee, Chen and Dao (2024), [ARXIV-2401.10774](https://arxiv.org/abs/2401.10774), ICML
 2024. Submitted 19 January 2024; read at v3 (14 June 2024). Reading:
-NOTE-tmp0b84m.
+[NOTE-tmp0b84m](../notes.d/NOTE-tmp0b84m.md).
 
 ## Key takeaways
 
@@ -86,7 +87,7 @@ NOTE-tmp0b84m.
   +0.05 (Table 1). The appendix's AlpacaEval speedups (2.26–3.16×,
   Table 4) are measured on the dataset the tree was pruned on (Appendix C)
 - **Exact only in one configuration.** Medusa-1 with the reused
-  accept-reject rule of LIT-376 and LIT-375, or greedy decoding, keeps the
+  accept-reject rule of [LIT-376](LIT-376.md) and [LIT-375](LIT-375.md), or greedy decoding, keeps the
   target's output. Medusa-2 fine-tunes the target, so its output is a new
   model's whatever the rule. Typical acceptance, the paper's own rule,
   accepts a drafted token when the target gives it probability above
@@ -115,7 +116,7 @@ NOTE-tmp0b84m.
 ## Standing in the anthology
 
 **Filed as the middle generation of speculative decoding that the record
-had skipped.** It extends LIT-376 and LIT-375 in design: it keeps their
+had skipped.** It extends [LIT-376](LIT-376.md) and [LIT-375](LIT-375.md) in design: it keeps their
 loop of drafting, one parallel verification pass and an accept-reject
 step, reuses their rejection rule for its exact mode, and replaces the
 separate draft model with heads on the target and a single draft with a
@@ -125,7 +126,7 @@ which reach 1.47–1.60× on the Vicuna models against Medusa-2's
 2.35–2.83× (Table 1). Those drafters were not trained for the targets and
 the comparison is not matched.
 
-**What the abstract omits** (DP-010). "Medusa-1 can achieve over 2.2×
+**What the abstract omits** ([DP-010](../../docs/design-principles.md#dp-10)). "Medusa-1 can achieve over 2.2×
 speedup without compromising generation quality" is 2.18× on Vicuna-7B
 in the body and 2.33× on 13B. "Lossless" holds for Medusa-1 only under
 the accept-reject rule or greedy decoding, and which rule produced the
@@ -136,11 +137,11 @@ models; §3.1 says it was trained on ShareGPT.
 
 **What it means for the practices.** It is the first drafter in the record
 that drafts a whole block in the target's own forward pass, from the
-target's own hidden state. That bears on SOTA-tmpo8yhr, whose mechanism
+target's own hidden state. That bears on [SOTA-tmpo8yhr](../practices.d/SOTA-tmpo8yhr.md), whose mechanism
 is drafting cost that does not grow with draft length. It is evidence
-against the claim in SOTA-229 that the top-layer feature "provably does
+against the claim in [SOTA-229](../practices.d/SOTA-229.md) that the top-layer feature "provably does
 not carry" information about the token after next. Medusa-1's frozen
 heads read nothing else and still accept enough for 2.18–2.33×. It is
-also the earlier and cheaper route to SOTA-162's "the extra heads are a
+also the earlier and cheaper route to [SOTA-162](../practices.d/SOTA-162.md)'s "the extra heads are a
 draft model", reached without multi-token pretraining. The detail is in
-NOTE-tmp0b84m.
+[NOTE-tmp0b84m](../notes.d/NOTE-tmp0b84m.md).

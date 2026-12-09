@@ -13,6 +13,7 @@ summary: >-
   capacity argument motivates the rule but does not explain the result.
   Read in full at arXiv v3, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-167, SOTA-177, SOTA-178, THEORY-128, THEORY-129 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmppxydu: Linear Transformers Are Secretly Fast Weight Programmers
 
@@ -161,17 +162,17 @@ by the one ν places along, for d_dot = 2·d_key·ν. Six lines of PyTorch
 
 ## Connections
 
-The Linear Transformer (LIT-428) is the starting point and the baseline.
+The Linear Transformer ([LIT-428](../literature.d/LIT-428.md)) is the starting point and the baseline.
 The paper re-reads its RNN form as the 1991 fast-weight construction. The
 Performer's FAVOR+ and Peng et al.'s random-feature attention (RFA) are the
 other feature maps, and RFA's gated update is the concurrent alternative
 Appendix B argues against. Neither is in the record. Schlag, Munkhdalai and
 Schmidhuber (2021), the delta-like rule this one simplifies, is not in the
-record either. The standard Transformer (LIT-008) is the translation and
+record either. The standard Transformer ([LIT-008](../literature.d/LIT-008.md)) is the translation and
 language-modelling reference. Transformer-XL, the unbounded-context
-baseline, is not in the record. Later work: LIT-195 parallelises the rule
-over sequence length with Householder products, LIT-137 adds a decay gate,
-and LIT-133, LIT-802, LIT-177 and LIT-173 vary the gate and the erase.
+baseline, is not in the record. Later work: [LIT-195](../literature.d/LIT-195.md) parallelises the rule
+over sequence length with Householder products, [LIT-137](../literature.d/LIT-137.md) adds a decay gate,
+and [LIT-133](../literature.d/LIT-133.md), [LIT-802](../literature.d/LIT-802.md), [LIT-177](../literature.d/LIT-177.md) and [LIT-173](../literature.d/LIT-173.md) vary the gate and the erase.
 
 ## Recommendations
 
@@ -191,52 +192,52 @@ and LIT-133, LIT-802, LIT-177 and LIT-173 vary the gate and the erase.
 
 ## Bearing on the record
 
-**SOTA-135** (gated delta rule). Evidence for half of it, and the origin of
+**[SOTA-135](../practices.d/SOTA-135.md)** (gated delta rule). Evidence for half of it, and the origin of
 one of its sentences. It is the earliest paper in the record to compare
 the delta update against the additive write with nothing else changed, and
-it is six pairs at 40M and 90M. SOTA-135 says LIT-799 "did not test the
+it is six pairs at 40M and 90M. [SOTA-135](../practices.d/SOTA-135.md) says [LIT-799](../literature.d/LIT-799.md) "did not test the
 delta update without the gate". This paper tests the delta update
 without any gate, but against the additive write, not against Mamba2's
 decay. So it supports "a delta update beats an additive one", which is
-weaker than SOTA-135's claim. Its Appendix B argues *against* the decay
-gate SOTA-135 adds: a global decay shrinks every association, the delta
+weaker than [SOTA-135](../practices.d/SOTA-135.md)'s claim. Its Appendix B argues *against* the decay
+gate [SOTA-135](../practices.d/SOTA-135.md) adds: a global decay shrinks every association, the delta
 rule only the one under the current key. That is an illustration, not a
-measurement, and LIT-137's 1.3B comparison outweighs it. It is not a
-contradiction of the practice. SOTA-135's sentence that the delta rule
+measurement, and [LIT-137](../literature.d/LIT-137.md)'s 1.3B comparison outweighs it. It is not a
+contradiction of the practice. [SOTA-135](../practices.d/SOTA-135.md)'s sentence that the delta rule
 "overwrites one key's association without disturbing the others" is
 Appendix B's result, and it holds only for keys orthogonal to the current
 one. With overlapping keys the correction changes every association in
 proportion to its overlap.
 
-**LIT-137, LIT-195, LIT-428** (lineage). Not evidence about a practice,
-but a correction to how three notes tell the history. LIT-137 says it
-takes the delta update "from DeltaNet (LIT-195)". The update is this
-paper's, and LIT-195 contributed the chunkwise algorithm. LIT-428 lists
-LIT-195 and LIT-137 as the delta-rule papers. LIT-195's own takeaways say
+**[LIT-137](../literature.d/LIT-137.md), [LIT-195](../literature.d/LIT-195.md), [LIT-428](../literature.d/LIT-428.md)** (lineage). Not evidence about a practice,
+but a correction to how three notes tell the history. [LIT-137](../literature.d/LIT-137.md) says it
+takes the delta update "from DeltaNet ([LIT-195](../literature.d/LIT-195.md))". The update is this
+paper's, and [LIT-195](../literature.d/LIT-195.md) contributed the chunkwise algorithm. [LIT-428](../literature.d/LIT-428.md) lists
+[LIT-195](../literature.d/LIT-195.md) and [LIT-137](../literature.d/LIT-137.md) as the delta-rule papers. [LIT-195](../literature.d/LIT-195.md)'s own takeaways say
 the rule "had been demonstrated only on synthetic tasks and small models",
 which is accurate: these are the synthetic tasks and the 40M and 90M models.
 
-**SOTA-177, LIT-177, LIT-802** (decoupled erase). Background, not evidence.
+**[SOTA-177](../practices.d/SOTA-177.md), [LIT-177](../literature.d/LIT-177.md), [LIT-802](../literature.d/LIT-802.md)** (decoupled erase). Background, not evidence.
 Equation 23 writes the delta rule as a write term and a remove term that
-share the address φ(k). That coupling is what LIT-177 and LIT-802 separate.
+share the address φ(k). That coupling is what [LIT-177](../literature.d/LIT-177.md) and [LIT-802](../literature.d/LIT-802.md) separate.
 This paper treats the shared address as the point, so that unrelated
 associations are left intact (Appendix B). Nothing here tests a separate
 erase address.
 
-**THEORY-128** (delta rule does not accumulate perturbations). Supplies the
+**[THEORY-128](../theory.d/THEORY-128.md)** (delta rule does not accumulate perturbations). Supplies the
 mechanism the theory relies on, as a derivation: each write replaces what
 the state returns along the current key. Nothing here measures error
 propagation. It does not move the theory's `promote_when:`.
 
-**SOTA-153** (drop positional encoding in a hybrid's global layers).
+**[SOTA-153](../practices.d/SOTA-153.md)** (drop positional encoding in a hybrid's global layers).
 Adjacent and weak. In a pure delta-rule model at 90M, removing absolute
 positional encoding improved test perplexity by 0.9 with the denominator
 and 0.4 without it (Table 3), one run each. That is consistent with a
 recurrent layer carrying position. But there is no global-attention layer
 here, so it does not test the practice.
 
-**No bearing**: SOTA-132 (no hybrid is trained), SOTA-178 and THEORY-129
-(β ∈ [0, 1], so no negative eigenvalue and no state-tracking test), SOTA-167
+**No bearing**: [SOTA-132](../practices.d/SOTA-132.md) (no hybrid is trained), [SOTA-178](../practices.d/SOTA-178.md) and [THEORY-129](../theory.d/THEORY-129.md)
+(β ∈ [0, 1], so no negative eigenvalue and no state-tracking test), [SOTA-167](../practices.d/SOTA-167.md)
 (no state-space parameterisation). Nothing here is adoption. The paper
 ships no model beyond its experiments.
 
@@ -264,7 +265,7 @@ ships no model beyond its experiments.
 ## Open questions
 
 - Does the plain delta rule beat a decay-only recurrence at matched state?
-  LIT-137 answers this for the gated form. This paper never ran the
+  [LIT-137](../literature.d/LIT-137.md) answers this for the gated form. This paper never ran the
   comparison its Appendix B argues
 - How much of the gain comes from β being learned and input-dependent
   rather than fixed?

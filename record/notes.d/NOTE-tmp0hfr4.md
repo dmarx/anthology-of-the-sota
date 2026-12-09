@@ -183,13 +183,11 @@ The draft-then-check frame is speculative decoding from Leviathan et al.
 target and the stochastic accept-reject rule replaced by argmax match. The
 EAGLE line, EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) among it, and DeepSeek-V3's multi-token
 prediction module ([LIT-160](../literature.d/LIT-160.md)) are placed in Table 1 as drafters of middling
-capacity that run in sequence with verification. Medusa, EAGLE-1 and -2,
-and Apple's parallel MTP are cited and not in the record. Gloeckle et al.'s
+capacity that run in sequence with verification. Medusa ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md)), EAGLE-1 ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md)) and EAGLE-2 ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)) are cited, as is Apple's parallel MTP, which is not in the record. Gloeckle et al.'s
 multi-token prediction ([LIT-163](../literature.d/LIT-163.md)) is cited as a related way of producing
 several tokens per pass. On the diffusion side, the dLM baselines are
 LLaDA ([LIT-217](../literature.d/LIT-217.md)) and Dream, the masked-diffusion objective is MDLM's
-([LIT-702](../literature.d/LIT-702.md)), and the architecture modifies Block Diffusion (Arriola et al.,
-2025, not in the record) by keeping only the last block bidirectional so
+([LIT-702](../literature.d/LIT-702.md)), and the architecture modifies Block Diffusion ([LIT-tmpyzx4l](../literature.d/LIT-tmpyzx4l.md)) by keeping only the last block bidirectional so
 that next-token loss can be computed on the prefix. Set Block Decoding,
 APD, Fast-dLLM and d-KV cache are cited as related and not in the record.
 The models are initialized from Qwen2.5 ([LIT-406](../literature.d/LIT-406.md)) and Qwen3 ([LIT-182](../literature.d/LIT-182.md)), and

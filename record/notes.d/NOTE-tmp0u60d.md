@@ -15,6 +15,7 @@ summary: >-
   on documents than the encoder models. Read in full at arXiv v2.
 ---
 
+<!-- inactive-ok-file: SOTA-tmpuxqv3 — Proposed, named as a practice this paper bears on -->
 <!-- inactive-ok-file: SOTA-179, SOTA-tmpih9oi, SOTA-tmpzl9pt, SOTA-326, SOTA-328, SOTA-229, SOTA-234, SOTA-293, SOTA-399, SOTA-160 — Proposed; named as practices this report bears on or does not move, not as support -->
 
 # NOTE-tmp0u60d: Gemma 4 Technical Report
@@ -203,9 +204,8 @@ across layers. That is Cross-Layer Attention (Brandon et al., 2024,
 ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)) shares the global cache across layers too, in a sparse-attention
 model, and is the source of [SOTA-tmpih9oi](../practices.d/SOTA-tmpih9oi.md).
 
-Keys reused as values are from Kayyam, Gopal and Lewis, "Do transformers
-need three projections? Systematic study of QKV variants"
-(arXiv 2606.04032), not in the record.
+Keys reused as values are measured in Kayyam, Gopal and Lewis
+([LIT-tmpzewrk](../literature.d/LIT-tmpzewrk.md)), which Gemma cites; [SOTA-tmpuxqv3](../practices.d/SOTA-tmpuxqv3.md) files the practice.
 
 The drafter cites speculative decoding ([LIT-376](../literature.d/LIT-376.md)) and EAGLE (Li et al.,
 2024, not in the record). It is EAGLE-shaped, taking the target's last
@@ -223,7 +223,11 @@ MTOB and MRCR.
 
 - **R1** — In the global layers of a local–global model, tie values to
   keys. *Topic:* attention-techniques. *Status:* experimental. *Strength:*
-  none from this paper; the evidence, if any, is in Kayyam et al.
+  none from this paper. Kayyam et al. ([LIT-tmpzewrk](../literature.d/LIT-tmpzewrk.md)) measure the tying
+  in every layer of 300M and 1.2B decoders with learned absolute positions
+  at 2,048 context: +3.1% and +2.48% perplexity for half the cache, single
+  runs. Neither the global-layer restriction nor the interaction with
+  p-RoPE is tested anywhere.
   *Applies when:* the global layers dominate the cache
 - **R2** — In small on-device models, share the KV cache across layers.
   *Strength:* none from this paper. The ratio is given and the pattern is
@@ -270,8 +274,9 @@ specifics.
 
 **[SOTA-109](../practices.d/SOTA-109.md) (prefer GQA) and [SOTA-147](../practices.d/SOTA-147.md) (shared latent).** Tying values to
 keys is a fourth point on the entry-size axis, beside MQA, GQA and MLA.
-This report gives no evidence about it. Kayyam et al. would be the paper
-to file.
+This report gives no evidence about it. Kayyam et al. ([LIT-tmpzewrk](../literature.d/LIT-tmpzewrk.md)),
+now filed, measure it at short context and find it dearer per byte of
+cache than fewer key-value heads.
 
 **[SOTA-227](../practices.d/SOTA-227.md) (draft model with accept-reject).** Adoption, one more lab
 shipping drafters. [SOTA-162](../practices.d/SOTA-162.md) (auxiliary MTP heads in training): not an

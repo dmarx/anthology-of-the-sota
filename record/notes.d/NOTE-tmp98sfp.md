@@ -13,6 +13,8 @@ summary: >-
   KV sharing, and it is dense-attention only.
 ---
 
+<!-- inactive-ok-file: SOTA-403 — Proposed, named as a practice this paper bears on -->
+<!-- inactive-ok-file: SOTA-tmpih9oi — Proposed, named as a practice this paper bears on -->
 <!-- inactive-ok-file: SOTA-023, SOTA-024 — Superseded by SOTA-109; named in Bearing on the record because the paper's recipe is MQA, the design they recommended. SOTA-tmpih9oi, SOTA-403 — Proposed; named as documents this reading bears on or does not bear on -->
 
 # NOTE-tmp98sfp: Reducing Transformer Key-Value Cache Size with Cross-Layer Attention

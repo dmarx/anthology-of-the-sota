@@ -52,6 +52,7 @@ summary: >-
   card.
 ---
 
+<!-- inactive-ok-file: SOTA-148 — Proposed, named as a practice this paper bears on -->
 # LIT-tmp7fdgw: ZAYA1-8B Technical Report
 
 Washbourne, Iyer, Figliolia et al. (2026), Zyphra, [ARXIV-2605.05365](https://arxiv.org/abs/2605.05365),

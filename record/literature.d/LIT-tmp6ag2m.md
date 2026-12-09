@@ -65,7 +65,8 @@ references, contributors and a two-page appendix of tables.
   use RoPE with base 10k
 - **Two KV savings, on disjoint models** (§2): the global layers of 12B,
   26B-A4B and 31B reuse keys as values ("values = keys"), citing Kayyam et
-  al. (2026). E2B and E4B instead share the KV cache across layers, at
+  al. (2026, [LIT-tmpzewrk](LIT-tmpzewrk.md)), which tests the tying in every layer, without
+  RoPE, at 2,048 tokens. E2B and E4B instead share the KV cache across layers, at
   ratios given as 20/35 and 18/42. The record reads the denominators as
   layer counts, since 35 × 256 and 42 × 256 per-layer embedding widths times
   the 262k vocabulary give the two embedder sizes. The paper does not say

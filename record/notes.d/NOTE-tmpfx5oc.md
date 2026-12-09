@@ -15,6 +15,9 @@ summary: >-
   at arXiv v1, appendices included.
 ---
 
+<!-- inactive-ok-file: SOTA-146 — Proposed, named as a practice this paper bears on -->
+<!-- inactive-ok-file: SOTA-148 — Proposed, named as a practice this paper bears on -->
+<!-- inactive-ok-file: SOTA-152 — Proposed, named as a practice this paper bears on -->
 # NOTE-tmpfx5oc: ZAYA1-8B Technical Report
 
 Read in full from the arXiv v1 PDF (6 May 2026) as extracted text: seven

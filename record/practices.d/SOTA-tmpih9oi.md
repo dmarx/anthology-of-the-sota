@@ -50,6 +50,7 @@ summary: >-
   errors as an uncharacterized failure boundary.
 ---
 
+<!-- inactive-ok-file: SOTA-tmp0qhqj — Proposed, named as a practice this paper bears on -->
 <!-- inactive-ok-file: SOTA-tmpzl9pt — Proposed, the precision half of the same KV budget, filed from the same paper -->
 
 # SOTA-tmpih9oi: Share the global KV cache across groups of layers in a sparse-attention model, and let some sharing layers re-select their own top-k

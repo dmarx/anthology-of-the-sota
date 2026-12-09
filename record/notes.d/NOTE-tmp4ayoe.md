@@ -13,6 +13,9 @@ summary: >-
   measured. Read in full at arXiv v2, appendix included.
 ---
 
+<!-- inactive-ok-file: SOTA-023 — Superseded, named as the predecessor this paper is measured against -->
+<!-- inactive-ok-file: SOTA-024 — Superseded, named as the predecessor this paper is measured against -->
+<!-- inactive-ok-file: SOTA-tmpih9oi — Proposed, named as a practice this paper bears on -->
 # NOTE-tmp4ayoe: Compressed Convolutional Attention: Efficient Attention in a Compressed Latent Space
 
 Read in full from the arXiv v2 PDF (16 March 2026) as extracted text:

@@ -23,7 +23,7 @@ keywords:
 implementations:
 - 'cs.toronto.edu/~jmartens/docs/KFAC3-MATLAB.zip'
 summary: >-
-  Martens and Grosse (2015), ARXIV-1503.05671. Approximates each layer's
+  Martens and Grosse (2015), [ARXIV-1503.05671](https://arxiv.org/abs/1503.05671). Approximates each layer's
   block of the Fisher as the Kronecker product of an activation covariance
   and a sampled-gradient covariance, so the inverse costs two small
   inverses per layer. Wrapped in Levenberg-Marquardt damping, a rescaling
@@ -33,11 +33,13 @@ summary: >-
   batch that grows to the full training set by iteration 500, K-FAC is
   "much faster" in wall-clock (figures, no numbers). Without its momentum
   it "wasn't significantly faster than the baseline".
+extended_by:
+- LIT-Dangel-2025-768
 ---
 
 # LIT-tmp5wimr: Optimizing Neural Networks with Kronecker-factored Approximate Curvature
 
-Martens and Grosse (2015), ARXIV-1503.05671, submitted 19 March 2015,
+Martens and Grosse (2015), [ARXIV-1503.05671](https://arxiv.org/abs/1503.05671), submitted 19 March 2015,
 read at v7 (8 June 2020). ICML 2015. MATLAB code from the first author's
 page. The origin of K-FAC.
 
@@ -109,21 +111,21 @@ page. The origin of K-FAC.
 ## Standing in the anthology
 
 **Filed as the origin of a method the record already uses and teaches,
-and had not held.** LIT-768 is a tutorial on this paper's approximation,
-LIT-746 ships it as a linear operator, and LIT-401 computes influence at
+and had not held.** [LIT-768](LIT-768.md) is a tutorial on this paper's approximation,
+[LIT-746](LIT-746.md) ships it as a linear operator, and [LIT-401](LIT-401.md) computes influence at
 52B with its eigenvalue-corrected successor. Before this note none of
 them had the original to point at. It is the oldest member of the
-matrix-preconditioner class SOTA-165 recommends: Shampoo, filed alongside
-this one, and SOAP (LIT-157) came after it. Its factors are not
+matrix-preconditioner class [SOTA-165](../practices.d/SOTA-165.md) recommends: Shampoo, filed alongside
+this one, and SOAP ([LIT-157](LIT-157.md)) came after it. Its factors are not
 theirs. K-FAC's come from the layer's input activations and sampled
 output gradients, Shampoo's from the gradient matrix itself.
 
-**What it does not move** (DP-010). It does not bear on SOTA-001 or on
-SOTA-165's comparison with AdamW. Adam was posted three months earlier,
+**What it does not move** ([DP-010](../../docs/design-principles.md#dp-10)). It does not bear on [SOTA-001](../practices.d/SOTA-001.md) or on
+[SOTA-165](../practices.d/SOTA-165.md)'s comparison with AdamW. Adam was posted three months earlier,
 and the baseline here is Nesterov SGD, on fully-connected autoencoders,
-measured by training error. The paper's support for SOTA-165's class is
+measured by training error. The paper's support for [SOTA-165](../practices.d/SOTA-165.md)'s class is
 historical, not comparative. The paper has none of the tuning
-SOTA-165's source (LIT-156) says such comparisons need. The baseline's
+[SOTA-165](../practices.d/SOTA-165.md)'s source ([LIT-156](LIT-156.md)) says such comparisons need. The baseline's
 batch was picked from a few candidates, and K-FAC got a batch schedule
 designed for it.
 
@@ -142,9 +144,9 @@ momentum, rescaling and the tridiagonal inverse.
 
 **The hedge on the approximation travels less than the approximation.**
 §3 says the Kronecker factorization will not become exact under realistic
-assumptions. The record's tutorial LIT-768 gives the cases where it is
+assumptions. The record's tutorial [LIT-768](LIT-768.md) gives the cases where it is
 exact, which are a single data point and a deep linear network. Both
 statements are true, and the second is about test oracles, not about
 networks anyone trains.
 
-Read in full: NOTE-tmp0a775.
+Read in full: [NOTE-tmp0a775](../notes.d/NOTE-tmp0a775.md).

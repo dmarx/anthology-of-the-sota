@@ -45,9 +45,12 @@ Adam is what to reach for absent a reason to do otherwise, and it is
 [LIT-001](../literature.d/LIT-001.md) that the record leans on for it.
 
 That is defensible and was more so when it was written. Adam combines
-AdaGrad's per-parameter scaling with RMSProp's decaying average and corrects
-the bias in both moments, which makes it insensitive to gradient scale and so
-usable without the per-problem tuning SGD with momentum needs. The cost is
+AdaGrad's per-parameter scaling ([LIT-tmp5q4ao](../literature.d/LIT-tmp5q4ao.md), proved for online convex
+problems and tested only on linear models) with RMSProp's decaying average
+and corrects the bias in both moments, which makes it insensitive to
+gradient scale. That it is therefore usable without per-problem tuning is
+Adam's own §2.1 argument ([SOTA-003](SOTA-003.md)), inherited from AdaGrad's unmeasured
+claim to simplify setting a learning rate, not a measured result. The cost is
 memory — two extra states per parameter, the 8 bytes that [SOTA-015](SOTA-015.md) keeps in
 FP32 and that ZeRO exists to partition ([SOTA-028](SOTA-028.md)).
 

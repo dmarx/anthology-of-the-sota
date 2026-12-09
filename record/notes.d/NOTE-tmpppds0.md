@@ -14,6 +14,7 @@ summary: >-
   v2, appendix included.
 ---
 
+<!-- inactive-ok-file: THEORY-105 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-tmpppds0: Multi-Token Prediction Done Right
 
 Read in full from the arXiv v2 PDF (23 November 2026) as extracted text:
@@ -63,7 +64,7 @@ NTP-biased signal, which is the signal a speculative drafter needs.
   learning rate 5× the GPT-3 value for the size. One fixed schedule per
   scale, not retuned per objective
 - MTP weight λ = 1.0 with K = 3 in all main runs. DeepSeek-V4 uses 0.3, then
-  0.1, with K = 1 (NOTE-361), so the main runs weight MTP far more heavily
+  0.1, with K = 1 ([NOTE-361](NOTE-361.md)), so the main runs weight MTP far more heavily
   than the adopters
 - 31.5B tokens at every scale, about 27 tokens per parameter at 1.2B and
   190 at 167M
@@ -168,20 +169,20 @@ so W too receives the KL gradient (Table 1).
 ## Connections
 
 The objective being modified is Gloeckle et al.'s auxiliary MTP
-(LIT-163). The head architecture is DeepSeek-V3's sequential module
-(LIT-160), which the paper lists DeepSeek-V4 (LIT-139) and Kimi K3
-(LIT-131) among the adopters of. Drafting is evaluated with the speculative sampling of
-Leviathan et al. (LIT-376) and Chen et al. (LIT-375). The self-distillation
-target is argued for by analogy to Hinton et al.'s soft targets (LIT-680).
-The SNR estimator is McCandlish et al.'s gradient noise scale (LIT-017).
-The routing is the straight-through estimator as used in VQ-VAE (LIT-499).
-Training uses Muon (LIT-159) with Moonshot's update-RMS rescaling (LIT-122)
-on FineWeb-Edu (LIT-184), and code fine-tuning uses SmolLM2's Stack-Edu
-(LIT-427). The token budget is set against Chinchilla (LIT-068). The
+([LIT-163](../literature.d/LIT-163.md)). The head architecture is DeepSeek-V3's sequential module
+([LIT-160](../literature.d/LIT-160.md)), which the paper lists DeepSeek-V4 ([LIT-139](../literature.d/LIT-139.md)) and Kimi K3
+([LIT-131](../literature.d/LIT-131.md)) among the adopters of. Drafting is evaluated with the speculative sampling of
+Leviathan et al. ([LIT-376](../literature.d/LIT-376.md)) and Chen et al. ([LIT-375](../literature.d/LIT-375.md)). The self-distillation
+target is argued for by analogy to Hinton et al.'s soft targets ([LIT-680](../literature.d/LIT-680.md)).
+The SNR estimator is McCandlish et al.'s gradient noise scale ([LIT-017](../literature.d/LIT-017.md)).
+The routing is the straight-through estimator as used in VQ-VAE ([LIT-499](../literature.d/LIT-499.md)).
+Training uses Muon ([LIT-159](../literature.d/LIT-159.md)) with Moonshot's update-RMS rescaling ([LIT-122](../literature.d/LIT-122.md))
+on FineWeb-Edu ([LIT-184](../literature.d/LIT-184.md)), and code fine-tuning uses SmolLM2's Stack-Edu
+([LIT-427](../literature.d/LIT-427.md)). The token budget is set against Chinchilla ([LIT-068](../literature.d/LIT-068.md)). The
 explicit-KL predecessors, the paper's own NextLat, Kirchenbauer et al. and
 Zhao et al., are not in the record, nor are the fused-CE kernels it
 preserves (Liger, Cut Cross-Entropy). §7 cites DeepSeek-V4.1-Flash
-(LIT-tmpqqtcd) dropping MTP, and EAGLE-3 (LIT-185) as a post-trained
+([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)) dropping MTP, and EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) as a post-trained
 drafter.
 
 ## Recommendations
@@ -203,7 +204,7 @@ drafter.
 
 ## Bearing on the record
 
-**SOTA-162 (train with auxiliary MTP heads).** This is evidence, from a
+**[SOTA-162](../practices.d/SOTA-162.md) (train with auxiliary MTP heads).** This is evidence, from a
 non-adopter, and on balance it does not support the practice at this
 scale. Table 3 and Table 4 are a controlled comparison of standard MTP
 against single-head next-token training. Same trunk, data, token count,
@@ -213,26 +214,26 @@ FineWeb-Edu perplexity at every scale, by 3% at 1.2B (10.891 against
 10.572). It had a worse zero-shot average at 167M, 332M and 689M, and was
 level at 1.2B. After fine-tuning at 1.2B it was ahead on code and GSM8K and
 behind on MATH-500. The arms are not compute-matched: the MTP arm used 26%
-more FLOPs per token. The trend across sizes is LIT-163's, that the benefit
-grows with size. So this is consistent with SOTA-162's "the benefit grows
+more FLOPs per token. The trend across sizes is [LIT-163](../literature.d/LIT-163.md)'s, that the benefit
+grows with size. So this is consistent with [SOTA-162](../practices.d/SOTA-162.md)'s "the benefit grows
 with model size" and does not test it above 1.2B.
 
-SOTA-162 is `Active` and has no `promote_when`, so there is no promotion
+[SOTA-162](../practices.d/SOTA-162.md) is `Active` and has no `promote_when`, so there is no promotion
 condition to meet. Its `consensus_note` says "no adopter ablates it" and
-calls LIT-tmpgswbk's Table 5 "the one other measurement". The first remains
+calls [LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md)'s Table 5 "the one other measurement". The first remains
 true, since this paper is not an adopter. The second is no longer true:
 this paper is a second measurement, at four sizes rather than one, and
 mostly null-to-negative for standard MTP below 1.2B.
 
-SOTA-162's summary says "No training-time overhead", and its body says
-"Reported at no overhead in training time". That is LIT-163's claim for
+[SOTA-162](../practices.d/SOTA-162.md)'s summary says "No training-time overhead", and its body says
+"Reported at no overhead in training time". That is [LIT-163](../literature.d/LIT-163.md)'s claim for
 its parallel heads. For DeepSeek-style heads of one transformer layer each,
 K = 3 on a 36-layer model, Table 5 measures 26% more matmul FLOPs, 21%
 lower throughput and 12% more peak memory with fused cross-entropy, at 1.2B
 on one H200. The practice's claim is about one head design, and the record
 does not say so.
 
-SOTA-162's "the double motive, which nobody has separated" is not separated
+[SOTA-162](../practices.d/SOTA-162.md)'s "the double motive, which nobody has separated" is not separated
 here either, but the decomposition shows where the two motives sit in the
 gradient. The KL component is the part that serves drafting. The residual
 is the part that supervises the head against the data. Removing the
@@ -240,31 +241,31 @@ residual improved both drafting and next-token loss, which is evidence
 that, at this scale, the data-supervised part of MTP was not what helped
 the trunk.
 
-**SOTA-227 (speculative decoding with an accept-reject rule).** Use, not
+**[SOTA-227](../practices.d/SOTA-227.md) (speculative decoding with an accept-reject rule).** Use, not
 evidence for the practice. Table 2 runs it with MTP heads as drafters. That
 is a measurement of drafter quality, about 2% in acceptance length, and not
 of the decoding rule.
 
-**LIT-163 and LIT-160.** Extended and compared against, as declared on the
-LIT note. LIT-163's takeaway "Improved downstream capability at no overhead
-in training time" carries the same unqualified overhead claim as SOTA-162.
-LIT-160's standing records no measurement of MTP beyond the LIT-tmpgswbk
+**[LIT-163](../literature.d/LIT-163.md) and [LIT-160](../literature.d/LIT-160.md).** Extended and compared against, as declared on the
+LIT note. [LIT-163](../literature.d/LIT-163.md)'s takeaway "Improved downstream capability at no overhead
+in training time" carries the same unqualified overhead claim as [SOTA-162](../practices.d/SOTA-162.md).
+[LIT-160](../literature.d/LIT-160.md)'s standing records no measurement of MTP beyond the [LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md)
 null, and this paper adds a four-scale controlled run of its MTP design.
 
-**LIT-tmpgswbk.** Agreement. Its 260M-active MoE null for both MTP
+**[LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md).** Agreement. Its 260M-active MoE null for both MTP
 designs and this paper's 167M–689M dense result for standard sequential MTP
 point the same way.
 
-**LIT-tmpqqtcd.** No bearing on the evidence. The paper restates that
+**[LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md).** No bearing on the evidence. The paper restates that
 DeepSeek-V4.1-Flash dropped MTP and gives no reason beyond what that
 report gave, which was none.
 
-**THEORY-105 (soft targets carry the teacher's similarity structure).** The
+**[THEORY-105](../theory.d/THEORY-105.md) (soft targets carry the teacher's similarity structure).** The
 paper cites Hinton for why a soft target suits an MTP head. Its own §5.3
 account is a different one: lower variance, at the cost of bias toward the
 teacher. Nothing here separates the two accounts.
 
-**Candidate documents.** A `Proposed` practice from R1, extending SOTA-162.
+**Candidate documents.** A `Proposed` practice from R1, extending [SOTA-162](../practices.d/SOTA-162.md).
 A `Proposed` theory from C9, that the MTP residual is mostly one-hot
 sampling noise whose signal shrinks with scale. What would test it is a
 scale or token-count sweep in which the Soft-MTP gain stops growing.

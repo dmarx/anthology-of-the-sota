@@ -26,7 +26,8 @@ consensus_note: >-
   large the dependence is after training is unmeasured, and the paper's
   trained-model correlations run on models that match neither parameters
   nor compute. The record's cross-tokenizer comparisons (LIT-679,
-  LIT-tmpr73ij) report bits per byte without the baseline.
+  LIT-tmpr73ij, LIT-tmpqo6u9, and LIT-tmpkekwi's bits per character across
+  vocabulary sizes) report the metric without the baseline.
 summary: >-
   Schaeffer et al. (2026), [LIT-tmps8wjj](../literature.d/LIT-tmps8wjj.md). A model that has learned nothing
   scores BPB = (tokens per byte) × log V, which differs by tokenizer: on
@@ -94,7 +95,10 @@ character only across model sizes, not within one ([SOTA-tmp2dktx](SOTA-tmp2dktx
 
 - **Cross-tokenizer only.** [SOTA-tmpduqvi](SOTA-tmpduqvi.md)'s latent grid shares one byte
   vocabulary and is less exposed. H-Net's comparison with BPE ([LIT-679](../literature.d/LIT-679.md),
-  [SOTA-418](SOTA-418.md)) and [LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md)'s subword grid are not.
+  [SOTA-418](SOTA-418.md)) and [LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md)'s subword grid are not, and nor is BLT's ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md)), which
+  calls bits per byte tokenizer-independent. There the untrained head
+  start runs against the byte model: 8 bits per byte against about 3.9 for
+  a 128k BPE at 4.4 bytes per token.
 - **The size after training is unknown.** The head start is exact at
   initialisation; nobody has measured what remains after training. Until
   someone does, a cross-tokenizer bits-per-byte margin is a claim about

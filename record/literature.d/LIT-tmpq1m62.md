@@ -19,8 +19,10 @@ keywords:
 - 'shampoo'
 compared_against:
 - LIT-001
+extends:
+- LIT-tmp5q4ao
 summary: >-
-  Gupta, Koren and Singer (2018), ARXIV-1802.09568. Keep one accumulated
+  Gupta, Koren and Singer (2018), [ARXIV-1802.09568](https://arxiv.org/abs/1802.09568). Keep one accumulated
   second-moment matrix per tensor dimension, L = ΣGGᵀ and R = ΣGᵀG, and
   step along L^(-1/4) G R^(-1/4) (exponent -1/2k for an order-k tensor). The
   Kronecker product of the two factors dominates full-matrix AdaGrad's up
@@ -30,15 +32,19 @@ summary: >-
   the comparison shown only as curves. On LM1B, Shampoo's steps per second are
   28.7% below SGD's (3.509 against 4.919), which the abstract calls
   "comparable".
+extended_by:
+- LIT-Vyas-2024-157
+- LIT-Shi-2023-158
 ---
 
+<!-- inactive-ok-file: SOTA-168 — Proposed; cited as related work, its status noted where it bears -->
 # LIT-tmpq1m62: Shampoo: Preconditioned Stochastic Tensor Optimization
 
 Vineet Gupta, Tomer Koren and Yoram Singer (2018), Google Brain and
-Princeton, ARXIV-1802.09568, submitted 26 February 2018. Read at v2
+Princeton, [ARXIV-1802.09568](https://arxiv.org/abs/1802.09568), submitted 26 February 2018. Read at v2
 (2 March 2018). It appeared at ICML 2018, and that version was not
 compared. The origin of the Shampoo line the record holds through SOAP
-(LIT-157) and Distributed Shampoo (LIT-158).
+([LIT-157](LIT-157.md)) and Distributed Shampoo ([LIT-158](LIT-158.md)).
 
 ## Key takeaways
 
@@ -91,15 +97,15 @@ compared. The origin of the Shampoo line the record holds through SOAP
 ## Standing in the anthology
 
 **Filed as the root of the Kronecker-factored preconditioner line, for its
-algorithm and its theorem, not for its experiments.** LIT-157's
-equivalence and LIT-158's overhead budget are both about this
-algorithm grown up, and SOTA-165 is the class it founded. What this paper
+algorithm and its theorem, not for its experiments.** [LIT-157](LIT-157.md)'s
+equivalence and [LIT-158](LIT-158.md)'s overhead budget are both about this
+algorithm grown up, and [SOTA-165](../practices.d/SOTA-165.md) is the class it founded. What this paper
 contributes that they do not is the reason the factorization is safe: Lemma
 8's PSD bound against full-matrix AdaGrad. It is also where the -1/4
 exponent comes from, a quantity derived for the convex case and then carried
 into deep learning.
 
-**Measured against Adam, by curves only.** The paper runs Adam (LIT-001)
+**Measured against Adam, by curves only.** The paper runs Adam ([LIT-001](LIT-001.md))
 beside SGD with momentum and AdaGrad on all four models, and shows Shampoo's
 training loss or test perplexity below them. That is a comparison somebody
 ran, so it is declared. It is a weak one: the models are 1.65M to 13.5M
@@ -107,7 +113,7 @@ parameters, the outcome is visible only in the plots, and on LM1B Shampoo's
 learning rate was not tuned while the baselines' were. That asymmetry runs
 against Shampoo, not for it.
 
-**What the abstract compresses** (DP-010). "Converging considerably
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "Converging considerably
 faster than commonly used optimizers" has no number anywhere in the body.
 "Runtime per step is comparable" is true for the three convolutional models
 and false for the language model, where Shampoo ran 28.7% fewer steps per
@@ -120,13 +126,15 @@ reaches the abstract.
 **The underreported sentence is the stale-root one.** "Recomputed the roots
 of the matrices once in every 20–100 steps. This had almost no impact on
 accuracy" (§6) is the one line of the paper a practitioner most needs, and
-it is asserted, not shown. LIT-157 later reports the opposite at 360M–660M:
+it is asserted, not shown. [LIT-157](LIT-157.md) later reports the opposite at 360M–660M:
 less frequent eigendecomposition degrades Shampoo, and worse the less often
 it is done. The two are not in direct contradiction, since the scale, the
 data and the exponent differ. But the 2018 claim is the unmeasured one.
 
-**What it does not move.** SOTA-001 recommends Adam as the default, and
+**What it does not move.** [SOTA-001](../practices.d/SOTA-001.md) recommends Adam as the default, and
 this paper's curves do not bear on it at any scale the record operates at.
-SOTA-168's "Shampoo at the 1/2 power" is a variant that is not in this
+[SOTA-168](../practices.d/SOTA-168.md)'s "Shampoo at the 1/2 power" is a variant that is not in this
 paper, whose exponent is -1/4 per side for matrices. Read in full:
-NOTE-tmp640cm.
+[NOTE-tmp640cm](../notes.d/NOTE-tmp640cm.md).
+
+Shampoo extends AdaGrad ([LIT-tmp5q4ao](LIT-tmp5q4ao.md)): its Lemma 8 shows the Kronecker product of the two root factors bounds full-matrix AdaGrad's statistic, which AdaGrad's own paper proved bounds for but never ran.

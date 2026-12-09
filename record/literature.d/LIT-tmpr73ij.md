@@ -27,6 +27,7 @@ implementations:
 - github.com/facebookresearch/compute-optimal-tokenization
 extends:
 - LIT-068
+- LIT-tmpqo6u9
 summary: >-
   Limisiewicz et al. (2026, TMLR), [ARXIV-2605.01188](https://arxiv.org/abs/2605.01188). 988 latent-tokenized
   (BLT, without its hash embeddings) and 320 subword models, 25M to 6.4B
@@ -161,5 +162,7 @@ only the first applies. The comparison across compression rates is made
 inside one shared setup, which protects the constancy of ρ* better than
 its value. [SOTA-421](../practices.d/SOTA-421.md) recommends against this design.
 
-**Byte Latent Transformer** (Pagnoni et al. 2025, [ARXIV-2412.09871](https://arxiv.org/abs/2412.09871)), the
-paper's instrument and from the same group, is not in the record.
+**Byte Latent Transformer** (Pagnoni et al., v1 December 2024, [LIT-tmpqo6u9](LIT-tmpqo6u9.md)), the
+paper's instrument and from the same group, is what this paper extends:
+it reuses BLT's entropy-patched latent Transformer, without the hash n-gram
+embeddings and with a deeper encoder, as its latent-tokenized family.

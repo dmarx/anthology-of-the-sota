@@ -14,6 +14,7 @@ summary: >-
   as curves. Read in full at arXiv v2, appendices included.
 ---
 
+<!-- inactive-ok-file: SOTA-144, SOTA-168, SOTA-275, SOTA-276, THEORY-024 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-tmp640cm: Shampoo: Preconditioned Stochastic Tensor Optimization
 
 Read in full from the arXiv v2 PDF (2 March 2018) as extracted text: six
@@ -166,14 +167,14 @@ accumulation, the -1/2 total exponent and the proof technique all come
 from there, with Lemma 2 from the same authors' earlier unified analysis of
 adaptive regularization. K-FAC is the contrast drawn in §1.2: also a Kronecker
 factorization per layer, but of the Fisher, needing the network's
-structure and samples from its predictive distribution. LIT-768 is the
+structure and samples from its predictive distribution. [LIT-768](../literature.d/LIT-768.md) is the
 record's account of that curvature family. The LM1B model is the
-Transformer of LIT-008. The baselines include Adam (LIT-001).
+Transformer of [LIT-008](../literature.d/LIT-008.md). The baselines include Adam ([LIT-001](../literature.d/LIT-001.md)).
 
-Its descendants in the record are SOAP (LIT-157), which shows Shampoo at
+Its descendants in the record are SOAP ([LIT-157](../literature.d/LIT-157.md)), which shows Shampoo at
 the 1/2 power is Adafactor in Shampoo's eigenbasis and runs Adam there
-instead, and Distributed Shampoo (LIT-158), Meta's sharded implementation.
-The Shampoo of LIT-462's depth sweeps, "Shampoo-AdamW", carries an AdamW
+instead, and Distributed Shampoo ([LIT-158](../literature.d/LIT-158.md)), Meta's sharded implementation.
+The Shampoo of [LIT-462](../literature.d/LIT-462.md)'s depth sweeps, "Shampoo-AdamW", carries an AdamW
 graft that this paper does not have.
 
 ## Recommendations
@@ -185,7 +186,7 @@ graft that this paper does not have.
   weak as an empirical claim about deep networks (C3). *Applies when:*
   each dimension is small enough to root, about 1,200 in this paper
 - **R2** — Amortize the root computation over many steps. *Strength:*
-  none from this paper (C5). LIT-157 reports that this degrades Shampoo at
+  none from this paper (C5). [LIT-157](../literature.d/LIT-157.md) reports that this degrades Shampoo at
   360M–660M, so it should not be taken from here as safe
 - **R3** — Above a dimension threshold, fall back to a diagonal factor for
   that dimension only, keeping the others full. *Strength:* none measured
@@ -196,14 +197,14 @@ graft that this paper does not have.
 **No practice cites this paper, and none should take it as its source for
 an empirical claim.** Its evidence is the theorem. Its experiments are
 small, single-run and unquantified. What the record cites about Shampoo
-comes from its descendants, LIT-157 and LIT-158, and the readings below
+comes from its descendants, [LIT-157](../literature.d/LIT-157.md) and [LIT-158](../literature.d/LIT-158.md), and the readings below
 check those citations against the original.
 
-**SOTA-165** (matrix preconditioning as a class) is where this paper
+**[SOTA-165](../practices.d/SOTA-165.md)** (matrix preconditioning as a class) is where this paper
 belongs, as the origin of one branch, and it is **evidence for the class's
 cost argument and nothing more**: it shows why a factored matrix
 preconditioner is affordable (C1, cost), not that it trains deep networks
-faster at scale. Two sentences of SOTA-165 are incomplete against it.
+faster at scale. Two sentences of [SOTA-165](../practices.d/SOTA-165.md) are incomplete against it.
 "Shampoo and SOAP do it by approximating a second-moment matrix and
 inverting it" understates what Shampoo does: it applies an inverse
 *fractional* root, -1/4 per side, and that exponent is the content.
@@ -211,48 +212,48 @@ The Members list names Muon and SOAP but not Shampoo, whose original is
 now in the record, and whose memoryless form reduces to Muon's step (see
 Method).
 
-**SOTA-168** (SOAP instead of Shampoo) reads "Shampoo at the 1/2 power" as
+**[SOTA-168](../practices.d/SOTA-168.md)** (SOAP instead of Shampoo) reads "Shampoo at the 1/2 power" as
 the object SOAP improves. That variant is not this paper's. The original
 exponent is -1/4 per side, -1/2k in general, derived from the regret bound.
-SOTA-168's own claim is about LIT-157's comparison and is not wrong, but a
+[SOTA-168](../practices.d/SOTA-168.md)'s own claim is about [LIT-157](../literature.d/LIT-157.md)'s comparison and is not wrong, but a
 reader meeting "Shampoo" there should know it means a later variant. Its
 failure-mode section ("eigendecompose less often… degrades performance")
 **contradicts** this paper's C5 ("almost no impact on accuracy"). C5 is
-unmeasured and LIT-157's is a measurement, so the record's position is the
-right one. The disagreement is worth a line in SOTA-168, because the 2018
+unmeasured and [LIT-157](../literature.d/LIT-157.md)'s is a measurement, so the record's position is the
+right one. The disagreement is worth a line in [SOTA-168](../practices.d/SOTA-168.md), because the 2018
 sentence is the one an implementer is likely to have read.
 
-**LIT-158** describes Shampoo as "a coarse Kronecker-product approximation
+**[LIT-158](../literature.d/LIT-158.md)** describes Shampoo as "a coarse Kronecker-product approximation
 to full-matrix AdaGrad" in the AdaGrad family. That is correct (§1.2,
 Lemma 8). Strictly, the factored matrix is an upper bound on full AdaGrad's
 statistic up to 1/r, not an approximation with a stated error.
 
-**LIT-157** is correct about this paper as far as it goes. Its "about 20%
+**[LIT-157](../literature.d/LIT-157.md)** is correct about this paper as far as it goes. Its "about 20%
 better than Shampoo" compares against a later implementation of Shampoo,
 not this paper's TensorFlow optimizer, so it is not a measurement of the
 2018 algorithm.
 
-**LIT-768** says KFAC and Shampoo are "not the same object", and that the
+**[LIT-768](../literature.d/LIT-768.md)** says KFAC and Shampoo are "not the same object", and that the
 tutorial "supplies no comparison". This paper supplies one, qualitatively
 and without an experiment (§1.2, C8): K-FAC factors the Fisher of a
 generative model using the network's structure, Shampoo factors the
 gradient's own second moments knowing only tensor shapes. That agrees with
-LIT-768's reading and is now in the record.
+[LIT-768](../literature.d/LIT-768.md)'s reading and is now in the record.
 
-**THEORY-024** says "the record recommends both" muP and Shampoo, citing
-SOTA-143 and SOTA-168. SOTA-168 recommends SOAP *instead of* Shampoo, so
+**[THEORY-024](../theory.d/THEORY-024.md)** says "the record recommends both" muP and Shampoo, citing
+[SOTA-143](../practices.d/SOTA-143.md) and [SOTA-168](../practices.d/SOTA-168.md). [SOTA-168](../practices.d/SOTA-168.md) recommends SOAP *instead of* Shampoo, so
 the record recommends no form of Shampoo itself. The theory's mathematical
 claim is untouched. The record's arithmetic in Method adds a fact it can
 use: memoryless Shampoo at this paper's -1/4 exponent is exactly
-orthogonalization. Whether the "Shampoo" of LIT-438 §4.1 is the
+orthogonalization. Whether the "Shampoo" of [LIT-438](../literature.d/LIT-438.md) §4.1 is the
 accumulating algorithm here or that memoryless form was not checked from
 this reading. It matters, because the accumulation is what this paper's
 theorem is about.
 
-**SOTA-001** (Adam as the default) is not moved. The comparison with Adam
-(LIT-001) is a curve on models of at most 13.5M parameters.
+**[SOTA-001](../practices.d/SOTA-001.md)** (Adam as the default) is not moved. The comparison with Adam
+([LIT-001](../literature.d/LIT-001.md)) is a curve on models of at most 13.5M parameters.
 
-**SOTA-144, SOTA-275, SOTA-276, THEORY-037 and LIT-462** name
+**[SOTA-144](../practices.d/SOTA-144.md), [SOTA-275](../practices.d/SOTA-275.md), [SOTA-276](../practices.d/SOTA-276.md), [THEORY-037](../theory.d/THEORY-037.md) and [LIT-462](../literature.d/LIT-462.md)** name
 "Shampoo-AdamW" as one optimizer under which depth transfer holds. That is
 a grafted descendant, and nothing in this paper bears on it.
 
@@ -279,7 +280,7 @@ a grafted descendant, and nothing in this paper bears on it.
 
 ## Open questions
 
-- At what scale does the delayed-root claim (C5) stop holding? LIT-157
+- At what scale does the delayed-root claim (C5) stop holding? [LIT-157](../literature.d/LIT-157.md)
   says it fails at 360M–660M. This paper's 20–100 steps on 10M-parameter
   models is the only other data point, and it is unmeasured
 - Is the -1/4 exponent right outside the convex case? SOAP's equivalence

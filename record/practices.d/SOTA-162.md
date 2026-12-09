@@ -69,7 +69,7 @@ Two properties, and both are the kind that usually fail:
 Reported at no overhead in training time for its parallel heads, for
 code and natural language alike (DeepSeek-style sequential heads, K = 3,
 cost 26% more matmul FLOPs per token and 21% lower throughput than
-next-token training at 1.2B in LIT-tmp0vi0r's Table 5); strongest on generative benchmarks, with 13B models solving 12% more
+next-token training at 1.2B in [LIT-tmp0vi0r](../literature.d/LIT-tmp0vi0r.md)'s Table 5); strongest on generative benchmarks, with 13B models solving 12% more
 HumanEval and 17% more MBPP than comparable next-token models. Small
 algorithmic tasks suggest the mechanism: multi-token prediction favours
 induction heads.

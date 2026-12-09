@@ -168,8 +168,7 @@ compression in Tao et al.'s design, to BPE reaching only T of about 3 to
 4.5, and to evaluation context matched in tokens. H-Net ([LIT-679](../literature.d/LIT-679.md)) is
 cited as one of the hierarchical models that "can surpass" subword
 models with enough compute. The paper's instrument, the Byte Latent
-Transformer ([ARXIV-2412.09871](https://arxiv.org/abs/2412.09871)), from the same group, is not in the
-record. SuperBPE ([ARXIV-2503.13423](https://arxiv.org/abs/2503.13423)) is not in the record either.
+Transformer ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md)), from the same group, has since been filed. SuperBPE ([ARXIV-2503.13423](https://arxiv.org/abs/2503.13423)) is not in the record either.
 
 ## Recommendations
 

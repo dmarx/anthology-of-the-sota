@@ -20,7 +20,7 @@ keywords:
 - 'enwik8'
 implementations: []
 summary: >-
-  Yu (2025), ARXIV-2502.17910. Starts a 10M-parameter GPT on 92 characters
+  Yu (2025), [ARXIV-2502.17910](https://arxiv.org/abs/2502.17910). Starts a 10M-parameter GPT on 92 characters
   and grows the vocabulary five times, to 18,276, by merging runs of
   tokens the current model predicts with low, falling entropy, then keeps
   training from the checkpoint. On enwik8 it scores 1.3764 bits per
@@ -32,7 +32,7 @@ summary: >-
 
 # LIT-tmpkekwi: Scaling LLM Pre-training with Vocabulary Curriculum
 
-Fangyuan Yu (2025), Temus, sole author, ARXIV-2502.17910, submitted
+Fangyuan Yu (2025), Temus, sole author, [ARXIV-2502.17910](https://arxiv.org/abs/2502.17910), submitted
 25 February 2025 as a preprint "under review". The paper says it releases
 code; the text gives no address.
 
@@ -91,15 +91,15 @@ code; the text gives no address.
 **Filed as the record's only paper in which the vocabulary changes during
 one training run, and as weak evidence that it helps.** The record's other
 vocabulary papers choose one vocabulary per run and vary it across runs.
-Tao et al. (LIT-tmpps3wh), whom this paper cites for the
+Tao et al. ([LIT-tmpps3wh](LIT-tmpps3wh.md)), whom this paper cites for the
 point that the best vocabulary grows with model size, fit that choice
-across budgets. Limisiewicz et al. (LIT-tmpr73ij) vary bytes per token at fixed
+across budgets. Limisiewicz et al. ([LIT-tmpr73ij](LIT-tmpr73ij.md)) vary bytes per token at fixed
 compute. This paper holds model size fixed at 10M and grows the vocabulary
 in time, so it says nothing about how the best vocabulary moves with
-compute. Read in full: NOTE-tmpijzez.
+compute. Read in full: [NOTE-tmpijzez](../notes.d/NOTE-tmpijzez.md).
 
 **The comparison is within a vocabulary, the scaling claim is not.**
-Schaeffer et al. (LIT-tmps8wjj) show that an untrained model's bits per byte is
+Schaeffer et al. ([LIT-tmps8wjj](LIT-tmps8wjj.md)) show that an untrained model's bits per byte is
 (tokens per byte) × log₂ V, which differs by tokenizer. Here the
 curriculum and its baseline are scored at the same vocabulary size, and
 an entropy-guided vocabulary needs a trained model to exist, so the
@@ -111,7 +111,7 @@ is 14.16 divided by the characters per token, which the paper does not
 report. It is confounded besides with parameters, context in characters
 and text seen, all of which grow with the vocabulary.
 
-**What the abstract and title claim beyond the body** (DP-010). "Scaling
+**What the abstract and title claim beyond the body** ([DP-010](../../docs/design-principles.md#dp-10)). "Scaling
 LLM pre-training" is one 10M model on a cleaned enwik8, the first 100MB
 of an English Wikipedia dump. "Log-linear scaling gains relative to vocabulary size" is a gain that rises to 11K and
 then falls. The "optimal computation allocation pattern" is Table 2's

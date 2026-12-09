@@ -169,7 +169,7 @@ N-Grammer (Roy et al., 2022), neither in the record. Motivated by Tao et
 al., arXiv 2407.13623, on scaling vocabulary with model size, which is
 being filed beside this note. The dense baselines follow OLMo 2 ([LIT-154](../literature.d/LIT-154.md)).
 The MoE baselines follow OLMoE (not in the record). The MTP arms are
-Gloeckle et al. ([LIT-163](../literature.d/LIT-163.md)) and DeepSeek-V3 ([LIT-160](../literature.d/LIT-160.md)). BLT is acknowledged as
+Gloeckle et al. ([LIT-163](../literature.d/LIT-163.md)) and DeepSeek-V3 ([LIT-160](../literature.d/LIT-160.md)). BLT ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md)) is acknowledged as
 concurrent work using n-gram hash embeddings on bytes. Engram ([LIT-tmpco7id](../literature.d/LIT-tmpco7id.md))
 is the next design in the line: it adds a context-aware gate and a
 convolution, reads the table at layer 2 instead of the input, and in its

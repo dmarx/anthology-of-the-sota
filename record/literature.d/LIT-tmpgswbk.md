@@ -114,7 +114,7 @@ ICML 2025 (PMLR 267). No code release is named.
 
 ## Standing in the anthology
 
-**Filed as the earliest n-gram input-memory paper in the record, and the
+**Filed as the earliest token-level n-gram input-memory paper in the record (BLT, [LIT-tmpqo6u9](LIT-tmpqo6u9.md), put hashed byte n-gram embeddings into a byte encoder six weeks earlier), and the
 one that frames it as vocabulary.** Engram ([LIT-tmpco7id](LIT-tmpco7id.md)) names
 OverEncoding as the n-gram embedding work before it. Its §3.2 ran
 OverEncoding as the baseline for adding memory on top of a fixed 3B MoE,

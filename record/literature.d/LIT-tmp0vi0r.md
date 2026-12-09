@@ -31,7 +31,7 @@ compared_against:
 - LIT-160
 - LIT-163
 summary: >-
-  Teoh (2026), ARXIV-2610.38331. The MTP cross-entropy gradient at a head
+  Teoh (2026), [ARXIV-2610.38331](https://arxiv.org/abs/2610.38331). The MTP cross-entropy gradient at a head
   splits exactly into a KL term toward the model's own next-token
   distribution and a residual. Soft-MTP drops the residual from the heads
   and trunk with a stop-gradient trick that costs nothing measurable. On
@@ -45,7 +45,7 @@ summary: >-
 
 # LIT-tmp0vi0r: Multi-Token Prediction Done Right
 
-Jayden Teoh, MIT (2026), single author, ARXIV-2610.38331, submitted 28
+Jayden Teoh, MIT (2026), single author, [ARXIV-2610.38331](https://arxiv.org/abs/2610.38331), submitted 28
 October 2026, v2 23 November 2026. Code at github.com/JaydenTeoh/Soft-MTP.
 
 ## Key takeaways
@@ -120,18 +120,18 @@ October 2026, v2 23 November 2026. Code at github.com/JaydenTeoh/Soft-MTP.
 
 **Filed as a change to the MTP objective, and as the record's second
 controlled MTP-versus-NTP measurement, which it was not trying to be.** It
-extends DeepSeek-V3's sequential MTP (LIT-160): every main-body run uses
+extends DeepSeek-V3's sequential MTP ([LIT-160](LIT-160.md)): every main-body run uses
 that module and its shared output head, Algorithm 1 is written for it, and
 Soft-MTP changes only which gradient reaches it. It also extends Gloeckle
-et al. (LIT-163), whose auxiliary MTP objective, and K = 3 choice, the
+et al. ([LIT-163](LIT-163.md)), whose auxiliary MTP objective, and K = 3 choice, the
 decomposition starts from. The paper says the analysis applies to parallel
 heads as well. Both are also what it measured itself against. Standard
 DeepSeek-style MTP is the baseline at all four scales. Gloeckle's parallel
 heads are compared once, in one 332M pair of loss curves (Appendix C).
-Read in full: NOTE-tmpppds0.
+Read in full: [NOTE-tmpppds0](../notes.d/NOTE-tmpppds0.md).
 
-**The comparison against standard MTP is controlled and small** (DP-005,
-DP-010). Same data, steps, optimizer and parameters, so the method is
+**The comparison against standard MTP is controlled and small** ([DP-005](../../docs/design-principles.md#dp-5),
+[DP-010](../../docs/design-principles.md#dp-10)). Same data, steps, optimizer and parameters, so the method is
 ablated, not just adopted. But every arm is one run, and most of the gaps
 are of a size seed variance could produce. At the two smaller scales that
 covers the zero-shot gains (+0.07, +0.08) and the NTP loss gains (0.002,
@@ -146,16 +146,16 @@ curve. The SNR gap goes from 4.1× to 4.6×, and the NTP-loss gain from
 at λ = 1.0 gave worse NTP perplexity than plain next-token training at every
 scale from 167M to 1.2B. It gave worse zero-shot accuracy below 1.2B, and
 it cost 26% more FLOPs per token. The paper reads this as "consistent with
-Gloeckle et al.", and the trend does fit LIT-163's claim that the benefit
+Gloeckle et al.", and the trend does fit [LIT-163](LIT-163.md)'s claim that the benefit
 grows with size: standard MTP's zero-shot gap to NTP is −0.58, −0.41, −0.32
 and +0.05. It also fits the Over-Tokenized Transformer's null at 260M
-active (LIT-tmpgswbk). It is not compute-matched, since the MTP arms run
+active ([LIT-tmpgswbk](LIT-tmpgswbk.md)). It is not compute-matched, since the MTP arms run
 more FLOPs on the same tokens. The weight of 1.0 is heavier than
-DeepSeek-V4's 0.3 then 0.1 (NOTE-361). The λ sweep in Figure 5 has no NTP
+DeepSeek-V4's 0.3 then 0.1 ([NOTE-361](../notes.d/NOTE-361.md)). The λ sweep in Figure 5 has no NTP
 arm, so whether a lighter weight closes the perplexity gap is not shown.
 
 **The future of MTP is raised and left open** (§7). The paper notes that
-DeepSeek-V4.1-Flash (LIT-tmpqqtcd) dropped MTP for a separately trained
-drafter, and asks whether post-trained drafters such as EAGLE-3 (LIT-185)
+DeepSeek-V4.1-Flash ([LIT-tmpqqtcd](LIT-tmpqqtcd.md)) dropped MTP for a separately trained
+drafter, and asks whether post-trained drafters such as EAGLE-3 ([LIT-185](LIT-185.md))
 work as well on a model never trained to predict ahead. It runs no such
 comparison.

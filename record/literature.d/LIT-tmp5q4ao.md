@@ -35,6 +35,9 @@ summary: >-
   pass, one example per step. On RCV1 test error is 0.044 against RDA's 0.051
   (ECAT). On MNIST, Passive-Aggressive beats it, 0.062 against 0.066. The
   full-matrix version is analysed and never run. No neural network appears.
+extended_by:
+- LIT-Kingma-2014-001
+- LIT-tmpq1m62
 ---
 
 # LIT-tmp5q4ao: Adaptive Subgradient Methods for Online Learning and Stochastic Optimization
@@ -69,7 +72,7 @@ COLT 2010. The paper that named AdaGrad.
 - **The proof rests on the proximal term never shrinking.** §2 assumes
   ψ_t+1 ≥ ψ_t, and the bound telescopes because s_t only grows (Eq. 14).
   An accumulator that forgets, as an exponential average does, breaks
-  exactly that step. That is the defect LIT-018 later found in Adam's proof
+  exactly that step. That is the defect [LIT-018](LIT-018.md) later found in Adam's proof
 - **Full-matrix AdaGrad** (§4, Theorem 7, Corollary 11): H_t = δI + G_t^½
   with G_t = Σ g gᵀ, regret O(‖x*‖₂ tr(G_T^½)), lower than diagonal when
   some rotation makes the gradients sparse. The paper calls it
@@ -106,14 +109,14 @@ COLT 2010. The paper that named AdaGrad.
 ## Standing in the anthology
 
 **Filed as the origin of per-coordinate adaptive step sizes, and as a paper
-about convex online learning.** Adam (LIT-001) took its per-parameter scaling
+about convex online learning.** Adam ([LIT-001](LIT-001.md)) took its per-parameter scaling
 from here and replaced the sum with an exponential average. The record's
-note on Distributed Shampoo (LIT-158) describes Shampoo as a
+note on Distributed Shampoo ([LIT-158](LIT-158.md)) describes Shampoo as a
 Kronecker-factored approximation to the full-matrix algorithm of §4, which
 this paper analyses and never runs.
-Read in full: NOTE-tmpeya9i.
+Read in full: [NOTE-tmpeya9i](../notes.d/NOTE-tmpeya9i.md).
 
-**What the abstract omits** (DP-010). "Significantly simplifies setting a
+**What the abstract omits** ([DP-010](../../docs/design-principles.md#dp-10)). "Significantly simplifies setting a
 learning rate" is a property of the bound: the stepsize that minimizes it is
 D∞/√2, which needs the domain's ℓ∞ diameter. The experiments still tune it.
 ImageNet cross-validates "the choice of initial stepsize for each algorithm"

@@ -61,6 +61,10 @@ over Adam: how often to recompute the preconditioner.
 The obvious way to make Shampoo affordable is to eigendecompose less often.
 That degrades performance, and worse the less often you do it — so the
 efficiency knob and the quality knob are the same knob, turned opposite ways.
+The original Shampoo paper ([LIT-tmpq1m62](../literature.d/LIT-tmpq1m62.md)) says the opposite, that
+recomputing roots every 20–100 steps had "almost no impact on accuracy",
+but that sentence is unmeasured and on models of about 10M parameters;
+[LIT-157](../literature.d/LIT-157.md)'s is a measurement.
 
 SOAP escapes it by continuing to update the second-moment running average in
 the current, slowly-rotating basis, which is what Adam does anyway. The stale

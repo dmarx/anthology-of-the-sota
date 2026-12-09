@@ -14,6 +14,7 @@ summary: >-
   AdaGrad is analysed and never run. Read in full, appendices included.
 ---
 
+<!-- inactive-ok-file: SOTA-286, THEORY-045 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-tmpeya9i: Adaptive Subgradient Methods for Online Learning and Stochastic Optimization
 
 Read in full from the JMLR PDF as extracted text: seven sections,
@@ -179,13 +180,13 @@ independent, propose "a very similar" algorithm and analyse it by
 competitive ratio. None of these is in the record. AROW and
 Passive-Aggressive are the baselines.
 
-Downstream, Adam (LIT-001) keeps the per-coordinate scaling and
-replaces the sum with an exponential average, and AMSGrad (LIT-018)
+Downstream, Adam ([LIT-001](../literature.d/LIT-001.md)) keeps the per-coordinate scaling and
+replaces the sum with an exponential average, and AMSGrad ([LIT-018](../literature.d/LIT-018.md))
 locates Adam's convergence failure in exactly that replacement. Distributed
-Shampoo (LIT-158) describes Shampoo as a Kronecker-factored approximation to
+Shampoo ([LIT-158](../literature.d/LIT-158.md)) describes Shampoo as a Kronecker-factored approximation to
 the full-matrix algorithm of §4, applied block by block, which is close to
 the block-diagonal interpolation of Corollary 12. The Shampoo paper itself
-is being filed separately. Wager et al. (LIT-396) relate dropout's
+is being filed separately. Wager et al. ([LIT-396](../literature.d/LIT-396.md)) relate dropout's
 regularizer to a close relative of AdaGrad.
 
 ## Recommendations
@@ -206,20 +207,20 @@ regularizer to a close relative of AdaGrad.
 ## Bearing on the record
 
 **It is the origin, not the evidence, for the record's adaptive-optimizer
-practices.** SOTA-001 says "Adam combines AdaGrad's per-parameter scaling
+practices.** [SOTA-001](../practices.d/SOTA-001.md) says "Adam combines AdaGrad's per-parameter scaling
 with RMSProp's decaying average". That is a correct account of lineage,
-and it is adoption in DP-005's sense: this paper's evidence for
+and it is adoption in [DP-005](../../docs/design-principles.md#dp-5)'s sense: this paper's evidence for
 per-coordinate scaling is linear models trained one example at a time, and
 nothing in it bears on Adam as a default for neural networks. The sentence
-that follows in SOTA-001, "insensitive to gradient scale and so usable
+that follows in [SOTA-001](../practices.d/SOTA-001.md), "insensitive to gradient scale and so usable
 without the per-problem tuning SGD with momentum needs", is the
 abstract's C5 in a later form. Here it is unsupported: every experiment
-tunes the stepsize. SOTA-003's "the main practical argument for adaptive
-methods" rests on Adam's §2.1 (LIT-001), not on this paper, and nothing here
+tunes the stepsize. [SOTA-003](../practices.d/SOTA-003.md)'s "the main practical argument for adaptive
+methods" rests on Adam's §2.1 ([LIT-001](../literature.d/LIT-001.md)), not on this paper, and nothing here
 changes it.
 
-**It confirms the reading that LIT-018 and its note NOTE-073 give of
-AdaGrad.** NOTE-073 says Adagrad, "which accumulates without forgetting,
+**It confirms the reading that [LIT-018](../literature.d/LIT-018.md) and its note [NOTE-073](NOTE-073.md) give of
+AdaGrad.** [NOTE-073](NOTE-073.md) says Adagrad, "which accumulates without forgetting,
 does not have" Adam's failure, and uses Adagrad's immunity as the control
 for its C3. That is right, and this paper shows why: §2 assumes ψ_t+1 ≥ ψ_t,
 and Theorem 5's divergence terms telescope only because s_t never
@@ -227,22 +228,22 @@ decreases (Eq. 14). An exponential average violates the assumption the
 proof states. This is evidence, a proof, in the convex online setting both
 papers share.
 
-**It is the theoretical root of SOTA-165, and only the theoretical one.**
-SOTA-165 recommends matrix preconditioning over entrywise scaling on the
-strength of LIT-156's tuned comparison and LIT-157's equivalence. Corollary
+**It is the theoretical root of [SOTA-165](../practices.d/SOTA-165.md), and only the theoretical one.**
+[SOTA-165](../practices.d/SOTA-165.md) recommends matrix preconditioning over entrywise scaling on the
+strength of [LIT-156](../literature.d/LIT-156.md)'s tuned comparison and [LIT-157](../literature.d/LIT-157.md)'s equivalence. Corollary
 11 is the first statement of why the class should win: full-matrix regret
 is lower when a rotation makes the gradients sparse. But this paper never
 runs the full-matrix algorithm and judges it confined to "a few thousand
-dimensions" (§5). It is a reason to expect SOTA-165, not evidence for it.
-LIT-158's and LIT-768's description of Shampoo as an approximation to
+dimensions" (§5). It is a reason to expect [SOTA-165](../practices.d/SOTA-165.md), not evidence for it.
+[LIT-158](../literature.d/LIT-158.md)'s and [LIT-768](../literature.d/LIT-768.md)'s description of Shampoo as an approximation to
 full-matrix AdaGrad agrees with §4 and Corollary 12.
 
-**It does not move the generalization argument.** LIT-476 (§3.3), with
-THEORY-045 and SOTA-286 after it, proposes that adaptive optimizers
+**It does not move the generalization argument.** [LIT-476](../literature.d/LIT-476.md) (§3.3), with
+[THEORY-045](../theory.d/THEORY-045.md) and [SOTA-286](../practices.d/SOTA-286.md) after it, proposes that adaptive optimizers
 generalize worse. This paper's test errors favour AdaGrad over RDA and
 FOBOS, but on convex linear models after one pass, where regret converts
 into a generalization bound. That is a different regime, and it is neither
-evidence for the argument nor against it. Likewise SOTA-221's tuned Adagrad
+evidence for the argument nor against it. Likewise [SOTA-221](../practices.d/SOTA-221.md)'s tuned Adagrad
 at batch 16K (55.4% top-1) is a measurement this paper's batch-of-one
 experiments cannot speak to.
 

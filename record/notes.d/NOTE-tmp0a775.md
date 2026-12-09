@@ -15,6 +15,7 @@ summary: >-
   arXiv v7, appendix included.
 ---
 
+<!-- inactive-ok-file: SOTA-286, SOTA-439, THEORY-045 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-tmp0a775: Optimizing Neural Networks with Kronecker-factored Approximate Curvature
 
 Read in full from the arXiv v7 PDF (8 June 2020) as extracted text:
@@ -180,11 +181,11 @@ block-diagonal Kronecker form, TONGA and Ollivier (2013) for per-unit
 blocks, and Grosse and Salakhutdinov's FANG (2015) for the graphical-model
 view. Povey et al. (2015) developed a concurrent Kronecker method with the
 empirical Fisher. None of these is in the record. The baseline is
-Sutskever et al. (2013), not in the record either. In the record, LIT-768
+Sutskever et al. (2013), not in the record either. In the record, [LIT-768](../literature.d/LIT-768.md)
 teaches this approximation and extends it to the GGN and empirical Fisher
-under both flattening conventions. LIT-746 implements it, and LIT-401 uses
+under both flattening conventions. [LIT-746](../literature.d/LIT-746.md) implements it, and [LIT-401](../literature.d/LIT-401.md) uses
 its eigenvalue-corrected descendant. Shampoo (arXiv 1802.09568, filed
-alongside this note) and SOAP (LIT-157) are later Kronecker
+alongside this note) and SOAP ([LIT-157](../literature.d/LIT-157.md)) are later Kronecker
 preconditioners built from the gradient rather than from activations and
 backpropagated outputs.
 
@@ -200,7 +201,7 @@ backpropagated outputs.
   trust-region λ. *Strength:* weak (C10)
 - **R3**: Estimate the output-gradient factor with targets sampled from
   the model, not with the training labels. *Strength:* unsupported by this
-  paper (C9). LIT-768 shows the two give different matrices, and neither
+  paper (C9). [LIT-768](../literature.d/LIT-768.md) shows the two give different matrices, and neither
   paper compares them in training
 - **R4**: Refresh the factor inverses every few tens of steps rather than
   every step. *Strength:* weak. §8 reports "only a modest decrease in the
@@ -211,10 +212,10 @@ backpropagated outputs.
 
 ## Bearing on the record
 
-**Four documents say a paper tested K-FAC when it did not.** LIT-476,
-its reading NOTE-225, and SOTA-286 all list K-FAC with Adam's second
+**Four documents say a paper tested K-FAC when it did not.** [LIT-476](../literature.d/LIT-476.md),
+its reading [NOTE-225](NOTE-225.md), and [SOTA-286](../practices.d/SOTA-286.md) all list K-FAC with Adam's second
 moment and HesScale as preconditioners for the local-volume estimator that
-"all work well and similarly". LIT-768 repeats the claim in its standing.
+"all work well and similarly". [LIT-768](../literature.d/LIT-768.md) repeats the claim in its standing.
 The local-volume paper (arXiv 2501.18812, checked at v1 and v2) tests naïve, full
 Hessian, diag(H), HesScale and Adam's first and second moments. It cites
 this paper once, for the relation between the loss Hessian and the
@@ -225,40 +226,40 @@ axis-aligned nor full. Listing it among the winners erases the distinction
 the finding rests on. It is evidence about nothing in this paper, and it
 should come out of all four documents.
 
-**LIT-768 cites this paper's approximation correctly, with one missing
+**[LIT-768](../literature.d/LIT-768.md) cites this paper's approximation correctly, with one missing
 line.** Its account of the factorization, the sampled Fisher with one
 sample, the restriction to fully-connected layers and the warning
 against the empirical Fisher matches §3, §5 and footnote 3. Its sentence
 "nothing here measures whether KFAC trains faster than anything" is true
 of the tutorial. The measurement now in the record is this paper's
-autoencoder comparison, and LIT-768's standing could say so. Its exact
+autoencoder comparison, and [LIT-768](../literature.d/LIT-768.md)'s standing could say so. Its exact
 cases do not contradict §3's statement that the factorization will not be
 exact "under any realistic set of assumptions". They are test oracles,
-and SOTA-439 already says the tests cannot exercise a varying
+and [SOTA-439](../practices.d/SOTA-439.md) already says the tests cannot exercise a varying
 nonlinearity. This paper's Figure 2 measures exactly that case, on one
 small tanh network.
 
-**SOTA-439 is not moved.** It tests factor computation, and this paper
+**[SOTA-439](../practices.d/SOTA-439.md) is not moved.** It tests factor computation, and this paper
 proposes no such test. It sources nothing there.
 
-**SOTA-165 gains its oldest member and no evidence.** K-FAC fits its
+**[SOTA-165](../practices.d/SOTA-165.md) gains its oldest member and no evidence.** K-FAC fits its
 title, a matrix rather than entrywise preconditioner, but this paper
 compares against Nesterov SGD, not AdamW, on 2006 autoencoders. It is also
-an example of the unequal-tuning pattern SOTA-165's source LIT-156
+an example of the unequal-tuning pattern [SOTA-165](../practices.d/SOTA-165.md)'s source [LIT-156](../literature.d/LIT-156.md)
 describes. The baseline's batch was chosen from a few candidates, while
 K-FAC got a batch schedule built around its own noise sensitivity, so
-the arms differ in more than the optimizer. SOTA-001 is not moved either.
+the arms differ in more than the optimizer. [SOTA-001](../practices.d/SOTA-001.md) is not moved either.
 
-**SOTA-221 gets one early, weak instance.** Its claim is that past the
+**[SOTA-221](../practices.d/SOTA-221.md) gets one early, weak instance.** Its claim is that past the
 batch where an optimizer stalls, the fix is the optimizer's conditioning.
 Figure 9 shows a curvature-preconditioned optimizer turning batch size
 into per-iteration progress superlinearly while Nesterov SGD barely
 gains. It is one autoencoder, training error, batches of 2,000 to 6,000
-and curves only. That is consistent with SOTA-221 and too thin to source
-it. NOTE-144's remark that "other optimizers (KFAC) may extend" the
+and curves only. That is consistent with [SOTA-221](../practices.d/SOTA-221.md) and too thin to source
+it. [NOTE-144](NOTE-144.md)'s remark that "other optimizers (KFAC) may extend" the
 perfect-scaling regime points to the same figure.
 
-**THEORY-045 stands as written.** Its sentence that "axis-aligned
+**[THEORY-045](../theory.d/THEORY-045.md) stands as written.** Its sentence that "axis-aligned
 approximations" of the Fisher do better is what the local-volume paper
 tested. The wrong K-FAC line is in the documents above, not in the
 theory. The idea it quotes from §3.3 of that paper, that adaptive
@@ -297,7 +298,7 @@ error only.
   use, and in networks with attention or normalization, which the paper
   does not cover?
 - What does the sampled-versus-empirical Fisher choice cost in training?
-  The paper asserts an answer and LIT-768 shows the matrices differ, but
+  The paper asserts an answer and [LIT-768](../literature.d/LIT-768.md) shows the matrices differ, but
   neither runs the comparison
 - Is the factored damping better than exact Tikhonov, and why? §6.3
   leaves it "somewhat mysterious"

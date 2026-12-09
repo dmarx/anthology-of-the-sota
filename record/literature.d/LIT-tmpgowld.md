@@ -28,7 +28,7 @@ implementations:
 compared_against:
 - LIT-003
 summary: >-
-  Schmidt et al. (EMNLP 2024), ARXIV-2402.18376. 18 tokenizer variants, each
+  Schmidt et al. (EMNLP 2024), [ARXIV-2402.18376](https://arxiv.org/abs/2402.18376). 18 tokenizer variants, each
   trained into a 350M MPT model at vocabularies of 32,768, 40,960 and
   49,152 for about 200B Pile tokens, one run per cell, scored on ten 5-shot
   multiple-choice tasks (random 32%). Variants change the vocabulary
@@ -45,7 +45,7 @@ summary: >-
 
 Craig W. Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan,
 Yuval Pinter and Chris Tanner (2024), Kensho Technologies, Harvard, Ben-Gurion
-University and MIT, ARXIV-2402.18376. First submitted 28 February 2024. Read at
+University and MIT, [ARXIV-2402.18376](https://arxiv.org/abs/2402.18376). First submitted 28 February 2024. Read at
 v2 (7 October 2024), the EMNLP 2024 version. PathPiece, the vocabularies and
 all model weights are public.
 
@@ -125,14 +125,14 @@ all model weights are public.
 **Filed as the record's test of compression as an account of why a
 tokenizer works, and as a controlled comparison of BPE with its
 alternatives.** It compares itself against byte-pair encoding as Sennrich
-et al. introduced it (LIT-003), using HuggingFace's implementation, and
+et al. introduced it ([LIT-003](LIT-003.md)), using HuggingFace's implementation, and
 finds BPE in the top group of five at 350M, statistically level with
 Unigram, WordPiece and PathPiece's own best variant. The paper's own
-tokenizer is not better than BPE. That is the evidence SOTA-007 has for
+tokenizer is not better than BPE. That is the evidence [SOTA-007](../practices.d/SOTA-007.md) has for
 BPE as a default: nothing beat it, at small scale and in English. Read in
-full: NOTE-tmpqduhd.
+full: [NOTE-tmpqduhd](../notes.d/NOTE-tmpqduhd.md).
 
-**What the abstract compresses** (DP-010). "We find this hypothesis not to
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "We find this hypothesis not to
 be the case" rests on a correlation across 54 models that differ in two or
 three stages at once. The authors name the confounds (§5.3). The experiment
 that holds everything but token count fixed is in Appendix E.1: the
@@ -156,7 +156,7 @@ and the authors note a 1.3B checkpoint that is unaccountably poor (Appendix
 D). It is reported in a table and called noise.
 
 **How it sits beside the compute-optimal compression result.** Limisiewicz
-et al. (LIT-tmpr73ij) vary compression with the tokenizer's construction
+et al. ([LIT-tmpr73ij](LIT-tmpr73ij.md)) vary compression with the tokenizer's construction
 held fixed and find a loss minimum near four bytes per token at matched
 compute. This paper varies the construction and lets compression follow.
 The two are compatible. This one bounds that one: compression is one

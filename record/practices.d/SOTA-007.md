@@ -60,7 +60,9 @@ frequent adjacent pair, stop at a chosen vocabulary size. Frequent words end
 up as single tokens, rare ones decompose into pieces, and **nothing is ever
 out of vocabulary** because the character level is always available underneath.
 That property — open vocabulary at a bounded size — is why almost every model in
-this record tokenises this way. The exception is H-Net ([LIT-679](../literature.d/LIT-679.md)), a
+this record tokenises this way. One exception is BLT ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md)),
+which matches a 128k BPE model at 8B and 4.5T bytes, FLOP-matched, by one
+point of average from one pair of runs. The other is H-Net ([LIT-679](../literature.d/LIT-679.md)), a
 byte-level model that learns its own chunk boundaries. At matched data and
 FLOPs it ties a BPE Transformer with one stage of chunking and beats it with
 two on downstream average, up to 1.3B-equivalent FLOPs and at twice the wall-clock
@@ -81,7 +83,7 @@ at 6.16 is worse than BPE at every budget from 1e19 to 2e21 ([LIT-tmpr73ij](../l
 whose constants are contested. Compression is not the whole of it:
 across 54 models of 350M, BPE, Unigram and WordPiece were statistically
 level and token count correlated with accuracy at r = +0.24, the wrong
-sign (LIT-tmpgowld). BPE is a default nothing in the record has beaten at
+sign ([LIT-tmpgowld](../literature.d/LIT-tmpgowld.md)). BPE is a default nothing in the record has beaten at
 small scale in English, not a measured best. Smaller means
 the reverse, plus worse handling of anything the merges did not reach.
 

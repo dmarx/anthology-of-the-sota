@@ -91,7 +91,7 @@ embedding rows and disable merges, so their embedding cost is BPE's.
 ## Conditions
 
 - **An optimum over compression, not a ranking of tokenizers.** Schmidt
-  et al. (LIT-tmpgowld) vary algorithm, pre-tokenization and segmentation
+  et al. ([LIT-tmpgowld](../literature.d/LIT-tmpgowld.md)) vary algorithm, pre-tokenization and segmentation
   across 54 models of 350M, single runs, and find corpus token count
   correlates with downstream accuracy at r = +0.24, the wrong sign for
   "fewer tokens is better". On one BPE vocabulary, re-segmenting by

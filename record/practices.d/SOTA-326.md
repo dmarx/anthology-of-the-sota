@@ -11,7 +11,17 @@ promote_when: >-
   single runs, with most placement differences under a point. A second paper
   that adopts one early table without ablating it does not count.
 title: 'Add n-gram embedding memory as one table read early in the network, on top of the expert budget rather than in place of experts'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Engram (LIT-tmpco7id), the paper the Qwen report took its gate and
+    allocation protocol from, is now in the record. It ran the same
+    expert-for-table trade and found downstream gains where Qwen found
+    none, so the second instruction is contested and SOTA-tmpeitjy
+    recommends the opposite. Its placement sweep agrees with the first
+    instruction. Instructions and status unchanged.
 tags:
 - model-architecture
 - systems-optimization
@@ -20,17 +30,18 @@ source:
 - LIT-152
 introduced_by:
 - LIT-152
-consensus: unreplicated
+contested_by:
+- LIT-tmpco7id
+consensus: contested
 consensus_note: >-
-  Unreplicated for the instruction as stated: only one group has published
-  the placement and budget ablations. The broader idea, capacity in
-  deterministically addressed tables held off the accelerator, has several
-  independent adopters. Google ships a token-keyed version (Gemma 3n,
-  Gemma 4 E2B/E4B), RWKV-8 has DeepEmbed, and the report cites Cheng et
-  al.'s conditional-memory lookup for the n-gram form and for offloading.
-  That is adoption, not evidence for this practice (DP-005), and none of
-  those sources is in the record except Gemma 3n's documentation
-  (LIT-545).
+  Contested on the second instruction. DeepSeek's Engram paper
+  (LIT-tmpco7id) traded experts for table parameters at a fixed total, as
+  LIT-152 did, and found gains on all 27 benchmarks where Qwen found none.
+  Both groups agree on the loss optimum, and on putting the table early.
+  Both are single runs. The broader idea, capacity in deterministically
+  addressed tables held off the accelerator, has independent adopters:
+  Gemma 3n and Gemma 4 E2B/E4B (token-keyed, LIT-545) and RWKV-8's
+  DeepEmbed. That is adoption, not evidence for this practice (DP-005).
 implementations:
 - Qwen3.8-Flash-Next
 summary: >-
@@ -42,7 +53,11 @@ summary: >-
   benchmark. Grown on top of the budget, the table keeps lowering loss after
   downstream accuracy has flattened. Layer 2 is a systems choice: the
   host-memory prefetch overlaps layer 1.
+explained_by:
+- THEORY-tmpyj4as
 ---
+
+<!-- inactive-ok-file: SOTA-tmpeitjy — Proposed, filed from Engram as the opposite of this practice's second instruction; cited as the contesting practice -->
 
 # SOTA-326: Add n-gram embedding memory as one table read early in the network, on top of the expert budget rather than in place of experts
 
@@ -78,6 +93,12 @@ single 51B-parameter table at layer 2.
 | layers 2 + 15 | 1.541 | 47.01 |
 | layers 2 + 25 | 1.540 | 47.75 |
 
+Engram ([LIT-tmpco7id](../literature.d/LIT-tmpco7id.md), §6.2) agrees, on a 3B MoE with a 1.6B table. Its
+sweep of a single table found layer 2 best (loss 1.770, against 1.808
+with no table), and worse the deeper it went. Splitting the same budget
+over layers 2 and 6 gave 1.768, which that paper calls "even better" and
+which is well inside single-run noise.
+
 Adding a table is worth about 2.5 points of average. *Where* it goes is worth
 well under one point, and the report reads that correctly: "No single depth
 regime consistently dominates", and "a single N-gram embedding layer is
@@ -89,10 +110,20 @@ latency.
 **Do not pay for it with experts.** Holding the total parameter count fixed
 and removing experts to fund the table (Table 8), loss is lowest at a 10×
 vocabulary (25% of parameters): 1.197 against 1.202. That matches the
-allocation sweet spot the report attributes to earlier work. Out-of-domain
+allocation sweet spot Engram reported ([LIT-tmpco7id](../literature.d/LIT-tmpco7id.md), §3.1). Out-of-domain
 perplexity barely moves, and the report finds "no clear improvement over
 the MoE-only baseline" downstream. The table and the experts are not
 substitutes. The table is capacity you add, not capacity you reallocate.
+
+**This instruction is contested.** Engram ([LIT-tmpco7id](../literature.d/LIT-tmpco7id.md), Table 1) made
+the same trade at 26.7B total and 3.8B active parameters. It cut routed
+experts from 72 to 55 for a 5.7B-parameter table, and scored higher than
+the pure-MoE model on all 27 benchmarks, 15 of them by 2 to 5 points.
+[SOTA-tmpeitjy](SOTA-tmpeitjy.md) files that as the opposite recommendation. The two runs
+differ in training length (about 69 tokens per active parameter there,
+300 here), backbone (mHC with per-branch gating there, Gated-DeltaNet
+hybrid here) and benchmark suite. Neither reports seeds. Nothing in either
+paper says which difference decides it.
 
 **Expect loss to overstate the gain as the table grows.** Adding table
 parameters on top (Table 9), loss falls steadily from 20× to 200× of the
@@ -111,13 +142,17 @@ benchmarks. Choose its size on the benchmarks you care about, not on loss.
   placements, are the size single-seed noise often reaches
 - **The table trains on Adam with weight decay off**, while the key/value
   projection that reads it trains on Muon with the rest of the matrices
-  (§3.1). The report gives no reason for this. A plausible one is that
-  decoupled weight decay shrinks every row at every step, including the
-  many rows no batch reads
+  (§3.1). The report gives no reason for this. Engram ([LIT-tmpco7id](../literature.d/LIT-tmpco7id.md),
+  Table 5) uses the same split, with a 5× learning rate on the table, and
+  gives no reason either. A plausible one is that decoupled weight decay
+  shrinks every row at every step, including the many rows no batch reads
 - **Parameter-efficiency tricks did not help.** Token normalization to
   compress the vocabulary, uneven allocation across n-gram orders and
   frequency-based partitioning were all tried with "no consistent
-  performance gains"
+  performance gains". The vocabulary compression is Engram's tokenizer
+  compression. Engram ([LIT-tmpco7id](../literature.d/LIT-tmpco7id.md), §6.2) found removing it among the
+  three largest regressions in loss, on its 3B ablation model. The two
+  results disagree, and neither reports seeds
 
 ## What this does not say
 

@@ -148,15 +148,15 @@ must sit in one stage or the KV must be sent across stages (§2.3).
 
 ## Connections
 
-CLA is MQA (LIT-024) applied across depth, and is tested against GQA
-(LIT-100) baselines. The paper's related work names DeepSeek-V2's MLA
-(LIT-174) and YOCO (Sun et al., 2024, not in the record) as concurrent
+CLA is MQA ([LIT-024](../literature.d/LIT-024.md)) applied across depth, and is tested against GQA
+([LIT-100](../literature.d/LIT-100.md)) baselines. The paper's related work names DeepSeek-V2's MLA
+([LIT-174](../literature.d/LIT-174.md)) and YOCO (Sun et al., 2024, not in the record) as concurrent
 work; YOCO shares one cache across the whole upper half of the network,
 the far end of the axis CLA samples at 2, 3 and 4. Sliding-window
-attention (Child et al., LIT-225) is cited as a sequence-axis
-alternative. Linformer (LIT-529) also shares key and value projection
+attention (Child et al., [LIT-225](../literature.d/LIT-225.md)) is cited as a sequence-axis
+alternative. Linformer ([LIT-529](../literature.d/LIT-529.md)) also shares key and value projection
 parameters across layers, but shares the compression weights, not the
-cached activations. DeepSeek-V4.1-Flash (LIT-tmpqqtcd) cites this paper
+cached activations. DeepSeek-V4.1-Flash ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)) cites this paper
 as prior work for its layer-shared sparse attention. Gemma 4 (LIT-tmp6ag2m) ships
 cross-layer KV sharing in its two smallest models, at ratios it gives as
 20/35 and 18/42, and, as filed, without an ablation. The filing reads the
@@ -182,7 +182,7 @@ to 4 measured here cannot be told.
 
 ## Bearing on the record
 
-- **SOTA-tmpih9oi** (share the global KV cache across groups of layers in
+- **[SOTA-tmpih9oi](../practices.d/SOTA-tmpih9oi.md)** (share the global KV cache across groups of layers in
   a sparse-attention model): **evidence for the ingredient, none for the
   practice.** Its `introduced_by:` comment and consensus note say Cross-
   Layer Attention is "not in the record"; it now is. Its Conditions say
@@ -190,7 +190,7 @@ to 4 measured here cannot be told.
   cross-layer KV sharing, which the paper does not test". This paper is
   that test, in dense attention: sharing between two adjacent layers costs
   +0.04 to +0.05 perplexity at 1–3B and 2K. It does not reach what
-  SOTA-tmpih9oi recommends. V4.1-Flash shares across groups of six and
+  [SOTA-tmpih9oi](../practices.d/SOTA-tmpih9oi.md) recommends. V4.1-Flash shares across groups of six and
   twenty layers; here sharing factors 3 and 4 were already worse than 2
   at equal cache (C3), and nothing larger was tried. No sparse attention,
   no indexer, so nothing about Reindex against Reuse. No long context, so
@@ -200,29 +200,29 @@ to 4 measured here cannot be told.
   that re-reads the shared cache saves footprint, not reads, though a
   sparse layer reads only its top-k anyway. Its promotion condition is
   unchanged
-- **SOTA-109** (prefer GQA to MQA or MHA): **a qualification, not a
+- **[SOTA-109](../practices.d/SOTA-109.md)** (prefer GQA to MQA or MHA): **a qualification, not a
   contradiction.** The paper's recommended recipe is MQA plus CLA2, and
   its GQA-plus-CLA2 rows were at best level with MQA-plus-CLA2 at the same
   cache (C4). So once layer sharing is on the table, the paper's best
   point at a fixed cache is an MQA model. It never compares plain GQA with
-  plain MQA at equal cache, which is the comparison SOTA-109 rests on, and
+  plain MQA at equal cache, which is the comparison [SOTA-109](../practices.d/SOTA-109.md) rests on, and
   in Table 1 GQA2 and GQA4 sit between MQA and MHA in both cache and
-  perplexity, as SOTA-109 says. SOTA-109's long-context condition (LIT-801:
+  perplexity, as [SOTA-109](../practices.d/SOTA-109.md) says. [SOTA-109](../practices.d/SOTA-109.md)'s long-context condition ([LIT-801](../literature.d/LIT-801.md):
   fewer KV heads extended worse) names the risk CLA would add to, and this
   paper never trains past 2K
-- **SOTA-023, SOTA-024** (multi-query attention, both Superseded by
-  SOTA-109): the paper builds on the design they recommended and does not
+- **[SOTA-023](../practices.d/SOTA-023.md), [SOTA-024](../practices.d/SOTA-024.md)** (multi-query attention, both Superseded by
+  [SOTA-109](../practices.d/SOTA-109.md)): the paper builds on the design they recommended and does not
   bear on their retirement
-- **SOTA-147** (MLA): no comparison. MLA is named only as concurrent work.
+- **[SOTA-147](../practices.d/SOTA-147.md)** (MLA): no comparison. MLA is named only as concurrent work.
   The paper says CLA is orthogonal to MHA, GQA and MQA; it does not test
   CLA on a latent cache, though V4.1-Flash ships that combination. Like
-  NOTE-tmpnk0r0, this paper adds an axis SOTA-147's "two answers"
+  [NOTE-tmpnk0r0](NOTE-tmpnk0r0.md), this paper adds an axis [SOTA-147](../practices.d/SOTA-147.md)'s "two answers"
   paragraph does not have
-- **SOTA-228** (partition for where the bottleneck is): consistent. That
+- **[SOTA-228](../practices.d/SOTA-228.md)** (partition for where the bottleneck is): consistent. That
   practice says decode at large batch and long context is dominated by
   loading the KV cache. CLA leaves that per-step load unchanged (C8) and
   helps by letting more of it fit
-- **SOTA-403** (share attention parameters across layers, not FFN ones):
+- **[SOTA-403](../practices.d/SOTA-403.md)** (share attention parameters across layers, not FFN ones):
   no bearing. That is weight sharing for parameter count; CLA shares
   activations to shrink a cache, and its sharing layers have no KV
   weights at all. Neither result says anything about the other
@@ -262,5 +262,5 @@ to 4 measured here cannot be told.
   That decides whether the larger groups V4.1-Flash uses are expected to
   cost more
 - Does CLA stack with a latent cache (MLA) or with sequence compression
-  without compounding loss, as the three-axis framing of LIT-tmpqqtcd
+  without compounding loss, as the three-axis framing of [LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)
   assumes?

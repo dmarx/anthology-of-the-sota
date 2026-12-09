@@ -27,7 +27,7 @@ compared_against:
 - LIT-100
 - LIT-174
 summary: >-
-  Figliolia et al. (2025), ARXIV-2510.04476, Zyphra. Down-project queries, keys and values
+  Figliolia et al. (2025), [ARXIV-2510.04476](https://arxiv.org/abs/2510.04476), Zyphra. Down-project queries, keys and values
   and run the whole attention in the latent, with two causal convolutions on
   q and k, so parameters, KV cache and attention FLOPs all shrink by the
   compression factor. One run per arm. 1B dense on 300B tokens, KV cache at
@@ -42,7 +42,7 @@ summary: >-
 # LIT-tmpqt9fd: Compressed Convolutional Attention: Efficient Attention in a Compressed Latent Space
 
 Figliolia, Alonso, Iyer, Anthony and Millidge (Zyphra, 2025),
-ARXIV-2510.04476, submitted 6 October 2025, read at v2 (16 March 2026).
+[ARXIV-2510.04476](https://arxiv.org/abs/2510.04476), submitted 6 October 2025, read at v2 (16 March 2026).
 Zyphra later built ZAYA1-8B on it (arXiv 2605.05365).
 
 ## Key takeaways
@@ -94,19 +94,19 @@ Zyphra later built ZAYA1-8B on it (arXiv 2605.05365).
 
 **Filed as the record's first attention that compresses compute as well
 as cache, and as its first third-party comparison of MLA with GQA.** It
-compares CCA against multi-head attention (LIT-008), trained as the
-uncompressed baseline in every table. It compares against GQA (LIT-100) at
+compares CCA against multi-head attention ([LIT-008](LIT-008.md)), trained as the
+uncompressed baseline in every table. It compares against GQA ([LIT-100](LIT-100.md)) at
 matched parameters and matched KV cache. At 1B dense, GQA at 1/4 of MHA's
 cache matched MHA's loss exactly (2.297) and averaged a point lower on the
-benchmarks. It compares against MLA (LIT-174), built as DeepSeek describes
+benchmarks. It compares against MLA ([LIT-174](LIT-174.md)), built as DeepSeek describes
 it, with a decoupled RoPE key shared across heads. At the same cache and
 parameter count MLA trained to the highest loss of the five (2.321), while
 matching MHA's benchmark average. That is one run per arm at 1B, from a
 group proposing a rival design. It is still the only MLA-against-GQA
-comparison at matched conditions the record holds. LIT-174's own numbers
+comparison at matched conditions the record holds. [LIT-174](LIT-174.md)'s own numbers
 are against a dense 67B, and the MoE changes there as well.
 
-**What the abstract compresses** (DP-010). "CCGQA consistently outperforms
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "CCGQA consistently outperforms
 both GQA and MLA at equal KV-cache compression on dense and MoE models"
 rests on two comparisons, one dense and one MoE, single runs, and the MoE
 one has no numbers. The dense CCGQA also is not described consistently. §III.A
@@ -134,4 +134,4 @@ scales. Testing how CCA performs ... on larger scales would be important to
 verify or falsify this hypothesis." Every quality result here is at or
 below 1.5B parameters. ZAYA1-8B (arXiv 2605.05365) is that test only if it
 compares CCA against an alternative. A Zyphra model shipping Zyphra's
-attention is adoption (DP-005). Read in full: NOTE-tmp4ayoe.
+attention is adoption ([DP-005](../../docs/design-principles.md#dp-5)). Read in full: [NOTE-tmp4ayoe](../notes.d/NOTE-tmp4ayoe.md).

@@ -32,7 +32,7 @@ implementations:
 - huggingface.co/apple/OpenELM
 - github.com/apple/corenet
 summary: >-
-  Mehta et al. (2024), ARXIV-2404.14619, Apple. Decoder-only models at 270M,
+  Mehta et al. (2024), [ARXIV-2404.14619](https://arxiv.org/abs/2404.14619), Apple. Decoder-only models at 270M,
   450M, 1.1B and 3B, trained on about 1.5T tokens of a 1.8T public mixture,
   that vary heads and FFN width linearly with depth (narrow near the input,
   wide near the output). The layer-wise scaling is never compared with a
@@ -46,7 +46,7 @@ summary: >-
 
 # LIT-tmp6li53: OpenELM: An Efficient Language Model Family with Open Training and Inference Framework
 
-Mehta et al. (2024), Apple, ARXIV-2404.14619, submitted 22 April 2024.
+Mehta et al. (2024), Apple, [ARXIV-2404.14619](https://arxiv.org/abs/2404.14619), submitted 22 April 2024.
 Code in CoreNet, weights on Hugging Face. The first author is also the
 first author of DeLighT, the paper the layer-wise scaling is taken from
 ("also referred as block-wise scaling in [30]").
@@ -127,15 +127,15 @@ first author of DeLighT, the paper the layer-wise scaling is taken from
 
 **Filed as the precedent cited for varying capacity layer by layer, and
 filed to say what kind of precedent it is.** It is adoption, not evidence
-(DP-005). The model ships layer-wise scaling and reports that the model
+([DP-005](../../docs/design-principles.md#dp-5)). The model ships layer-wise scaling and reports that the model
 beats others; it does not test the allocation against the uniform
 transformer it defines in the same paragraph. The allocation also comes
 from the first author's own earlier paper, so the adoption is not
 independent of the proposal. A reader who wants to know whether
 narrow-early, wide-late allocation helps a language model will not find
-the answer here. Read in full: NOTE-tmp2ycq7.
+the answer here. Read in full: [NOTE-tmp2ycq7](../notes.d/NOTE-tmp2ycq7.md).
 
-**What the abstract omits** (DP-010). "2.36% improvement in accuracy
+**What the abstract omits** ([DP-010](../../docs/design-principles.md#dp-10)). "2.36% improvement in accuracy
 compared to OLMo" is percentage points of a five-task average with one
 task at chance and one task supplying most of the gap. It is measured
 across models that differ in tokens, data, depth and tokenizer, with only

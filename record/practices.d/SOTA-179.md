@@ -16,7 +16,14 @@ consensus_note: >-
   through Llama 3 and everything since, on no mechanism at all until this
   paper supplied one.
 title: "Truncate the rotary encoding's low frequencies rather than rescaling its base"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Gemma 4 (LIT-tmp6ag2m) recorded as the first adopter: same
+    organization, no comparison, and combined with a raised base. Status
+    unchanged.
 tags:
 - representation-and-encoding
 date: '2026-09-08'
@@ -24,7 +31,8 @@ source:
 - LIT-210
 introduced_by:
 - LIT-210
-implementations: []
+implementations:
+- Gemma 4
 summary: >-
   Barbero et al. (2024), [LIT-210](../literature.d/LIT-210.md) — RoPE's high frequencies build positional
   attention heads and its low frequencies carry semantics that provably
@@ -103,10 +111,16 @@ before.
 
 ## Conditions, and why this is Proposed
 
-One group, one paper, 2B, and no adopter. The comparison a reader most wants
+One group, one paper, 2B. The one adopter, Gemma 4 ([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)), ships
+p = 0.25 on every global layer at up to 31B. That is the same
+organization, it reports no comparison, and it also raises the global
+base to 1M, so it truncates *and* rescales rather than choosing between
+them. That is adoption, not evidence ([DP-005](../../docs/design-principles.md#dp-5)), and it does not meet the
+`promote_when` in spirit even where it meets it in letter. The comparison a reader most wants
 — p-RoPE against a base-rescaled RoPE at long context and matched tuning —
 is not in the paper, which compares at fixed short-context validation.
 
 ## Known implementations
 
-- None. The field does the blunt version.
+- Gemma 4 ([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)): p = 0.25 on global layers, combined with a 1M
+  base. Most of the field still does the blunt version.

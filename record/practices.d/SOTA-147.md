@@ -13,7 +13,7 @@ consensus_note: >-
   recommending it slightly ahead of the field on the strength of the
   production numbers.
 title: 'Compress the KV cache into one shared latent vector instead of sharing key and value heads'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-09-07'
@@ -25,6 +25,13 @@ history:
     already carried them, so nothing is lost and the `emerging` reading is
     now countable against a list that means one thing. Neither the status
     nor the recommendation moves.
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Records that MLA shares one rotary key across heads, that the 42.5%
+    training-cost figure compares a dense model with an MoE, and the one
+    matched MLA-against-GQA comparison in the record (LIT-tmpqt9fd, single
+    runs at 1B). Status and recommendation unchanged.
 tags:
 - attention-techniques
 date: '2026-09-07'
@@ -66,8 +73,9 @@ project back up when attention runs. The cache stops scaling with head count
 at all.
 
 The distinction worth holding is what each gives up. GQA gives up head
-diversity in the keys and values. MLA keeps every head distinct and gives up
-storing them uncompressed. Neither gives up exact attention over all
+diversity in the keys and values. MLA keeps the content part of every head
+distinct, shares one rotary key across all heads, and gives up storing
+them uncompressed. Neither gives up exact attention over all
 positions — which is what separates both of them from the linear-attention
 line ([SOTA-132](SOTA-132.md), [SOTA-135](SOTA-135.md)), where a fixed-size
 recurrent state gives up exactness itself.
@@ -76,7 +84,13 @@ recurrent state gives up exactness itself.
 
 Against the same team's dense 67B ([LIT-174](../literature.d/LIT-174.md)):
 **93.3% smaller KV cache**, 5.76× maximum generation throughput, 42.5% lower
-training cost.
+training cost. That comparison changes the dense model into a
+mixture-of-experts as well as changing the attention, so the training-cost
+figure is not MLA's. Counted per token, MLA's training and prefill
+attention FLOPs are about MHA's, slightly higher ([LIT-tmpqt9fd](../literature.d/LIT-tmpqt9fd.md), Table II).
+The one matched comparison of MLA against GQA in the record is that
+paper's Table III, single runs at 1B: MLA has the worse loss (2.321
+against 2.297) and the better benchmark average (58.2 against 57.2).
 
 Then four generations of adoption rather than one result:
 

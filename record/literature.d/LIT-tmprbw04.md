@@ -22,7 +22,7 @@ extends:
 compared_against:
 - LIT-100
 summary: >-
-  Brandon, Mishra et al. (2024), ARXIV-2405.12981. Cross-Layer Attention:
+  Brandon, Mishra et al. (2024), [ARXIV-2405.12981](https://arxiv.org/abs/2405.12981). Cross-Layer Attention:
   pairs of adjacent layers share one KV cache (CLA2), stacked on MQA. One run
   per configuration, Llama-like models trained from scratch on SlimPajama at
   2K context. With tuned learning rates, MQA-CLA2 halves the cache for +0.04
@@ -35,7 +35,7 @@ summary: >-
 # LIT-tmprbw04: Reducing Transformer Key-Value Cache Size with Cross-Layer Attention
 
 Brandon, Mishra, Nrusimha, Panda and Ragan-Kelley (2024), MIT CSAIL and
-MIT-IBM Watson AI Lab, ARXIV-2405.12981, submitted 21 May 2024. William
+MIT-IBM Watson AI Lab, [ARXIV-2405.12981](https://arxiv.org/abs/2405.12981), submitted 21 May 2024. William
 Brandon and Mayank Mishra are equal first authors. Published at NeurIPS
 2024. The record read arXiv v1, which is marked "Preprint. Under review".
 
@@ -92,18 +92,18 @@ Brandon and Mayank Mishra are equal first authors. Published at NeurIPS
 ## Standing in the anthology
 
 **Filed as the record's source for sharing the KV cache across layers in
-a dense-attention model**, the axis DeepSeek-V4.1-Flash (LIT-tmpqqtcd)
-names third and builds CSA2 on. Read in full: NOTE-tmp98sfp.
+a dense-attention model**, the axis DeepSeek-V4.1-Flash ([LIT-tmpqqtcd](LIT-tmpqqtcd.md))
+names third and builds CSA2 on. Read in full: [NOTE-tmp98sfp](../notes.d/NOTE-tmp98sfp.md).
 
-It extends Shazeer's multi-query attention (LIT-024), and says so:
+It extends Shazeer's multi-query attention ([LIT-024](LIT-024.md)), and says so:
 "take Multi-Query Attention a step further" by sharing KV heads between
 layers as MQA shares them between query heads. Its recommended recipe is
 CLA2 on top of MQA, and every tuned comparison in the paper is MQA with
-and without CLA2. It also ran GQA (LIT-100) as a baseline. In the 1B
+and without CLA2. It also ran GQA ([LIT-100](LIT-100.md)) as a baseline. In the 1B
 sweep GQA4 and GQA2 at head dimension 128 sit between MHA and MQA, and
 adding CLA2 to GQA was less consistent than adding it to MQA (§3.2.1).
 
-**What the abstract compresses** (DP-010). "Nearly the same accuracy as
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "Nearly the same accuracy as
 unmodified MQA" holds in the tuned runs: +0.04 and +0.05 perplexity. The
 larger Pareto margins (0.21 to 0.48) are against a *smaller-head* MQA
 at the same cache, and come from the untuned sweep, where every model

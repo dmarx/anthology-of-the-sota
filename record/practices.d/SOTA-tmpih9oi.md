@@ -21,17 +21,21 @@ source:
 introduced_by:
 # The combination (share the cache across layers, but decouple that from
 # sharing the top-k selection) is this paper's, and it says so in §2.3. Its
-# parts are older and none is in the record: Cross-Layer Attention (Brandon
-# et al., 2024) for sharing KV between adjacent layers, YOCO (Sun et al.,
+# parts are older. Cross-Layer Attention (LIT-tmprbw04) for sharing KV
+# between adjacent layers is in the record, as SOTA-tmp0qhqj. YOCO (Sun et al.,
 # 2024) for projecting the upper half's KV from the lower half, and
 # IndexCache (Bai et al., 2026) for reusing top-k indices across layers.
 - LIT-tmpqqtcd
+extends:
+- SOTA-tmp0qhqj
 consensus: unreplicated
 consensus_note: >-
   One model from one lab, DeepSeek-V4.1-Flash (LIT-tmpqqtcd). The
-  ingredients have earlier proposals (Cross-Layer Attention, YOCO,
-  IndexCache, YOIO, HySparse), none of them in the record. A search of the
-  record for cross-layer KV sharing found no other report that ships it.
+  ingredients have earlier proposals. Cross-Layer Attention (LIT-tmprbw04)
+  is in the record; YOCO, IndexCache, YOIO and HySparse are not. Gemma 4
+  E2B and E4B (LIT-tmp6ag2m) ship plain cross-layer sharing in dense
+  attention, also without ablation. No other report in the record ships
+  the sparse-attention form.
   Its predecessor DeepSeek-V4 (LIT-139) keeps a cache per attention
   layer.
 implementations:
@@ -111,7 +115,13 @@ stress-test.
 
 - **A sparse-attention model with a learned indexer** ([SOTA-138](SOTA-138.md)). Reindex
   needs an indexer to rescore with. In a dense-attention model this reduces
-  to plain cross-layer KV sharing, which the paper does not test
+  to plain cross-layer KV sharing, which [LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md) does not test.
+  Cross-Layer Attention ([LIT-tmprbw04](../literature.d/LIT-tmprbw04.md)) does, at 1–3B and 2K context:
+  sharing between pairs of layers costs about 0.04 perplexity at a tuned
+  learning rate, and groups of three or four were already worse than
+  pairs at equal cache. That is [SOTA-tmp0qhqj](SOTA-tmp0qhqj.md), which this practice extends
+  to groups of six and twenty. No measurement in the record covers groups
+  that large without an indexer
 - **The local window stays per layer.** Every layer keeps its own 128-token
   sliding-window KV computed from its own hidden state. Sharing the global
   cache without that branch is a different design

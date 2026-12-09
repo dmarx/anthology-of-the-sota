@@ -152,20 +152,20 @@ architectures.
 ## Connections
 
 The layer-wise scaling is DeLighT's block-wise scaling (Mehta et al.,
-2020), not in the record. The building blocks are GQA (LIT-100), RMSNorm
-(LIT-023), SwiGLU (LIT-030), RoPE (LIT-045) and FlashAttention (LIT-074).
-Optimization is AdamW (LIT-012) with a cosine schedule from SGDR
-(LIT-006), sharded with FSDP (LIT-083). The PILE (LIT-426) is one data
+2020), not in the record. The building blocks are GQA ([LIT-100](../literature.d/LIT-100.md)), RMSNorm
+([LIT-023](../literature.d/LIT-023.md)), SwiGLU ([LIT-030](../literature.d/LIT-030.md)), RoPE ([LIT-045](../literature.d/LIT-045.md)) and FlashAttention ([LIT-074](../literature.d/LIT-074.md)).
+Optimization is AdamW ([LIT-012](../literature.d/LIT-012.md)) with a cosine schedule from SGDR
+([LIT-006](../literature.d/LIT-006.md)), sharded with FSDP ([LIT-083](../literature.d/LIT-083.md)). The PILE ([LIT-426](../literature.d/LIT-426.md)) is one data
 source; RefinedWeb, RedPajama and Dolma are not in the record.
-Instruction tuning uses DPO (LIT-169) or statistical rejection sampling
-(not in the record); PEFT uses LoRA (LIT-046) and DoRA (not in the
+Instruction tuning uses DPO ([LIT-169](../literature.d/LIT-169.md)) or statistical rejection sampling
+(not in the record); PEFT uses LoRA ([LIT-046](../literature.d/LIT-046.md)) and DoRA (not in the
 record). The main baseline, OLMo 1, is not in the record; its successor
-OLMo 2 (LIT-154) is, and is the record's other fully open recipe.
+OLMo 2 ([LIT-154](../literature.d/LIT-154.md)) is, and is the record's other fully open recipe.
 
 The closest work in the record on how to shape a model at fixed size is
-Kaplan et al. (LIT-028), who found width, depth and heads to have
+Kaplan et al. ([LIT-028](../literature.d/LIT-028.md)), who found width, depth and heads to have
 "minimal effects within a wide range" on upstream loss, and Cramming
-(LIT-681), which tried funnel, deep-narrow, wide and FFN-every-k shapes
+([LIT-681](../literature.d/LIT-681.md)), which tried funnel, deep-narrow, wide and FFN-every-k shapes
 and found them all within about 0.1 MLM loss at a one-GPU budget. Neither
 tests a per-layer ramp, and OpenELM tests nothing to set against them.
 
@@ -192,12 +192,12 @@ tests a per-layer ramp, and OpenELM tests nothing to set against them.
 **On per-layer budget allocation, the record has no practice, and this
 paper cannot source one.** Nothing in practices.d recommends varying
 width, heads or FFN size across depth. It is adoption with no ablation,
-by the scheme's own author (DP-005). A practice on it would need DeLighT
+by the scheme's own author ([DP-005](../../docs/design-principles.md#dp-5)). A practice on it would need DeLighT
 itself, read for whether it ablates block-wise scaling, or a later
 controlled comparison. Filing one from OpenELM would be filing a design
 choice as a finding.
 
-**SOTA-419** says that at a fixed budget, reshaping at constant size buys
+**[SOTA-419](../practices.d/SOTA-419.md)** says that at a fixed budget, reshaping at constant size buys
 nothing in loss, and that the changes worth making are the ones that cut
 step time. OpenELM neither supports nor contradicts the first half: it
 reshapes and does not measure the reshape. It does illustrate the second
@@ -207,39 +207,39 @@ OLMo's 203 (Table 7a). Neither the per-token learning effect nor the
 step-time effect of the reshape is isolated. This is adoption, not
 evidence, on either side.
 
-**SOTA-190, SOTA-125 and SOTA-322**, the record's practices on depth
+**[SOTA-190](../practices.d/SOTA-190.md), [SOTA-125](../practices.d/SOTA-125.md) and [SOTA-322](../practices.d/SOTA-322.md)**, the record's practices on depth
 against width and heads, are not moved. OpenELM-1.1B is deeper and
 narrower than OLMo-1.2B (28 layers to 16 by the record's reading of
 Table 8's norm counts), but depth is not varied within the paper.
 
-**SOTA-081** (operator fusion for small operations) gains a concrete,
+**[SOTA-081](../practices.d/SOTA-081.md)** (operator fusion for small operations) gains a concrete,
 controlled measurement. Table 8 swaps only the normalization in the same
 model on the same GPU: OLMo loses 16% of generation throughput to an
 unfused RMSNorm, and OpenELM gains 23% from Apex's. That is evidence for
 the practice, on one GPU and one prompt, and it is a cleaner number than
 the paper's headline.
 
-**SOTA-311** (evaluate a search on held-out tasks) gets a second
+**[SOTA-311](../practices.d/SOTA-311.md)** (evaluate a search on held-out tasks) gets a second
 instance. Appendix B selects the instruction-tuning learning rate and
 epoch count, 20 configurations per size, on the average of the very
 suites Table 5 then reports. The 0.74–4.01 point gains are selection
 numbers. That is an instance of the problem, not a measurement of its
 size.
 
-**SOTA-194** (state the composition before crediting the objective) has
+**[SOTA-194](../practices.d/SOTA-194.md)** (state the composition before crediting the objective) has
 an architecture analogue here. The paper credits the allocation for a
 gap measured against models trained on another mixture for twice the
 tokens. The paper does state the composition (Table 2), which is the
 practice's minimum; it does not separate the composition from the
 architecture.
 
-**SOTA-415 and SOTA-408** (checkpoint averaging) gain adoption only: an
+**[SOTA-415](../practices.d/SOTA-415.md) and [SOTA-408](../practices.d/SOTA-408.md)** (checkpoint averaging) gain adoption only: an
 average of five checkpoints at a cosine tail, described as "comparable
 or slightly better", with no number. The asymmetric use of the average,
 for OpenELM and not its baselines, is a comparison defect, not evidence
 about averaging.
 
-**THEORY-020** (middle layers tolerate deletion; the first and last do
+**[THEORY-020](../theory.d/THEORY-020.md)** (middle layers tolerate deletion; the first and last do
 not) is the record's nearest explanation for why layers might deserve
 different budgets. It would point at thinning the middle, not at a
 linear ramp from thin first layers to wide last ones. OpenELM gives no
@@ -248,7 +248,7 @@ mechanism and neither supports nor contradicts it.
 **On open release and reproducibility, the record has no practice** and
 the topic vocabulary has no word for the subject. The paper's
 open-release claims are descriptions of what was published, and nothing
-in the paper reproduces a run from them. LIT-154 (OLMo 2) is the
+in the paper reproduces a run from them. [LIT-154](../literature.d/LIT-154.md) (OLMo 2) is the
 record's other fully open recipe.
 
 ## Limitations
@@ -276,7 +276,7 @@ record's other fully open recipe.
 - At matched parameters, data and tokens, does a narrow-to-wide ramp beat
   a uniform transformer, and by more than seed noise? DeLighT is the place
   to look first
-- Does the ramp's direction matter? THEORY-020 would predict that a
+- Does the ramp's direction matter? [THEORY-020](../theory.d/THEORY-020.md) would predict that a
   model thinned in the middle loses less than one thinned at the input
 - How much of OpenELM's inference slowdown comes from non-uniform layer
   shapes (uneven kernels, no shared configuration) rather than depth and

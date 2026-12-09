@@ -189,8 +189,8 @@ The predecessor is DeepSeek-V4 ([LIT-139](../literature.d/LIT-139.md), [NOTE-361
 window branch, mHC and Muon recipe V4.1 carries over. DSA ([LIT-142](../literature.d/LIT-142.md)) and NSA
 ([LIT-143](../literature.d/LIT-143.md)) are the line its indexer comes from. MLA ([LIT-174](../literature.d/LIT-174.md)) is the
 entry-size axis the paper names first. mHC is [LIT-140](../literature.d/LIT-140.md), and Engram is
-[LIT-tmpco7id](../literature.d/LIT-tmpco7id.md). The layer-axis prior work the paper cites is not in the
-record: Cross-Layer Attention (Brandon et al., 2024), YOCO (Sun et al.,
+[LIT-tmpco7id](../literature.d/LIT-tmpco7id.md). The layer-axis prior work the paper cites is mostly not in
+the record. Cross-Layer Attention is [LIT-tmprbw04](../literature.d/LIT-tmprbw04.md); YOCO (Sun et al.,
 2024), IndexCache (Bai et al., 2026), YOIO (Sun et al., 2026) and HySparse
 (Gao et al., 2026). Nor are DSpark (Cheng et al., 2026a, arXiv 2607.05147),
 SinkGD (Scetbon et al., 2025) and HISA (Xu et al., 2026b), the source of

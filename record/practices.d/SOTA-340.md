@@ -79,9 +79,9 @@ at batch 1, 2.74× at 16 and 1.20× at 128.
 - **Kernel authors' own benchmarks**, on Ampere-class GPUs
 - **Offloaded weights are a different regime.** When the weights stream
   from host memory or disk rather than sitting in HBM, the cost is bytes
-  over PCIe and disk, not the matmul roofline. Sheng et al. (LIT-tmpzq3z5)
+  over PCIe and disk, not the matmul roofline. Sheng et al. ([LIT-tmpzq3z5](../literature.d/LIT-tmpzq3z5.md))
   dequantize 4-bit group-wise weights and KV cache to FP16 before compute,
   so the kernel gains nothing. On OPT-175B on one T4 that still raised
   throughput from 0.69 to 1.12 token/s at an effective batch of 144,
   because the compressed model fit in DRAM and left the disk. The batch
-  ceiling here applies to resident weights (SOTA-tmpqgh9n)
+  ceiling here applies to resident weights ([SOTA-tmpqgh9n](SOTA-tmpqgh9n.md))

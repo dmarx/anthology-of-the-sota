@@ -127,16 +127,16 @@ given up deliberately: the best OPT-175B block takes 11,916 s.
 
 ## Connections
 
-It cites Pope et al. (LIT-110) for multi-chip inference partitioning and
-Orca (LIT-224) for iteration-level scheduling, which it suggests for mixed
+It cites Pope et al. ([LIT-110](../literature.d/LIT-110.md)) for multi-chip inference partitioning and
+Orca ([LIT-224](../literature.d/LIT-224.md)) for iteration-level scheduling, which it suggests for mixed
 prompt lengths (Appendix A.4). Its offloading lineage is ZeRO-Offload and
-ZeRO-Infinity (LIT-367), which it calls training strategies "suboptimal for
+ZeRO-Infinity ([LIT-367](../literature.d/LIT-367.md)), which it calls training strategies "suboptimal for
 inference". It compares against DeepSpeed ZeRO-Inference (Aminabadi et al.,
 2022), Hugging Face Accelerate and Petals (Borzunov et al., 2022), none of
 them in the record as papers. Its quantization is group-wise min–max from
-Q-BERT, and it places itself beside LLM.int8() (LIT-586), GPTQ (LIT-081) and
+Q-BERT, and it places itself beside LLM.int8() ([LIT-586](../literature.d/LIT-586.md)), GPTQ ([LIT-081](../literature.d/LIT-081.md)) and
 Dettmers and Zettlemoyer's 4-bit scaling laws, which it calls concurrent.
-vLLM's PagedAttention (LIT-112) appeared six months later and serves the
+vLLM's PagedAttention ([LIT-112](../literature.d/LIT-112.md)) appeared six months later and serves the
 opposite regime, weights resident.
 
 ## Recommendations
@@ -159,10 +159,10 @@ opposite regime, weights resident.
 
 ## Bearing on the record
 
-R1, with R2 and R3 as its conditions, is filed as SOTA-tmpqgh9n, `Proposed`.
-R4 agrees with SOTA-228's instruction to choose a layout from a cost model,
+R1, with R2 and R3 as its conditions, is filed as [SOTA-tmpqgh9n](../practices.d/SOTA-tmpqgh9n.md), `Proposed`.
+R4 agrees with [SOTA-228](../practices.d/SOTA-228.md)'s instruction to choose a layout from a cost model,
 in a regime that paper does not cover: one GPU, three memory tiers. R3
-bears on SOTA-340, which says weight-only 4-bit buys little at high batch:
+bears on [SOTA-340](../practices.d/SOTA-340.md), which says weight-only 4-bit buys little at high batch:
 that holds when the weights are resident and the matmul is the cost. Here
 the cost is bytes over PCIe and disk, and 4-bit weights plus cache raised
 175B throughput at block 144. That is a condition worth adding there, not
@@ -189,6 +189,6 @@ thin to start one.
   also offloads the KV cache, on real weights and variable prompt lengths?
 - How much of the 4-bit KV cache's accuracy cost is hidden by compressing
   it together with the weights and scoring only perplexity?
-- With grouped-query or latent attention shrinking the cache (SOTA-109,
-  SOTA-147), does the bottleneck return to the weights and change the best
+- With grouped-query or latent attention shrinking the cache ([SOTA-109](../practices.d/SOTA-109.md),
+  [SOTA-147](../practices.d/SOTA-147.md)), does the bottleneck return to the weights and change the best
   placement?

@@ -26,7 +26,7 @@ implementations:
 - github.com/FMInference/FlexGen
 summary: >-
   Sheng, Zheng et al. (Stanford, Berkeley, ETH and others; ICML 2023),
-  ARXIV-2303.06865. Batch generation for a model that does not fit on the
+  [ARXIV-2303.06865](https://arxiv.org/abs/2303.06865). Batch generation for a model that does not fit on the
   GPU: hold the KV cache in CPU memory with the weights, and load each layer
   once for a block of GPU batches instead of once per batch. On one 16 GB
   T4 with OPT-175B, 0.69 token/s at block 32×8 against 0.01 for DeepSpeed
@@ -40,7 +40,7 @@ summary: >-
 # LIT-tmpzq3z5: FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU
 
 Sheng, Zheng, Yuan, Li, Ryabinin, Fu, Xie, Chen, Barrett, Gonzalez, Liang,
-Ré, Stoica and Zhang (2023) — ARXIV-2303.06865. ICML 2023 (PMLR 202). The
+Ré, Stoica and Zhang (2023) — [ARXIV-2303.06865](https://arxiv.org/abs/2303.06865). ICML 2023 (PMLR 202). The
 v2 of 12 June 2023 carries an extended author list compared to the ICML
 version. Code at github.com/FMInference/FlexGen.
 
@@ -90,24 +90,24 @@ version. Code at github.com/FMInference/FlexGen.
 
 ## Standing in the anthology
 
-**Filed as the source of SOTA-tmpqgh9n**, the first practice in the record
+**Filed as the source of [SOTA-tmpqgh9n](../practices.d/SOTA-tmpqgh9n.md)**, the first practice in the record
 about running a model larger than the accelerator. The serving practices
-the record holds, SOTA-105 and SOTA-113, assume the weights are resident
+the record holds, [SOTA-105](../practices.d/SOTA-105.md) and [SOTA-113](../practices.d/SOTA-113.md), assume the weights are resident
 and spend recovered memory on concurrent requests. This paper's regime is
 the other end: the weights stream in from host memory or disk, so the
 thing to amortize is the weight load, and the batch has to be large enough
-to pay for it. It quantifies, for this regime, the observation SOTA-228
-draws from Pope et al. (LIT-110), whom it cites: at large batch the KV
+to pay for it. It quantifies, for this regime, the observation [SOTA-228](../practices.d/SOTA-228.md)
+draws from Pope et al. ([LIT-110](LIT-110.md)), whom it cites: at large batch the KV
 cache outgrows the weights, here 3.8× at OPT-175B.
 
-**The comparison behind the headline is not matched** (DP-010). "69×" and
+**The comparison behind the headline is not matched** ([DP-010](../../docs/design-principles.md#dp-10)). "69×" and
 "100×" (112× in §6.1) are against baselines run in FP16 at batch 1–2 whose
 throughput Table 2 rounds to 0.01 token/s. Table 19 gives 0.008 and 0.006
 for those same baselines at 175B, so the ratios are coarse. The 4-bit
 figures also compare compressed FlexGen with uncompressed baselines: §6
 says the baselines' own quantization was not enabled. The comparison that
 isolates the schedule and placement is the in-runtime ablation (Table 4),
-and it is the one SOTA-tmpqgh9n cites.
+and it is the one [SOTA-tmpqgh9n](../practices.d/SOTA-tmpqgh9n.md) cites.
 
 **What the abstract's "1 token/s" needs.** It is the 4-bit configuration,
 1.12 token/s, at a block latency of 4,072 s. Uncompressed, 175B runs
@@ -125,7 +125,7 @@ generation task is scored. The appendix says compression helps "only for
 large models that need offloading": at 6.7B it lowers throughput in four
 of the six settings reported.
 
-**A connection to Engram (LIT-tmpco7id).** That paper prefetches a 100B
+**A connection to Engram ([LIT-tmpco7id](LIT-tmpco7id.md)).** That paper prefetches a 100B
 n-gram table from host DRAM over PCIe while the first transformer block
 runs, at under 3% throughput cost. It is the same overlap Algorithm 1 uses
 for weights, made cheap because the addresses depend only on token ids.
@@ -133,4 +133,4 @@ Neither ran the other's comparison, so there is no relation to declare.
 The two together say host memory is usable whenever the next read
 is known one layer ahead.
 
-Read — NOTE-tmppgo9u.
+Read — [NOTE-tmppgo9u](../notes.d/NOTE-tmppgo9u.md).

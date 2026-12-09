@@ -85,8 +85,8 @@ source other papers:
 - **[SOTA-115](SOTA-115.md)** (overlap prefill and decode, from [LIT-103](../literature.d/LIT-103.md)) — a direct response
   to the phase asymmetry in R1.
 - **[SOTA-105](SOTA-105.md)** (paged attention, from [LIT-112](../literature.d/LIT-112.md)) — an answer to the 3 TB.
-- **SOTA-tmpqgh9n** (offloaded batch generation, from LIT-tmpzq3z5) — the
-  single-GPU end of the same analysis. Sheng et al. cite LIT-110 and find
+- **[SOTA-tmpqgh9n](SOTA-tmpqgh9n.md)** (offloaded batch generation, from [LIT-tmpzq3z5](../literature.d/LIT-tmpzq3z5.md)) — the
+  single-GPU end of the same analysis. Sheng et al. cite [LIT-110](../literature.d/LIT-110.md) and find
   the KV cache 3.8× OPT-175B's weights at batch 512, so they move it to
   host memory and amortize each weight load over a block of batches.
 

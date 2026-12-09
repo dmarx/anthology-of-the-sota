@@ -1,0 +1,166 @@
+---
+number: 469
+status: Proposed
+formerly:
+- SOTA-tmpcglct
+promote_when: >-
+  A decoder-only language model of 1B parameters or more trained tied and
+  untied at the same non-embedding size and the same tokens, with more than
+  one seed per arm, scored on loss and on named benchmarks, and reported
+  with both the all-in and the non-embedding parameter counts. A model
+  report that ties and compares itself with an untied model from another
+  lab does not count, and neither does an encoder, whose output embedding
+  is thrown away after pre-training.
+title: 'Tie the output projection to the input embedding in a small language model'
+version: 1
+tags:
+- model-architecture
+- tiny-models
+- representation-and-encoding
+date: '2026-12-09'
+source:
+# LIT-882 is the original controlled comparison (word-level LSTMs).
+# LIT-876 repeats it on a transformer decoder at 125M and 350M, and
+# is the only arm that spends the saving. LIT-711's Table 1 has the one
+# equal-parameter comparison, inside the decoder of an encoder-decoder.
+- LIT-882
+- LIT-876
+- LIT-711
+introduced_by:
+# Inan, Khosravi and Socher (arXiv 1611.01462) reached the same tie
+# concurrently and are not in the record.
+- LIT-882
+implementations: []
+consensus: emerging
+consensus_note: >-
+  Three groups, three architectures, all at 350M parameters or fewer, every
+  arm a single run. They agree in direction: tying costs between nothing
+  and 0.6 benchmark points, and saves 12–25% of a small model's parameters.
+  Shipped models split (Gemma ties, LLaMA-2 does not), which is not
+  evidence either way (DP-005). The record holds no tied-against-untied
+  comparison in a decoder above 350M.
+summary: >-
+  Press and Wolf (2016), [LIT-882](../literature.d/LIT-882.md): set the softmax weight matrix equal
+  to the input embedding. In word-level LSTM language models it lowered
+  test perplexity in six of seven pairs with fewer parameters. MobileLLM
+  ([LIT-876](../literature.d/LIT-876.md)) found it cost 0.2 points at 125M and 0.6 at 350M while
+  saving 16M and 29M parameters, and gained 0.2 once the saving bought two
+  more layers. Single runs throughout.
+---
+
+<!-- inactive-ok-file: SOTA-293 — Proposed; cited as related work, its status noted where it bears -->
+# SOTA-469: Tie the output projection to the input embedding in a small language model
+
+## Source
+
+- Press and Wolf (2016), [LIT-882](../literature.d/LIT-882.md) — Tables 2, 5 and 6. Read as
+  [NOTE-439](../notes.d/NOTE-439.md).
+- Liu et al. (2024), [LIT-876](../literature.d/LIT-876.md) — MobileLLM, §2.2.3, Table 1 and
+  Table 10. Read as [NOTE-441](../notes.d/NOTE-441.md).
+- Narang et al. (2021), [LIT-711](../literature.d/LIT-711.md) — Table 1, the embedding-sharing rows.
+
+## The practice
+
+**Use one vocabulary matrix for both ends of the network.** The input
+lookup reads row *i* of a V × d matrix for token *i*, and the output
+projection multiplies the final hidden state by the same matrix,
+transposed, to produce the logits. The untied model has two such
+matrices. Tying removes one of them.
+
+**The reason is the parameter budget, and it is large only when the model
+is small.** A V × d matrix does not grow with depth, so its share of the
+model falls as the model grows. MobileLLM puts the embeddings at over 20%
+of a 125M model and at 3.7% of LLaMA-7B. At 2B, untying Gemma would add
+525M parameters to 2.51B, about 21% ([NOTE-447](../notes.d/NOTE-447.md)). At that share the
+saving is worth having, and the evidence below says it costs little.
+
+## The evidence
+
+**Press and Wolf measured it first, on recurrent language models.**
+[LIT-882](../literature.d/LIT-882.md) tied the input embedding to the softmax matrix of the
+Zaremba et al. LSTMs on Penn Treebank, at the original hyperparameters.
+
+| Model | Untied test perplexity | Tied test perplexity | Parameters |
+|---|---|---|---|
+| Small, no dropout | 114.5 | 112.4 | 4.65M → 2.65M |
+| Large, dropout | 78.4 | 74.3 | 66M → 51M |
+| Large, Bayesian dropout and weight decay | 75.2 | 73.2 | 66M → 51M |
+| Recurrent highway network | 68.5 | 66.0 | 32M → 24M |
+
+Six of seven pairs lowered test perplexity. Training perplexity rose in
+every dropout pair, which is why the paper reads the gain as
+regularization. In attention NMT, tying the decoder's two embeddings to
+the encoder's over a joint BPE vocabulary cut parameters by about 52% at
+equal or better BLEU. The same tie is harmful in word2vec skip-gram, where
+the two matrices have different jobs. All of this is 66M parameters or
+fewer, word-level, one run per arm, and the vocabulary is never varied.
+
+**MobileLLM repeated it on a transformer decoder.** [LIT-876](../literature.d/LIT-876.md)'s Table 1
+ablates the tie on a 30-layer, d = 512 model with a 32k vocabulary,
+trained for 0.25T tokens and scored on an eight-task zero-shot average:
+
+| Arm | Parameters | Average |
+|---|---|---|
+| Untied | 135M | 44.8 |
+| Tied | 119M | 44.6 |
+| Tied, two more layers | 125M | 45.0 |
+
+At 350M the tie cost 0.6 points (49.8 against 49.2) and saved 28.7M, with
+no arm that spent the saving. Neighbouring rows elsewhere in the paper move
+by 0.5, so both gaps are inside the noise of a single run. What the table
+does show is that a 16M saving spent on depth recovered the loss and more.
+
+**Narang et al. is the one comparison at equal parameters.** The T5
+baseline in [LIT-711](../literature.d/LIT-711.md) ties three matrices: the encoder's input, the
+decoder's input and the decoder's output. Its Table 1 untied them in
+pairs, at 223M parameters:
+
+| Arm | Parameters | Final pre-training loss | SuperGLUE |
+|---|---|---|---|
+| All three tied (baseline) | 223M | 1.838 | 71.66 |
+| Decoder input tied to output, encoder separate | 248M | 1.827 | 74.86 |
+| Encoder and decoder inputs tied, decoder output separate | 248M | 1.840 | 71.70 |
+| All three untied | 273M | 1.834 | 72.99 |
+
+The two 248M rows hold the parameter count fixed and differ only in which
+matrix the decoder's output shares. Sharing it with the decoder's own
+input was the best arm in the table; separating it was no better than the
+smaller baseline. The paper's own summary, and [LIT-711](../literature.d/LIT-711.md)'s, says untying
+helped. What helped was untying the encoder from the decoder. The ± the
+paper reports on early loss is 0.002–0.007.
+
+## Conditions
+
+- **Small models, where the matrix is a large share.** Every comparison is
+  at 350M or below. Above that, nothing in the record measures the tie,
+  and the parameter argument weakens as the share falls.
+- **Count the saving honestly.** A tied model is smaller all-in. Compare it
+  with an untied model at the same non-embedding size, or spend the saving
+  and say where it went, as MobileLLM's third row does. [SOTA-293](SOTA-293.md) asks for
+  the all-in count; this practice needs both.
+- **Not for encoders pre-trained for transfer.** Chung et al.
+  ([LIT-870](../literature.d/LIT-870.md)) find the opposite trade in a 177M multilingual encoder:
+  untying at equal width raised a six-task average from 62.3 to 62.7,
+  mixed across tasks, at 92M more pre-training parameters. An encoder
+  discards its output embedding after pre-training, so the matrix it
+  unties costs nothing at fine-tuning time. That is a different budget
+  from a decoder, which keeps both ends. [LIT-681](../literature.d/LIT-681.md) found untied embeddings
+  did not help a one-day BERT either.
+- **Vocabulary is fixed in every study.** PTB's 10k, MobileLLM's 32k,
+  T5's 32k. None varies the vocabulary with the tie, so none says whether
+  the case for tying grows with V, as the parameter argument implies.
+
+## What this does not say
+
+It does not say tied embeddings learn better representations. Press and
+Wolf compare the matrices on word-similarity benchmarks and find the tied
+one closer to the untied output embedding than to the input one, and
+Chung et al. find the untied output embedding worse at lexical similarity.
+Neither result is a claim about the model's quality. It also does not say
+that large models should untie: the record has no measurement there in
+either direction.
+
+## Known implementations
+
+- Gemma 1–3 ([LIT-871](../literature.d/LIT-871.md), [LIT-883](../literature.d/LIT-883.md), [LIT-868](../literature.d/LIT-868.md)) tie.
+- MobileLLM ([LIT-876](../literature.d/LIT-876.md)) ties.

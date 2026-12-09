@@ -4,7 +4,7 @@
 
 **model-stability**.
 
-39 of 424 NOTE documents. Back to the [full index](../README.md).
+41 of 448 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -47,3 +47,5 @@
 | [NOTE-372](../../../record/notes.d/NOTE-372.md) | Dropout as a Bayesian approximation | Dropout before every weight layer, with L2, is shown to optimize (up to an approximated KL term) a variational objective for a deep Gaussian process, so running T stochastic forward passes at test time yields a predictive mean and variance for free. The evidence is qualitative figures, a UCI regression table on 50-unit one-layer networks, and one RL run; the MC-versus-weight-scaling comparison is stated without numbers. | Read |
 | [NOTE-385](../../../record/notes.d/NOTE-385.md) | GNNs exponentially lose expressive power | A ReLU GCN's features approach the component-and-degree subspace at rate (sλ)^l. The condition sλ < 1 bites on dense graphs and barely at all on sparse citation graphs, which the experiments densify. Main text and the experimental appendix read, proofs skimmed. | Read |
 | [NOTE-402](../../../record/notes.d/NOTE-402.md) | Survey on oversmoothing | Over-smoothing defined as exponential decay of a node-similarity measure, with Dirichlet energy as the canonical one and Mean Average Distance ruled out. A deep GCN with a bias keeps its Dirichlet energy and still loses accuracy with depth, so avoiding over-smoothing is necessary and not sufficient. Read in full. | Read |
+| [NOTE-439](../../../record/notes.d/NOTE-439.md) | Using the Output Embedding to Improve Language Models | Tie the input embedding to the softmax matrix. Word-level LSTM language models up to 66M parameters, at the untied baseline's hyperparameters, one run per arm: PTB test perplexity 78.4 → 74.3 (66M → 51M) with dropout and 114.5 → 112.4 (4.65M → 2.65M) without. Training perplexity rises in the dropout pairs, so there the gain behaves as regularization. The tied matrix resembles the untied output embedding (rank correlation 0.65–0.77), not the input one. Harmful in word2vec. Vocabulary size is never varied. | Read |
+| [NOTE-448](../../../record/notes.d/NOTE-448.md) | Gemma 2: Improving Open Language Models at a Practical Size | A model report whose architecture is adopted rather than tested. The 1:1 alternation of 4096-token sliding-window and 8192-token global layers, the tanh logit soft-caps and the norm before and after each sublayer have no ablation. Five small single-run ablations do exist. Distillation lifts a 2B at 500B tokens from 60.3 to 67.7 on three unnamed benchmarks. At 9B, GQA beats MHA 50.8 to 50.3, and deep beats wide 52.0 to 50.8. Halving and quartering the window at inference moves 9B perplexity from 1.63 to 1.63 and 1.64. Read in full at arXiv v3, references and author list included. | Read |

@@ -5,31 +5,32 @@
 
 `Proposed` and `Deferred` both describe an open question. Neither says *since when*, and that is the signal: a decision proposed last week is pending; the same one a year later was either overdue or settled in code and never written back.
 
-**303 document(s) awaiting a decision.**
+**323 document(s) awaiting a decision.**
 
 ## SOTAs
 
-190 of the 303.
+208 of the 323.
 
 | Open since | Status | Code | Cited | Unack. | Title |
 |---|---|---|--:|--:|---|
 | 2026-09-05 | Proposed | [SOTA-124](../../record/practices.d/SOTA-124.md) | 37 | 2 | Repeat high-quality data freely when its epoch size exceeds the model's memorization window |
 | 2026-09-05 | Proposed | [SOTA-130](../../record/practices.d/SOTA-130.md) | 28 | 0 | Skip the reasoning SFT stage and run RL with verifiable rewards directly on the base model |
-| 2026-09-05 | Proposed | [SOTA-136](../../record/practices.d/SOTA-136.md) | 25 | 0 | Widen the residual stream into several streams mixed by doubly-stochastic matrices (manifold-constrained hyper-connections) |
+| 2026-09-05 | Proposed | [SOTA-136](../../record/practices.d/SOTA-136.md) | 27 | 0 | Widen the residual stream into several streams mixed by doubly-stochastic matrices (manifold-constrained hyper-connections) |
 | 2026-09-05 | Proposed | [SOTA-144](../../record/practices.d/SOTA-144.md) | 25 | 0 | Extend µP's transfer to depth with CompleteP so one sweep serves deeper models too |
-| 2026-09-05 | Proposed | [SOTA-125](../../record/practices.d/SOTA-125.md) | 17 | 0 | At a fixed tiny parameter budget, spend parameters on depth and SSM state width before MLP width |
+| 2026-09-05 | Proposed | [SOTA-125](../../record/practices.d/SOTA-125.md) | 23 | 0 | At a fixed tiny parameter budget, spend parameters on depth and SSM state width before MLP width |
 | 2026-09-05 | Proposed | [SOTA-122](../../record/practices.d/SOTA-122.md) | 16 | 0 | Attach learnable per-row and per-column multipliers to weight matrices so their norms are learned, not set by LR and WD |
-| 2026-09-05 | Proposed | [SOTA-141](../../record/practices.d/SOTA-141.md) | 11 | 0 | Decay the learning rate linearly all the way to zero |
+| 2026-09-05 | Proposed | [SOTA-141](../../record/practices.d/SOTA-141.md) | 13 | 0 | Decay the learning rate linearly all the way to zero |
 | 2026-09-07 | Proposed | [SOTA-157](../../record/practices.d/SOTA-157.md) | 28 | 0 | Train the language model as a masked diffusion model rather than autoregressively |
 | 2026-09-07 | Proposed | [SOTA-155](../../record/practices.d/SOTA-155.md) | 17 | 0 | Train across poorly connected islands: many inner steps per worker, an outer momentum optimizer over the deltas, and a streamed synchronisation |
+| 2026-09-07 | Proposed | [SOTA-146](../../record/practices.d/SOTA-146.md) | 13 | 0 | Correct the GRPO objective before running it — the published form has three independently identified defects |
+| 2026-09-07 | Proposed | [SOTA-148](../../record/practices.d/SOTA-148.md) | 13 | 0 | Balance mixture-of-experts load with a bias on the routing scores, not an auxiliary loss |
 | 2026-09-07 | Proposed | [SOTA-156](../../record/practices.d/SOTA-156.md) | 13 | 0 | Train without a learning-rate schedule: average the iterates so no stopping time need be fixed |
-| 2026-09-07 | Proposed | [SOTA-146](../../record/practices.d/SOTA-146.md) | 10 | 0 | Correct the GRPO objective before running it — the published form has three independently identified defects |
-| 2026-09-07 | Proposed | [SOTA-148](../../record/practices.d/SOTA-148.md) | 8 | 0 | Balance mixture-of-experts load with a bias on the routing scores, not an auxiliary loss |
-| 2026-09-07 | Proposed | [SOTA-152](../../record/practices.d/SOTA-152.md) | 4 | 0 | Pack training documents by best fit instead of concatenating and splitting |
-| 2026-09-08 | Proposed | [SOTA-173](../../record/practices.d/SOTA-173.md) | 19 | 0 | Augment the objective to make multi-epoch pretraining productive on a fixed corpus |
-| 2026-09-08 | Proposed | [SOTA-160](../../record/practices.d/SOTA-160.md) | 15 | 0 | Treat the pretraining token budget and the post-training quantization plan as one decision, not two |
+| 2026-09-07 | Proposed | [SOTA-152](../../record/practices.d/SOTA-152.md) | 5 | 0 | Pack training documents by best fit instead of concatenating and splitting |
+| 2026-09-08 | Proposed | [SOTA-173](../../record/practices.d/SOTA-173.md) | 20 | 0 | Augment the objective to make multi-epoch pretraining productive on a fixed corpus |
+| 2026-09-08 | Proposed | [SOTA-160](../../record/practices.d/SOTA-160.md) | 17 | 0 | Treat the pretraining token budget and the post-training quantization plan as one decision, not two |
 | 2026-09-08 | Proposed | [SOTA-166](../../record/practices.d/SOTA-166.md) | 15 | 0 | Set the pretraining data proportions by fitting a mixing law on small runs, not by argument |
-| 2026-09-08 | Proposed | [SOTA-169](../../record/practices.d/SOTA-169.md) | 12 | 0 | Widen the residual stream into several streams and constrain the mixing between them |
+| 2026-09-08 | Proposed | [SOTA-179](../../record/practices.d/SOTA-179.md) | 14 | 0 | Truncate the rotary encoding's low frequencies rather than rescaling its base |
+| 2026-09-08 | Proposed | [SOTA-169](../../record/practices.d/SOTA-169.md) | 13 | 0 | Widen the residual stream into several streams and constrain the mixing between them |
 | 2026-09-08 | Proposed | [SOTA-178](../../record/practices.d/SOTA-178.md) | 12 | 0 | Give the recurrence vector-valued gating and in-context learning rates so it can track state a softmax layer provably cannot |
 | 2026-09-08 | Proposed | [SOTA-172](../../record/practices.d/SOTA-172.md) | 11 | 0 | Build synthetic pretraining data by editing human text at the token level, not by generating from scratch |
 | 2026-09-08 | Proposed | [SOTA-158](../../record/practices.d/SOTA-158.md) | 10 | 0 | Bound the activation's output range when training in low precision |
@@ -37,10 +38,9 @@
 | 2026-09-08 | Proposed | [SOTA-168](../../record/practices.d/SOTA-168.md) | 9 | 0 | Run Adam in Shampoo's eigenbasis (SOAP) instead of Shampoo itself |
 | 2026-09-08 | Proposed | [SOTA-167](../../record/practices.d/SOTA-167.md) | 8 | 0 | Build linear-attention layers from the state-space view: expressive discretisation, complex-valued state, and a MIMO readout |
 | 2026-09-08 | Proposed | [SOTA-177](../../record/practices.d/SOTA-177.md) | 8 | 0 | Decouple the erase address from the write address in a delta-rule recurrence |
-| 2026-09-08 | Proposed | [SOTA-179](../../record/practices.d/SOTA-179.md) | 6 | 0 | Truncate the rotary encoding's low frequencies rather than rescaling its base |
-| 2026-09-08 | Proposed | [SOTA-176](../../record/practices.d/SOTA-176.md) | 5 | 0 | Hybridise inside the layer: long-term slots, a sliding window, and one softmax over both, with the window size as the only dial |
+| 2026-09-08 | Proposed | [SOTA-176](../../record/practices.d/SOTA-176.md) | 6 | 0 | Hybridise inside the layer: long-term slots, a sliding window, and one softmax over both, with the window size as the only dial |
 | 2026-09-08 | Proposed | [SOTA-175](../../record/practices.d/SOTA-175.md) | 0 | 0 | Mask whole syntactic units for code fill-in-the-middle, not random character spans |
-| 2026-09-09 | Proposed | [SOTA-190](../../record/practices.d/SOTA-190.md) | 15 | 0 | Increase depth before any other dimension when scaling a transformer |
+| 2026-09-09 | Proposed | [SOTA-190](../../record/practices.d/SOTA-190.md) | 20 | 0 | Increase depth before any other dimension when scaling a transformer |
 | 2026-09-09 | Proposed | [SOTA-191](../../record/practices.d/SOTA-191.md) | 10 | 0 | Consider removing LayerNorm's learnable gain and bias rather than tuning them |
 | 2026-09-09 | Proposed | [SOTA-189](../../record/practices.d/SOTA-189.md) | 2 | 0 | Set the checkpoint interval from the job's measured time-to-failure, which shrinks as the job grows |
 | 2026-09-10 | Proposed | [SOTA-204](../../record/practices.d/SOTA-204.md) | 4 | 0 | Anneal a discretisation from coarse to fine over training rather than fixing it |
@@ -54,13 +54,13 @@
 | 2026-09-15 | Proposed | [SOTA-215](../../record/practices.d/SOTA-215.md) | 2 | 0 | Freeze Adam's variance term after a warmup before compressing its update, and never compress the update directly |
 | 2026-09-15 | Proposed | [SOTA-220](../../record/practices.d/SOTA-220.md) | 0 | 0 | Aggregate worker gradients coordinate-wise by median when any worker may be faulty |
 | 2026-09-16 | Proposed | [SOTA-222](../../record/practices.d/SOTA-222.md) | 5 | 0 | Overlap the synchronisation with one or two local steps instead of communicating every step |
+| 2026-09-16 | Proposed | [SOTA-229](../../record/practices.d/SOTA-229.md) | 4 | 0 | Scale the draft model's training data, once nothing constrains it to predict the target's features |
 | 2026-09-16 | Proposed | [SOTA-223](../../record/practices.d/SOTA-223.md) | 3 | 0 | Do not keep the gossip topology static: sample a fresh random neighbourhood every round |
-| 2026-09-16 | Proposed | [SOTA-229](../../record/practices.d/SOTA-229.md) | 3 | 0 | Scale the draft model's training data, once nothing constrains it to predict the target's features |
 | 2026-09-17 | Proposed | [SOTA-243](../../record/practices.d/SOTA-243.md) | 13 | 0 | Discard the easy examples when data is abundant and the hard ones when it is scarce |
 | 2026-09-17 | Proposed | [SOTA-246](../../record/practices.d/SOTA-246.md) | 8 | 0 | Find mislabelled training data by self-influence, not by training loss |
 | 2026-09-17 | Proposed | [SOTA-241](../../record/practices.d/SOTA-241.md) | 5 | 0 | Rank candidate data selections with a model-free distributional proxy before spending a training run |
+| 2026-09-17 | Proposed | [SOTA-234](../../record/practices.d/SOTA-234.md) | 4 | 0 | Train in the target low-bit format from scratch rather than quantizing a finished model |
 | 2026-09-17 | Proposed | [SOTA-242](../../record/practices.d/SOTA-242.md) | 4 | 0 | Select pretraining data by matching a target distribution you can sample from, not by scoring it for quality |
-| 2026-09-17 | Proposed | [SOTA-234](../../record/practices.d/SOTA-234.md) | 3 | 0 | Train in the target low-bit format from scratch rather than quantizing a finished model |
 | 2026-09-17 | Proposed | [SOTA-239](../../record/practices.d/SOTA-239.md) | 2 | 0 | Order training data by skill prerequisite: teach the prerequisite and the dependent skill costs less data |
 | 2026-09-17 | Proposed | [SOTA-244](../../record/practices.d/SOTA-244.md) | 2 | 0 | Score example importance a few epochs into training, averaged over several initializations |
 | 2026-09-17 | Proposed | [SOTA-245](../../record/practices.d/SOTA-245.md) | 2 | 0 | State a relation in both orders in the training corpus if you want it usable in both directions |
@@ -69,26 +69,28 @@
 | 2026-09-17 | Proposed | [SOTA-248](../../record/practices.d/SOTA-248.md) | 1 | 0 | Stretch and clip the softmax so an attention head can output exact zeros |
 | 2026-09-19 | Proposed | [SOTA-254](../../record/practices.d/SOTA-254.md) | 12 | 0 | Train the language model as a masked diffusion model when the corpus is fixed and the compute is not |
 | 2026-09-19 | Proposed | [SOTA-255](../../record/practices.d/SOTA-255.md) | 11 | 0 | Tune weight decay upward when pretraining over a repeated corpus, rather than inheriting the customary value |
+| 2026-09-19 | Proposed | [SOTA-257](../../record/practices.d/SOTA-257.md) | 10 | 0 | Spend surplus compute on an ensemble of independently seeded models and distil it, rather than on one larger model |
 | 2026-09-19 | Proposed | [SOTA-251](../../record/practices.d/SOTA-251.md) | 6 | 0 | Train at low resolution and raise it only during the decay phase of a warmup-stable-decay schedule |
-| 2026-09-19 | Proposed | [SOTA-257](../../record/practices.d/SOTA-257.md) | 6 | 0 | Spend surplus compute on an ensemble of independently seeded models and distil it, rather than on one larger model |
 | 2026-09-19 | Proposed | [SOTA-256](../../record/practices.d/SOTA-256.md) | 5 | 0 | Judge a monotone scaling recipe by its asymptote, not by its loss at a compute budget |
 | 2026-09-20 | Proposed | [SOTA-264](../../record/practices.d/SOTA-264.md) | 7 | 0 | Fix the noise schedule's endpoints against the bound and choose its shape to minimise the loss estimator's variance |
 | 2026-09-20 | Proposed | [SOTA-260](../../record/practices.d/SOTA-260.md) | 5 | 0 | Use the smallest batch size that still saturates the device, and do not gradient-accumulate to avoid it |
 | 2026-09-20 | Proposed | [SOTA-261](../../record/practices.d/SOTA-261.md) | 5 | 0 | Set AdamW's weight decay by targeting a timescale that follows a power law in tokens-per-parameter |
+| 2026-09-20 | Proposed | [SOTA-268](../../record/practices.d/SOTA-268.md) | 5 | 0 | Do not transfer a data mixing ratio across model scales; the threshold where a domain starts being learned moves with size |
 | 2026-09-20 | Proposed | [SOTA-272](../../record/practices.d/SOTA-272.md) | 5 | 0 | Expect the loss to be non-monotone at the step size that trains fastest, and do not set the step size from a curvature bound |
 | 2026-09-20 | Proposed | [SOTA-274](../../record/practices.d/SOTA-274.md) | 5 | 0 | Before adopting a spectral optimizer, measure the stable rank of each block's incoming activations against its gradient's nuclear rank |
 | 2026-09-20 | Proposed | [SOTA-275](../../record/practices.d/SOTA-275.md) | 5 | 0 | Pick the depth parameterization from the residual branch: a Transformer branch has more than one transformation, so it needs the stricter rule |
-| 2026-09-20 | Proposed | [SOTA-268](../../record/practices.d/SOTA-268.md) | 3 | 0 | Do not transfer a data mixing ratio across model scales; the threshold where a domain starts being learned moves with size |
 | 2026-09-20 | Proposed | [SOTA-267](../../record/practices.d/SOTA-267.md) | 2 | 0 | Warm up on a subset of the entities before training on all of them, rather than holding one distribution fixed throughout |
 | 2026-09-20 | Proposed | [SOTA-271](../../record/practices.d/SOTA-271.md) | 2 | 0 | Train on a second modality even when the target is single-modality |
 | 2026-09-20 | Proposed | [SOTA-276](../../record/practices.d/SOTA-276.md) | 2 | 0 | For a normalized or preconditioned optimizer, width-depth muP is width muP plus a hidden residual multiplier of order 1/L |
 | 2026-09-20 | Proposed | [SOTA-259](../../record/practices.d/SOTA-259.md) | 1 | 0 | Hold Adam's second-moment half-life fixed in tokens when the batch size changes, not beta_2 |
 | 2026-09-20 | Proposed | [SOTA-273](../../record/practices.d/SOTA-273.md) | 1 | 0 | Choose a pretraining context whose association with the input is neither too strong nor too weak, and mix contexts to get there |
+| 2026-09-21 | Proposed | [SOTA-293](../../record/practices.d/SOTA-293.md) | 26 | 0 | Count embedding parameters when you report a tiny model's size |
 | 2026-09-21 | Proposed | [SOTA-302](../../record/practices.d/SOTA-302.md) | 8 | 0 | Steer a distilled generator by modulating its input noise, not by fine-tuning its weights |
 | 2026-09-21 | Proposed | [SOTA-301](../../record/practices.d/SOTA-301.md) | 7 | 0 | Apply the objective gradient before the denoiser, not after it, when guiding diffusion toward a task objective |
 | 2026-09-21 | Proposed | [SOTA-309](../../record/practices.d/SOTA-309.md) | 7 | 0 | Score a control interface by the mutual information between the operator's command and the state change it induces, and choose the horizon of that state change deliberately |
 | 2026-09-21 | Proposed | [SOTA-282](../../record/practices.d/SOTA-282.md) | 6 | 0 | Put every matrix and hidden state on the unit hypersphere, and make each block's residual step size a learned per-dimension parameter |
 | 2026-09-21 | Proposed | [SOTA-288](../../record/practices.d/SOTA-288.md) | 6 | 0 | Late in training, replicate a small subset of the weights, train the copies against shared base weights, and average the subset back into one model |
+| 2026-09-21 | Proposed | [SOTA-294](../../record/practices.d/SOTA-294.md) | 6 | 0 | Fit the tokenizer to the corpus when the corpus is deliberately narrow |
 | 2026-09-21 | Proposed | [SOTA-295](../../record/practices.d/SOTA-295.md) | 6 | 0 | Parameterize the generating prompt above the word list, and constrain how each sample opens |
 | 2026-09-21 | Proposed | [SOTA-289](../../record/practices.d/SOTA-289.md) | 5 | 0 | When the sampling budget is small, prefer uniform-state discrete diffusion with consistency distillation — masked diffusion cannot revise what it has already emitted |
 | 2026-09-21 | Proposed | [SOTA-298](../../record/practices.d/SOTA-298.md) | 5 | 0 | Measure a writing assistant by the outcome it was deployed to improve, not by the text features that used to predict it |
@@ -102,28 +104,27 @@
 | 2026-09-21 | Proposed | [SOTA-299](../../record/practices.d/SOTA-299.md) | 2 | 0 | Finetune the whole generative model, encoder and decoder, for a dense perception task instead of attaching a head to a backbone |
 | 2026-09-21 | Proposed | [SOTA-290](../../record/practices.d/SOTA-290.md) | 1 | 0 | To measure what a deployed recommender does, use sock-puppets that never interact, follow sets curated to your question, and exposure weighted by rank |
 | 2026-09-21 | Proposed | [SOTA-292](../../record/practices.d/SOTA-292.md) | 1 | 0 | Check industry ties yourself when reading a literature about deployed platforms — disclosure is unreliable and the ties are mechanically detectable |
-| 2026-09-21 | Proposed | [SOTA-294](../../record/practices.d/SOTA-294.md) | 1 | 0 | Fit the tokenizer to the corpus when the corpus is deliberately narrow |
 | 2026-09-21 | Proposed | [SOTA-296](../../record/practices.d/SOTA-296.md) | 1 | 0 | Add the parallel streams in a short final training stage, not from the start |
 | 2026-09-21 | Proposed | [SOTA-297](../../record/practices.d/SOTA-297.md) | 1 | 0 | Scale parallel computation with learnable input transforms, not parameters, when inference memory is the binding constraint |
 | 2026-09-21 | Proposed | [SOTA-287](../../record/practices.d/SOTA-287.md) | 0 | 0 | If you need to train without backpropagation, train each block to denoise a noisy label embedding conditioned on the raw input |
-| 2026-09-21 | Proposed | [SOTA-293](../../record/practices.d/SOTA-293.md) | 0 | 0 | Count embedding parameters when you report a tiny model's size |
 | 2026-09-21 | Proposed | [SOTA-300](../../record/practices.d/SOTA-300.md) | 0 | 0 | To tell whether a model is doing non-trivial in-context computation, measure how well it predicts its own hidden states, not its next-token loss |
 | 2026-09-21 | Proposed | [SOTA-316](../../record/practices.d/SOTA-316.md) | 0 | 0 | When you are memory-bound rather than time-bound, train all the parameters a block at a time, partitioned on layer boundaries |
+| 2026-09-22 | Proposed | [SOTA-326](../../record/practices.d/SOTA-326.md) | 40 | 0 | Add n-gram embedding memory as one table read early in the network, on top of the expert budget rather than in place of experts |
+| 2026-09-22 | Proposed | [SOTA-322](../../record/practices.d/SOTA-322.md) | 6 | 0 | Trade attention heads for depth: more heads conditions the attention block, and the layers you drop cost nothing |
 | 2026-09-22 | Proposed | [SOTA-325](../../record/practices.d/SOTA-325.md) | 6 | 0 | When the training loss has saturated and runs still differ, measure loss-landscape degeneracy rather than curvature |
 | 2026-09-22 | Proposed | [SOTA-323](../../record/practices.d/SOTA-323.md) | 5 | 0 | Test a claim about what pretraining produces on a model trained with the pretraining objective, not one trained on the task family you are testing |
 | 2026-09-22 | Proposed | [SOTA-327](../../record/practices.d/SOTA-327.md) | 5 | 0 | Train retrieval embeddings with nested losses, so a prefix of the vector can shortlist and the full vector re-rank |
+| 2026-09-22 | Proposed | [SOTA-328](../../record/practices.d/SOTA-328.md) | 5 | 0 | Train one nested model instead of a family of separately trained sizes, and extract the sizes you need from it |
 | 2026-09-22 | Proposed | [SOTA-329](../../record/practices.d/SOTA-329.md) | 5 | 0 | For short-output tasks, adapt a frozen model with a low-rank intervention on a few positions of the residual stream, not a weight adapter; do not use it for long chain-of-thought |
-| 2026-09-22 | Proposed | [SOTA-326](../../record/practices.d/SOTA-326.md) | 4 | 0 | Add n-gram embedding memory as one table read early in the network, on top of the expert budget rather than in place of experts |
-| 2026-09-22 | Proposed | [SOTA-328](../../record/practices.d/SOTA-328.md) | 4 | 0 | Train one nested model instead of a family of separately trained sizes, and extract the sizes you need from it |
 | 2026-09-22 | Proposed | [SOTA-319](../../record/practices.d/SOTA-319.md) | 3 | 0 | Reparameterize every linear layer by its spectral norm with a learned scalar |
 | 2026-09-22 | Proposed | [SOTA-320](../../record/practices.d/SOTA-320.md) | 3 | 0 | Bound the learning rate by the ratio of the update's spectral norm to the weight's, and drop warmup |
 | 2026-09-22 | Proposed | [SOTA-324](../../record/practices.d/SOTA-324.md) | 3 | 0 | Separate rival accounts of an internal algorithm by convergence rate and conditioning, not by how well each fits the output |
 | 2026-09-22 | Proposed | [SOTA-321](../../record/practices.d/SOTA-321.md) | 1 | 0 | Verify a model's lineage from the singular spectra of its attention products, which survive permutation and rescaling |
-| 2026-09-22 | Proposed | [SOTA-322](../../record/practices.d/SOTA-322.md) | 0 | 0 | Trade attention heads for depth: more heads conditions the attention block, and the layers you drop cost nothing |
 | 2026-09-23 | Proposed | [SOTA-333](../../record/practices.d/SOTA-333.md) | 41 | 0 | For autoregressive generation of continuous sequences, train with an independent noise level per token and condition the rollout on slightly noised history |
 | 2026-09-23 | Proposed | [SOTA-338](../../record/practices.d/SOTA-338.md) | 8 | 0 | Train the GAN discriminator on frozen multi-scale pretrained features with fixed random channel and scale mixing |
 | 2026-09-23 | Proposed | [SOTA-344](../../record/practices.d/SOTA-344.md) | 5 | 0 | Train sparse autoencoders with a TopK activation instead of an L1 penalty, and prevent dead latents with transposed-decoder initialization and an auxiliary loss |
 | 2026-09-23 | Proposed | [SOTA-353](../../record/practices.d/SOTA-353.md) | 5 | 0 | Train a head that predicts the model's own accuracy on each output, against the metric you care about, and use it to rank samples and filter predictions |
+| 2026-09-23 | Proposed | [SOTA-378](../../record/practices.d/SOTA-378.md) | 5 | 0 | Compare, project and orthogonalize a language model's concept directions after whitening by the unembedding covariance, not by raw cosine |
 | 2026-09-23 | Proposed | [SOTA-332](../../record/practices.d/SOTA-332.md) | 4 | 0 | When an implicit representation will be supervised through its derivatives, use sine activations with the SIREN initialization rather than a ReLU network |
 | 2026-09-23 | Proposed | [SOTA-335](../../record/practices.d/SOTA-335.md) | 4 | 0 | When generated content must move continuously, as in video or animation, build the generator alias-free: treat features as continuous signals and low-pass filter around every nonlinearity |
 | 2026-09-23 | Proposed | [SOTA-336](../../record/practices.d/SOTA-336.md) | 4 | 0 | Train high-resolution GANs at a fixed topology with output skips in the generator and a residual discriminator, not by progressive growing |
@@ -132,11 +133,10 @@
 | 2026-09-23 | Proposed | [SOTA-342](../../record/practices.d/SOTA-342.md) | 3 | 0 | Report a sparse autoencoder's fidelity as downstream loss in compute-equivalent terms, not as fraction of loss recovered against zero ablation |
 | 2026-09-23 | Proposed | [SOTA-347](../../record/practices.d/SOTA-347.md) | 3 | 0 | To write many facts into a model's weights, update a range of early-to-mid MLP layers jointly in one batched solve (MEMIT), choosing the range by measured edit success rather than causal tracing |
 | 2026-09-23 | Proposed | [SOTA-354](../../record/practices.d/SOTA-354.md) | 3 | 0 | When unlabelled inputs vastly outnumber labelled ones, retrain from scratch on the labelled data mixed with the model's own high-confidence predictions for unlabelled inputs, under augmentation that stops it copying them |
-| 2026-09-23 | Proposed | [SOTA-378](../../record/practices.d/SOTA-378.md) | 3 | 0 | Compare, project and orthogonalize a language model's concept directions after whitening by the unembedding covariance, not by raw cosine |
 | 2026-09-23 | Proposed | [SOTA-339](../../record/practices.d/SOTA-339.md) | 2 | 0 | For unpaired image-to-image translation of appearance, constrain both mappings with a cycle-consistency loss |
+| 2026-09-23 | Proposed | [SOTA-340](../../record/practices.d/SOTA-340.md) | 2 | 0 | Expect weight-only 4-bit quantization to speed up batched serving only while the batch keeps the matmul memory-bound, and use a kernel built to stay there |
 | 2026-09-23 | Proposed | [SOTA-343](../../record/practices.d/SOTA-343.md) | 2 | 0 | Read a transformer's intermediate-layer predictions through a tuned lens, not the raw logit lens |
 | 2026-09-23 | Proposed | [SOTA-346](../../record/practices.d/SOTA-346.md) | 2 | 0 | Retune the training timestep shift for each autoencoder latent space, and never rank latent spaces for generation under one shared schedule |
-| 2026-09-23 | Proposed | [SOTA-340](../../record/practices.d/SOTA-340.md) | 1 | 0 | Expect weight-only 4-bit quantization to speed up batched serving only while the batch keeps the matmul memory-bound, and use a kernel built to stay there |
 | 2026-09-23 | Proposed | [SOTA-341](../../record/practices.d/SOTA-341.md) | 1 | 0 | Condition an image generator on each training image's original size instead of discarding or upsampling small images |
 | 2026-09-23 | Proposed | [SOTA-352](../../record/practices.d/SOTA-352.md) | 1 | 0 | When a structure predictor is made generative, add a regression model's predictions to the training data so disordered regions are learned as disorder rather than invented structure |
 | 2026-09-23 | Proposed | [SOTA-371](../../record/practices.d/SOTA-371.md) | 1 | 0 | Score topic coherence automatically as the average pointwise mutual information of a topic's top-word pairs, estimated on a large external reference corpus |
@@ -148,7 +148,7 @@
 | 2026-09-24 | Proposed | [SOTA-395](../../record/practices.d/SOTA-395.md) | 8 | 0 | Post-train an autoregressive video generator on its own rollouts, and score the whole rollout |
 | 2026-09-24 | Proposed | [SOTA-397](../../record/practices.d/SOTA-397.md) | 7 | 0 | To condition an unconditionally trained diffusion model on known frames, use reconstruction guidance, not replacement |
 | 2026-09-24 | Proposed | [SOTA-398](../../record/practices.d/SOTA-398.md) | 5 | 0 | Pretrain a vision transformer on packed, aspect-preserved images at sampled resolutions, not on fixed square crops |
-| 2026-09-24 | Proposed | [SOTA-399](../../record/practices.d/SOTA-399.md) | 3 | 0 | Choose pre-training weight decay, dropout, clipping and precision for the quantization you intend to ship |
+| 2026-09-24 | Proposed | [SOTA-399](../../record/practices.d/SOTA-399.md) | 5 | 0 | Choose pre-training weight decay, dropout, clipping and precision for the quantization you intend to ship |
 | 2026-09-24 | Proposed | [SOTA-401](../../record/practices.d/SOTA-401.md) | 2 | 0 | Anchor the patch Gram matrix to an early teacher when training long, because dense features decay while global metrics improve |
 | 2026-09-24 | Proposed | [SOTA-385](../../record/practices.d/SOTA-385.md) | 0 | 0 | Tighten the gradient-norm clip as the model grows rather than carrying one value across scales |
 | 2026-09-24 | Proposed | [SOTA-387](../../record/practices.d/SOTA-387.md) | 0 | 0 | Hold out a slice of the training set for model selection instead of selecting on the validation split |
@@ -157,28 +157,28 @@
 | 2026-09-24 | Proposed | [SOTA-396](../../record/practices.d/SOTA-396.md) | 0 | 0 | When a latent video model reuses an image autoencoder or upsampler, fine-tune them on video so they see time |
 | 2026-09-25 | Proposed | [SOTA-430](../../record/practices.d/SOTA-430.md) | 43 | 0 | Before using an attribution map to debug a model or explain what it learned, check that the map changes when the weights are randomized and when the labels are permuted — do not validate it by how it looks |
 | 2026-09-25 | Proposed | [SOTA-428](../../record/practices.d/SOTA-428.md) | 29 | 0 | Choose the EMA length after training: store two power-function averages at snapshots and reconstruct any length by least squares |
-| 2026-09-25 | Proposed | [SOTA-408](../../record/practices.d/SOTA-408.md) | 12 | 0 | Average the weights along the tail of training under a cyclical or high constant learning rate, then re-estimate the normalization statistics |
-| 2026-09-25 | Proposed | [SOTA-415](../../record/practices.d/SOTA-415.md) | 10 | 0 | During a warmup-stable-decay run, estimate the annealed score from a uniform average of recent stable-phase checkpoints instead of launching a decay branch |
-| 2026-09-25 | Proposed | [SOTA-403](../../record/practices.d/SOTA-403.md) | 7 | 0 | Share the attention parameters across layers if you need to cut parameters; do not share the feed-forward ones |
+| 2026-09-25 | Proposed | [SOTA-408](../../record/practices.d/SOTA-408.md) | 13 | 0 | Average the weights along the tail of training under a cyclical or high constant learning rate, then re-estimate the normalization statistics |
+| 2026-09-25 | Proposed | [SOTA-403](../../record/practices.d/SOTA-403.md) | 12 | 0 | Share the attention parameters across layers if you need to cut parameters; do not share the feed-forward ones |
+| 2026-09-25 | Proposed | [SOTA-418](../../record/practices.d/SOTA-418.md) | 12 | 0 | To drop the tokenizer without losing to BPE, use a two-stage hierarchy with learned chunk boundaries and SSM encoder and decoder layers, not an isotropic byte model |
+| 2026-09-25 | Proposed | [SOTA-415](../../record/practices.d/SOTA-415.md) | 11 | 0 | During a warmup-stable-decay run, estimate the annealed score from a uniform average of recent stable-phase checkpoints instead of launching a decay branch |
+| 2026-09-25 | Proposed | [SOTA-420](../../record/practices.d/SOTA-420.md) | 8 | 0 | When distilling a classifier, match the teacher's temperature-softened outputs at the same temperature and keep a down-weighted hard-label term |
 | 2026-09-25 | Proposed | [SOTA-426](../../record/practices.d/SOTA-426.md) | 6 | 0 | When you merge and reinitialise a low-rank adapter mid-training, prune the optimizer state and re-warm the learning rate from zero — both, not either |
+| 2026-09-25 | Proposed | [SOTA-417](../../record/practices.d/SOTA-417.md) | 5 | 0 | Filter pretraining text by how well the tokenizer compresses it |
+| 2026-09-25 | Proposed | [SOTA-421](../../record/practices.d/SOTA-421.md) | 5 | 0 | Before fitting a compute-optimal allocation law, tune learning rate, batch size and AdamW beta2 per model size and keep warmup short of the smallest run |
 | 2026-09-25 | Proposed | [SOTA-433](../../record/practices.d/SOTA-433.md) | 5 | 0 | Guide a diffusion model with a smaller, less-trained copy of itself rather than an unconditional model, and make sure the two models are degraded in the same way |
 | 2026-09-25 | Proposed | [SOTA-412](../../record/practices.d/SOTA-412.md) | 4 | 0 | When the target is likelihood, learn a per-dimension noise schedule conditioned on a learned latent; a scalar or unconditioned one buys nothing |
+| 2026-09-25 | Proposed | [SOTA-419](../../record/practices.d/SOTA-419.md) | 4 | 0 | Under a fixed compute budget, change the architecture only where it cuts step time at constant parameter count |
 | 2026-09-25 | Proposed | [SOTA-422](../../record/practices.d/SOTA-422.md) | 3 | 0 | Rescale the noise schedule so the last timestep is pure noise, and train with v-prediction so the model can learn there |
 | 2026-09-25 | Proposed | [SOTA-429](../../record/practices.d/SOTA-429.md) | 3 | 0 | Drop half the image patches when training a CLIP-style model, spend the saving on more pairs and a larger batch, and unmask only for a short final tune |
 | 2026-09-25 | Proposed | [SOTA-402](../../record/practices.d/SOTA-402.md) | 2 | 0 | To teach a model to reason over facts it holds, spend added data on facts derived from other facts rather than on more atomic facts |
 | 2026-09-25 | Proposed | [SOTA-404](../../record/practices.d/SOTA-404.md) | 2 | 0 | When you ablate an auxiliary loss, ablate the input construction that came with it, or the result is about both |
 | 2026-09-25 | Proposed | [SOTA-405](../../record/practices.d/SOTA-405.md) | 2 | 0 | Scale the masked-language-modelling rate with model size rather than holding it at 15% |
 | 2026-09-25 | Proposed | [SOTA-414](../../record/practices.d/SOTA-414.md) | 2 | 0 | To make an image diffusion model a dense geometric predictor, fine-tune it end to end as a one-step model at t = T with a task loss |
-| 2026-09-25 | Proposed | [SOTA-418](../../record/practices.d/SOTA-418.md) | 2 | 0 | To drop the tokenizer without losing to BPE, use a two-stage hierarchy with learned chunk boundaries and SSM encoder and decoder layers, not an isotropic byte model |
-| 2026-09-25 | Proposed | [SOTA-419](../../record/practices.d/SOTA-419.md) | 2 | 0 | Under a fixed compute budget, change the architecture only where it cuts step time at constant parameter count |
-| 2026-09-25 | Proposed | [SOTA-420](../../record/practices.d/SOTA-420.md) | 2 | 0 | When distilling a classifier, match the teacher's temperature-softened outputs at the same temperature and keep a down-weighted hard-label term |
-| 2026-09-25 | Proposed | [SOTA-421](../../record/practices.d/SOTA-421.md) | 2 | 0 | Before fitting a compute-optimal allocation law, tune learning rate, batch size and AdamW beta2 per model size and keep warmup short of the smallest run |
 | 2026-09-25 | Proposed | [SOTA-423](../../record/practices.d/SOTA-423.md) | 2 | 0 | When classifier-free guidance over-exposes a latent diffusion model, rescale the guided prediction toward the conditional prediction's standard deviation |
 | 2026-09-25 | Proposed | [SOTA-427](../../record/practices.d/SOTA-427.md) | 2 | 0 | In a batch-normalized network, put dropout after the last batch-norm layer, not upstream of one |
 | 2026-09-25 | Proposed | [SOTA-431](../../record/practices.d/SOTA-431.md) | 2 | 0 | Make every layer of a diffusion denoiser preserve activation magnitude, and force each weight vector back to fixed norm after every step |
 | 2026-09-25 | Proposed | [SOTA-406](../../record/practices.d/SOTA-406.md) | 1 | 0 | Replace every masked token with [MASK]; drop BERT's 80-10-10 substitution rule |
 | 2026-09-25 | Proposed | [SOTA-411](../../record/practices.d/SOTA-411.md) | 1 | 0 | To let a model spend more compute at inference without more parameters, train a depth-recurrent core on a randomly sampled iteration count, re-injecting the input at every iteration |
-| 2026-09-25 | Proposed | [SOTA-417](../../record/practices.d/SOTA-417.md) | 1 | 0 | Filter pretraining text by how well the tokenizer compresses it |
 | 2026-09-26 | Proposed | [SOTA-434](../../record/practices.d/SOTA-434.md) | 2 | 0 | In a vision backbone, carry position with a relative bias inside the attention window and do not add an absolute position embedding on top |
 | 2026-10-01 | Proposed | [SOTA-436](../../record/practices.d/SOTA-436.md) | 2 | 0 | Route a very large or non-grid input through cross-attention into a small learned latent array, so that depth no longer scales with input size |
 | 2026-10-01 | Proposed | [SOTA-438](../../record/practices.d/SOTA-438.md) | 2 | 0 | To pretrain a wider language model when a smaller pretrained one of the same depth exists, initialize it by function-preserving symmetric width expansion rather than at random |
@@ -203,10 +203,28 @@
 | 2026-11-28 | Deferred | [SOTA-460](../../record/practices.d/SOTA-460.md) | 1 | 0 | Retrain a deployed text-quality scorer on fresh outcomes, and monitor the prevalence of the features it rewards, because steering toward a predictive feature can erase its predictive value |
 | 2026-11-28 | Deferred | [SOTA-458](../../record/practices.d/SOTA-458.md) | 0 | 0 | When outcome labels are few and strongly clustered by batch, train and evaluate a text scorer on comparisons within a batch, not on per-item labels pooled across batches |
 | 2026-11-28 | Deferred | [SOTA-459](../../record/practices.d/SOTA-459.md) | 0 | 0 | To steer generation with a learned critic, rerank several candidate outputs and veto on outcome signals the critic was not trained on, rather than optimizing the generator against the critic |
+| 2026-12-09 | Proposed | [SOTA-473](../../record/practices.d/SOTA-473.md) | 22 | 0 | Share the global KV cache across groups of layers in a sparse-attention model, and let some sharing layers re-select their own top-k |
+| 2026-12-09 | Proposed | [SOTA-471](../../record/practices.d/SOTA-471.md) | 13 | 0 | Fund n-gram memory from the expert budget: move about a fifth to a quarter of an MoE's inactive parameters into the table |
+| 2026-12-09 | Proposed | [SOTA-462](../../record/practices.d/SOTA-462.md) | 7 | 0 | Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate |
+| 2026-12-09 | Proposed | [SOTA-475](../../record/practices.d/SOTA-475.md) | 5 | 0 | To run a mixture of experts that does not fit in device memory, keep the dense weights resident and page the experts: quantize them, cache them, and prefetch the next layer's from the routing so far |
+| 2026-12-09 | Proposed | [SOTA-477](../../record/practices.d/SOTA-477.md) | 5 | 0 | For latency-insensitive batch generation with a model larger than the GPU, offload the KV cache as well as the weights and reuse each loaded layer across a block of batches |
+| 2026-12-09 | Proposed | [SOTA-464](../../record/practices.d/SOTA-464.md) | 4 | 0 | Grow the vocabulary with the compute budget, sub-linearly |
+| 2026-12-09 | Proposed | [SOTA-479](../../record/practices.d/SOTA-479.md) | 4 | 0 | Store the attention KV cache in FP4, learned with quantization-aware training, and keep the small local-window cache at higher precision |
+| 2026-12-09 | Proposed | [SOTA-463](../../record/practices.d/SOTA-463.md) | 3 | 0 | In a learned-indexer sparse attention, run the indexer in a minority of layers and let the others reuse the nearest earlier top-k; train for it, or search for which layers keep one |
+| 2026-12-09 | Proposed | [SOTA-467](../../record/practices.d/SOTA-467.md) | 3 | 0 | Compute the global KV cache once, from the middle of the network, and let the upper half cross-attend to it; stop prefill there |
+| 2026-12-09 | Proposed | [SOTA-468](../../record/practices.d/SOTA-468.md) | 3 | 0 | Do not read a bits-per-byte difference across tokenizers as a difference in model quality |
+| 2026-12-09 | Proposed | [SOTA-470](../../record/practices.d/SOTA-470.md) | 3 | 0 | Do not push English tokenizer compression much past four bytes per token |
+| 2026-12-09 | Proposed | [SOTA-476](../../record/practices.d/SOTA-476.md) | 3 | 0 | Interleave sliding-window and global softmax attention layers, about one global in four to six, to shrink the KV cache; and pay for it at long context, more so with GQA |
+| 2026-12-09 | Proposed | [SOTA-465](../../record/practices.d/SOTA-465.md) | 2 | 0 | Train sparse attention from scratch without a dense-attention warm-up, and keep the warm-up for retrofitting an indexer onto a trained dense model |
+| 2026-12-09 | Proposed | [SOTA-469](../../record/practices.d/SOTA-469.md) | 2 | 0 | Tie the output projection to the input embedding in a small language model |
+| 2026-12-09 | Proposed | [SOTA-474](../../record/practices.d/SOTA-474.md) | 2 | 0 | Train reasoning effort as a scalar in the prompt, with a length penalty that weakens exponentially as the requested effort rises |
+| 2026-12-09 | Proposed | [SOTA-478](../../record/practices.d/SOTA-478.md) | 2 | 0 | Once the KV heads are cut as far as they go, tie the values to the keys to halve the cache again, and cut the heads first |
+| 2026-12-09 | Proposed | [SOTA-466](../../record/practices.d/SOTA-466.md) | 0 | 0 | Pretrain a small language model on a larger teacher's next-token distributions instead of the observed tokens when it will train far past compute-optimal |
+| 2026-12-09 | Proposed | [SOTA-472](../../record/practices.d/SOTA-472.md) | 0 | 0 | Serve an interleaved sliding-window model with a narrower window than it was trained with, if you need the memory |
 
 ## THEORYs
 
-82 of the 303.
+84 of the 323.
 
 | Open since | Status | Code | Cited | Unack. | Title |
 |---|---|---|--:|--:|---|
@@ -219,7 +237,7 @@
 | 2026-09-16 | Proposed | [THEORY-014](../../record/theory.d/THEORY-014.md) | 3 | 0 | The outer optimizer is what buys the inner step count |
 | 2026-09-17 | Proposed | [THEORY-023](../../record/theory.d/THEORY-023.md) | 2 | 0 | Depth-dependent computation in a transformer falls into four stages, of which detokenization is the first |
 | 2026-09-19 | Proposed | [THEORY-024](../../record/theory.d/THEORY-024.md) | 36 | 0 | Orthogonalising the update is dualising it, and muP and Shampoo are two partial approximations of the same duality map |
-| 2026-09-19 | Proposed | [THEORY-025](../../record/theory.d/THEORY-025.md) | 7 | 0 | A transformer holds about 3.6 bits per parameter, and generalization begins where the data outgrows that budget |
+| 2026-09-19 | Proposed | [THEORY-025](../../record/theory.d/THEORY-025.md) | 8 | 0 | A transformer holds about 3.6 bits per parameter, and generalization begins where the data outgrows that budget |
 | 2026-09-20 | Proposed | [THEORY-032](../../record/theory.d/THEORY-032.md) | 20 | 0 | A spectral update wins where the incoming activations are low stable rank and the gradient spectrum is spread out |
 | 2026-09-20 | Proposed | [THEORY-033](../../record/theory.d/THEORY-033.md) | 14 | 0 | What a spectral optimizer buys is a step size that stays optimal, not adherence to a target geometry |
 | 2026-09-20 | Proposed | [THEORY-030](../../record/theory.d/THEORY-030.md) | 13 | 0 | Adaptive optimizers work by shaping the curvature they adapt to, and oscillation is how a first-order method sees curvature at all |
@@ -255,8 +273,8 @@
 | 2026-09-22 | Proposed | [THEORY-065](../../record/theory.d/THEORY-065.md) | 4 | 0 | Self-attention drives tokens into a few clusters, and the spectrum of the value matrix decides the geometry they land in |
 | 2026-09-22 | Proposed | [THEORY-064](../../record/theory.d/THEORY-064.md) | 3 | 0 | Transformers are biased toward low-sensitivity functions, and that bias is what their robustness is made of |
 | 2026-09-22 | Proposed | [THEORY-073](../../record/theory.d/THEORY-073.md) | 3 | 0 | Training passes through stages marked by changes in loss-landscape degeneracy, and the loss curve does not show them |
+| 2026-09-23 | Proposed | [THEORY-090](../../record/theory.d/THEORY-090.md) | 19 | 0 | A concept's shared word-pair direction, its linear probe and its steering vector are one object, related by an inner product under which causally separable concepts are orthogonal |
 | 2026-09-23 | Proposed | [THEORY-089](../../record/theory.d/THEORY-089.md) | 12 | 0 | Word vectors trained on co-occurrence behave linearly because they encode log co-occurrence statistics: differences carry log ratios, which gives analogies, and sums carry products of context distributions, which gives composition |
-| 2026-09-23 | Proposed | [THEORY-090](../../record/theory.d/THEORY-090.md) | 11 | 0 | A concept's shared word-pair direction, its linear probe and its steering vector are one object, related by an inner product under which causally separable concepts are orthogonal |
 | 2026-09-23 | Proposed | [THEORY-081](../../record/theory.d/THEORY-081.md) | 10 | 0 | A transformer's feed-forward layers work as key-value memories: each hidden unit's input weights match input patterns, and its output weights promote the tokens that follow them |
 | 2026-09-23 | Deferred | [THEORY-087](../../record/theory.d/THEORY-087.md) | 10 | 0 | Why a negative-free siamese network avoids collapse is unsettled, and the three accounts contradict each other |
 | 2026-09-23 | Proposed | [THEORY-080](../../record/theory.d/THEORY-080.md) | 8 | 0 | A diffusion process needs noise to keep its intermediate states on the data manifold, and blur helps only while noise still dominates the bands it removes |
@@ -272,11 +290,11 @@
 | 2026-09-24 | Proposed | [THEORY-096](../../record/theory.d/THEORY-096.md) | 3 | 0 | A Pre-LN residual stream's per-layer change decays as one over root k, so deep blocks cannot refine the representation |
 | 2026-09-24 | Proposed | [THEORY-099](../../record/theory.d/THEORY-099.md) | 3 | 0 | Muon's update matches the outer-product structure of associative memories, which is why it learns tail classes that Adam under-trains |
 | 2026-09-25 | Proposed | [THEORY-109](../../record/theory.d/THEORY-109.md) | 13 | 0 | Classifier guidance may flatter classifier-based metrics because it steps along a classifier gradient, and guidance without a classifier is the control |
+| 2026-09-25 | Proposed | [THEORY-108](../../record/theory.d/THEORY-108.md) | 10 | 0 | Kaplan's and Chinchilla's compute-optimal exponents differ because of how small-scale runs were counted, warmed up and tuned, not because of the learning-rate decay |
 | 2026-09-25 | Proposed | [THEORY-103](../../record/theory.d/THEORY-103.md) | 7 | 0 | A transformer stores a fact where it needed it, so two-hop composition generalizes only to facts it already saw as a second hop |
 | 2026-09-25 | Proposed | [THEORY-104](../../record/theory.d/THEORY-104.md) | 7 | 0 | A large guidance scale amplifies the model's derivatives, which narrows a high-order solver's convergence radius |
 | 2026-09-25 | Proposed | [THEORY-112](../../record/theory.d/THEORY-112.md) | 6 | 0 | Classifier-free guidance improves image quality because its unconditional reference model is worse, not because it emphasizes the class, so guidance is adaptive truncation toward the better-fit density |
 | 2026-09-25 | Proposed | [THEORY-110](../../record/theory.d/THEORY-110.md) | 5 | 0 | FID is not neutral between fidelity and coverage: it weights coverage more, so optimizing it walks toward variety at the cost of per-sample quality |
-| 2026-09-25 | Proposed | [THEORY-108](../../record/theory.d/THEORY-108.md) | 4 | 0 | Kaplan's and Chinchilla's compute-optimal exponents differ because of how small-scale runs were counted, warmed up and tuned, not because of the learning-rate decay |
 | 2026-09-25 | Proposed | [THEORY-105](../../record/theory.d/THEORY-105.md) | 1 | 0 | Soft targets transfer the teacher's similarity structure over wrong classes, which carries more information per example than a hard label |
 | 2026-09-26 | Proposed | [THEORY-113](../../record/theory.d/THEORY-113.md) | 20 | 0 | A gradient attribution survives weight randomization because of its input multiplier, not because the attribution is insensitive to the weights |
 | 2026-10-01 | Proposed | [THEORY-117](../../record/theory.d/THEORY-117.md) | 4 | 0 | A separator token condenses the content of the segment it closes, rather than only receiving attention a head has nowhere else to put |
@@ -286,16 +304,18 @@
 | 2026-10-03 | Proposed | [THEORY-125](../../record/theory.d/THEORY-125.md) | 2 | 0 | One affine autoregressive flow block makes every conditional a single Gaussian and cannot approximate an arbitrary density, while two blocks in opposite orders make every conditional but the last a Gaussian mixture and three make all of them one |
 | 2026-10-03 | Proposed | [THEORY-120](../../record/theory.d/THEORY-120.md) | 1 | 0 | A likelihood-trained normalizing flow samples well only when its training data carry Gaussian noise well above the quantization width, because its inverse must be well conditioned over the whole Gaussian latent |
 | 2026-10-03 | Proposed | [THEORY-121](../../record/theory.d/THEORY-121.md) | 0 | 0 | Distribution-matching distillation loses coverage because it descends a reverse divergence on the student's own samples, and a consistency term on teacher trajectories restores it |
-| 2026-10-06 | Proposed | [THEORY-126](../../record/theory.d/THEORY-126.md) | 1 | 0 | A more expressive architecture scales better by lowering the data coefficient rather than the exponent, because it can learn more of the discrete tasks in language-model data from the same tokens |
+| 2026-10-06 | Proposed | [THEORY-126](../../record/theory.d/THEORY-126.md) | 2 | 0 | A more expressive architecture scales better by lowering the data coefficient rather than the exponent, because it can learn more of the discrete tasks in language-model data from the same tokens |
+| 2026-10-06 | Proposed | [THEORY-129](../../record/theory.d/THEORY-129.md) | 1 | 0 | Interleaving attention with a negative-eigenvalue delta-rule recurrence expresses problems neither layer type can express alone, because state tracking and recall come from different layers and one alternation composes them |
 | 2026-10-06 | Proposed | [THEORY-127](../../record/theory.d/THEORY-127.md) | 0 | 0 | QK normalization costs long-context extension because bounding the logits raises attention entropy and removes the sink a head uses to discard mass |
 | 2026-10-06 | Proposed | [THEORY-128](../../record/theory.d/THEORY-128.md) | 0 | 0 | A delta-rule recurrence does not accumulate small per-step perturbations, because each write overwrites the state along the current key, so injected error plateaus and an impulse fades far faster than the forget gate implies |
-| 2026-10-06 | Proposed | [THEORY-129](../../record/theory.d/THEORY-129.md) | 0 | 0 | Interleaving attention with a negative-eigenvalue delta-rule recurrence expresses problems neither layer type can express alone, because state tracking and recall come from different layers and one alternation composes them |
 | 2026-10-22 | Proposed | [THEORY-133](../../record/theory.d/THEORY-133.md) | 3 | 0 | Raw Laplacian eigenvector encodings underperform because the network must learn invariance to an arbitrary sign on every eigenvector, and building that invariance into the encoder recovers most of what they carry |
 | 2026-10-22 | Proposed | [THEORY-131](../../record/theory.d/THEORY-131.md) | 2 | 0 | The steeper learning curves of equivariant interatomic potentials come from the higher body order of their local features, not from equivariance as such |
+| 2026-12-09 | Proposed | [THEORY-136](../../record/theory.d/THEORY-136.md) | 5 | 0 | N-gram memory works by taking over the early layers' assembly of multi-token patterns, which frees depth the way adding layers would |
+| 2026-12-09 | Proposed | [THEORY-135](../../record/theory.d/THEORY-135.md) | 3 | 0 | Expert routing can be predicted a layer ahead because the paths tokens take through an MoE are concentrated, even when every expert's load is balanced |
 
 ## LITs
 
-28 of the 303.
+28 of the 323.
 
 | Open since | Status | Code | Cited | Unack. | Title |
 |---|---|---|--:|--:|---|
@@ -311,10 +331,10 @@
 | 2026-09-25 | Deferred | [LIT-718](../../record/literature.d/LIT-718.md) | 1 | 0 | Automated decision-making as domination |
 | 2026-09-25 | Deferred | [LIT-719](../../record/literature.d/LIT-719.md) | 1 | 0 | Discovering cognitive strategies with tiny recurrent neural networks |
 | 2026-11-28 | Deferred | [LIT-859](../../record/literature.d/LIT-859.md) | 3 | 0 | Unbiased Learning-to-Rank with Biased Feedback |
+| 2026-11-28 | Deferred | [LIT-848](../../record/literature.d/LIT-848.md) | 2 | 0 | Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena |
 | 2026-11-28 | Deferred | [LIT-846](../../record/literature.d/LIT-846.md) | 1 | 0 | Learning classifiers from only positive and unlabeled data |
 | 2026-11-28 | Deferred | [LIT-847](../../record/literature.d/LIT-847.md) | 1 | 0 | Modeling delayed feedback in display advertising |
 | 2026-11-28 | Deferred | [LIT-845](../../record/literature.d/LIT-845.md) | 0 | 0 | Steering Language Models With Activation Engineering |
-| 2026-11-28 | Deferred | [LIT-848](../../record/literature.d/LIT-848.md) | 0 | 0 | Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena |
 | 2026-11-28 | Deferred | [LIT-849](../../record/literature.d/LIT-849.md) | 0 | 0 | Representation Engineering: A Top-Down Approach to AI Transparency |
 | 2026-11-28 | Deferred | [LIT-850](../../record/literature.d/LIT-850.md) | 0 | 0 | Self-Rewarding Language Models |
 | 2026-11-28 | Deferred | [LIT-851](../../record/literature.d/LIT-851.md) | 0 | 0 | KTO: Model Alignment as Prospect Theoretic Optimization |
@@ -330,7 +350,7 @@
 
 ## ADRs
 
-3 of the 303.
+3 of the 323.
 
 | Open since | Status | Code | Cited | Unack. | Title |
 |---|---|---|--:|--:|---|
@@ -342,4 +362,4 @@ The citation count is the second axis, and it flips the priority: an old proposa
 
 This count and the reference-status report's will differ, and that is not an off-by-one. That report covers documents something actually **cites** and hasn't acknowledged; this one covers every **undecided** document. One here is missing from there for exactly one of two reasons: nothing cites it, or every citation carries an `inactive-ok` annotation.
 
-**Cited nowhere at all** (35): [ADR-012](../../record/decisions.d/ADR-012.md), [SOTA-175](../../record/practices.d/SOTA-175.md), [SOTA-220](../../record/practices.d/SOTA-220.md), [SOTA-287](../../record/practices.d/SOTA-287.md), [SOTA-293](../../record/practices.d/SOTA-293.md), [SOTA-300](../../record/practices.d/SOTA-300.md), [SOTA-316](../../record/practices.d/SOTA-316.md), [SOTA-322](../../record/practices.d/SOTA-322.md), [SOTA-385](../../record/practices.d/SOTA-385.md), [SOTA-387](../../record/practices.d/SOTA-387.md), [SOTA-391](../../record/practices.d/SOTA-391.md), [SOTA-393](../../record/practices.d/SOTA-393.md), [SOTA-396](../../record/practices.d/SOTA-396.md), [SOTA-439](../../record/practices.d/SOTA-439.md), [THEORY-116](../../record/theory.d/THEORY-116.md), [THEORY-121](../../record/theory.d/THEORY-121.md), [THEORY-127](../../record/theory.d/THEORY-127.md), [THEORY-128](../../record/theory.d/THEORY-128.md), [THEORY-129](../../record/theory.d/THEORY-129.md), [LIT-845](../../record/literature.d/LIT-845.md), [LIT-848](../../record/literature.d/LIT-848.md), [LIT-849](../../record/literature.d/LIT-849.md), [LIT-850](../../record/literature.d/LIT-850.md), [LIT-851](../../record/literature.d/LIT-851.md), [LIT-852](../../record/literature.d/LIT-852.md), [LIT-853](../../record/literature.d/LIT-853.md), [LIT-854](../../record/literature.d/LIT-854.md), [LIT-855](../../record/literature.d/LIT-855.md), [LIT-856](../../record/literature.d/LIT-856.md), [LIT-857](../../record/literature.d/LIT-857.md), [LIT-858](../../record/literature.d/LIT-858.md), [LIT-860](../../record/literature.d/LIT-860.md), [LIT-861](../../record/literature.d/LIT-861.md), [SOTA-458](../../record/practices.d/SOTA-458.md), [SOTA-459](../../record/practices.d/SOTA-459.md) — these are the cheapest to close, since nothing depends on the answer.
+**Cited nowhere at all** (33): [ADR-012](../../record/decisions.d/ADR-012.md), [SOTA-175](../../record/practices.d/SOTA-175.md), [SOTA-220](../../record/practices.d/SOTA-220.md), [SOTA-287](../../record/practices.d/SOTA-287.md), [SOTA-300](../../record/practices.d/SOTA-300.md), [SOTA-316](../../record/practices.d/SOTA-316.md), [SOTA-385](../../record/practices.d/SOTA-385.md), [SOTA-387](../../record/practices.d/SOTA-387.md), [SOTA-391](../../record/practices.d/SOTA-391.md), [SOTA-393](../../record/practices.d/SOTA-393.md), [SOTA-396](../../record/practices.d/SOTA-396.md), [SOTA-439](../../record/practices.d/SOTA-439.md), [THEORY-116](../../record/theory.d/THEORY-116.md), [THEORY-121](../../record/theory.d/THEORY-121.md), [THEORY-127](../../record/theory.d/THEORY-127.md), [THEORY-128](../../record/theory.d/THEORY-128.md), [LIT-845](../../record/literature.d/LIT-845.md), [LIT-849](../../record/literature.d/LIT-849.md), [LIT-850](../../record/literature.d/LIT-850.md), [LIT-851](../../record/literature.d/LIT-851.md), [LIT-852](../../record/literature.d/LIT-852.md), [LIT-853](../../record/literature.d/LIT-853.md), [LIT-854](../../record/literature.d/LIT-854.md), [LIT-855](../../record/literature.d/LIT-855.md), [LIT-856](../../record/literature.d/LIT-856.md), [LIT-857](../../record/literature.d/LIT-857.md), [LIT-858](../../record/literature.d/LIT-858.md), [LIT-860](../../record/literature.d/LIT-860.md), [LIT-861](../../record/literature.d/LIT-861.md), [SOTA-458](../../record/practices.d/SOTA-458.md), [SOTA-459](../../record/practices.d/SOTA-459.md), [SOTA-466](../../record/practices.d/SOTA-466.md), [SOTA-472](../../record/practices.d/SOTA-472.md) — these are the cheapest to close, since nothing depends on the answer.

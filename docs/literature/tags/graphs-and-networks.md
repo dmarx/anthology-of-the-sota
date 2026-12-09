@@ -6,7 +6,7 @@
 
 **Graphs and networks** — graph-structured data and the models that run on it — node, graph and knowledge-graph embeddings, message passing and graph neural networks, their expressive power and positional encodings, graph transformers, geometric and equivariant GNNs, how they are evaluated, over-smoothing, over-squashing, curvature and rewiring, community structure and partitioning, and language models given graphs.
 
-48 of 798 LIT documents. Back to the [full index](../README.md).
+48 of 820 LIT documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

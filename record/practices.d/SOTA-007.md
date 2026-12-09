@@ -26,7 +26,7 @@ implementations:
 - llama2
 ---
 
-<!-- inactive-ok-file: SOTA-tmp2dktx, SOTA-tmpduqvi — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-464, SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
 <!-- inactive-ok-file: SOTA-418 — Proposed; named as the controlled challenge to this
      default, which is what its standing says about it -->
 
@@ -73,11 +73,11 @@ The vocabulary size is a real trade and it is set once, before training.
 Larger means shorter sequences and so cheaper attention, and a larger
 output layer whose cost is paid on every token. The input embedding is a
 lookup whose per-token compute does not grow with V, so it costs memory,
-not FLOPs ([LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md)). Shorter sequences also mean less compute per
+not FLOPs ([LIT-872](../literature.d/LIT-872.md)). Shorter sequences also mean less compute per
 byte for the whole network, and that has an optimum: at fixed training
 compute, English loss is lowest near four bytes per token, and SuperBPE
-at 6.16 is worse than BPE at every budget from 1e19 to 2e21 ([LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md),
-[SOTA-tmpduqvi](SOTA-tmpduqvi.md)). How the optimum moves with model size is [SOTA-tmp2dktx](SOTA-tmp2dktx.md),
+at 6.16 is worse than BPE at every budget from 1e19 to 2e21 ([LIT-879](../literature.d/LIT-879.md),
+[SOTA-470](SOTA-470.md)). How the optimum moves with model size is [SOTA-464](SOTA-464.md),
 whose constants are contested. Smaller means
 the reverse, plus worse handling of anything the merges did not reach.
 

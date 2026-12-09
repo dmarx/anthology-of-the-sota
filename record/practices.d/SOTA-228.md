@@ -32,7 +32,7 @@ summary: >-
   regime changes.
 ---
 
-<!-- inactive-ok-file: SOTA-tmpqgh9n, SOTA-tmpnevio — Proposed, listed as practices that answer this analysis in regimes it does not cover -->
+<!-- inactive-ok-file: SOTA-477, SOTA-475 — Proposed, listed as practices that answer this analysis in regimes it does not cover -->
 
 # SOTA-228: Pick the inference partitioning from where the bottleneck is, and expect it to move between prefill and decode
 
@@ -87,7 +87,7 @@ source other papers:
 - **[SOTA-115](SOTA-115.md)** (overlap prefill and decode, from [LIT-103](../literature.d/LIT-103.md)) — a direct response
   to the phase asymmetry in R1.
 - **[SOTA-105](SOTA-105.md)** (paged attention, from [LIT-112](../literature.d/LIT-112.md)) — an answer to the 3 TB.
-- **[SOTA-tmpqgh9n](SOTA-tmpqgh9n.md)** (offloaded batch generation, from [LIT-tmpzq3z5](../literature.d/LIT-tmpzq3z5.md)) — the
+- **[SOTA-477](SOTA-477.md)** (offloaded batch generation, from [LIT-885](../literature.d/LIT-885.md)) — the
   single-GPU end of the same analysis. Sheng et al. cite [LIT-110](../literature.d/LIT-110.md) and find
   the KV cache 3.8× OPT-175B's weights at batch 512, so they move it to
   host memory and amortize each weight load over a block of batches.
@@ -107,8 +107,8 @@ not.
 **Dense models.** Nothing here covers mixture-of-experts routing, which
 changes both the communication pattern and what "loading the weights" costs. At
 batch 1 on a device, loading the weights of an MoE means paging experts
-from storage, which [LIT-tmpo985u](../literature.d/LIT-tmpo985u.md) measured at 3.2–3.9× the per-token decode
-time of an all-in-memory model on a Jetson TX2. [SOTA-tmpnevio](SOTA-tmpnevio.md) is that case,
+from storage, which [LIT-874](../literature.d/LIT-874.md) measured at 3.2–3.9× the per-token decode
+time of an all-in-memory model on a Jetson TX2. [SOTA-475](SOTA-475.md) is that case,
 and it does not apply once there is a batch.
 
 **It predates the responses to it.** Paged attention, chunked prefill,

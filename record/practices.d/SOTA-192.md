@@ -204,10 +204,10 @@ DeepSeek-V4 runs Muon with QK-norm and reports not needing it.
 **Nobody has compared them.** The record now carries both, and which is
 preferable — or whether the clip is only necessary when the normalization is
 absent — is unresolved. A third route shipped in language models: Gemma 2
-([LIT-tmpycr7b](../literature.d/LIT-tmpycr7b.md)) bounds attention logits with a tanh soft-cap at 50 in every
+([LIT-883](../literature.d/LIT-883.md)) bounds attention logits with a tanh soft-cap at 50 in every
 layer, with no QK-norm, through 13T tokens. It is unablated and the paper
 gives no reason for it, so it is adoption, not a comparison. Gemma 3
-([LIT-tmp8r12e](../literature.d/LIT-tmp8r12e.md)) replaced the soft-cap with QK-norm, also unablated.
+([LIT-868](../literature.d/LIT-868.md)) replaced the soft-cap with QK-norm, also unablated.
 
 ## A third arrival, from generative modelling
 

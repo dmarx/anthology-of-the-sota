@@ -6,7 +6,7 @@
 
 **Graphs and networks** — graph-structured data and the models that run on it — node, graph and knowledge-graph embeddings, message passing and graph neural networks, their expressive power and positional encodings, graph transformers, geometric and equivariant GNNs, how they are evaluated, over-smoothing, over-squashing, curvature and rewiring, community structure and partitioning, and language models given graphs.
 
-10 of 461 SOTA documents. Back to the [full index](../README.md).
+10 of 479 SOTA documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

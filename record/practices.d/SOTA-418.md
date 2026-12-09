@@ -7,7 +7,7 @@ consensus: unreplicated
 consensus_note: >-
   One group, two FLOP budgets up to 1.3B-equivalent, one run per
   configuration. The record holds one other hierarchical byte-level
-  comparison against BPE, LIT-tmpr73ij: a single-stage BLT without hash
+  comparison against BPE, LIT-879: a single-stage BLT without hash
   embeddings, which trails BPE by 0.039 bits per byte at 1e19 FLOPs and by
   0.002 at 2e21, single runs, and does not test the two-stage recipe. BPE remains the default everywhere the record looks (SOTA-007). Read
   as of 2026-09.

@@ -10,7 +10,7 @@ consensus_note: >-
   One architecture family, on loss curves and noisy 90M benchmarks — and
   since #58 named LIT-120 in the source list, at two scales rather than one:
   the depth half echoes the same authors' Falcon-H1-1.5B-Deep result. Two
-  scales from one group is still one group. MobileLLM (LIT-tmpq7bt1),
+  scales from one group is still one group. MobileLLM (LIT-876),
   another group, finds the depth half again in a pure transformer at 125M
   and 350M, single runs, with all-in parameters fixed so depth and
   non-embedding size rise together; the SSM half is untested there.

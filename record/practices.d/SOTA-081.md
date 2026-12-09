@@ -39,7 +39,7 @@ worth knowing rather than deduplicating.
 ## Condition, and what the compiler changes about it
 
 It pays where the operations are memory-bound and adjacent in the graph.
-OpenELM ([LIT-tmp6li53](../literature.d/LIT-tmp6li53.md), Table 8) gives a controlled instance on one
+OpenELM ([LIT-865](../literature.d/LIT-865.md), Table 8) gives a controlled instance on one
 RTX 4090. Swapping only the normalization, OLMo-1.2B generates 203 tokens
 a second with fused LayerNorm and 171 with an unfused RMSNorm, and
 OpenELM-1.1B rises from 92 to 113 with Apex's fused RMSNorm. It

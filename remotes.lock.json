@@ -98,6 +98,9 @@
     "ARXIV/1608.04468": {
       "title": "Unbiased Learning-to-Rank with Biased Feedback"
     },
+    "ARXIV/1608.05859": {
+      "title": "Using the Output Embedding to Improve Language Models"
+    },
     "ARXIV/1609.02907": {
       "title": "Semi-Supervised Classification with Graph Convolutional Networks"
     },
@@ -583,6 +586,9 @@
     },
     "ARXIV/2010.11929": {
       "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale"
+    },
+    "ARXIV/2010.12821": {
+      "title": "Rethinking embedding coupling in pre-trained language models"
     },
     "ARXIV/2010.13902": {
       "title": "Graph Contrastive Learning with Augmentations"
@@ -1118,6 +1124,9 @@
     "ARXIV/2303.06555": {
       "title": "One Transformer Fits All Distributions in Multi-Modal Diffusion at Scale"
     },
+    "ARXIV/2303.06865": {
+      "title": "FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU"
+    },
     "ARXIV/2303.08112": {
       "title": "Eliciting Latent Predictions from Transformers with the Tuned Lens"
     },
@@ -1270,6 +1279,9 @@
     },
     "ARXIV/2308.12108": {
       "title": "The Local Learning Coefficient: A Singularity-Aware Complexity Measure"
+    },
+    "ARXIV/2308.14352": {
+      "title": "EdgeMoE: Empowering Sparse Large Language Models on Mobile Devices"
     },
     "ARXIV/2308.16369": {
       "title": "SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills"
@@ -1457,6 +1469,9 @@
     "ARXIV/2402.14008": {
       "title": "OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems"
     },
+    "ARXIV/2402.14905": {
+      "title": "MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases"
+    },
     "ARXIV/2402.17762": {
       "title": "Massive Activations in Large Language Models"
     },
@@ -1474,6 +1489,9 @@
     },
     "ARXIV/2403.07691": {
       "title": "ORPO: Monolithic Preference Optimization without Reference Model"
+    },
+    "ARXIV/2403.08295": {
+      "title": "Gemma: Open Models Based on Gemini Research and Technology"
     },
     "ARXIV/2403.16952": {
       "title": "Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance"
@@ -1496,14 +1514,23 @@
     "ARXIV/2404.10830": {
       "title": "Fewer Truncations Improve Language Modeling"
     },
+    "ARXIV/2404.14619": {
+      "title": "OpenELM: An Efficient Language Model Family with Open Training and Inference Framework"
+    },
     "ARXIV/2404.19737": {
       "title": "Better & Faster Large Language Models via Multi-token Prediction"
     },
     "ARXIV/2405.04434": {
       "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model"
     },
+    "ARXIV/2405.05254": {
+      "title": "You Only Cache Once: Decoder-Decoder Architectures for Language Models"
+    },
     "ARXIV/2405.07987": {
       "title": "The Platonic Representation Hypothesis"
+    },
+    "ARXIV/2405.12981": {
+      "title": "Reducing Transformer Key-Value Cache Size with Cross-Layer Attention"
     },
     "ARXIV/2405.14734": {
       "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward"
@@ -1580,6 +1607,9 @@
     "ARXIV/2407.11239": {
       "title": "From Low Rank Gradient Subspace Stabilization to Low-Rank Weights: Observations, Theories, and Applications"
     },
+    "ARXIV/2407.13623": {
+      "title": "Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies"
+    },
     "ARXIV/2407.15595": {
       "title": "Discrete Flow Matching"
     },
@@ -1588,6 +1618,9 @@
     },
     "ARXIV/2407.21783": {
       "title": "The Llama 3 Herd of Models"
+    },
+    "ARXIV/2408.00118": {
+      "title": "Gemma 2: Improving Open Language Models at a Practical Size"
     },
     "ARXIV/2408.02111": {
       "title": "Understanding Deep Learning via Notions of Rank"
@@ -1748,6 +1781,9 @@
     "ARXIV/2501.16615": {
       "title": "Sparse Autoencoders Trained on the Same Data Learn Different Features"
     },
+    "ARXIV/2501.16975": {
+      "title": "Over-Tokenized Transformer: Vocabulary is Generally Worth Scaling"
+    },
     "ARXIV/2501.18512": {
       "title": "Streaming DiLoCo with overlapping communication: Towards a Distributed Free Lunch"
     },
@@ -1828,6 +1864,9 @@
     },
     "ARXIV/2503.14476": {
       "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale"
+    },
+    "ARXIV/2503.19786": {
+      "title": "Gemma 3 Technical Report"
     },
     "ARXIV/2503.20314": {
       "title": "Wan: Open and Advanced Large-Scale Video Generative Models"
@@ -2018,6 +2057,9 @@
     "ARXIV/2510.04212": {
       "title": "Why Low-Precision Transformer Training Fails: An Analysis on Flash Attention"
     },
+    "ARXIV/2510.04476": {
+      "title": "Compressed Convolutional Attention: Efficient Attention in a Compressed Latent Space"
+    },
     "ARXIV/2510.07019": {
       "title": "Native Hybrid Attention for Efficient Sequence Modeling"
     },
@@ -2078,6 +2120,9 @@
     "ARXIV/2601.05732": {
       "title": "mHC-lite: You Don't Need 20 Sinkhorn-Knopp Iterations"
     },
+    "ARXIV/2601.07372": {
+      "title": "Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models"
+    },
     "ARXIV/2601.11507": {
       "title": "Industry Influence in High-Profile Social Media Research"
     },
@@ -2105,6 +2150,9 @@
     "ARXIV/2603.05002": {
       "title": "Non-Euclidean Gradient Descent Operates at the Edge of Stability"
     },
+    "ARXIV/2603.12201": {
+      "title": "IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse"
+    },
     "ARXIV/2603.12228": {
       "title": "Neural Thickets: Diverse Task Experts Are Dense Around Pretrained Weights"
     },
@@ -2123,8 +2171,14 @@
     "ARXIV/2604.03444": {
       "title": "Olmo Hybrid: From Theory to Practice and Back"
     },
+    "ARXIV/2605.01188": {
+      "title": "Compute Optimal Tokenization"
+    },
     "ARXIV/2605.01609": {
       "title": "Concepts Whisper: Spectral Anti-Concentration and the Dual Geometry of Transformer Representations"
+    },
+    "ARXIV/2605.05365": {
+      "title": "ZAYA1-8B Technical Report"
     },
     "ARXIV/2605.11181": {
       "title": "Muon is Not That Special: Random or Inverted Spectra Work Just as Well"
@@ -2150,6 +2204,9 @@
     "ARXIV/2606.00610": {
       "title": "MemGraphRAG: Memory-based Multi-Agent System for Graph Retrieval-Augmented Generation"
     },
+    "ARXIV/2606.04032": {
+      "title": "Do Transformers Need Three Projections? Systematic Study of QKV Variants"
+    },
     "ARXIV/2606.16246": {
       "title": "Demystifying Training-Time Augmentation for Data-Constrained Language Model Pretraining"
     },
@@ -2164,6 +2221,9 @@
     },
     "ARXIV/2606.26560": {
       "title": "Erase-then-Delta Attention: Decoupling Erase and Write Addresses in Delta-Rule Linear Attention"
+    },
+    "ARXIV/2607.02770": {
+      "title": "Gemma 4 Technical Report"
     },
     "ARXIV/2607.09204": {
       "title": "Complexity-Guided Component-wise Initialization for Language Model Pretraining"
@@ -2204,8 +2264,14 @@
     "ARXIV/2609.10980": {
       "title": "EGGROLL, Unrolled: Understanding and Improving Low-Rank Evolution Strategies at Scale"
     },
+    "ARXIV/2609.19969": {
+      "title": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression"
+    },
     "ARXIV/2610.02188": {
       "title": "DMAD: Distribution Matching as Adversarial Distillation for Fast Visual Generation"
+    },
+    "ARXIV/2611.04215": {
+      "title": "Tokenizer Myths and Where To Find Them"
     },
     "ARXIV/2611.08438": {
       "title": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety"

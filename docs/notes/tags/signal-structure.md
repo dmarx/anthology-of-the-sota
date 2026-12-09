@@ -4,7 +4,7 @@
 
 **signal-structure**.
 
-13 of 424 NOTE documents. Back to the [full index](../README.md).
+14 of 448 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -21,3 +21,4 @@
 | [NOTE-331](../../../record/notes.d/NOTE-331.md) | Levy & Goldberg: SGNS as implicit PMI factorization | SGNS's objective is optimized at w·c = PMI(w, c) − log k, a weighted factorization of the shifted PMI matrix. Shifted PPMI nearly attains that optimum and SVD over it matches SGNS on similarity, while SGNS keeps an edge on syntactic analogies. Read in full. | Read |
 | [NOTE-332](../../../record/notes.d/NOTE-332.md) | Arora et al.: RAND-WALK and PMI in low dimensions | A random-walk generative model with isotropic word vectors predicts PMI ≈ ⟨v, v'⟩/d in low dimensions, justifies GloVe's biases and CBOW's averaging, and explains why analogies survive large fitting error: isotropy denoises the offset. Its assumptions are checked loosely on one corpus. Read in full, with the main-text proofs. | Read |
 | [NOTE-352](../../../record/notes.d/NOTE-352.md) | Language Design as Information Renormalization | The paper models Chomsky's MERGE as a coarse-graining tensor, so that sentence probabilities form mostly loop-free stochastic tensor networks. It argues from this that tree-like syntax gives polynomially decaying (long-range) correlations. It then concludes that tree-structured networks (it names deep CNNs, as Tree Tensor Networks) fit language, while MPS-like models (RNNs, HMMs) with exponentially decaying correlations do not. | Skimmed |
+| [NOTE-446](../../../record/notes.d/NOTE-446.md) | Compute Optimal Tokenization | Compression rate varied at fixed parameter count through a modified BLT, with BPE, masked BPE, SuperBPE and characters as a subword check. 988 latent and 320 subword models, 50M to 6.7B, 5e18 to 2e21 FLOPs, single runs, fixed learning rate. The optimum is about 60 training bytes per non-embedding parameter, the same at every compression rate (β = 0.479). Loss is lowest near 4 bytes per token. That the optimum falls with compute comes from the fit, not from any measured grid point. Read in full at arXiv v3, appendices included. | Read |

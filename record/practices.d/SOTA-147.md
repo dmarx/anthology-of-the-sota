@@ -7,7 +7,7 @@ consensus: emerging
 consensus_note: >-
   Two labs, five generations, no third adopter yet. DeepSeek has shipped it in
   every model since V2 (LIT-174, LIT-160, LIT-139, and V4.1-Flash in
-  LIT-tmpqqtcd) and Moonshot builds on it
+  LIT-877) and Moonshot builds on it
   in both Kimi K3 and Kimi Linear (LIT-131, LIT-133). Llama, Qwen and Mistral
   still ship GQA, so this is spreading rather than arrived — and the record is
   recommending it slightly ahead of the field on the strength of the
@@ -30,7 +30,7 @@ history:
   note: >-
     Records that MLA shares one rotary key across heads, that the 42.5%
     training-cost figure compares a dense model with an MoE, and the one
-    matched MLA-against-GQA comparison in the record (LIT-tmpqt9fd, single
+    matched MLA-against-GQA comparison in the record (LIT-878, single
     runs at 1B). Status and recommendation unchanged.
 tags:
 - attention-techniques
@@ -87,7 +87,7 @@ Against the same team's dense 67B ([LIT-174](../literature.d/LIT-174.md)):
 training cost. That comparison changes the dense model into a
 mixture-of-experts as well as changing the attention, so the training-cost
 figure is not MLA's. Counted per token, MLA's training and prefill
-attention FLOPs are about MHA's, slightly higher ([LIT-tmpqt9fd](../literature.d/LIT-tmpqt9fd.md), Table II).
+attention FLOPs are about MHA's, slightly higher ([LIT-878](../literature.d/LIT-878.md), Table II).
 The one matched comparison of MLA against GQA in the record is that
 paper's Table III, single runs at 1B: MLA has the worse loss (2.321
 against 2.297) and the better benchmark average (58.2 against 57.2).

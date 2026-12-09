@@ -38,7 +38,7 @@ summary: >-
   default for a model not paying MLA's implementation cost.
 compared_against:
 - SOTA-147
-- SOTA-tmpuxqv3
+- SOTA-478
 ---
 
 # SOTA-109: Prefer GQA to MQA or MHA
@@ -98,15 +98,15 @@ should not take both without measuring the cost early, and the paper finds
 it shows up in a short extension run early in pretraining.
 
 A controlled comparison on the entry-size axis agrees with the ordering
-here. [LIT-tmpzewrk](../literature.d/LIT-tmpzewrk.md) trains GQA-8, MQA and keys-as-values arms at 1.2B,
+here. [LIT-884](../literature.d/LIT-884.md) trains GQA-8, MQA and keys-as-values arms at 1.2B,
 single runs. Cutting key-value heads cost less perplexity per byte of
-cache saved than tying values to keys, and <!-- inactive-ok: SOTA-tmpuxqv3 — Proposed, filed beside this practice as the axis to take after it -->[SOTA-tmpuxqv3](SOTA-tmpuxqv3.md) therefore puts
+cache saved than tying values to keys, and <!-- inactive-ok: SOTA-478 — Proposed, filed beside this practice as the axis to take after it -->[SOTA-478](SOTA-478.md) therefore puts
 the tying after head reduction.
 
-Two Gemma generations bear on it. Gemma 1 ([LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md)) shipped one KV
+Two Gemma generations bear on it. Gemma 1 ([LIT-871](../literature.d/LIT-871.md)) shipped one KV
 head at 2B and full multi-head attention at 7B, citing small-scale
 ablations it does not show: counter-adoption, not evidence ([DP-005](../../docs/design-principles.md#dp-5)).
-Gemma 2 ([LIT-tmpycr7b](../literature.d/LIT-tmpycr7b.md)) measured GQA, two query heads per KV head, against
+Gemma 2 ([LIT-883](../literature.d/LIT-883.md)) measured GQA, two query heads per KV head, against
 MHA at 9B: 50.8 against 50.3 on four unnamed benchmarks, one run each, at
 8K context. It then shipped GQA with 1:1 sliding-window layers, the
 combination [LIT-801](../literature.d/LIT-801.md) found costliest on extension, and never extended.

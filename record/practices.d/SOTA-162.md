@@ -9,7 +9,9 @@ consensus_note: >-
   and each report names it as settled rather than arguing for it. Not
   `converged`: Olmo 3, Llama 3 and the Falcon line do not carry an MTP head,
   and no adopter ablates it, so what the record has is wide adoption without
-  a second measurement.
+  a second measurement. DeepSeek-V4.1-Flash (LIT-tmpqqtcd) is the first
+  adopter in the record to drop it: it omits MTP from backbone pretraining
+  and drafts with a separately trained module, and gives no reason.
 title: 'Train with auxiliary multi-token-prediction heads alongside next-token prediction'
 version: 2
 history:

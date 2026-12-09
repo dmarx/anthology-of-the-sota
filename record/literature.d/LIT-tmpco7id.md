@@ -39,6 +39,7 @@ summary: >-
   8B models.
 extended_by:
 - LIT-152
+- LIT-tmpqqtcd
 ---
 
 <!-- inactive-ok-file: SOTA-326, SOTA-tmpeitjy, THEORY-tmpyj4as — Proposed. The first is the practice this paper contests; the other two are filed from it in this contribution -->

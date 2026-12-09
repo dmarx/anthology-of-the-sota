@@ -54,9 +54,11 @@ summary: >-
   quarters of the gain, prediction about a sixth, the buffer the rest.
   Single request, decode only; old, small, top-1 models; latencies partly
   modelled.
+explained_by:
+- THEORY-tmpxasm3
 ---
 
-<!-- inactive-ok-file: THEORY-tmpxasm3 — Proposed, filed from the same paper in this contribution as the account of why the prefetch works -->
+<!-- inactive-ok-file: THEORY-tmpxasm3, SOTA-326 — SOTA-326 is cited as the deterministic-address case this practice differs from; Proposed, filed from the same paper in this contribution as the account of why the prefetch works -->
 
 # SOTA-tmpnevio: To run a mixture of experts that does not fit in device memory, keep the dense weights resident and page the experts: quantize them, cache them, and prefetch the next layer's from the routing so far
 

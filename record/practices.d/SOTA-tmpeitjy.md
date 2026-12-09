@@ -115,3 +115,7 @@ splitting buys almost nothing, is in [SOTA-326](SOTA-326.md).
 
 - None known outside the paper's own models. Qwen3.8-Flash-Next adds its
   table on top of the expert budget, the opposite choice
+- DeepSeek-V4.1-Flash ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)) ships 196B of Engram table beside a
+  552B backbone, but does not say whether the table was funded from experts,
+  and its backbone grew at the same time. It adopts neither allocation, and
+  the contest is unchanged

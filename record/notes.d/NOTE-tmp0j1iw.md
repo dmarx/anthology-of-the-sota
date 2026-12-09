@@ -14,7 +14,7 @@ summary: >-
   the body, and Figure 11's bars are "theoretically predicted".
 ---
 
-<!-- inactive-ok-file: SOTA-tmpnevio, THEORY-tmpxasm3 — Proposed, named in Bearing on the record as the practice and the account this reading files -->
+<!-- inactive-ok-file: SOTA-tmpnevio, THEORY-tmpxasm3, SOTA-326 — SOTA-326 is named as the deterministic-address contrast; Proposed, named in Bearing on the record as the practice and the account this reading files -->
 
 # NOTE-tmp0j1iw: EdgeMoE: Empowering Sparse Large Language Models on Mobile Devices
 

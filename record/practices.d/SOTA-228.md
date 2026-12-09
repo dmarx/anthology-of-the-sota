@@ -32,6 +32,8 @@ summary: >-
   regime changes.
 ---
 
+<!-- inactive-ok-file: SOTA-tmpqgh9n, SOTA-tmpnevio — Proposed, listed as practices that answer this analysis in regimes it does not cover -->
+
 # SOTA-228: Pick the inference partitioning from where the bottleneck is, and expect it to move between prefill and decode
 
 ## What to do
@@ -105,8 +107,8 @@ not.
 **Dense models.** Nothing here covers mixture-of-experts routing, which
 changes both the communication pattern and what "loading the weights" costs. At
 batch 1 on a device, loading the weights of an MoE means paging experts
-from storage, which LIT-tmpo985u measured at 3.2–3.9× the per-token decode
-time of an all-in-memory model on a Jetson TX2. SOTA-tmpnevio is that case,
+from storage, which [LIT-tmpo985u](../literature.d/LIT-tmpo985u.md) measured at 3.2–3.9× the per-token decode
+time of an all-in-memory model on a Jetson TX2. [SOTA-tmpnevio](SOTA-tmpnevio.md) is that case,
 and it does not apply once there is a batch.
 
 **It predates the responses to it.** Paged attention, chunked prefill,

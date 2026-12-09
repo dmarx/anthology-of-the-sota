@@ -41,7 +41,9 @@ consensus_note: >-
   Both are single runs. The broader idea, capacity in deterministically
   addressed tables held off the accelerator, has independent adopters:
   Gemma 3n and Gemma 4 E2B/E4B (token-keyed, LIT-545) and RWKV-8's
-  DeepEmbed. That is adoption, not evidence for this practice (DP-005).
+  DeepEmbed. DeepSeek-V4.1-Flash ships Engram at 196B in two modules
+  (LIT-tmpqqtcd), without ablating it or comparing table with experts. That
+  is adoption, not evidence on either instruction (DP-005).
 implementations:
 - Qwen3.8-Flash-Next
 summary: >-
@@ -74,7 +76,7 @@ representation. It adds parameters without adding per-token FLOPs. Because
 the addresses depend only on the input ids, the table can be kept in host
 memory and prefetched. Qwen3.8-Flash-Next holds 51B parameters this way,
 next to a 125B-A6B backbone. Routed experts cannot be fetched this way, because
-their address is a router's output: EdgeMoE (LIT-tmpo985u) has to predict
+their address is a router's output: EdgeMoE ([LIT-tmpo985u](../literature.d/LIT-tmpo985u.md)) has to predict
 them from the earlier layers' routing, and notes that hash-routed experts,
 whose address is the token, can be prefetched exactly as this table is.
 
@@ -100,7 +102,10 @@ Engram ([LIT-tmpco7id](../literature.d/LIT-tmpco7id.md), §6.2) agrees, on a 3B 
 sweep of a single table found layer 2 best (loss 1.770, against 1.808
 with no table), and worse the deeper it went. Splitting the same budget
 over layers 2 and 6 gave 1.768, which that paper calls "even better" and
-which is well inside single-run noise.
+which is well inside single-run noise. DeepSeek-V4.1-Flash ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)) reads two
+Engram modules at the same depths as Engram-27B (layers 1 and 14,
+zero-indexed), and gives a systems reason: "to balance memory usage across
+training pipeline stages".
 
 Adding a table is worth about 2.5 points of average. *Where* it goes is worth
 well under one point, and the report reads that correctly: "No single depth
@@ -148,7 +153,13 @@ benchmarks. Choose its size on the benchmarks you care about, not on loss.
   (§3.1). The report gives no reason for this. Engram ([LIT-tmpco7id](../literature.d/LIT-tmpco7id.md),
   Table 5) uses the same split, with a 5× learning rate on the table, and
   gives no reason either. A plausible one is that decoupled weight decay
-  shrinks every row at every step, including the many rows no batch reads
+  shrinks every row at every step, including the many rows no batch reads.
+  DeepSeek-V4.1-Flash ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md), §2.5) keeps the 5× learning rate and
+  the absent weight decay on its 196B of tables, but replaces Adam with a
+  Sinkhorn-balanced momentum update to save optimizer memory, which it says
+  "empirically outperform[s] Adam" with no number. The no-decay half of
+  the split has now been kept by three models, and the Adam half dropped
+  by one
 - **Parameter-efficiency tricks did not help.** Token normalization to
   compress the vocabulary, uneven allocation across n-gram orders and
   frequency-based partitioning were all tried with "no consistent

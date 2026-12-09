@@ -13,6 +13,8 @@ summary: >-
   inspected.
 ---
 
+<!-- inactive-ok-file: SOTA-tmpqgh9n, SOTA-340 — Proposed. The first is filed from this reading; the second is named as the practice this paper adds an offloading condition to -->
+
 # NOTE-tmppgo9u: FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU
 
 Read in full from the arXiv v2 PDF (12 June 2023), as extracted text: seven

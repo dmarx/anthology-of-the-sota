@@ -5,8 +5,9 @@ formerly:
 - SOTA-tmpjolsp
 consensus: emerging
 consensus_note: >-
-  Two labs, four generations, no third adopter yet. DeepSeek has shipped it in
-  every model since V2 (LIT-174, LIT-160, LIT-139) and Moonshot builds on it
+  Two labs, five generations, no third adopter yet. DeepSeek has shipped it in
+  every model since V2 (LIT-174, LIT-160, LIT-139, and V4.1-Flash in
+  LIT-tmpqqtcd) and Moonshot builds on it
   in both Kimi K3 and Kimi Linear (LIT-131, LIT-133). Llama, Qwen and Mistral
   still ship GQA, so this is spreading rather than arrived — and the record is
   recommending it slightly ahead of the field on the strength of the
@@ -43,6 +44,7 @@ implementations:
 - DeepSeek-V2
 - DeepSeek-V3
 - DeepSeek-V4
+- DeepSeek-V4.1-Flash
 - Kimi K3
 - Kimi Linear
 summary: >-

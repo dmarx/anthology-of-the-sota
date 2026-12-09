@@ -2,7 +2,7 @@
 number: 138
 status: Active
 title: 'Train sparse attention natively with a learned top-k indexer, warmed up under dense attention'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-09-07'
@@ -12,6 +12,13 @@ history:
     generations from one laboratory, plus the from-scratch evidence of
     NSA" — while the field named only the retrofit. The recommendation is
     unchanged.
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Records that DeepSeek-V4.1-Flash (LIT-tmpqqtcd) trained sparse
+    attention from scratch with no dense warm-up, without a comparison.
+    Title, recommendation and status unchanged; whether the warm-up
+    belongs in the title is left open.
 tags:
 - attention-techniques
 date: '2026-09-05'
@@ -55,7 +62,12 @@ Conditions: two production generations from one laboratory, plus the
 from-scratch evidence of NSA ([LIT-143](../literature.d/LIT-143.md)) that a natively trained sparse
 attention matches full attention. The warm-up matters because an
 uninitialised indexer selects noise; the length of the warm-up scaled from
-2.1B tokens for a retrofit to 1T for pretraining. Evaluated at 64K–1M
+2.1B tokens for a retrofit to 1T for pretraining. The lab that introduced
+the warm-up then dropped it: DeepSeek-V4.1-Flash ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)) trained
+sparse attention from scratch at 64K "without any dense attention warmup
+stages", for 45T tokens "with no instability". No warmed-up comparison is
+reported, so this shows a from-scratch run can succeed without the
+warm-up, not that the warm-up buys nothing. Evaluated at 64K–1M
 contexts; below that the KV cache is not the bottleneck and the indexer is
 overhead.
 
@@ -70,8 +82,10 @@ the wrong hand-chosen escape lost to dense attention outright, is the argument
 for learning the pattern instead → NSA ([LIT-143](../literature.d/LIT-143.md), February 2025): compression, selection and a sliding window,
 trained from scratch → DSA (this practice, December 2025): one learned
 indexer retrofitted by continued pretraining → CSA and HCA ([LIT-139](../literature.d/LIT-139.md), 2026):
-compress, then index, with a heavily compressed dense branch beside it.
+compress, then index, with a heavily compressed dense branch beside it →
+CSA2 ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md), 2026): the indexer's keys and cache shared across
+groups of layers, some of which rescore them.
 
 ## Known implementations
 
-- DeepSeek-V3.2, DeepSeek-V4-Pro, DeepSeek-V4-Flash
+- DeepSeek-V3.2, DeepSeek-V4-Pro, DeepSeek-V4-Flash, DeepSeek-V4.1-Flash

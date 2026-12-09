@@ -37,6 +37,8 @@ summary: >-
   hours.
 ---
 
+<!-- inactive-ok-file: SOTA-tmpqgh9n — Proposed, filed from this paper in this contribution -->
+
 # LIT-tmpzq3z5: FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU
 
 Sheng, Zheng, Yuan, Li, Ryabinin, Fu, Xie, Chen, Barrett, Gonzalez, Liang,

@@ -103,7 +103,11 @@ interconnect. On a GPU fabric the same analysis applies and the numbers do
 not.
 
 **Dense models.** Nothing here covers mixture-of-experts routing, which
-changes both the communication pattern and what "loading the weights" costs.
+changes both the communication pattern and what "loading the weights" costs. At
+batch 1 on a device, loading the weights of an MoE means paging experts
+from storage, which LIT-tmpo985u measured at 3.2–3.9× the per-token decode
+time of an all-in-memory model on a Jetson TX2. SOTA-tmpnevio is that case,
+and it does not apply once there is a batch.
 
 **It predates the responses to it.** Paged attention, chunked prefill,
 continuous batching and disaggregated prefill/decode serving all postdate this

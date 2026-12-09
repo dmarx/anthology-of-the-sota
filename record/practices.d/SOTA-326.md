@@ -73,7 +73,10 @@ keys into a large table, and adds the retrieved vectors to that token's
 representation. It adds parameters without adding per-token FLOPs. Because
 the addresses depend only on the input ids, the table can be kept in host
 memory and prefetched. Qwen3.8-Flash-Next holds 51B parameters this way,
-next to a 125B-A6B backbone.
+next to a 125B-A6B backbone. Routed experts cannot be fetched this way, because
+their address is a router's output: EdgeMoE (LIT-tmpo985u) has to predict
+them from the earlier layers' routing, and notes that hash-routed experts,
+whose address is the token, can be prefetched exactly as this table is.
 
 The report's ablations support three instructions, and they are the whole
 practice. All three originate in [LIT-152](../literature.d/LIT-152.md)'s §2.3, where the Qwen team ablated

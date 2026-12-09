@@ -148,17 +148,17 @@ value-shift as prologues and epilogues around an online-softmax attention.
 
 ## Connections
 
-The two compared designs are GQA (LIT-100), with MQA (LIT-024) as its
-limit, and MLA from DeepSeek-V2 (LIT-174), in the form the V3 report
-(LIT-160) uses. The MHA baseline is the original transformer's (LIT-008),
-and RoPE (LIT-045) is applied inside the latent. That is the step MLA
+The two compared designs are GQA ([LIT-100](../literature.d/LIT-100.md)), with MQA ([LIT-024](../literature.d/LIT-024.md)) as its
+limit, and MLA from DeepSeek-V2 ([LIT-174](../literature.d/LIT-174.md)), in the form the V3 report
+([LIT-160](../literature.d/LIT-160.md)) uses. The MHA baseline is the original transformer's ([LIT-008](../literature.d/LIT-008.md)),
+and RoPE ([LIT-045](../literature.d/LIT-045.md)) is applied inside the latent. That is the step MLA
 cannot take, so it carries a separate shared RoPE key. The sequence
 convolution before attention is credited to the one before Mamba's SSM
-(LIT-161) and to Allen-Zhu's canon layers, which are not in the record.
-Value-shift is credited to RWKV's token-shift (LIT-430). The kernel follows
-FlashAttention-2 (LIT-106). The paper names NSA (LIT-143) and DSA (LIT-142)
+([LIT-161](../literature.d/LIT-161.md)) and to Allen-Zhu's canon layers, which are not in the record.
+Value-shift is credited to RWKV's token-shift ([LIT-430](../literature.d/LIT-430.md)). The kernel follows
+FlashAttention-2 ([LIT-106](../literature.d/LIT-106.md)). The paper names NSA ([LIT-143](../literature.d/LIT-143.md)) and DSA ([LIT-142](../literature.d/LIT-142.md))
 as sequence-axis compression it is orthogonal to, and runs no combination.
-DeepSeek-V4.1-Flash (LIT-tmpqqtcd) names the three axes of KV compression
+DeepSeek-V4.1-Flash ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)) names the three axes of KV compression
 as entry, sequence and layer. CCA sits on the first, and is the first
 design in the record on that axis that also reduces attention compute.
 
@@ -178,52 +178,52 @@ design in the record on that axis that also reduces attention compute.
 
 ## Bearing on the record
 
-**SOTA-147 (MLA) — evidence, against it at small scale, weak.** Table
+**[SOTA-147](../practices.d/SOTA-147.md) (MLA) — evidence, against it at small scale, weak.** Table
 III is the only comparison of MLA against GQA in the record at matched
 parameters and matched cache. At 1B dense, MLA trained to loss 2.321
 against GQA's 2.297, and matched MHA's benchmark average (58.2 against
 GQA's 57.2). So it is worse on loss, better on benchmarks, one run each,
-from the group that proposes the rival design. LIT-174, SOTA-147's source,
+from the group that proposes the rival design. [LIT-174](../literature.d/LIT-174.md), [SOTA-147](../practices.d/SOTA-147.md)'s source,
 compares DeepSeek-V2 with a dense 67B. That comparison changes the attention
 and the MoE at once, so it does not isolate MLA. This paper's Table II
-makes a related point SOTA-147 does not state. MLA's attention FLOPs in
+makes a related point [SOTA-147](../practices.d/SOTA-147.md) does not state. MLA's attention FLOPs in
 training and prefill are about MHA's, slightly more. The "42.5% lower
-training cost" SOTA-147's Evidence section carries comes from LIT-174's
+training cost" [SOTA-147](../practices.d/SOTA-147.md)'s Evidence section carries comes from [LIT-174](../literature.d/LIT-174.md)'s
 whole-model comparison, and this paper's count gives reason to think
-little or none of it is MLA's. Separately, SOTA-147's body says MLA "keeps every
+little or none of it is MLA's. Separately, [SOTA-147](../practices.d/SOTA-147.md)'s body says MLA "keeps every
 head distinct". The RoPE part of every key is one head shared across all
 heads (§II.A.3, Eq. 6). The paper calls that an expressivity cost (C8),
 though it does not measure it. On adoption: Zyphra is a third lab that
 looked at MLA and shipped something else (ZAYA1-8B, arXiv 2605.05365). That
-bears on SOTA-147's consensus note, "no third adopter yet", as a
+bears on [SOTA-147](../practices.d/SOTA-147.md)'s consensus note, "no third adopter yet", as a
 non-adoption, not as evidence.
 
-**SOTA-109 (GQA) — consistent evidence, weak.** At 1/4 of MHA's cache,
+**[SOTA-109](../practices.d/SOTA-109.md) (GQA) — consistent evidence, weak.** At 1/4 of MHA's cache,
 GQA matched MHA's loss exactly (2.297) and averaged 1.0 lower on the
 benchmarks. That fits "the quality loss largely goes away" at the
-training length. Nothing here tests long context, so SOTA-109's
-LIT-801 condition is untouched. Neither is the uptraining claim. All runs
+training length. Nothing here tests long context, so [SOTA-109](../practices.d/SOTA-109.md)'s
+[LIT-801](../literature.d/LIT-801.md) condition is untouched. Neither is the uptraining claim. All runs
 are from scratch.
 
-**SOTA-023 and SOTA-024 (MQA, Superseded)** are not touched: MQA is
+**[SOTA-023](../practices.d/SOTA-023.md) and [SOTA-024](../practices.d/SOTA-024.md) (MQA, Superseded)** are not touched: MQA is
 described, never trained.
 
 **No existing practice covers CCA, and none is contradicted by it.** A
 practice "compress queries as well as keys and values, and attend in the
-latent" would be a third answer beside SOTA-109 and SOTA-147, filed
+latent" would be a third answer beside [SOTA-109](../practices.d/SOTA-109.md) and [SOTA-147](../practices.d/SOTA-147.md), filed
 `Proposed`, unreplicated. Its condition for promotion would be a
 comparison above 1.5B against GQA or MLA, measured on loss and on long
 context. ZAYA1-8B (arXiv 2605.05365) would count only if it runs that
-comparison. CCGQA's wins are largest exactly where SOTA-109 and SOTA-147
+comparison. CCGQA's wins are largest exactly where [SOTA-109](../practices.d/SOTA-109.md) and [SOTA-147](../practices.d/SOTA-147.md)
 are rivals. Filing it would use `compared_against` with both.
 
 **What it does not move.**
-- SOTA-192 (QK norm) and SOTA-050 (1/√d scaling). CCA L2-normalizes q
+- [SOTA-192](../practices.d/SOTA-192.md) (QK norm) and [SOTA-050](../practices.d/SOTA-050.md) (1/√d scaling). CCA L2-normalizes q
   and k with a learnable key temperature, and nothing ablates either.
-- SOTA-132 (linear/global hybrids). It is mentioned only as motivation.
-- SOTA-138 (sparse attention) and SOTA-tmpih9oi (layer-shared cache).
+- [SOTA-132](../practices.d/SOTA-132.md) (linear/global hybrids). It is mentioned only as motivation.
+- [SOTA-138](../practices.d/SOTA-138.md) (sparse attention) and [SOTA-tmpih9oi](../practices.d/SOTA-tmpih9oi.md) (layer-shared cache).
   Named as orthogonal, never combined.
-- SOTA-228 (inference partitioning). The tensor-parallel argument in
+- [SOTA-228](../practices.d/SOTA-228.md) (inference partitioning). The tensor-parallel argument in
   Appendix B is a design argument, with nothing run under TP.
 
 ## Limitations
@@ -256,7 +256,7 @@ are rivals. Filing it would use `compared_against` with both.
   authors name this as the test (§V). ZAYA1-8B (arXiv 2605.05365) answers
   it only if it reports an ablation against an alternative attention
 - Does a latent of width E/C hold up under long-context extension, given
-  LIT-801's finding that fewer KV heads extend worse?
+  [LIT-801](../literature.d/LIT-801.md)'s finding that fewer KV heads extend worse?
 - How much of the MoE gain is attention, and how much is the larger
   experts the saved parameters bought?
 - What does CCA do to decode latency in practice? Its arithmetic intensity

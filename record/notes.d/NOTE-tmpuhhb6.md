@@ -180,19 +180,19 @@ runs with different hyperparameters are averaged (WARP).
 ## Connections
 
 Distillation against a teacher's distribution is Hinton et al.'s
-(LIT-680), there with a temperature and a hard-label term and on
+([LIT-680](../literature.d/LIT-680.md)), there with a temperature and a hard-label term and on
 classifiers; here it is applied at the token level to language-model
 pretraining at 2T and 8T tokens. The compute-optimal yardstick is
-Chinchilla (LIT-068). The interleave is credited to Longformer (LIT-033),
-GQA is Ainslie et al. (LIT-100), RMSNorm is Zhang and Sennrich (LIT-023),
-RoPE is LIT-045 and GeGLU comes from Shazeer's GLU variants (LIT-030). The
-Llama 3 herd (LIT-179) is the main comparison. On-policy distillation (GKD,
+Chinchilla ([LIT-068](../literature.d/LIT-068.md)). The interleave is credited to Longformer ([LIT-033](../literature.d/LIT-033.md)),
+GQA is Ainslie et al. ([LIT-100](../literature.d/LIT-100.md)), RMSNorm is Zhang and Sennrich ([LIT-023](../literature.d/LIT-023.md)),
+RoPE is [LIT-045](../literature.d/LIT-045.md) and GeGLU comes from Shazeer's GLU variants ([LIT-030](../literature.d/LIT-030.md)). The
+Llama 3 herd ([LIT-179](../literature.d/LIT-179.md)) is the main comparison. On-policy distillation (GKD,
 MiniLLM), WARP model merging, Bello et al.'s logit capping and Mistral 7B
 are cited and not in the record.
 
 The family continues. Gemma 1 (LIT-tmpdxc9g) is the predecessor whose
 data filtering, tokenizer, control tokens and RLHF algorithm this report
-reuses, and Gemma 3 (LIT-tmp8r12e) is the successor. Gemma 4 (LIT-tmp6ag2m) keeps the
+reuses, and Gemma 3 ([LIT-tmp8r12e](../literature.d/LIT-tmp8r12e.md)) is the successor. Gemma 4 ([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)) keeps the
 local–global layout, at 5:1, and the pre- and post-norm, and adds
 QK-norm. Its note in the record does not say whether the soft-caps were
 kept.
@@ -220,61 +220,61 @@ kept.
 ## Bearing on the record
 
 **No practice covers token-level distillation in language-model
-pretraining.** SOTA-420 is Hinton's classifier recipe, and its Conditions
+pretraining.** [SOTA-420](../practices.d/SOTA-420.md) is Hinton's classifier recipe, and its Conditions
 say "Nothing here covers sequence-level generation". This paper is the case
 that sentence anticipates: a controlled, if single-run, test of
-distillation for language-model pretraining. It is not a test of SOTA-420's
+distillation for language-model pretraining. It is not a test of [SOTA-420](../practices.d/SOTA-420.md)'s
 recipe. It names no temperature and no hard-label term, so it neither
-confirms nor contradicts SOTA-420's three instructions. SOTA-257 recommends
+confirms nor contradicts [SOTA-420](../practices.d/SOTA-420.md)'s three instructions. [SOTA-257](../practices.d/SOTA-257.md) recommends
 distilling an ensemble; Gemma 2 distils a single larger model, so it does
-not bear on SOTA-257's claim that the ensemble beats the larger model.
-SOTA-173 makes multi-epoch pretraining productive by changing the
+not bear on [SOTA-257](../practices.d/SOTA-257.md)'s claim that the ensemble beats the larger model.
+[SOTA-173](../practices.d/SOTA-173.md) makes multi-epoch pretraining productive by changing the
 objective. Gemma 2's §1 makes the same kind of argument for distillation,
 but it never says whether its 2T and 8T tokens repeat data, so it is not
 evidence there.
 
-**SOTA-109 (prefer GQA)** gains a second group's controlled comparison at
+**[SOTA-109](../practices.d/SOTA-109.md) (prefer GQA)** gains a second group's controlled comparison at
 9B. GQA at two query heads per key-value head matched MHA, 50.8 against
 50.3: one run each, on unnamed benchmarks. That is evidence for "the
 quality loss largely goes away", at a mild grouping and at 8k context. It
-does nothing for the long-context condition from LIT-801. Gemma 2 ships
-the very combination LIT-801 found most damaging, GQA with sliding-window
+does nothing for the long-context condition from [LIT-801](../literature.d/LIT-801.md). Gemma 2 ships
+the very combination [LIT-801](../literature.d/LIT-801.md) found most damaging, GQA with sliding-window
 layers, and never extends its context, so the cost could not have shown.
 
-**SOTA-190 (depth before other dimensions)** gains a deep-versus-wide
+**[SOTA-190](../practices.d/SOTA-190.md) (depth before other dimensions)** gains a deep-versus-wide
 comparison in a decoder-only language model at 9B, from a different team
-than its source, LIT-052. Deep wins, 52.0 against 50.8, one run each. That
-corroborates the direction. It does not meet SOTA-190's promote_when,
+than its source, [LIT-052](../literature.d/LIT-052.md). Deep wins, 52.0 against 50.8, one run each. That
+corroborates the direction. It does not meet [SOTA-190](../practices.d/SOTA-190.md)'s promote_when,
 which asks for wall-clock under model parallelism: the report has no
-throughput figure for either shape. It does not touch SOTA-322's
+throughput figure for either shape. It does not touch [SOTA-322](../practices.d/SOTA-322.md)'s
 heads-for-depth trade, since head count is not what varied.
 
-**SOTA-032 (pre-norm)** and its consensus note name sandwich and
+**[SOTA-032](../practices.d/SOTA-032.md) (pre-norm)** and its consensus note name sandwich and
 peri-layernorm placements as rearrangements of pre-norm. Gemma 2 is one, a
 27B model with RMSNorm on both sides of every sublayer, adopted "to
 stabilize training" and not measured. Adoption only.
 
-**SOTA-192 (QK-norm)** names two routes to bounded attention logits: QK
-normalization and SOTA-131's QK-Clip. Gemma 2 takes a third, a tanh
+**[SOTA-192](../practices.d/SOTA-192.md) (QK-norm)** names two routes to bounded attention logits: QK
+normalization and [SOTA-131](../practices.d/SOTA-131.md)'s QK-Clip. Gemma 2 takes a third, a tanh
 soft-cap at 50 on the logits themselves, through 13T tokens with no QK
 norm. Adoption only, with no ablation and no stated reason. Gemma 4
-(LIT-tmp6ag2m) later adds QK-norm.
+([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)) later adds QK-norm.
 
 **Local–global interleaving.** No practice covers it. The nearest are
-SOTA-153, which drops positional encoding from the global layers of a
-hybrid at one global per three local, and SOTA-132, which interleaves
+[SOTA-153](../practices.d/SOTA-153.md), which drops positional encoding from the global layers of a
+hybrid at one global per three local, and [SOTA-132](../practices.d/SOTA-132.md), which interleaves
 linear attention with global layers. Gemma 2 is the earliest adopter of
-the softmax-only layout in its family and gives no evidence for it; Gemma 3 (LIT-tmp8r12e) is
+the softmax-only layout in its family and gives no evidence for it; Gemma 3 ([LIT-tmp8r12e](../literature.d/LIT-tmp8r12e.md)) is
 where the family's own measurements of the layout would be. The
-ratio evidence in the record is LIT-208's ablation of 1:1, 1:3 and 1:7,
+ratio evidence in the record is [LIT-208](../literature.d/LIT-208.md)'s ablation of 1:1, 1:3 and 1:7,
 where 1:3 won; Gemma 2's 1:1 is the ratio that lost there, though in a
 different model with no positional-encoding change. The cost evidence is
-LIT-801: sliding windows alone cost 1.1 HELMET points after context
+[LIT-801](../literature.d/LIT-801.md): sliding windows alone cost 1.1 HELMET points after context
 extension, and about 9 with GQA. Gemma 2 contributes Table 10, a model
 trained with a 4096 window that tolerates 1024 at inference by one
 perplexity reading. It is about serving, not about the layout.
 
-**Longformer (LIT-033)** says "nothing is sourced to this paper: the
+**Longformer ([LIT-033](../literature.d/LIT-033.md))** says "nothing is sourced to this paper: the
 field's answer became exact attention made fast … rather than approximate
 attention made sparse". Gemma 2 cites Longformer for its local layers, and
 those layers are a sliding window over exact attention. The attribution

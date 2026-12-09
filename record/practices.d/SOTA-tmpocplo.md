@@ -44,11 +44,11 @@ implementations:
 - Olmo 3
 summary: >-
   Most layers attend over a local window, and one in every few attends
-  over everything. Gemma 3 (LIT-tmp8r12e) finds the local:global ratio
+  over everything. Gemma 3 ([LIT-tmp8r12e](../literature.d/LIT-tmp8r12e.md)) finds the local:global ratio
   moves validation perplexity by at most about 0.03 from 1:1 to 7:1 at 2B
   and 9B, and the window by about 0.02 from 512 to 4,096. Its 2B cache at
   32K falls from a 60% overhead on model memory (all global) to under 15%
-  (3:1, window 1,024). The cost is at long context: in LIT-801's 7–8B
+  (3:1, window 1,024). The cost is at long context: in [LIT-801](../literature.d/LIT-801.md)'s 7–8B
   models, three-in-four windows cost 1.1 HELMET points after extension,
   and about 9 combined with GQA.
 ---
@@ -57,10 +57,10 @@ summary: >-
 
 ## Source
 
-- Gemma Team (2025), LIT-tmp8r12e — Gemma 3 Technical Report, §5.2,
-  Figures 3–6. Read as NOTE-tmpmss6w.
-- Yang et al. (2025), LIT-208 — Rope to Nope and Back Again.
-- Bertsch et al. (2026), LIT-801 — Cracks in the Foundation, §4.
+- Gemma Team (2025), [LIT-tmp8r12e](../literature.d/LIT-tmp8r12e.md) — Gemma 3 Technical Report, §5.2,
+  Figures 3–6. Read as [NOTE-tmpmss6w](../notes.d/NOTE-tmpmss6w.md).
+- Yang et al. (2025), [LIT-208](../literature.d/LIT-208.md) — Rope to Nope and Back Again.
+- Bertsch et al. (2026), [LIT-801](../literature.d/LIT-801.md) — Cracks in the Foundation, §4.
 
 ## The practice
 
@@ -71,10 +71,10 @@ layers, then one global. Every layer stays exact softmax attention; what
 changes is how far it can see.
 
 **The ratio and the window are cheap dials at short context.** Gemma 3
-ablated both on validation perplexity (LIT-tmp8r12e, Figs. 3–4). It
+ablated both on validation perplexity ([LIT-tmp8r12e](../literature.d/LIT-tmp8r12e.md), Figs. 3–4). It
 compared 1:1, 3:1, 5:1 and 7:1 at 2B and 9B, and every arm was within
 about 0.03 of 1:1. It compared windows of 512 to 4,096 at 2B, and every
-arm was within about 0.02 of 1,024. LIT-208 ablated 1:1, 1:3 and 1:7 at 8B
+arm was within about 0.02 of 1,024. [LIT-208](../literature.d/LIT-208.md) ablated 1:1, 1:3 and 1:7 at 8B
 with NoPE global layers, and 1:3 won. Order within a group did not
 matter there.
 
@@ -86,20 +86,20 @@ window; Gemma 3 moved to 5:1 and 1,024, and Gemma 4 kept that.
 
 **Raise the RoPE base on the global layers only.** Gemma 3 uses 1M on
 global layers and 10k on local ones, and Gemma 4 keeps both. Neither
-ablates the split. LIT-208 supports the local half: a larger base on
+ablates the split. [LIT-208](../literature.d/LIT-208.md) supports the local half: a larger base on
 windowed layers hurt there.
 
 ## What it costs
 
-**Long context, measured once and controlled.** LIT-801 trains 26 models
+**Long context, measured once and controlled.** [LIT-801](../literature.d/LIT-801.md) trains 26 models
 at 7–8B on identical data and extends them identically to 64K. One of its
 four factors is three-in-four 4K sliding-window layers. Alone, the windows
 cost about 1.1 HELMET points at 32K. Together with GQA they cost about 9.
 Every model that ships this layout in the list above also uses GQA.
-SOTA-109 carries the same warning from the other side.
+[SOTA-109](SOTA-109.md) carries the same warning from the other side.
 
 **No short-context test can see this.** Gemma 3's ablations are on
-validation perplexity at training length. LIT-801 found that short-context
+validation perplexity at training length. [LIT-801](../literature.d/LIT-801.md) found that short-context
 signals predict little of the post-extension outcome: pretraining loss
 explains R² 0.29 of HELMET at 32K.
 
@@ -111,38 +111,38 @@ but rapidly degrade" beyond it.
 ## Conditions
 
 - **Softmax in every layer.** Replacing the local layers with a linear
-  recurrence is SOTA-132. Dropping the position encoding from the global
-  layers is SOTA-153, and LIT-208's 1:3 result comes from that form
-- **If the model must be extended, measure early.** LIT-801 finds the
+  recurrence is [SOTA-132](SOTA-132.md). Dropping the position encoding from the global
+  layers is [SOTA-153](SOTA-153.md), and [LIT-208](../literature.d/LIT-208.md)'s 1:3 result comes from that form
+- **If the model must be extended, measure early.** [LIT-801](../literature.d/LIT-801.md) finds the
   cost shows up in a short extension run early in pretraining, and does
   not wash out with more extension tokens
 - **Weigh it against GQA, not on top of it.** Both save cache. The
-  interaction LIT-801 measured is the reason to choose consciously rather
+  interaction [LIT-801](../literature.d/LIT-801.md) measured is the reason to choose consciously rather
   than take both by default
 - **The window at inference can be narrower than in training, a little.**
-  Gemma 2's 9B (LIT-tmpycr7b), trained at 4,096, scores 1.63, 1.63 and
+  Gemma 2's 9B ([LIT-tmpycr7b](../literature.d/LIT-tmpycr7b.md)), trained at 4,096, scores 1.63, 1.63 and
   1.64 validation perplexity at windows of 4,096, 2,048 and 1,024, one
   model, with no timing
 
 ## What this does not say
 
 **It does not say which ratio is best.** The perplexity ablations are
-single runs inside a band of a few hundredths. LIT-208's 1:3 and Gemma's
+single runs inside a band of a few hundredths. [LIT-208](../literature.d/LIT-208.md)'s 1:3 and Gemma's
 5:1 are both defensible on that evidence.
 
 **It does not say the layout is free at long context.** The one
 controlled long-context test says it is not.
 
 **Longformer is not the origin of this layout.** Gemma 2 credits Longformer
-(LIT-033) for "interleaving local-global attentions". Longformer's global
+([LIT-033](../literature.d/LIT-033.md)) for "interleaving local-global attentions". Longformer's global
 attention is chosen tokens inside a windowed layer, not whole layers. The
-layer-wise alternation goes back to GPT-3 (LIT-035), which says it
+layer-wise alternation goes back to GPT-3 ([LIT-035](../literature.d/LIT-035.md)), which says it
 alternates "dense and locally banded sparse attention patterns in the
-layers of the transformer, similar to the Sparse Transformer" (LIT-225).
+layers of the transformer, similar to the Sparse Transformer" ([LIT-225](../literature.d/LIT-225.md)).
 
 ## Known implementations
 
-- Gemma 2 (LIT-tmpycr7b): 1:1, window 4,096, span 8,192
-- Gemma 3 (LIT-tmp8r12e): 5:1, window 1,024, global base 1M
-- Gemma 4 (LIT-tmp6ag2m): 5:1 (4:1 in E2B), global layers with p-RoPE
-- Olmo 3 (LIT-130): 3:1, window 4K
+- Gemma 2 ([LIT-tmpycr7b](../literature.d/LIT-tmpycr7b.md)): 1:1, window 4,096, span 8,192
+- Gemma 3 ([LIT-tmp8r12e](../literature.d/LIT-tmp8r12e.md)): 5:1, window 1,024, global base 1M
+- Gemma 4 ([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)): 5:1 (4:1 in E2B), global layers with p-RoPE
+- Olmo 3 ([LIT-130](../literature.d/LIT-130.md)): 3:1, window 4K

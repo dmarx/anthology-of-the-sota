@@ -29,7 +29,7 @@ implementations:
 extends:
 - LIT-tmpdxc9g
 summary: >-
-  Gemma Team, Google DeepMind (2024), ARXIV-2408.00118. Three
+  Gemma Team, Google DeepMind (2024), [ARXIV-2408.00118](https://arxiv.org/abs/2408.00118). Three
   decoder-only models, 2.6B, 9B and 27B, trained on 2T, 8T and 13T tokens.
   The 2B and 9B learn from a teacher's next-token distribution instead of
   the one-hot target; the 27B is trained from scratch. Local 4096-token
@@ -46,14 +46,14 @@ summary: >-
 
 # LIT-tmpycr7b: Gemma 2: Improving Open Language Models at a Practical Size
 
-Gemma Team, Google DeepMind (2024), ARXIV-2408.00118, submitted 31 July
+Gemma Team, Google DeepMind (2024), [ARXIV-2408.00118](https://arxiv.org/abs/2408.00118), submitted 31 July
 2024; read at v3 (2 October 2024). Core contributors listed first are
 Riviere, Pathak, Sessa and Hardin. Weights released. The second generation
 of the Gemma family. It extends Gemma 1 (LIT-tmpdxc9g) directly: the
 same tokenizer, data filtering, 8192-token context, RoPE, GeGLU, control
 tokens and RLHF algorithm, with the attention layout, soft-caps, double
 norm, depth and pretraining distillation as the changes (§2–§4). Gemma 3
-(LIT-tmp8r12e) is its successor, and Gemma 4 (LIT-tmp6ag2m) follows.
+([LIT-tmp8r12e](LIT-tmp8r12e.md)) is its successor, and Gemma 4 ([LIT-tmp6ag2m](LIT-tmp6ag2m.md)) follows.
 
 ## Key takeaways
 
@@ -65,7 +65,7 @@ norm, depth and pretraining distillation as the changes (§2–§4). Gemma 3
 - **Local and global attention, alternating every other layer** (§2): local
   layers see a 4096-token sliding window, global layers the full 8192. The
   same window, span and 1:1 ratio at all three sizes. The paper attributes
-  the interleave to Longformer (LIT-033), whose global attention is a set of
+  the interleave to Longformer ([LIT-033](LIT-033.md)), whose global attention is a set of
   task-chosen *tokens* inside each layer, not alternate *layers*. No
   experiment compares the layout with all-global attention or with another
   ratio, and no memory or speed figure is given for it. At the 8192-token
@@ -85,7 +85,7 @@ norm, depth and pretraining distillation as the changes (§2–§4). Gemma 3
   200M, 400M and 1B, same 7B teacher, validation perplexity 21, 17 and 15
   against 23, 19 and 17 from scratch, token count not given. One run per arm
 - **"More than 50× the compute-optimal" tokens** (§1) is computed, not
-  shown. At Chinchilla's 20 tokens per parameter (LIT-068) the record gets
+  shown. At Chinchilla's 20 tokens per parameter ([LIT-068](LIT-068.md)) the record gets
   38× for the 2B on total parameters, 49× on non-embedding, and 43× and 48×
   for the 9B
 - **GQA** (§2, §5, Table 8): two query heads per key-value head at every
@@ -103,7 +103,7 @@ norm, depth and pretraining distillation as the changes (§2–§4). Gemma 3
 - **Pre-norm and post-norm** (§2): RMSNorm on the input and the output of
   every attention and feed-forward sublayer, "to stabilize training". Not
   ablated
-- **Evaluation** (§6): 27B pretrained against Llama 3 70B (LIT-179) is
+- **Evaluation** (§6): 27B pretrained against Llama 3 70B ([LIT-179](LIT-179.md)) is
   below it on four of five HuggingFace benchmarks (MMLU 75.2 against 79.2),
   and above on ARC-c (71.4 against 68.8). On Chatbot Arena the 27B
   instruction-tuned model scores Elo 1218 (+4/−3) against Llama 3 70B
@@ -122,8 +122,8 @@ norm, depth and pretraining distillation as the changes (§2–§4). Gemma 3
 **Filed for the architecture it made common, and for one ablation that is
 actually there.** Gemma 2 is the first open release in this line to
 alternate sliding-window and global attention layers, the layout Gemma 3
-and Gemma 4 (LIT-tmp6ag2m) then pushed to 5:1. For that layout it is
-adoption, not evidence (DP-005). The 1:1 ratio, the 4096 window and the
+and Gemma 4 ([LIT-tmp6ag2m](LIT-tmp6ag2m.md)) then pushed to 5:1. For that layout it is
+adoption, not evidence ([DP-005](../../docs/design-principles.md#dp-5)). The 1:1 ratio, the 4096 window and the
 choice of interleaving at all are stated, not compared. The one measurement
 that touches the layout, Table 10, varies the window only at inference, on
 one model, by perplexity.
@@ -132,13 +132,13 @@ one model, by perplexity.
 supported of its claims, which is not saying much. Table 6 is one pair of
 2B runs at 500B tokens, and Table 7 one pair at each of three sizes, all
 against a 7B teacher. That is a controlled comparison, the only kind this
-report contains, and it is the one Hinton et al. (LIT-680) did not run:
+report contains, and it is the one Hinton et al. ([LIT-680](LIT-680.md)) did not run:
 token-level distillation in language-model pretraining, far past the
-compute-optimal length. The objective differs from LIT-680's recipe. It
+compute-optimal length. The objective differs from [LIT-680](LIT-680.md)'s recipe. It
 uses the teacher's raw distribution, with no temperature and no hard-label
 term that the paper states.
 
-**What the abstract and introduction omit** (DP-010). The architecture
+**What the abstract and introduction omit** ([DP-010](../../docs/design-principles.md#dp-10)). The architecture
 changes are "known technical modifications", and the abstract presents them
 as part of why the models are good. None is measured against its
 alternative except GQA and depth, and those by a point or less, once each.
@@ -154,9 +154,9 @@ the 27B trails Llama 3 70B on four of five.
 
 **What it does not move.** No long-context result: every model is trained
 and evaluated at 8192 tokens or less. So the combination of GQA and sliding
-windows that LIT-801 found costs about 9 HELMET points after extension is
+windows that [LIT-801](LIT-801.md) found costs about 9 HELMET points after extension is
 shipped here without any test of extension. Gemma 2 runs a post-sublayer
-norm without QK norm for 13T tokens. LIT-801 saw post-sublayer norm without
+norm without QK norm for 13T tokens. [LIT-801](LIT-801.md) saw post-sublayer norm without
 QK norm diverge in every run, but Gemma 2 also keeps the pre-norm and caps
 the attention logits, so it is a different configuration and not a
 counterexample.

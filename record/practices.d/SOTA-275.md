@@ -107,8 +107,8 @@ derivation.
   rate, and a 1/L multiplier without learning-rate scaling shifts it with
   depth and trains worse. That is `k = 1` beating `k ≥ 2` on a
   one-transformation architecture, at small scale and by the rule's
-  proponents. Whether it meets `promote_when` is a decision for this
-  document's reviewer, not a consequence of filing the paper.
+  proponents. On review it was judged not to change this document's
+  standing, and `promote_when` stands as written.
 - **The `k = 1` rule is also a learning-rate rule.** Under Adam, Depth-µP
   scales the hidden learning rate by 1/√L as well as the branch
   ([LIT-tmpskozh](../literature.d/LIT-tmpskozh.md), Table 1); the multiplier alone shifts the optimum.

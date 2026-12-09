@@ -13,6 +13,7 @@ summary: >-
   for a drafter that unmasks out of order. Read in full at arXiv v4,
   appendices included.
 ---
+<!-- inactive-ok-file: SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpbu9zk: Speculative Diffusion Decoding: Accelerating Language Generation through Diffusion
 
@@ -27,7 +28,7 @@ arXiv versions were not compared.
 
 Speculative decoding with a discrete diffusion model as the drafter. The
 drafter fills all `γ` draft positions together over `T` denoising passes,
-and the target verifies the draft under the rule of LIT-376 and LIT-375,
+and the target verifies the draft under the rule of [LIT-376](../literature.d/LIT-376.md) and [LIT-375](../literature.d/LIT-375.md),
 unchanged. Drafting cost then depends on `T` rather than `γ`, so the draft
 can be long. Before this, the non-autoregressive drafter in the literature
 was a masked language model needing extra training, with under 2× reported
@@ -127,7 +128,7 @@ Algorithm 1, for one iteration from prefix `x_{0:i}`:
 4. **Warm-up** (§4.1, §6.2). With a drafter not aligned to the target,
    draft the first 100 tokens with an autoregressive drafter instead
 
-**On exactness.** Steps 2–4 are LIT-376's rule, so the paper inherits its
+**On exactness.** Steps 2–4 are [LIT-376](../literature.d/LIT-376.md)'s rule, so the paper inherits its
 guarantee by citation and does not argue it again. That guarantee assumes
 each draft token was drawn from the recorded `q_j` given the tokens to its
 left. A masked-diffusion drafter at `T = 2` unmasks some positions in the
@@ -150,18 +151,18 @@ not a claim of the paper.
   generation with standard speculative decoding, then switching to the
   diffusion drafter
 - **`α`** — per-token acceptance rate, `1 − E(D_LK(p, q))` after
-  LIT-376, which the paper shows equals the total variation distance
+  [LIT-376](../literature.d/LIT-376.md), which the paper shows equals the total variation distance
 
 ## Connections
 
-The algorithm is LIT-376's, with LIT-375 as the independent statement of
+The algorithm is [LIT-376](../literature.d/LIT-376.md)'s, with [LIT-375](../literature.d/LIT-375.md) as the independent statement of
 the same rule; both are the paper's baseline. The drafters are MDLM
-(LIT-702) and SEDD (LIT-701). The paper repeats SEDD's "32× fewer function
+([LIT-702](../literature.d/LIT-702.md)) and SEDD ([LIT-701](../literature.d/LIT-701.md)). The paper repeats SEDD's "32× fewer function
 evaluations" for comparable perplexity as a motivation. It cites
-multi-token prediction (LIT-163) as a related way to sample blocks and does
+multi-token prediction ([LIT-163](../literature.d/LIT-163.md)) as a related way to sample blocks and does
 not compare against it. Medusa, Hydra, EAGLE, EAGLE-2, lookahead decoding,
 prompt-lookup decoding, SpecInfer and the Spec-Bench suite are cited and
-not in the record. EAGLE-3 (LIT-185) postdates v1 and is not cited. The
+not in the record. EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) postdates v1 and is not cited. The
 Vicuna drafter is aligned by distillation after Zhou et al. (DistillSpec),
 not in the record. It is the first of several papers on diffusion drafters
 filed together; the others are 2510.02358, 2602.06036, 2511.00606,
@@ -186,46 +187,46 @@ filed together; the others are 2510.02358, 2602.06036, 2511.00606,
 
 ## Bearing on the record
 
-**SOTA-227: evidence that widens step 1, from one group at small scale.**
-SOTA-227 says "any model that exposes logits over the same vocabulary is
+**[SOTA-227](../practices.d/SOTA-227.md): evidence that widens step 1, from one group at small scale.**
+[SOTA-227](../practices.d/SOTA-227.md) says "any model that exposes logits over the same vocabulary is
 admissible as the draft" and then tells the reader to draft "by running
 the small model autoregressively". This paper is the record's first
 measurement of a drafter that is not autoregressive, verified by the same
-rule. It also changes SOTA-227's cost formula. The `γ·c` term in the
+rule. It also changes [SOTA-227](../practices.d/SOTA-227.md)'s cost formula. The `γ·c` term in the
 denominator is the autoregressive drafter's; for a drafter that writes the
 draft in `T` passes it is `T·c` (Appendix A, Eq. 3). It confirms
-SOTA-227's tokenizer condition the hard way: the authors pretrained a new
-MDLM to share Vicuna's vocabulary. It says nothing about SOTA-227's batch
+[SOTA-227](../practices.d/SOTA-227.md)'s tokenizer condition the hard way: the authors pretrained a new
+MDLM to share Vicuna's vocabulary. It says nothing about [SOTA-227](../practices.d/SOTA-227.md)'s batch
 size condition, since batch size is not stated, and nothing about its
 exactness beyond the greedy case.
 
-**SOTA-229: no bearing on its claim, and a rival that loses.** SOTA-229 is
+**[SOTA-229](../practices.d/SOTA-229.md): no bearing on its claim, and a rival that loses.** [SOTA-229](../practices.d/SOTA-229.md) is
 about the returns to an EAGLE-style drafter's training data. This paper's
 one comparison with that line has SpecDiff below EAGLE-2 (2.61× against
 3.03×) with a drafter a seventh the size, trained on unstated distillation
 data. It does not test data scaling for either drafter.
 
-**SOTA-162: not compared.** The paper names multi-token prediction
-(LIT-163) as related and runs nothing against it. MTP heads and a diffusion
+**[SOTA-162](../practices.d/SOTA-162.md): not compared.** The paper names multi-token prediction
+([LIT-163](../literature.d/LIT-163.md)) as related and runs nothing against it. MTP heads and a diffusion
 drafter are alternative ways to get a draft without a separate
 autoregressive model; the record has no comparison between them.
 
-**SOTA-157: incomplete in one line.** Its cost sort lists speculative
+**[SOTA-157](../practices.d/SOTA-157.md): incomplete in one line.** Its cost sort lists speculative
 decoding among what "does not carry over" under a masked-diffusion
 decoder. That is about a diffusion model as the served model. This paper
 is the other direction, where a diffusion model enters an autoregressive
-stack as the drafter. That is no evidence for SOTA-157's recommendation.
+stack as the drafter. That is no evidence for [SOTA-157](../practices.d/SOTA-157.md)'s recommendation.
 
-**LIT-702 and LIT-701: a use, with one sentence reversed.** The MDLM
-drafter is LIT-702's released 110M model, trained on OpenWebText. The best
+**[LIT-702](../literature.d/LIT-702.md) and [LIT-701](../literature.d/LIT-701.md): a use, with one sentence reversed.** The MDLM
+drafter is [LIT-702](../literature.d/LIT-702.md)'s released 110M model, trained on OpenWebText. The best
 cell, 7.23×, is measured on that corpus, and the paper does not say so.
 Appendix D explains SEDD's weaker drafting by SEDD "exhibit[ing] lower
 perplexity compared to MDLM, resulting in a lower acceptance rate". Lower
-perplexity is better, and LIT-702 reports MDLM's as lower than SEDD's, so
+perplexity is better, and [LIT-702](../literature.d/LIT-702.md) reports MDLM's as lower than SEDD's, so
 the sentence is reversed as written. The likely intended reading is that
 SEDD's perplexity is higher.
 
-**LIT-217: not touched.** The drafters here are 110M and 141M. Nothing
+**[LIT-217](../literature.d/LIT-217.md): not touched.** The drafters here are 110M and 141M. Nothing
 tests a drafter at LLaDA's 8B scale.
 
 **No theory in the record bears on it.** Appendix A's bound is not filed
@@ -255,8 +256,8 @@ as one; see C8.
 - Is the accept-reject rule exact under sampling for a drafter that
   unmasks out of order, and if not, what `q` restores it?
 - What happens at batch sizes above 1, where a 15–20-token draft costs
-  target compute that is no longer idle (SOTA-227's condition)?
-- Against EAGLE-3 (LIT-185), or against an EAGLE-2 head of matched size,
+  target compute that is no longer idle ([SOTA-227](../practices.d/SOTA-227.md)'s condition)?
+- Against EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)), or against an EAGLE-2 head of matched size,
   where does a diffusion drafter stand?
 - Does the advantage over an autoregressive drafter hold on corpora the
   diffusion drafter was not trained on, without the warm-up?

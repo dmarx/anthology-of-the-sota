@@ -23,7 +23,7 @@ extends:
 compared_against:
 - LIT-376
 summary: >-
-  Li et al. (2025), ARXIV-2510.02358. Use an off-the-shelf diffusion LM
+  Li et al. (2025), [ARXIV-2510.02358](https://arxiv.org/abs/2510.02358). Use an off-the-shelf diffusion LM
   (Dream-7B) as the drafter for an autoregressive target (Qwen2.5-32B): one
   forward pass fills a 20–30-token masked block, a beam search with a 3-gram
   model picks a left-to-right path through the per-position candidates, and
@@ -37,7 +37,7 @@ summary: >-
 
 # LIT-tmpjs8q8: DiffuSpec: Unlocking Diffusion Language Models for Speculative Decoding
 
-Li et al. (2025), Tsinghua, SUSTech and OPPO Research, ARXIV-2510.02358,
+Li et al. (2025), Tsinghua, SUSTech and OPPO Research, [ARXIV-2510.02358](https://arxiv.org/abs/2510.02358),
 submitted 28 September 2025. No code release is named in the paper.
 
 ## Key takeaways
@@ -86,17 +86,17 @@ submitted 28 September 2025. No code release is named in the paper.
 ## Standing in the anthology
 
 **Filed as the record's first off-the-shelf diffusion drafter for an
-autoregressive target.** It extends LIT-376: the accept-reject loop,
+autoregressive target.** It extends [LIT-376](LIT-376.md): the accept-reject loop,
 parallel verification and the residual resample are Leviathan et al.'s, and
 DiffuSpec replaces only the drafter, keeping that paper's unbiasedness
-argument as its own correctness claim. It is compared against LIT-376
+argument as its own correctness claim. It is compared against [LIT-376](LIT-376.md)
 directly. The SPS row of Table 1 is Leviathan et al.'s algorithm with a
 Qwen2.5-7B drafter on the same target and hardware, 1.67× against DiffuSpec's
 3.08×. It is the only like-for-like comparison with another drafter in the
-paper. Read in full: NOTE-tmp11u8c.
+paper. Read in full: [NOTE-tmp11u8c](../notes.d/NOTE-tmp11u8c.md).
 
 **The correctness claim does not cover what the method does**
-(DP-010). §4.4 says that with the proxy probability of Eq. 6 in the
+([DP-010](../../docs/design-principles.md#dp-10)). §4.4 says that with the proxy probability of Eq. 6 in the
 acceptance ratio "the classical unbiasedness analysis w.r.t. pθ applies".
 That analysis needs the drafted tokens to be samples from the q in the
 ratio. Here the draft is chosen by a deterministic beam search over DLM and

@@ -35,6 +35,7 @@ summary: >-
   training — and the speedup rises with the data instead of flattening. Up to
   6.5x, about 1.4x over the previous version, on roughly 8x the data.
 ---
+<!-- inactive-ok-file: SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-229: Scale the draft model's training data, once nothing constrains it to predict the target's features
 
@@ -69,7 +70,10 @@ understanding rather than copying. Without the feature loss, the draft's
 step-one output no longer lands near the ground-truth feature that step two
 was trained against, so step-two acceptance collapses. Training-time test
 closes that gap by making the training distribution the serving distribution.
-The three changes are one change.
+The three changes are one change — for a drafter that drafts in steps. A
+drafter that fills its block in one pass has no step two: DFlash
+([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)) drops training-time test and trains on blocks opened at sampled
+anchor positions instead ([SOTA-tmpo8yhr](SOTA-tmpo8yhr.md)).
 
 **And the reason top-layer features were never enough**: for a full-rank LM
 head, the top-layer feature is information-equivalent to the *next* token's

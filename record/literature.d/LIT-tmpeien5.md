@@ -28,7 +28,7 @@ extends:
 compared_against:
 - LIT-185
 summary: >-
-  Chen, Liang and Liu (2026), ARXIV-2602.06036, ICML 2026. A 5-layer
+  Chen, Liang and Liu (2026), [ARXIV-2602.06036](https://arxiv.org/abs/2602.06036), ICML 2026. A 5-layer
   drafter that fills a 16-token block in one forward pass, conditioned on
   hidden states from five target layers injected as extra keys and values
   into every draft layer, and verified by the target. Against third-party
@@ -39,13 +39,14 @@ summary: >-
   the margin is 1.2–1.4× at concurrency 1 and EAGLE-3's acceptance length
   is the higher on two of three tasks. Every number is a single run.
 ---
+<!-- inactive-ok-file: SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpeien5: DFlash: Block Diffusion for Flash Speculative Decoding
 
-Chen, Liang and Liu (2026), UC San Diego, ARXIV-2602.06036, submitted 5
+Chen, Liang and Liu (2026), UC San Diego, [ARXIV-2602.06036](https://arxiv.org/abs/2602.06036), submitted 5
 February 2026, v2 28 May 2026, published at ICML 2026. Code, draft
 checkpoints and an SGLang integration are released. Read in full at v2:
-NOTE-tmpr07ie.
+[NOTE-tmpr07ie](../notes.d/NOTE-tmpr07ie.md).
 
 ## Key takeaways
 
@@ -120,18 +121,18 @@ NOTE-tmpr07ie.
 **Filed as the paper that made a diffusion model a small, target-conditioned
 drafter, and as the root of a line of later work.** The DFlare,
 DynaDFlash, AdaFlash and D3Tree papers build on it, and none of them is in
-the record yet. It extends Leviathan et al.'s speculative decoding (LIT-376)
+the record yet. It extends Leviathan et al.'s speculative decoding ([LIT-376](LIT-376.md))
 by changing only the drafting step. The target still verifies a proposed
 block in one pass, and the paper calls the result "lossless" on the strength
 of that verification. It does not describe its acceptance rule under
 sampling, and it does not check output quality at temperature 1. Its
-conditioning comes from EAGLE-3 (LIT-185), whose multi-layer feature fusion
+conditioning comes from EAGLE-3 ([LIT-185](LIT-185.md)), whose multi-layer feature fusion
 it keeps and moves: EAGLE-3 feeds the fused features into the draft's
 input, and DFlash writes them into every draft layer's keys and values.
 Table 9 measures that change at matched size and data.
 
-**Compared against EAGLE-3 (LIT-185), and the headline is the
-unmatched comparison** (DP-010). The abstract's "up to 2.5× higher speedup
+**Compared against EAGLE-3 ([LIT-185](LIT-185.md)), and the headline is the
+unmatched comparison** ([DP-010](../../docs/design-principles.md#dp-10)). The abstract's "up to 2.5× higher speedup
 than … EAGLE-3" comes from Table 1, which runs third-party Qwen3 EAGLE-3
 checkpoints one-fifth DFlash's depth, on training data the paper does not
 describe, in the Hugging Face Transformers backend. There, the sequential
@@ -144,18 +145,18 @@ is the ratio against the 60-node tree; against the 16-node tree the
 averages give 2.7×. "Higher acceptance rates" in the abstract holds in
 Table 1 and not in Table 5.
 
-**What it bears on.** For SOTA-227 it is a drafter that is not
+**What it bears on.** For [SOTA-227](../practices.d/SOTA-227.md) it is a drafter that is not
 autoregressive, so the γ·c drafting term in that practice's walltime
 formula becomes one pass. It is also the first measurement in the record
 of a speculative-decoding speedup turning below 1 with load: EAGLE-3 with
-a 60-node tree at concurrency 16 and 32. For SOTA-229 it adopts
+a 60-node tree at concurrency 16 and 32. For [SOTA-229](../practices.d/SOTA-229.md) it adopts
 multi-depth feature fusion and direct token prediction, and adds a
 controlled data point for the fusion: five target layers beat three. It
-drops training-time test, which SOTA-229 calls "not optional", and has
+drops training-time test, which [SOTA-229](../practices.d/SOTA-229.md) calls "not optional", and has
 no sequential step for it to fix. It does not test data scaling. For
-SOTA-162, Table 11 runs native MTP heads on three Qwen3.5 models at
+[SOTA-162](../practices.d/SOTA-162.md), Table 11 runs native MTP heads on three Qwen3.5 models at
 similar τ and about half DFlash's speedup (on Qwen3.5-4B MATH-500, τ 6.5
 against 7.1 and 1.5× against 3.0×).
-The MTP configuration is not described. For SOTA-157 it is not
+The MTP configuration is not described. For [SOTA-157](../practices.d/SOTA-157.md) it is not
 evidence: it argues that diffusion models suit drafting because they
 underperform as generators, and it tests no standalone generation.

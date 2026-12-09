@@ -24,7 +24,7 @@ extends:
 - LIT-191
 - LIT-570
 summary: >-
-  Cancedda (2024), ARXIV-2402.09221. Splits the right singular vectors of
+  Cancedda (2024), [ARXIV-2402.09221](https://arxiv.org/abs/2402.09221). Splits the right singular vectors of
   LLaMA-2's unembedding into 20 bands and projects activations onto them at
   inference. In the 13B base model an early MLP (layer 3) writes a large
   vector almost entirely in the bottom 5% band onto the beginning-of-sequence
@@ -38,7 +38,7 @@ summary: >-
 
 # LIT-tmpfwtc6: Spectral Filters, Dark Signals, and Attention Sinks
 
-Cancedda (2024), FAIR at Meta, single author — ARXIV-2402.09221,
+Cancedda (2024), FAIR at Meta, single author — [ARXIV-2402.09221](https://arxiv.org/abs/2402.09221),
 submitted 14 February 2024.
 
 ## Key takeaways
@@ -95,7 +95,7 @@ submitted 14 February 2024.
 ## Standing in the anthology
 
 **Filed as the record's mechanism-level account of where the attention
-sink lives in a model that has one.** It extends Xiao et al. (LIT-191), which
+sink lives in a model that has one.** It extends Xiao et al. ([LIT-191](LIT-191.md)), which
 found that LLaMA-2 parks surplus attention on the first tokens and that
 evicting them costs three orders of magnitude of perplexity. This paper
 takes that phenomenon as given and locates its implementation: one early
@@ -106,11 +106,11 @@ mass somewhere. It also observes, in a footnote, that BoS is "by far" the
 token attracting most attention, where Xiao et al.'s operational
 definition keeps four.
 
-It extends the logit lens (LIT-570) from reading an activation through the
+It extends the logit lens ([LIT-570](LIT-570.md)) from reading an activation through the
 unembedding to decomposing it by the unembedding's spectrum. The finding
 that makes the extension matter is that the band the logit lens is
 nearly blind to is the band that carries the sink. It is not compared with
-the tuned lens (LIT-569).
+the tuned lens ([LIT-569](LIT-569.md)).
 
 **Interventions on activations, at inference, on one family.** The
 NLL results are causal: bands are removed or swapped and NLL is measured.
@@ -118,17 +118,17 @@ The parameter projections (§3) are descriptive, and the attention-bar
 result (§7) is correlational. Nothing is trained, no gated or sink-token
 model is examined, and the paper says other models may "not realise
 attention sinks in the same way, or ... might not need them", naming
-softmax off-by-one (LIT-413) in a footnote.
+softmax off-by-one ([LIT-413](LIT-413.md)) in a footnote.
 
 **What it is independent of.** Sun et al.'s massive activations
-(LIT-190) appeared thirteen days later and is not cited. It reports
+([LIT-190](LIT-190.md)) appeared thirteen days later and is not cited. It reports
 large, input-independent activations at a few token positions of LLaMA-2
 that act as an attention bias; this paper reports a large,
 input-independent vector at BoS that serves the sink. Whether the U-dark
 vector and the massive activations are the same object is plausible and
 was not checked by either paper.
 
-**What it does not move.** The output gate of SOTA-134: no gated model is
+**What it does not move.** The output gate of [SOTA-134](../practices.d/SOTA-134.md): no gated model is
 studied. The "spectral compression" its conclusion proposes is future
 work, and nothing here compresses a model. Read in full:
-NOTE-tmp50ji0.
+[NOTE-tmp50ji0](../notes.d/NOTE-tmp50ji0.md).

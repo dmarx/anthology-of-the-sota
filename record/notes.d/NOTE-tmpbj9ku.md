@@ -12,6 +12,7 @@ summary: >-
   hypernetwork embeddings before any merging. One seed, figure-read decoder
   numbers, FLOP-counted speed. Read in full at arXiv v3, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-tmp7yl0w, SOTA-tmpduqvi — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpbj9ku: Retrofitting Large Language Models with Dynamic Tokenization
 
@@ -152,12 +153,12 @@ For a batch tokenized by the model's tokenizer:
 The hypernetwork and the n-shot transfer the authors propose as a fix
 are from Zero-Shot Tokenizer Transfer (arXiv 2405.07883), on which this
 depends entirely. The closest method in the record is the inner-lexicon
-vocabulary expansion of Kaplan et al. (LIT-412), which reads a new word's
+vocabulary expansion of Kaplan et al. ([LIT-412](../literature.d/LIT-412.md)), which reads a new word's
 embedding out of the frozen model's own hidden states instead of a
 trained hypernetwork; neither paper compares with the other. The
-vocabulary curriculum of Yu (LIT-tmpkekwi) also merges tokens during a
+vocabulary curriculum of Yu ([LIT-tmpkekwi](../literature.d/LIT-tmpkekwi.md)) also merges tokens during a
 model's life, but in pretraining and with retraining. Learned-boundary
-byte models, BLT (LIT-tmpqo6u9) and H-Net (LIT-679), make segmentation
+byte models, BLT ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md)) and H-Net ([LIT-679](../literature.d/LIT-679.md)), make segmentation
 input-dependent by training it in from the start; this paper does it to a
 model that was not. The embedding share of multilingual models that
 motivates avoiding a larger table is Chung et al. (arXiv 2010.12821) and
@@ -184,44 +185,44 @@ XLM-V, cited at §2.
 
 ## Bearing on the record
 
-**SOTA-247** (add a multi-token word from the model's own detokenized
+**[SOTA-247](../practices.d/SOTA-247.md)** (add a multi-token word from the model's own detokenized
 representation). Adjacent evidence, not support: a different route to
 the same end, adding word-level tokens to a frozen model. Both papers
-show averaging subword embeddings is a poor initializer: SOTA-247's
+show averaging subword embeddings is a poor initializer: [SOTA-247](../practices.d/SOTA-247.md)'s
 mean-embedding baseline degrades the model, and here FVT loses 18 F1 on
-UNER at word level. This paper adds what SOTA-247's `promote_when` asks
+UNER at word level. This paper adds what [SOTA-247](../practices.d/SOTA-247.md)'s `promote_when` asks
 for in part: a second model family (Mistral) and accuracy on existing
 tokens under the expanded vocabulary, which falls (MMLU English 61.8 to
 55.9 at 1M). It does not measure whether new tokens are used, and it
 measures FLOPs, not latency, so it does not satisfy the serving half
 either.
 
-**SOTA-007** (BPE). Its body says the tokenizer "cannot be revised
+**[SOTA-007](../practices.d/SOTA-007.md)** (BPE). Its body says the tokenizer "cannot be revised
 without retraining". This paper is the counter-case in mechanism and
 the confirming case in cost: a frozen 7B model can be re-segmented, and
 loses 4–13 MMLU points doing it, depending on how far. Contradiction of
 the sentence's letter, evidence for its point. Its merging is itself
 BPE, applied per batch.
 
-**SOTA-tmpduqvi** (stop near four bytes per token). Not moved.
+**[SOTA-tmpduqvi](../practices.d/SOTA-tmpduqvi.md)** (stop near four bytes per token). Not moved.
 That practice is about training compute at matched FLOPs; this paper
 changes compression only at inference, on frozen weights, and reports no
 bytes per token. Its English headroom is 15% to word level, small next
 to the gaps that practice is about.
 
-**SOTA-tmp7yl0w** (bits per byte across tokenizers). Not touched: every
+**[SOTA-tmp7yl0w](../practices.d/SOTA-tmp7yl0w.md)** (bits per byte across tokenizers). Not touched: every
 comparison here is a downstream score, MMLU options scored under the
 original tokenizer, which is the evaluation that practice recommends.
 
-**SOTA-294** (fit the tokenizer to a narrow corpus). Not moved. It is
+**[SOTA-294](../practices.d/SOTA-294.md)** (fit the tokenizer to a narrow corpus). Not moved. It is
 about choosing a tokenizer before training a small model.
 
-**THEORY-021** (a model builds a latent vocabulary not the tokenizer's).
+**[THEORY-021](../theory.d/THEORY-021.md)** (a model builds a latent vocabulary not the tokenizer's).
 Consistent but not evidence: a frozen model reading merged tokens with
 some loss fits the account, and the paper tests nothing about internal
 representations.
 
-**LIT-tmpkekwi** carries the keyword "dynamic-tokenization" for a
+**[LIT-tmpkekwi](../literature.d/LIT-tmpkekwi.md)** carries the keyword "dynamic-tokenization" for a
 vocabulary grown during pretraining. The two uses of the phrase differ:
 there the vocabulary changes over training and is fixed per input; here
 it changes per input and the model is fixed.

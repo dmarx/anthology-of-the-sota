@@ -23,7 +23,7 @@ extends:
 - LIT-376
 - LIT-375
 summary: >-
-  Christopher et al. (2024), ARXIV-2408.05636. Speculative decoding with a
+  Christopher et al. (2024), [ARXIV-2408.05636](https://arxiv.org/abs/2408.05636). Speculative decoding with a
   110M masked-diffusion model (MDLM) as the drafter: it proposes 15–20 tokens
   in 2 denoising passes and the target verifies them under the standard
   accept-reject rule. Greedy decoding only, batch size not stated, 200
@@ -39,7 +39,7 @@ summary: >-
 # LIT-tmpltvjx: Speculative Diffusion Decoding: Accelerating Language Generation through Diffusion
 
 Christopher, Bartoldson, Ben-Nun, Cardei, Kailkhura and Fioretto (2024),
-ARXIV-2408.05636, submitted 10 August 2024. Read at v4 (10 February 2025).
+[ARXIV-2408.05636](https://arxiv.org/abs/2408.05636), submitted 10 August 2024. Read at v4 (10 February 2025).
 University of Virginia and Lawrence Livermore National Laboratory. The
 first paper in the record to put a diffusion language model in the
 drafter's seat of speculative decoding.
@@ -47,13 +47,13 @@ drafter's seat of speculative decoding.
 ## Key takeaways
 
 - **The method** (§4.1, Algorithm 1): replace the autoregressive drafter of
-  LIT-376 and LIT-375 with a discrete diffusion model that denoises all
+  [LIT-376](LIT-376.md) and [LIT-375](LIT-375.md) with a discrete diffusion model that denoises all
   `γ` draft positions together in `T` network passes. Verification,
   acceptance and the residual resampling are unchanged. The drafter's cost
   now scales with `T`, not `γ`, so `γ` can be long. The reported runs use
   `T = 2` and `γ` of 15–20 (Table 5), against `γ` of 7–9 for the
   autoregressive drafter
-- **The drafter**: the off-the-shelf 110M MDLM (LIT-702) with the GPT-2
+- **The drafter**: the off-the-shelf 110M MDLM ([LIT-702](LIT-702.md)) with the GPT-2
   tokenizer, not fine-tuned, for GPT-2 XL (1.5B) and GPT-Neo (2.7B)
   targets. For Vicuna 33B, a 141M MDLM pretrained from scratch with the
   Llama tokenizer, then distilled on the target's outputs. The cost of
@@ -74,7 +74,7 @@ drafter's seat of speculative decoding.
   the CNN/DM GPT-Neo cell is below the autoregressive baseline (5.32×
   against 5.45×). The `γ` also changes between the two tables, so the
   comparison is not a clean ablation. MDLM's released 110M model was
-  trained on OpenWebText (LIT-702), so the best cell is measured on the
+  trained on OpenWebText ([LIT-702](LIT-702.md)), so the best cell is measured on the
   drafter's own training distribution. The paper does not mention this
 - **Against the EAGLE line** (Table 3, Vicuna 33B, MT-Bench, 512 tokens,
   16-bit): 2.61× against EAGLE's 2.73× and EAGLE-2's 3.03×, at acceptance
@@ -85,7 +85,7 @@ drafter's seat of speculative decoding.
   2.61× appears level with EAGLE-2's 2.60×, sets SpecDiff's MT-Bench figure
   against the baselines' averages over all Spec-Bench tasks
 - **A second diffusion drafter does worse** (Table 6, Appendix D): SEDD
-  (LIT-701), fine-tuned on the evaluation data, gives 2.13× and 2.96× on
+  ([LIT-701](LIT-701.md)), fine-tuned on the evaluation data, gives 2.13× and 2.96× on
   OpenWebText, below the autoregressive drafter. Unfine-tuned, its
   acceptance is "below α = 0.2"
 - **Greedy only, and the authors name the reason** (§8, Appendix E): the
@@ -103,19 +103,19 @@ drafter's seat of speculative decoding.
 ## Standing in the anthology
 
 **Filed as the first diffusion drafter in the record, and as an extension of
-the speculative-decoding pair.** It extends LIT-376: Algorithm 1 is
+the speculative-decoding pair.** It extends [LIT-376](LIT-376.md): Algorithm 1 is
 Leviathan et al.'s algorithm with the drafting loop replaced, and the
 paper's autoregressive baseline is that algorithm with a GPT-2 drafter. It
-extends LIT-375 in the same way, since that paper's speculative sampling is
+extends [LIT-375](LIT-375.md) in the same way, since that paper's speculative sampling is
 the same accept-reject rule, and the paper names both as the method it
 "most closely resembles". What it adds to them is that the draft does not
 have to be produced left to right. It uses that to change the drafter's
 cost from `γ` passes to `T` passes. The accept-reject rule needs only
 per-position probabilities and a shared vocabulary, and the authors had to
 pretrain a new MDLM with the Llama tokenizer to meet the second condition.
-Read in full: NOTE-tmpbu9zk.
+Read in full: [NOTE-tmpbu9zk](../notes.d/NOTE-tmpbu9zk.md).
 
-**What the abstract compresses** (DP-010). "Up to 1.75x speedups over
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "Up to 1.75x speedups over
 existing speculative decoding approaches" is the single best of four cells
 against an unaligned GPT-2 drafter, with autoregressive warm-up, on the
 corpus the diffusion drafter was trained on. Against the one modern

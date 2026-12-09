@@ -27,7 +27,7 @@ extends:
 - LIT-376
 - LIT-375
 summary: >-
-  Zorel, Van den Broeck, Grover and Israel (2026), ARXIV-2610.31819. An
+  Zorel, Van den Broeck, Grover and Israel (2026), [ARXIV-2610.31819](https://arxiv.org/abs/2610.31819). An
   analysis of speculative decoding with a diffusion drafter as two speed-quality
   knobs: the drafter's denoising steps K per round, and how leniently the
   verifier accepts. It proves that interpolating the target toward the draft,
@@ -43,7 +43,7 @@ summary: >-
 # LIT-tmpu956o: Speculative Diffusion is a Tale of Two Tradeoffs
 
 Aaron Zorel (independent), Guy Van den Broeck, Aditya Grover and Daniel
-Israel (UCLA), ARXIV-2610.31819, submitted 22 October 2026. No code release is
+Israel (UCLA), [ARXIV-2610.31819](https://arxiv.org/abs/2610.31819), submitted 22 October 2026. No code release is
 named.
 
 ## Key takeaways
@@ -106,16 +106,16 @@ named.
 ## Standing in the anthology
 
 **Filed as the record's first paper on lossy speculative decoding, and on
-diffusion models as drafters.** It extends Leviathan et al. (LIT-376) twice.
-LIT-376's appendix only tried a lenience parameter. Theorem 1 says which
+diffusion models as drafters.** It extends Leviathan et al. ([LIT-376](LIT-376.md)) twice.
+[LIT-376](LIT-376.md)'s appendix only tried a lenience parameter. Theorem 1 says which
 relaxation is best per token under a total-variation budget. Proposition 2
-then shows LIT-376's accept-reject rule stays exact when the proposal
+then shows [LIT-376](LIT-376.md)'s accept-reject rule stays exact when the proposal
 vector is random, which is the case for a multi-step diffusion draft. It
-extends Chen et al. (LIT-375) the same way: the paper's proof of Proposition
-2 starts from the rejection-sampling guarantee LIT-375 and LIT-376 both
-establish, and conditions it on the unknown trajectory. Read in full: NOTE-tmpw841k.
+extends Chen et al. ([LIT-375](LIT-375.md)) the same way: the paper's proof of Proposition
+2 starts from the rejection-sampling guarantee [LIT-375](LIT-375.md) and [LIT-376](LIT-376.md) both
+establish, and conditions it on the unknown trajectory. Read in full: [NOTE-tmpw841k](../notes.d/NOTE-tmpw841k.md).
 
-**The contribution is a map, and the map is a set of plots** (DP-010). The
+**The contribution is a map, and the map is a set of plots** ([DP-010](../../docs/design-principles.md#dp-10)). The
 text never states a speedup, an acceptance length for the main runs, or
 how far the joint frontier moves. Every point is one sample per question
 on 164 to 500 problems, where Table 1's standard errors are 0.8 to 3.9
@@ -130,7 +130,7 @@ standalone diffusion LMs (Dream, DiffusionGemma, SDAR), whose one-step
 drafts are poor. For Uno, the one drafter trained for one-step drafting that
 was swept in K, more steps did not help (Appendix G.5). DFlash and DSpark
 cannot take more steps. Read off the plot, lossless DFlash on HumanEval sits
-above and to the left of every SDAR configuration (NOTE-tmpw841k gives the
+above and to the left of every SDAR configuration ([NOTE-tmpw841k](../notes.d/NOTE-tmpw841k.md) gives the
 readings). So the result tells you how to run a general-purpose diffusion
 model as a drafter. It does not say that multi-step drafting beats a drafter
 trained for one step.
@@ -141,7 +141,7 @@ near-vertical. On GSM8K, DFlash's accuracy falls from about 90% to near
 zero while its latency moves by about 0.2 s. On HumanEval throughput it
 gains about a third while accuracy falls from about 84% to under 10%. These
 are the record's readings of log-scale plots. The text does not comment on
-this. Read with SOTA-227, it is weak evidence that
+this. Read with [SOTA-227](../practices.d/SOTA-227.md), it is weak evidence that
 a well-trained drafter should be verified exactly. Appendix H's examples
 show what leniency costs at K = 1: at λ = 0.4 a correct derivation ends
 "\boxed{600}", and at λ = 0.6 it degenerates into "in in in". More steps at

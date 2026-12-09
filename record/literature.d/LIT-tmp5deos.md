@@ -24,7 +24,7 @@ implementations:
 extends:
 - LIT-417
 summary: >-
-  Sun, Pickett et al. (AAAI 2025), ARXIV-2407.09298. Six inference-time
+  Sun, Pickett et al. (AAAI 2025), [ARXIV-2407.09298](https://arxiv.org/abs/2407.09298). Six inference-time
   rewirings of the middle layers of frozen pretrained models (skip, replace
   with the centre layer, reverse, shuffle, run in parallel and average, loop
   the parallel average): Llama2-7B in full, 13B and 70B for skipping only,
@@ -38,12 +38,13 @@ summary: >-
   computed, not timed, and its one worked example sits near zero on the
   paper's own plot.
 ---
+<!-- inactive-ok-file: SOTA-125, SOTA-190 — Proposed; cited as related work, its status noted where it bears -->
 
 <!-- inactive-ok-file: THEORY-023, SOTA-411, SOTA-403 — Proposed; named as documents this paper sits beside, not relied on -->
 
 # LIT-tmp5deos: Transformer Layers as Painters
 
-Sun, Pickett, Nain and Jones (2024), ARXIV-2407.09298, submitted 12 July
+Sun, Pickett, Nain and Jones (2024), [ARXIV-2407.09298](https://arxiv.org/abs/2407.09298), submitted 12 July
 2024; v4 (12 February 2025) is the AAAI 2025 version. Emergence AI and
 Sakana AI. Code released.
 
@@ -126,17 +127,17 @@ Sakana AI. Code released.
 
 **Filed as the second measurement of the localized-sensitivity result,
 from a different group, and the first in the record at 70B.** It extends
-LIT-417: Lad et al. deleted or swapped one layer at a time in GPT-2 and
+[LIT-417](LIT-417.md): Lad et al. deleted or swapped one layer at a time in GPT-2 and
 Pythia, and this paper repeats that sweep on Llama2 up to 70B, then
 applies block-wise interventions Lad et al. did not run. The paper calls
 its set "a super set of such ablations for the frozen transformer models"
-(§4). The two agree on the part THEORY-020 holds: the first and last
+(§4). The two agree on the part [THEORY-020](../theory.d/THEORY-020.md) holds: the first and last
 layers are fragile, the middle is not, and moving a layer costs less than
 removing it. They differ on scale. Lad et al. report robustness growing
 with depth. Here, as a fraction of depth, it does not (Figure 12). Read
-in full: NOTE-tmp5n74f.
+in full: [NOTE-tmp5n74f](../notes.d/NOTE-tmp5n74f.md).
 
-**What the abstract omits** (DP-010). "Graceful" covers a loss of about
+**What the abstract omits** ([DP-010](../../docs/design-principles.md#dp-10)). "Graceful" covers a loss of about
 40% of the normalized median after skipping 5 of 32 layers. The latency
 claim is never measured. §5's one example says the parallel variant at
 N = 8 "should be about half" the latency of Llama2-7B, which is 17
@@ -149,10 +150,10 @@ under every variant.
 **What it does not move.** Every intervention is applied to a model
 trained without it, so nothing here prices a technique applied in
 training. Middle Repeat swaps trained weights for another layer's at
-inference. That says nothing about SOTA-403, which concerns weights
+inference. That says nothing about [SOTA-403](../practices.d/SOTA-403.md), which concerns weights
 shared from initialization. The repeated-layer result (A.6) is the
-frozen-model counterpart of a sentence SOTA-411 already holds, that a
-model trained at one depth does not gain from extra iterations. SOTA-190
-and SOTA-125 are about how to spend parameters before training, and a
+frozen-model counterpart of a sentence [SOTA-411](../practices.d/SOTA-411.md) already holds, that a
+model trained at one depth does not gain from extra iterations. [SOTA-190](../practices.d/SOTA-190.md)
+and [SOTA-125](../practices.d/SOTA-125.md) are about how to spend parameters before training, and a
 frozen model's tolerance for losing a few layers says nothing about
 whether those layers were worth training.

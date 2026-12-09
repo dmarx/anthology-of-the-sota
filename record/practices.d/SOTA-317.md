@@ -19,7 +19,12 @@ consensus_note: >-
   by three instruments that agree — random-matrix departure, overlap with the
   activation covariance, and benchmark damage — and it reconciles two
   previously conflicting published results by varying only the order of
-  pruning and fine-tuning. What no second group has done is repeat it. The
+  pruning and fine-tuning. A second group has since reached the same
+  instruction at a matrix LIT-517 did not test: LIT-tmpqo55l truncated the
+  unembedding of ten pretrained models up to 8B without retraining, and
+  dropping directions by singular value cost 0.11–1.24 nats more than
+  random truncation of equal rank. That does not cover the fine-tuning-order
+  claim or reduced precision. The
   neighbouring measurement in LIT-516 is independent evidence that
   matrices differ, not evidence about this particular claim.
 title: 'Do not rank singular directions by magnitude when deciding what to discard; check the small end, and check it after fine-tuning'

@@ -60,8 +60,12 @@ the *order* is partly negotiable, which is a stronger claim than redundancy:
 a layer that can be moved is not merely duplicating a neighbour, it is doing
 something whose position in the sequence is not what makes it work.
 
-**Robustness increases with the number of layers.** Deeper models tolerate
-more, which rules out the reading that this is small-model slack.
+**Robustness increases with the number of layers — counted in layers, not
+as a share of depth.** Deeper models tolerate more layers removed, which
+rules out the reading that this is small-model slack. [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md) finds
+Llama2 7B, 13B and 70B losing accuracy on nearly one curve when plotted
+against the *fraction* of layers skipped (read from its Figure 12), so the
+tolerated share did not grow from 7B to 70B.
 
 **What could have come out the other way.** A transformer trained end to end
 in a fixed order had every opportunity to be brittle to both interventions at
@@ -105,5 +109,7 @@ through the network.
 **Five families, one corpus.** Pythia, GPT-2, Qwen 2.5, LLaMA 3.2 and Phi,
 124M to 6.9B, on a million tokens of the Pile — and the layer-by-layer
 intervention grids are GPT-2 and Pythia. Whether the shape survives at the
-scales the practice registry mostly advises on is untested here. The paper
-does not isolate what drives the model-specific differences it does see.
+scales the practice registry mostly advises on is untested here. [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md),
+from a different group, finds the same shape on Llama2 7B to 70B, Mistral-7B
+and BERT-Large — frozen, one run per point, every value read from a plot,
+and only skipping at 70B. The paper does not isolate what drives the model-specific differences it does see.

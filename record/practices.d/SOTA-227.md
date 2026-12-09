@@ -41,7 +41,9 @@ summary: >-
   away.
 extended_by:
 - SOTA-229
+- SOTA-tmpo8yhr
 ---
+<!-- inactive-ok-file: SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-227: Decode with a draft model and an accept-reject rule, which is exactly lossless
 
@@ -49,7 +51,9 @@ extended_by:
 
 Put a cheaper model in front of the one you are serving.
 
-1. Draft `gamma` tokens by running the small model autoregressively.
+1. Draft `gamma` tokens with the small model — usually autoregressively,
+   though a model that fills the whole draft in one or a few parallel passes
+   is admissible under the same rule ([SOTA-tmpo8yhr](SOTA-tmpo8yhr.md)).
 2. Run the target **once**, scoring all `gamma + 1` prefixes in a single
    batched pass.
 3. Walk the draft left to right. Accept position `i` when
@@ -61,7 +65,14 @@ Put a cheaper model in front of the one you are serving.
 
 Any model that exposes logits over the same vocabulary is admissible as the
 draft. The accept-reject rule — not the draft's quality — is what carries the
-guarantee.
+guarantee, provided each drafted token really is a sample from the `q` used
+in the ratio. A draft chosen by beam search and scored with a proxy `q`, as
+DiffuSpec does ([LIT-tmpjs8q8](../literature.d/LIT-tmpjs8q8.md)), keeps the guarantee only at temperature 0.
+A rule that needs only the target's probability is also exactly lossless:
+accept a drafted token with probability `p(x)`, otherwise resample from `p`
+with that token removed ([LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md)). It admits any proposer at the cost of
+lower single-draft acceptance, and no paper in the record compares the two
+rules.
 
 ## Why it is free rather than a trade
 
@@ -94,7 +105,10 @@ relative to the target's. Then
 
 so `gamma` is chosen numerically rather than by habit, and a candidate draft
 is evaluated on measured `alpha` and `c` rather than on its benchmark scores.
-For a near-free draft the improvement approaches `1/(1 - alpha)`.
+For a near-free draft the improvement approaches `1/(1 - alpha)`. The
+`gamma*c` term assumes the draft runs `gamma` times; a drafter that fills the
+block in one pass pays `c` once, which is why such drafters run long blocks
+([LIT-tmpltvjx](../literature.d/LIT-tmpltvjx.md), [LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)).
 
 ## Conditions
 
@@ -112,7 +126,18 @@ sizes". That is one framework at one batch size with a very good draft, so it
 does not establish a new rule — but the first version of this practice said
 the record held no measurement of the crossover, and the measurement was in
 [LIT-185](../literature.d/LIT-185.md), unread, at the time. Treat the crossover as workload- and
-draft-specific, and measure it rather than assuming its sign.
+draft-specific, and measure it rather than assuming its sign. [LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)'s
+Table 5 now measures it with the training data held fixed: on LLaMA-3.1-8B in
+SGLang, EAGLE-3 with a 60-token tree falls to 0.5–0.6× at concurrency 32,
+a 10-token tree to 0.9–1.2×, and a one-pass block drafter holds 1.4–1.8×.
+The sign depends on how many tokens each cycle verifies.
+
+**Count target evaluations only where a verify pass costs one decoding
+step.** The "cannot be slower" argument below counts serial target runs. In
+[LIT-tmpp518a](../literature.d/LIT-tmpp518a.md)'s integration a verify pass cost roughly eighteen greedy steps,
+and a block drafter that accepted 2.9 tokens per cycle ran at 34 tokens/s
+against 431 for plain greedy decoding. Measure the per-pass cost in the
+engine you serve with.
 
 **Draft and target must share a tokenizer and vocabulary.** The rule compares
 per-token probabilities from both models at the same positions.
@@ -130,7 +155,14 @@ the three.
 
 **`gamma` fixed per loop leaves something on the table.** [LIT-376](../literature.d/LIT-376.md)
 estimates up to ~60% further improvement from adapting it within a generation
-and does not pursue it.
+and does not pursue it. The one measurement in the record, with a diffusion
+drafter at batch 1, found adaptive length worth 0.10× over the best fixed
+length and 0.04× on its own ([LIT-tmpjs8q8](../literature.d/LIT-tmpjs8q8.md), Tables 2 and 5).
+
+**Lossy relaxations exist, and are a different practice.** Interpolating the
+target toward the draft is the per-token optimum under a total-variation
+budget ([LIT-tmpu956o](../literature.d/LIT-tmpu956o.md), Theorem 1), and trades accuracy for speed by design.
+Nothing here recommends it.
 
 ## What builds on this
 

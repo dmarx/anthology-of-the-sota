@@ -14,6 +14,7 @@ summary: >-
   third-party drafts for the instruct model. Single runs. Read in full at
   arXiv v1, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmp0hfr4: TiDAR: Think in Diffusion, Talk in Autoregression
 
@@ -178,21 +179,21 @@ initialization, reordered so that the draft sections come first.
 ## Connections
 
 The draft-then-check frame is speculative decoding from Leviathan et al.
-(LIT-376) and Chen et al. (LIT-375), with the drafter folded into the
+([LIT-376](../literature.d/LIT-376.md)) and Chen et al. ([LIT-375](../literature.d/LIT-375.md)), with the drafter folded into the
 target and the stochastic accept-reject rule replaced by argmax match. The
-EAGLE line, EAGLE-3 (LIT-185) among it, and DeepSeek-V3's multi-token
-prediction module (LIT-160) are placed in Table 1 as drafters of middling
+EAGLE line, EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) among it, and DeepSeek-V3's multi-token
+prediction module ([LIT-160](../literature.d/LIT-160.md)) are placed in Table 1 as drafters of middling
 capacity that run in sequence with verification. Medusa, EAGLE-1 and -2,
 and Apple's parallel MTP are cited and not in the record. Gloeckle et al.'s
-multi-token prediction (LIT-163) is cited as a related way of producing
+multi-token prediction ([LIT-163](../literature.d/LIT-163.md)) is cited as a related way of producing
 several tokens per pass. On the diffusion side, the dLM baselines are
-LLaDA (LIT-217) and Dream, the masked-diffusion objective is MDLM's
-(LIT-702), and the architecture modifies Block Diffusion (Arriola et al.,
+LLaDA ([LIT-217](../literature.d/LIT-217.md)) and Dream, the masked-diffusion objective is MDLM's
+([LIT-702](../literature.d/LIT-702.md)), and the architecture modifies Block Diffusion (Arriola et al.,
 2025, not in the record) by keeping only the last block bidirectional so
 that next-token loss can be computed on the prefix. Set Block Decoding,
 APD, Fast-dLLM and d-KV cache are cited as related and not in the record.
-The models are initialized from Qwen2.5 (LIT-406) and Qwen3 (LIT-182), and
-the latency profile uses FlashAttention-2 (LIT-106).
+The models are initialized from Qwen2.5 ([LIT-406](../literature.d/LIT-406.md)) and Qwen3 ([LIT-182](../literature.d/LIT-182.md)), and
+the latency profile uses FlashAttention-2 ([LIT-106](../literature.d/LIT-106.md)).
 
 ## Recommendations
 
@@ -213,51 +214,51 @@ the latency profile uses FlashAttention-2 (LIT-106).
 
 ## Bearing on the record
 
-**SOTA-227 (draft and accept-reject, exactly lossless).** TiDAR is not an
-instance of it and does not contradict it. SOTA-227's content is that the
+**[SOTA-227](../practices.d/SOTA-227.md) (draft and accept-reject, exactly lossless).** TiDAR is not an
+instance of it and does not contradict it. [SOTA-227](../practices.d/SOTA-227.md)'s content is that the
 composite sampler is exactly the target's distribution. TiDAR has no
 separate target, accepts by argmax match, and at β < 1 accepts against its
 own diffusion logits, so its output is not any fixed model's distribution.
 With β = 1 under greedy decoding it should reproduce its own causal head's
 greedy output, but the paper never states that. The authors draw the line
 themselves in §4.3: speculative decoding "is able to guarantee exactly the
-same output as the base model". What TiDAR adds to SOTA-227 is evidence
+same output as the base model". What TiDAR adds to [SOTA-227](../practices.d/SOTA-227.md) is evidence
 for its premise, that compute is idle at batch 1. Figure 1 measures it on
 one configuration, for a 32B model on an H100. It adds nothing to
-SOTA-227's batch-size condition. §5's statement that large batches still
+[SOTA-227](../practices.d/SOTA-227.md)'s batch-size condition. §5's statement that large batches still
 work is unmeasured, and the free-slot argument says the advantage should
 shrink as batch grows.
 
-**SOTA-229 (scale the draft's training data).** No bearing on the claim. The
+**[SOTA-229](../practices.d/SOTA-229.md) (scale the draft's training data).** No bearing on the claim. The
 EAGLE-3 points in Figure 4 are third-party weights for Qwen3 8B Instruct,
 with no information about their training data. They are an outside
 reading of public EAGLE-3 drafts, roughly 3.3 to 4.5 tokens per target
 forward on few-shot code and math prompts, and nothing more.
 
-**SOTA-162 (MTP heads, drafts as a by-product).** An alternative, not a
+**[SOTA-162](../practices.d/SOTA-162.md) (MTP heads, drafts as a by-product).** An alternative, not a
 test. Both make drafting a property of the trained model, but TiDAR's
 draft is the whole model in diffusion mode, trained by a second loss on a
 doubled sequence, not extra heads. Table 1 classes DeepSeek-V3's MTP
-(LIT-160) and EAGLE-3 as of middling drafting capacity, which is a design
+([LIT-160](../literature.d/LIT-160.md)) and EAGLE-3 as of middling drafting capacity, which is a design
 argument. No experiment compares them.
 
-**SOTA-157 (train as masked diffusion rather than AR).** Weak evidence
+**[SOTA-157](../practices.d/SOTA-157.md) (train as masked diffusion rather than AR).** Weak evidence
 against "rather than autoregressively", in the conversion setting. At
 1.5B with training held fixed, continuing Qwen2.5 1.5B as AR beat TiDAR,
 and TiDAR beat Block Diffusion, 44.03 against 38.41. Block Diffusion
 also fell below the Qwen2.5 base it started from, 41.64. That is one run
 per arm, starting from an AR checkpoint, not from scratch, and the AR arm's
-values are only in a figure. The LLaDA comparison at 8B (LIT-217, 41.78
+values are only in a figure. The LLaDA comparison at 8B ([LIT-217](../literature.d/LIT-217.md), 41.78
 against Qwen3 8B's 68.09) is between published models with different
 training and is not evidence for or against the factorization. The paper
-also makes SOTA-157's adoption-cost paragraph incomplete. That paragraph
+also makes [SOTA-157](../practices.d/SOTA-157.md)'s adoption-cost paragraph incomplete. That paragraph
 sorts speculative decoding and the KV cache under "does not carry over",
 as "unnecessary" or "incoherent" under a masked-diffusion decoder. TiDAR
 is a model trained in part with a masked-diffusion loss that keeps an exact
 KV cache and self-speculates, because it keeps a causal half. The sort
 holds for pure masked diffusion and not for hybrids.
 
-**LIT-185 (EAGLE-3).** The paper is the first in the record to compare
+**[LIT-185](../literature.d/LIT-185.md) (EAGLE-3).** The paper is the first in the record to compare
 against EAGLE-3 from outside its group. The comparison is unmatched on
 target, drafter training and serving stack, as described above.
 

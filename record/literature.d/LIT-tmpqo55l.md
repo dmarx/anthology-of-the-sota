@@ -22,7 +22,7 @@ keywords:
 - 'next-token prediction'
 implementations: []
 summary: >-
-  Xu (2026), ARXIV-2605.17084. Changes to the final hidden state along the
+  Xu (2026), [ARXIV-2605.17084](https://arxiv.org/abs/2605.17084). Changes to the final hidden state along the
   5% of directions the unembedding amplifies least move the logits less
   than random changes of equal length (about 0.1–0.3×) but change the
   predicted distribution about 3.5–9× as much, in ten pretrained models from Pythia-70M
@@ -33,10 +33,11 @@ summary: >-
   effect is an average carried by a tail: the median document's loss
   excess is −0.13 to 0.02 nats.
 ---
+<!-- inactive-ok-file: SOTA-tmpcglct — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpqo55l: The Smallest Singular Directions of the Unembedding Matter Disproportionately for Next-Token Prediction
 
-Weilun Xu (EPFL), single author, ARXIV-2605.17084, submitted 16 May 2026,
+Weilun Xu (EPFL), single author, [ARXIV-2605.17084](https://arxiv.org/abs/2605.17084), submitted 16 May 2026,
 revised 3 November 2026 (v2, the version read). No training: every
 experiment intervenes on released checkpoints.
 
@@ -52,8 +53,8 @@ experiment intervenes on released checkpoints.
   with its mean over 512 calibration documents, and compare with the same
   replacement in eight random subspaces of equal rank, each rescaled
   document by document to the band change's length. Ten base models:
-  seven Pythia (70M–6.9B), Llama-3.1-8B (LIT-179), Qwen3-1.7B and 8B
-  (LIT-182). 1,024 OpenWebText documents, final state at token 128.
+  seven Pythia (70M–6.9B), Llama-3.1-8B ([LIT-179](LIT-179.md)), Qwen3-1.7B and 8B
+  ([LIT-182](LIT-182.md)). 1,024 OpenWebText documents, final state at token 128.
   Intervals are 95% bootstrap over documents, Bonferroni-adjusted for
   comparisons fixed in a dated protocol before the outcome was read
 - **At equal length, less logit movement and more prediction change**
@@ -107,16 +108,16 @@ experiment intervenes on released checkpoints.
 ## Standing in the anthology
 
 **Filed as a measurement that magnitude is the wrong ranking at the one
-matrix where nothing downstream can compensate.** SOTA-317 tells
-compressors not to rank singular directions by magnitude, on LIT-517's
+matrix where nothing downstream can compensate.** [SOTA-317](../practices.d/SOTA-317.md) tells
+compressors not to rank singular directions by magnitude, on [LIT-517](LIT-517.md)'s
 evidence from internal weight matrices. This paper reaches the same
-direction independently at the unembedding, a matrix LIT-517 did not
+direction independently at the unembedding, a matrix [LIT-517](LIT-517.md) did not
 test, and it measures against equal-length and equal-rank random
 controls rather than against the largest directions. It also explains
 the effect: the unembedding's singular values weight every vocabulary
 token equally, while the prediction depends on the few probable ones,
 and those differ along the small directions. Read in full:
-NOTE-tmpoewuq.
+[NOTE-tmpoewuq](../notes.d/NOTE-tmpoewuq.md).
 
 **The careful part is the protocol.** Comparisons were fixed in dated
 contracts before the outcome was read, a separate auditor recomputed every
@@ -126,7 +127,7 @@ is truncation without retraining, and the paper says the implications for
 interpretation, editing and representation similarity "are not tested on
 the methods themselves" (§5.2, Limitations).
 
-**What the abstract compresses away** (DP-010). "On average several times
+**What the abstract compresses away** ([DP-010](../../docs/design-principles.md#dp-10)). "On average several times
 those of random changes" is true, and the per-document median loss excess
 is near zero (App. E.2). The effect lives in a tenth of documents with a
 confident prediction whose top two candidates differ along the band. And
@@ -138,6 +139,6 @@ beats the paper's own consequence-ranked truncation in most models.
 **What it does not move.** It does not test weight tying. Nine of its
 ten models have separate input and output matrices. Qwen3-1.7B ties them,
 by the Qwen3 report's model table, and the paper neither says so nor
-separates it, so SOTA-tmpcglct gains no evidence either way. It does not
-quantize the head, so SOTA-317's open question of reduced precision
+separates it, so [SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md) gains no evidence either way. It does not
+quantize the head, so [SOTA-317](../practices.d/SOTA-317.md)'s open question of reduced precision
 against deletion is untouched.

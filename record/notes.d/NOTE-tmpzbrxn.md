@@ -15,6 +15,7 @@ summary: >-
   4B tokens, transfers only at the end of training. Read in full at arXiv
   v5, appendices included.
 ---
+<!-- inactive-ok-file: SOTA-144, SOTA-275, SOTA-276, THEORY-024 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpzbrxn: Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks
 
@@ -142,7 +143,7 @@ same thing. The paper calls that redundancy and measures it.
 | C4 | Scaling the multiplier without scaling Adam's rate does not transfer | moderate | Figure 10 middle and Figure 12 right |
 | C5 | Absolute value maximizes feature diversity among homogeneous nonlinearities and trains better | weak | §8.3: the argument is that its derivative decorrelates gradients. Figure 3 is training loss on CIFAR-10. Nothing tests it in a Transformer |
 | C6 | With block depth ≥ 2, `1/√L` scaling linearizes each block, and the result trains worse and does not transfer | moderate | §9.2 derivation of the missing `ΔW²ΔW¹` term; Figures 4–7, 21 on CIFAR-10 |
-| C7 | With block depth ≥ 2, no stable, faithful, non-trivial choice of multiplier and per-layer learning rates transfers robustly | weak | §9.3: an argument on a linear model, plus the observation that a reparametrization shifts a heatmap but cannot change its slope. No parametrization other than `1/√L` is run at block depth 2. Later Transformer measurements of a `1/L` multiplier transferring (LIT-150, LIT-462) bear against the transfer half |
+| C7 | With block depth ≥ 2, no stable, faithful, non-trivial choice of multiplier and per-layer learning rates transfers robustly | weak | §9.3: an argument on a linear model, plus the observation that a reparametrization shifts a heatmap but cannot change its slope. No parametrization other than `1/√L` is run at block depth 2. Later Transformer measurements of a `1/L` multiplier transferring ([LIT-150](../literature.d/LIT-150.md), [LIT-462](../literature.d/LIT-462.md)) bear against the transfer half |
 | C8 | On a Megatron Transformer, 1/√L scaling transfers the optimum at the end of training but not mid-run, and is likely brittle | weak | Figures 15–16: one setup, 4B tokens, depths 8–128, width, optimizer and seeds not given |
 | C9 | Depth-µP with µP gives "a full width and depth scaling recipe that guarantees" transfer across both | unsupported | §1. No experiment varies width and depth together, and the guarantee rests on C1's heuristic claims |
 
@@ -181,15 +182,15 @@ find which update products survive as `L` grows.
 ## Connections
 
 The width parametrization assumed throughout is µP from Tensor Programs
-IV (LIT-548), and the transfer question is the one Tensor Programs V
-(LIT-148) answered for width. The lazy regime it contrasts with is the
-NTK (LIT-360). Stability at initialization is credited to Hayou et al.'s
+IV ([LIT-548](../literature.d/LIT-548.md)), and the transfer question is the one Tensor Programs V
+([LIT-148](../literature.d/LIT-148.md)) answered for width. The lazy regime it contrasts with is the
+NTK ([LIT-360](../literature.d/LIT-360.md)). Stability at initialization is credited to Hayou et al.'s
 Stable ResNet, not in the record. The Transformer runs use Megatron
-(LIT-022). The `1/L` alternative is CompleteP's exponent (LIT-150), which
+([LIT-022](../literature.d/LIT-022.md)). The `1/L` alternative is CompleteP's exponent ([LIT-150](../literature.d/LIT-150.md)), which
 came two years later and argued for it on Transformers. Zheng et al.
-(LIT-462) later derived the same split by block depth, keeping this paper's
+([LIT-462](../literature.d/LIT-462.md)) later derived the same split by block depth, keeping this paper's
 `1/√L` for one transformation and taking `1/L` for two, from a spectral
-condition rather than Tensor Programs. Bayer et al. (ARXIV-2309.16620)
+condition rather than Tensor Programs. Bayer et al. ([ARXIV-2309.16620](https://arxiv.org/abs/2309.16620))
 address depthwise transfer in residual networks in the same weeks; this
 paper does not cite them.
 
@@ -213,63 +214,63 @@ paper does not cite them.
 
 ## Bearing on the record
 
-**SOTA-275 has the right rows and an incomplete first one.** Its table
+**[SOTA-275](../practices.d/SOTA-275.md) has the right rows and an incomplete first one.** Its table
 gives Depth-muP as a residual multiplier `Θ(1/√L)` and nothing else. This
 paper's Depth-µP is a multiplier *and* a learning-rate rule: under Adam
 the hidden rate is `η/√L` (Table 1, §3.1). The multiplier alone with an
 unscaled Adam rate is the `(1/2, 0)` arm, which shifts the optimum in
 Figures 10 and 12. A reader who applies the row as written, and follows
-SOTA-276's "change nothing else" logic for Adam, gets the arm this paper
+[SOTA-276](../practices.d/SOTA-276.md)'s "change nothing else" logic for Adam, gets the arm this paper
 shows failing. That is evidence for amending the row, not against the
-practice. The paper agrees with SOTA-275's split by branch depth, and says
-so before LIT-462 did: Depth-µP is for block depth 1, and its authors
+practice. The paper agrees with [SOTA-275](../practices.d/SOTA-275.md)'s split by branch depth, and says
+so before [LIT-462](../literature.d/LIT-462.md) did: Depth-µP is for block depth 1, and its authors
 withhold the name from deeper blocks.
 
-**SOTA-275 says the `k = 1` side is untested, and this paper tested it.**
+**[SOTA-275](../practices.d/SOTA-275.md) says the `k = 1` side is untested, and this paper tested it.**
 The practice's Conditions say nobody has shown `k = 1` beating `k ≥ 2` on a
 one-transformation architecture. Figures 10 and 11 are that comparison:
 on one-layer blocks, Depth-µP holds the optimal learning rate from 64
 blocks and the `1/L` multiplier with an unscaled Adam rate, which is the
-`k ≥ 2` rule for Adam in SOTA-276's form, shifts it and trains worse. It is
+`k ≥ 2` rule for Adam in [SOTA-276](../practices.d/SOTA-276.md)'s form, shifts it and trains worse. It is
 evidence, controlled within one setup, and weak in kind: CIFAR-10, width
 256, training loss, input and output layers frozen, MLP blocks with mean
 subtraction, no weight decay, and run by the authors of the winning arm.
-It is close to SOTA-275's `promote_when` as written, which asks for this
+It is close to [SOTA-275](../practices.d/SOTA-275.md)'s `promote_when` as written, which asks for this
 from "another group", and that decision is the practice's to make.
 
-**SOTA-275's summary, "the looser rule measurably fails to transfer on
-them", is one paper's measurement.** LIT-462 measured it at 300M tokens
+**[SOTA-275](../practices.d/SOTA-275.md)'s summary, "the looser rule measurably fails to transfer on
+them", is one paper's measurement.** [LIT-462](../literature.d/LIT-462.md) measured it at 300M tokens
 with Muon, Shampoo and Sophia variants. This paper's Megatron sweep, about 4B tokens
 a run, found the `1/√L` rule transferring the end-of-run optimum and the
 maximum viable rate, while failing mid-run. The authors do not call that a
 success, and the setup is under-reported. It runs about thirteen times
-longer than the 300M-token sweeps that SOTA-144 and SOTA-275 rest on.
+longer than the 300M-token sweeps that [SOTA-144](../practices.d/SOTA-144.md) and [SOTA-275](../practices.d/SOTA-275.md) rest on.
 
-**THEORY-037's mechanism was published here first, with the opposite
+**[THEORY-037](../theory.d/THEORY-037.md)'s mechanism was published here first, with the opposite
 conclusion.** §9.2 identifies the cross term `ΔW²ΔW¹` that `1/√L` scaling
-makes subleading, which is THEORY-037's whole account. §9.3 then argues
+makes subleading, which is [THEORY-037](../theory.d/THEORY-037.md)'s whole account. §9.3 then argues
 that no multiplier-and-rate choice repairs it, and that `α = 1` lacks
 feature diversity. That argument is heuristic and was never run at block
-depth 2. The later Transformer measurements in LIT-150 and LIT-462 bear
+depth 2. The later Transformer measurements in [LIT-150](../literature.d/LIT-150.md) and [LIT-462](../literature.d/LIT-462.md) bear
 against its transfer half. Its feature-diversity half, whether `1/L`
 blocks are redundant, nobody in the record has measured on a Transformer.
-This is a contradiction of THEORY-037 at the level of argument, not of
-evidence, and THEORY-037 should name it among what it does not settle.
+This is a contradiction of [THEORY-037](../theory.d/THEORY-037.md) at the level of argument, not of
+evidence, and [THEORY-037](../theory.d/THEORY-037.md) should name it among what it does not settle.
 
-**SOTA-144's `promote_when` is right to want end-of-training evidence.**
+**[SOTA-144](../practices.d/SOTA-144.md)'s `promote_when` is right to want end-of-training evidence.**
 It asks for a depth sweep long enough to show that the transferred rate
 is still right at the end. Figure 16 is a case where the optimum moved
 between the middle and the end of a 4B-token run. That is not CompleteP
 and does not meet the field. It is evidence that a short sweep can pick a
 different optimum than a long one.
 
-**SOTA-276** is consistent with this paper and could say why. Its "change
+**[SOTA-276](../practices.d/SOTA-276.md)** is consistent with this paper and could say why. Its "change
 nothing else" for Adam holds because the multiplier is `1/L`: by Claim 7.2
 `α + γ = 1`, so `α = 1` gives `γ = 0`. At `α = 1/2` the same optimizer
 needs a `1/√L` rate. The collapse to one multiplier is a property of the
 exponent as well as of preconditioning.
 
-**Untouched**: SOTA-143 (width only), THEORY-076, THEORY-024. The
+**Untouched**: [SOTA-143](../practices.d/SOTA-143.md) (width only), [THEORY-076](../theory.d/THEORY-076.md), [THEORY-024](../theory.d/THEORY-024.md). The
 absolute-value result has no practice to bear on.
 
 ## Limitations

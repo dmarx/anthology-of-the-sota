@@ -26,7 +26,7 @@ implementations: []
 extends:
 - LIT-148
 summary: >-
-  Bordelon et al. (2023), ARXIV-2309.16620. µP plus a 1/√L multiplier on
+  Bordelon et al. (2023), [ARXIV-2309.16620](https://arxiv.org/abs/2309.16620). µP plus a 1/√L multiplier on
   every residual branch, so the learning rate tuned on a shallow network
   stays optimal on a deeper one. Measured on vision only: one-conv and
   ResNet-18-type CNNs on CIFAR-10 and ImageNet with SGD, and ViTs with Adam
@@ -42,7 +42,7 @@ summary: >-
 # LIT-tmpre8ky: Depthwise Hyperparameter Transfer in Residual Networks: Dynamics and Scaling Limit
 
 Bordelon, Noci, Li, Hanin and Pehlevan (2023), Harvard, ETH Zürich and
-Princeton, ARXIV-2309.16620, submitted 28 September 2023. Read at v2
+Princeton, [ARXIV-2309.16620](https://arxiv.org/abs/2309.16620), submitted 28 September 2023. Read at v2
 (8 December 2023). The five authors are five of the nine authors of
 CompleteP two years later.
 
@@ -101,18 +101,18 @@ CompleteP two years later.
 ## Standing in the anthology
 
 **The paper that put the 1/√L branch multiplier into µP, from the group
-that later wrote CompleteP.** It extends Tensor Programs V (LIT-148),
+that later wrote CompleteP.** It extends Tensor Programs V ([LIT-148](LIT-148.md)),
 whose µTransfer this keeps unchanged for width and carries to depth with one
 extra factor. It is the earliest depth extension in the record. Yang et al.'s
 Tensor Programs VI (arXiv 2310.02244, filed separately) proposed the same
-multiplier five days later. Dey et al.'s CompleteP (LIT-150),
+multiplier five days later. Dey et al.'s CompleteP ([LIT-150](LIT-150.md)),
 whose author list includes all five of this paper's authors, moved the
 exponent from 1/2 to 1, and Appendix M here already runs that exponent and
 finds it the one that keeps improving with depth. Zheng et al.
-(LIT-462) treat the 1/√L rule as the case of a residual branch that
+([LIT-462](LIT-462.md)) treat the 1/√L rule as the case of a residual branch that
 holds one transformation.
 
-**What it measures is vision, short and single-run** (DP-005, DP-010). The
+**What it measures is vision, short and single-run** ([DP-005](../../docs/design-principles.md#dp-5), [DP-010](../../docs/design-principles.md#dp-10)). The
 abstract's "transfer of optimal hyperparameters across width and depth" is
 measured on CNNs and ViTs for 5 to 20 epochs. Most panels report train loss
 or train accuracy, with no seeds, error bars or held-out metric. The
@@ -124,7 +124,7 @@ whether the ViT learning rate was rescaled with depth.
 **The result on transformers does not separate the rule from its absence.**
 Pre-LN ViTs transfer under plain µP (Figure 3c). On that evidence, at depths
 up to 60 the 1/√L multiplier buys continued improvement with depth, not
-transfer. That matches what LIT-462's §5.4 reports for LayerNorm
+transfer. That matches what [LIT-462](LIT-462.md)'s §5.4 reports for LayerNorm
 masking the problem in language models.
 
 **The paper's own appendix names the deficiency CompleteP fixed.** With more
@@ -133,4 +133,4 @@ across the branch and their weights behave "as if ... static" in the limit
 (Appendix K.2). A ViT's attention and MLP branches, and ResNet-18's two-conv
 blocks, are that case. The abstract's "feature learning joint infinite-width
 and infinite-depth limit" holds in full only for one transformation per
-branch. Read in full: NOTE-tmp9kqru.
+branch. Read in full: [NOTE-tmp9kqru](../notes.d/NOTE-tmp9kqru.md).

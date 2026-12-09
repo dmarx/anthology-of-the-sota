@@ -14,6 +14,7 @@ summary: >-
   singular value costs more loss than random truncation. Interventions only,
   no training. Read in full at v2, appendices included.
 ---
+<!-- inactive-ok-file: SOTA-293, SOTA-342, SOTA-378, SOTA-tmpcglct, THEORY-059, THEORY-063, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpoewuq: The Smallest Singular Directions of the Unembedding Matter Disproportionately for Next-Token Prediction
 
@@ -144,7 +145,7 @@ context. The bottom of the spectrum is where that happens.
 
 - **Logit distance D** — the squared length of the centred logit change.
   Exactly the squared Aitchison distance between the two distributions, and
-  up to V the squared length under the causal inner product of LIT-606
+  up to V the squared length under the causal inner product of [LIT-606](../literature.d/LIT-606.md)
   (App. B)
 - **Prediction change K** — KL from the unchanged to the changed
   prediction. Its second-order form is the Fisher term F
@@ -163,13 +164,13 @@ intermediate layers, and Stolfo et al.'s (2024) "effective null space",
 into which entropy neurons write and act mostly through the normalization's
 scale. Holding the scale fixed isolates a direct route beside that one.
 Neither paper is in the record. The general claim that importance does not
-follow the singular value inside the network is LIT-517's, which this
-paper cites, and LIT-518's gains from removing small components of
+follow the singular value inside the network is [LIT-517](../literature.d/LIT-517.md)'s, which this
+paper cites, and [LIT-518](../literature.d/LIT-518.md)'s gains from removing small components of
 inner weights are the opposite sign at a different site. The high-temperature limit, in which
 matching predictions becomes matching logits, is distillation's
-(LIT-680), and the paper derives it in App. B. Ranking directions by
-the KL their removal causes is how the tuned lens (LIT-569) is cited.
-The models are from the Llama 3 (LIT-179) and Qwen3 (LIT-182) reports;
+([LIT-680](../literature.d/LIT-680.md)), and the paper derives it in App. B. Ranking directions by
+the KL their removal causes is how the tuned lens ([LIT-569](../literature.d/LIT-569.md)) is cited.
+The models are from the Llama 3 ([LIT-179](../literature.d/LIT-179.md)) and Qwen3 ([LIT-182](../literature.d/LIT-182.md)) reports;
 the Pythia suite is not in the record. On the softmax bottleneck the paper
 is explicit that expressivity is a different question from the one it
 asks (App. G).
@@ -192,16 +193,16 @@ asks (App. G).
 
 ## Bearing on the record
 
-**SOTA-317: evidence, independent, at a new matrix.** The practice
+**[SOTA-317](../practices.d/SOTA-317.md): evidence, independent, at a new matrix.** The practice
 says not to rank singular directions by magnitude when deciding what to
-discard, on LIT-517's evidence from internal weights of BERT, Pythia-410M
+discard, on [LIT-517](../literature.d/LIT-517.md)'s evidence from internal weights of BERT, Pythia-410M
 and Llama-3.1-8B. Its consensus note says no second group has repeated
 it. This paper is a second group reaching the same instruction for a
-matrix LIT-517 did not test: removing the unembedding's smallest
+matrix [LIT-517](../literature.d/LIT-517.md) did not test: removing the unembedding's smallest
 5–20% of singular directions raised the loss more than removing a random
 subspace of equal rank in all ten models. The unembedding is extremely
-non-square, which fits SOTA-317's square/non-square split, though the paper
-does not frame it so. It does not touch SOTA-317's other claim, that
+non-square, which fits [SOTA-317](../practices.d/SOTA-317.md)'s square/non-square split, though the paper
+does not frame it so. It does not touch [SOTA-317](../practices.d/SOTA-317.md)'s other claim, that
 fine-tuning writes into the small directions: the instruction-tuned
 models are only checked in §3.3, with no pruning. And it does not meet
 the practice's `promote_when`, which asks for reduced precision rather
@@ -209,7 +210,7 @@ than deletion. It also adds a remedy the practice lacks: a calibration
 ranking, or activation whitening, that removed the same fraction at less
 loss than random.
 
-**SOTA-tmpcglct: no bearing.** Nothing here compares tied with untied
+**[SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md): no bearing.** Nothing here compares tied with untied
 heads. Of the ten models, Qwen3-1.7B ties its embedding to its output
 projection, by the Qwen3 report's own model table, and the other nine do
 not. The paper never mentions tying and reports nothing that separates
@@ -219,40 +220,40 @@ untied 8B too, so it is not a tying effect. The practice's
 `consensus_note`, "no tied-against-untied comparison in a decoder above
 350M", stands.
 
-**THEORY-063: consistent, and a consequence of a different kind.**
+**[THEORY-063](../theory.d/THEORY-063.md): consistent, and a consequence of a different kind.**
 That account places contextual concept directions in the low-variance tail
 of the unembedding's second moment. This paper's App. D finds the states
 just before the output hold 1.5–6.6× their share of variance in the bottom
 band, and §4 finds the leading candidates differ there, which is the same
 placement seen from the prediction. Its bases differ: centred and with γ
-folded in, against THEORY-063's uncentred moment. The account's
+folded in, against [THEORY-063](../theory.d/THEORY-063.md)'s uncentred moment. The account's
 `promote_when` asks for an intervention restricted to the low-variance
 subspace beating an unrestricted one. This is not that, so it does not
 promote it. It does extend the account's own count of "small end carries
 more than its magnitude suggests" results, and it is the first of them on
 the unembedding itself and measured on the prediction.
 
-**SOTA-378 and THEORY-090: a qualification, not a test.** App. B
+**[SOTA-378](../practices.d/SOTA-378.md) and [THEORY-090](../theory.d/THEORY-090.md): a qualification, not a test.** App. B
 shows the logit distance D is, up to V, the squared length of the state
-change under LIT-606's causal inner product. That metric weights every
+change under [LIT-606](../literature.d/LIT-606.md)'s causal inner product. That metric weights every
 vocabulary token equally, and this paper shows that at the final state
 it undervalues the directions that decide the prediction, by a factor of
-12–38 per unit length at the bottom band. SOTA-378 is about angles
+12–38 per unit length at the bottom band. [SOTA-378](../practices.d/SOTA-378.md) is about angles
 between concept directions, not about the size of a change, so this does
-not test it. It does say the geometry SOTA-378 recommends is
+not test it. It does say the geometry [SOTA-378](../practices.d/SOTA-378.md) recommends is
 context-free, and that the prediction's geometry, given locally by the
 Fisher term, is not (§7, "Two geometries").
 
-**SOTA-342: consistent.** That practice reports a sparse autoencoder's
+**[SOTA-342](../practices.d/SOTA-342.md): consistent.** That practice reports a sparse autoencoder's
 fidelity as downstream loss. This paper's R2 is the same move one step
 earlier, and §5.2 cites SAE evaluation by loss as the right direction. It
 does not test SAEs.
 
 **What it does not move.** No quantization experiment exists in the
-paper, so the low-rank-branch quantization of SOTA-314 and its account
-THEORY-059 are untouched, and so is any practice of quantizing the head
-specially. SOTA-318 chooses how much rank per matrix, and this paper
-truncates only one matrix at three fixed fractions. SOTA-293's
+paper, so the low-rank-branch quantization of [SOTA-314](../practices.d/SOTA-314.md) and its account
+[THEORY-059](../theory.d/THEORY-059.md) are untouched, and so is any practice of quantizing the head
+specially. [SOTA-318](../practices.d/SOTA-318.md) chooses how much rank per matrix, and this paper
+truncates only one matrix at three fixed fractions. [SOTA-293](../practices.d/SOTA-293.md)'s
 parameter-counting convention is unaffected.
 
 ## Limitations
@@ -279,7 +280,7 @@ parameter-counting convention is unaffected.
 - Does the cost of truncating by singular value survive a short retraining
   of the truncated head?
 - Does quantizing the head, rather than truncating it, show the same
-  ordering? That is the comparison SOTA-317's `promote_when` asks for
+  ordering? That is the comparison [SOTA-317](../practices.d/SOTA-317.md)'s `promote_when` asks for
 - Does a tied head, where the same matrix is also the input embedding,
   organize its small directions differently? The paper's one tied model is
   not separated

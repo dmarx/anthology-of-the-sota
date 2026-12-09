@@ -15,6 +15,7 @@ summary: >-
   and every speedup is computed from sequence length. Read in full at
   arXiv v2, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-tmp2dktx, SOTA-tmp7yl0w, SOTA-tmpcglct, SOTA-tmpduqvi — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpjemuv: Zero-Shot Tokenizer Transfer
 
@@ -187,13 +188,13 @@ the first author's own), OFA and FOCUS weight existing embeddings by
 similarity in an auxiliary embedding space. None are in the record. The
 hypernetwork follows MIMICK and Schick and Schütze's rare-word models,
 which predicted embeddings for out-of-vocabulary words. The record's
-nearest relative is LIT-412, which adds multi-token words to a frozen
+nearest relative is [LIT-412](../literature.d/LIT-412.md), which adds multi-token words to a frozen
 Llama2-7B by reading their representation out of a hidden layer
-(SOTA-247), on the detokenization account in THEORY-021. ZeTT's composer is
+([SOTA-247](../practices.d/SOTA-247.md)), on the detokenization account in [THEORY-021](../theory.d/THEORY-021.md). ZeTT's composer is
 a learned, external version of the same operation. Its finding that three
 layers suffice for any base model is consistent with that account, and
 does not test it. Fine-tuned variants are handled with task arithmetic,
-not in the record. RoBERTa (LIT-671) is the hypernetwork's architecture.
+not in the record. RoBERTa ([LIT-671](../literature.d/LIT-671.md)) is the hypernetwork's architecture.
 Retrofitting language models with dynamic tokenization (arXiv
 2411.18553), filed alongside this paper, builds on its hypernetwork.
 
@@ -214,19 +215,19 @@ Retrofitting language models with dynamic tokenization (arXiv
 
 ## Bearing on the record
 
-**SOTA-247** is the record's only practice for changing a frozen model's
+**[SOTA-247](../practices.d/SOTA-247.md)** is the record's only practice for changing a frozen model's
 vocabulary, and this paper is a rival approach, not evidence for it.
-SOTA-247 adds whole words from the model's own hidden representation and
+[SOTA-247](../practices.d/SOTA-247.md) adds whole words from the model's own hidden representation and
 trains two d × d matrices on 20M tokens. ZeTT replaces the whole
 vocabulary with a hypernetwork that costs about 3.1B tokens of training
 once per base model. Neither paper compares against the other, and
-nothing here meets SOTA-247's `promote_when`. One sentence in its consensus
+nothing here meets [SOTA-247](../practices.d/SOTA-247.md)'s `promote_when`. One sentence in its consensus
 note needs a qualifier. It says mean-embedding initialization "degrades the
 model". Table 1 here has FVT, the same mean of the pieces, within 4.2 XNLI
 points of the original on XLM-R and level with FOCUS. On Mistral-7B
 (Table 2) only FOCUS was run among the heuristics.
 
-**SOTA-007** says the tokenizer "cannot be revised without retraining" and
+**[SOTA-007](../practices.d/SOTA-007.md)** says the tokenizer "cannot be revised without retraining" and
 that "no amount of later training recovers" a tokenizer's inefficiency on
 an under-represented domain. This paper contradicts the second half. On
 Mistral-7B, the StarCoder tokenizer uses about 10% fewer tokens on code,
@@ -238,33 +239,33 @@ training. That is a revision, not a retraining from scratch, though
 Mistral-7B's pretraining token count is not public, so the ratio cannot
 be given. It is one model and one run.
 
-**SOTA-tmpcglct** (tying) is not moved. ZeTT predicts separate input and
+**[SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)** (tying) is not moved. ZeTT predicts separate input and
 output embeddings because Mistral-7B is untied. Its only tied-against-untied
 comparison (Appendix B) is about whether the hypernetwork trains stably.
 Untying needed the auxiliary loss there, and with the loss the untied arm
 ended at slightly lower loss. That is one GPT-2 run per arm and says
 nothing about whether a language model should tie. Footnote 2 says tying
-"has been shown to be problematic", citing Chung et al. (LIT-tmpdm53d).
+"has been shown to be problematic", citing Chung et al. ([LIT-tmpdm53d](../literature.d/LIT-tmpdm53d.md)).
 That paper found a 0.4-point gain from untying in a multilingual encoder.
-The footnote is a citable sentence that outruns its source (DP-010), and
-"many recent LLMs separate them" is adoption (DP-005).
+The footnote is a citable sentence that outruns its source ([DP-010](../../docs/design-principles.md#dp-10)), and
+"many recent LLMs separate them" is adoption ([DP-005](../../docs/design-principles.md#dp-5)).
 
-**SOTA-tmp7yl0w** (bits per byte across tokenizers) is relevant to
+**[SOTA-tmp7yl0w](../practices.d/SOTA-tmp7yl0w.md)** (bits per byte across tokenizers) is relevant to
 Table 13, which compares bits per character across tokenization functions
 over one vocabulary. With V fixed the untrained baseline differs only by
 tokens per byte, so the record should read the 0.930 → 1.005 degradation
 as partly a shift in that baseline. The comparison between the original
 and predicted embeddings at a fixed tokenizer is unaffected.
 
-**SOTA-294, SOTA-tmp2dktx, SOTA-tmpduqvi** (vocabulary size and
+**[SOTA-294](../practices.d/SOTA-294.md), [SOTA-tmp2dktx](../practices.d/SOTA-tmp2dktx.md), [SOTA-tmpduqvi](../practices.d/SOTA-tmpduqvi.md)** (vocabulary size and
 compression for training) are not moved. This paper chooses no vocabulary
 size to train with. Its Figure 4 varies only the target tokenizer of an
 already trained XLM-R, 30k to 100k, and the deficit grows slightly with
 size. The 10% shorter code and 14% shorter multilingual sequences are the
-efficiency case SOTA-007's last section describes, now recoverable after
+efficiency case [SOTA-007](../practices.d/SOTA-007.md)'s last section describes, now recoverable after
 training.
 
-**THEORY-021** gains nothing direct. A 3-layer composer over piece
+**[THEORY-021](../theory.d/THEORY-021.md)** gains nothing direct. A 3-layer composer over piece
 embeddings is enough to produce embeddings the frozen model accepts. That
 fits the claim that a model composes words from pieces early, and probes
 nothing inside the model.
@@ -290,7 +291,7 @@ nothing inside the model.
 
 ## Open questions
 
-- How does ZeTT compare with SOTA-247's hidden-layer read-out when only a
+- How does ZeTT compare with [SOTA-247](../practices.d/SOTA-247.md)'s hidden-layer read-out when only a
   few words are added to a model's vocabulary?
 - What latency and throughput does a 14% shorter sequence buy once the
   larger output softmax and the hypernetwork's one-time cost are counted?

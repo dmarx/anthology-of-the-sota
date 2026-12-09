@@ -14,6 +14,7 @@ summary: >-
   18 greedy steps in an integration without CUDA graphs. Read in full,
   appendix included.
 ---
+<!-- inactive-ok-file: SOTA-157, SOTA-229, SOTA-328 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpm40rm: Accepted Prefixes Are Not All You Need: A Negative Result on PEFT-Based Block-Diffusion Drafting
 
@@ -141,13 +142,13 @@ tokens from the target alone.
 
 ## Connections
 
-The speculative decoding framework is Leviathan et al. (LIT-376) and Chen
-et al. (LIT-375), cited by the paper for it, though the paper uses only
+The speculative decoding framework is Leviathan et al. ([LIT-376](../literature.d/LIT-376.md)) and Chen
+et al. ([LIT-375](../literature.d/LIT-375.md)), cited by the paper for it, though the paper uses only
 the greedy special case of their accept-reject rule. The adapter is LoRA
-(LIT-046). The block-diffusion objective follows BD3LM (Arriola et al.,
+([LIT-046](../literature.d/LIT-046.md)). The block-diffusion objective follows BD3LM (Arriola et al.,
 ICLR 2025, not in the record). The baseline FastMTP (arXiv 2509.18362) is
-a multi-token prediction head in the line of SOTA-162 and LIT-163, served
-through SGLang's EAGLE path (LIT-185 is EAGLE-3). DFlash (arXiv 2602.06036,
+a multi-token prediction head in the line of [SOTA-162](../practices.d/SOTA-162.md) and [LIT-163](../literature.d/LIT-163.md), served
+through SGLang's EAGLE path ([LIT-185](../literature.d/LIT-185.md) is EAGLE-3). DFlash (arXiv 2602.06036,
 filed concurrently) and DART (arXiv 2601.19278) are named as the
 lightweight block-diffusion and diffusion-inspired drafters that this
 design is not, and were excluded as baselines because neither ships a
@@ -164,7 +165,7 @@ Qwen3-0.6B checkpoint. Qwen3 is the target.
   round, require the accepted tokens per round, counting the verifier's
   own, to exceed (C_d + C_v)/C_step, which is 2 when both passes cost a
   decoding step. *Topic:* inference-optimization. *Strength:* this is
-  SOTA-227's formula at c = 1, not a finding of this paper. The paper
+  [SOTA-227](../practices.d/SOTA-227.md)'s formula at c = 1, not a finding of this paper. The paper
   clears 2 (2.881) and still loses, for the reason in R3
 - **R3** — Count a speculative method's integration cost with its draft
   cost: a verify pass that disables CUDA graphs, prefix caching or overlap
@@ -178,11 +179,11 @@ Qwen3-0.6B checkpoint. Qwen3 is the target.
 
 ## Bearing on the record
 
-**SOTA-227 (draft and accept-reject).** Evidence for its condition that
+**[SOTA-227](../practices.d/SOTA-227.md) (draft and accept-reject).** Evidence for its condition that
 "the only way to lose is the drafting overhead", and an instance of
 losing badly: 0.079× at 0.6B. It also sharpens that sentence. Here the
 overhead is not the draft model's size but the cost of the round's forward
-passes on the serving path, which SOTA-227's `c` folds together and its
+passes on the serving path, which [SOTA-227](../practices.d/SOTA-227.md)'s `c` folds together and its
 formula assumes is one target step for the verify pass. The paper's
 setting is greedy only, so it is no evidence about the accept-reject rule
 under sampling, and batch 1 only, so it says nothing about the
@@ -191,14 +192,14 @@ in target evaluations", stays true here — PEFT-BD makes 2.881 tokens per
 target pass — and the result shows why target evaluations are the wrong
 unit when the verify pass is not a normal decoding step.
 
-**SOTA-229 (scale the drafter's data).** No bearing on the scaling claim.
+**[SOTA-229](../practices.d/SOTA-229.md) (scale the drafter's data).** No bearing on the scaling claim.
 Both drafters here train on 50k examples, and neither is varied.
 
-**SOTA-162 (MTP heads as drafts).** Weak evidence against the adopting
+**[SOTA-162](../practices.d/SOTA-162.md) (MTP heads as drafts).** Weak evidence against the adopting
 motive at this scale: a FastMTP head on Qwen3-0.6B, trained on the target's
 own continuations and served on SGLang's optimized EAGLE path with CUDA
 graphs, accepts 1.511 tokens a round and runs at 0.44× greedy decoding.
-That stands beside LIT-tmp0vi0r, whose self-speculative MTP reports
+That stands beside [LIT-tmp0vi0r](../literature.d/LIT-tmp0vi0r.md), whose self-speculative MTP reports
 speedups of 1.74× to 1.90× from 1.2B down to 167M at 1.67 to 1.70 accepted
 tokens near 1.2B, falling with scale. Its note does not record how that
 speedup was timed or on what stack, so the two are not yet in conflict,
@@ -207,16 +208,16 @@ difference may be the serving stack, the baseline it is measured against
 or the GPU, none of which is matched, and this paper does not name its
 GPU.
 
-**SOTA-157 (train as masked diffusion), LIT-217 (LLaDA).** No bearing.
+**[SOTA-157](../practices.d/SOTA-157.md) (train as masked diffusion), [LIT-217](../literature.d/LIT-217.md) (LLaDA).** No bearing.
 The drafter is a block-diffusion adapter on an autoregressive model,
 trained for drafting, and the paper makes no claim about diffusion
 language models as models.
 
-**SOTA-328 (nested models, use the nesting for drafting).** Consistent:
+**[SOTA-328](../practices.d/SOTA-328.md) (nested models, use the nesting for drafting).** Consistent:
 there the draft is a smaller extracted submodel, which is the compute
 asymmetry this paper's design lacks. Nothing here measures it.
 
-**LIT-046 (LoRA).** Adoption of the adapter as a drafting mechanism, and a
+**[LIT-046](../literature.d/LIT-046.md) (LoRA).** Adoption of the adapter as a drafting mechanism, and a
 reminder that LoRA's parameter saving is not a saving in serving compute.
 It contradicts nothing in that note.
 
@@ -261,7 +262,7 @@ a whole pass.
 - Does PEFT-BD's acceptance advantage over FastMTP hold at a larger
   target, where a verify pass is closer to memory-bound and the stack's
   overheads are a smaller share?
-- Under sampling, with SOTA-227's accept-reject rule rather than top-1
+- Under sampling, with [SOTA-227](../practices.d/SOTA-227.md)'s accept-reject rule rather than top-1
   matching, how much of the 2.881 survives?
 - Would early-exit or layer-skipped drafting through the same adapter,
   which the Discussion proposes, keep the acceptance?

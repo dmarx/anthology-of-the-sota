@@ -90,9 +90,15 @@ the reverse, plus worse handling of anything the merges did not reach.
 The merges are also fit to a corpus, so a tokeniser trained on one
 distribution is systematically inefficient on another — a language, a
 programming language or a domain under-represented at fitting time spends
-more tokens per unit of meaning, permanently, and no amount of later training
-recovers it.
+more tokens per unit of meaning until the tokeniser is replaced, and
+replacing it is not free. The cheapest published route trains a
+model-specific hypernetwork to predict embeddings for the new tokeniser:
+[LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md) moved Mistral-7B to a code tokeniser that way, and with 800M
+tokens of further training it scored 27.6 pass@1 against the original's 28.1,
+one run, on top of the hypernetwork's own training.
 
 That last point is the reason this is worth a body rather than a line. The
 tokeniser is one of the few decisions that cannot be revised without
-retraining, and its failure mode is a quiet tax rather than an error.
+further training at no cost: a frozen 7B model can be re-segmented per input
+with such a hypernetwork, and loses 3–6 points on English MMLU doing it ([LIT-tmpp6nq0](../literature.d/LIT-tmpp6nq0.md)).
+Its failure mode is a quiet tax rather than an error.

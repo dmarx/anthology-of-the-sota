@@ -31,7 +31,7 @@ compared_against:
 - LIT-182
 - LIT-406
 summary: >-
-  Liu, Dong et al., NVIDIA (2025), ARXIV-2511.08923. One model, continually
+  Liu, Dong et al., NVIDIA (2025), [ARXIV-2511.08923](https://arxiv.org/abs/2511.08923). One model, continually
   pretrained from Qwen with a causal next-token loss and a fully masked
   one-step diffusion loss, drafts the next block by diffusion and checks the
   previous block against its own causal head in the same forward pass. At
@@ -42,11 +42,12 @@ summary: >-
   output. At 8B it trails Qwen3 8B on the generative average, 65.31 against
   68.09. Single runs, data undisclosed, no measurement above batch 1.
 ---
+<!-- inactive-ok-file: SOTA-157 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmps4rqw: TiDAR: Think in Diffusion, Talk in Autoregression
 
 Jingyu Liu and Xin Dong (equal contribution) et al., NVIDIA (2025),
-ARXIV-2511.08923, submitted 12 November 2025. No code or weights are named
+[ARXIV-2511.08923](https://arxiv.org/abs/2511.08923), submitted 12 November 2025. No code or weights are named
 in the paper.
 
 ## Key takeaways
@@ -100,7 +101,7 @@ in the paper.
 ## Standing in the anthology
 
 **Filed as the record's first hybrid that drafts by diffusion and verifies
-autoregressively inside one model.** It is not an instance of SOTA-227.
+autoregressively inside one model.** It is not an instance of [SOTA-227](../practices.d/SOTA-227.md).
 That practice's content is that the output is exactly the target's, and
 here there is no separate target. The model checks its own drafts by
 argmax match, and with β < 1 the check is partly against its own diffusion
@@ -110,8 +111,8 @@ with different purposes" (§4.3). The base model is not the model being
 served, either. It was continually pretrained on 50B or 150B undisclosed
 tokens and comes out worse than Qwen3 8B at 8B.
 
-**The EAGLE-3 comparison is not matched** (DP-010). TiDAR is measured
-against the EAGLE-3 method of LIT-185 through two third-party sets of
+**The EAGLE-3 comparison is not matched** ([DP-010](../../docs/design-principles.md#dp-10)). TiDAR is measured
+against the EAGLE-3 method of [LIT-185](LIT-185.md) through two third-party sets of
 public draft weights, on Qwen3 8B *Instruct*, because none exist for the
 base model TiDAR started from. The drafts were not retrained, the target
 and its quality differ, and the serving stack for EAGLE-3 is not described.
@@ -133,16 +134,16 @@ same recipe as AR, §4.4.1 concedes a gap. All speed is at batch 1, and
 hyperparameters to tune during inference" (§3.3) sits beside β and the
 block length, both of which the paper varies.
 
-**Against diffusion LMs.** It reports LLaDA (LIT-217) at 41.78 on the
+**Against diffusion LMs.** It reports LLaDA ([LIT-217](LIT-217.md)) at 41.78 on the
 generative average and 68.06 on likelihood, against TiDAR 8B's 65.31 and
 75.40. Those are published checkpoints with different training, scored by
 Monte Carlo likelihood against TiDAR's exact causal likelihood, so they
 compare models, not factorizations. The comparison that holds training
 fixed is the Block Diffusion arm at 1.5B, and there the order is AR
 continued on the same recipe, then TiDAR, then Block Diffusion. It bears
-on SOTA-157 as a conversion result, not a from-scratch one.
+on [SOTA-157](../practices.d/SOTA-157.md) as a conversion result, not a from-scratch one.
 
-**The AR baselines are Qwen2.5 (LIT-406) and Qwen3 (LIT-182)**, the models
+**The AR baselines are Qwen2.5 ([LIT-406](LIT-406.md)) and Qwen3 ([LIT-182](LIT-182.md))**, the models
 TiDAR is initialized from. Every speedup is a ratio against them in the
 same PyTorch stack, and every quality comparison sets the converted model
-beside its own unconverted base. Read in full: NOTE-tmp0hfr4.
+beside its own unconverted base. Read in full: [NOTE-tmp0hfr4](../notes.d/NOTE-tmp0hfr4.md).

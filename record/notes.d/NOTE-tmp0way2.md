@@ -14,6 +14,7 @@ summary: >-
   full at arXiv v2, appendix included, with the main figures read from
   the rendered PDF.
 ---
+<!-- inactive-ok-file: SOTA-157, SOTA-229, SOTA-232 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmp0way2: SpecDiff-2: Scaling Diffusion Drafter Alignment For Faster Speculative Decoding
 
@@ -57,7 +58,7 @@ an AR one.
 - **Drafter**: DiffuCoder-7B (Qwen2.5 tokenizer, 130B tokens of
   specialized pretraining) for Qwen2.5-14B/72B-Instruct, at γ = 32.
   DiffuLLaMA-7B (LLaMA-2 tokenizer, 60B tokens mostly SlimPajama,
-  LIT-381) for LLaMA-2-13B/70B-chat, at γ = 16. One denoising step (T = 1)
+  [LIT-381](../literature.d/LIT-381.md)) for LLaMA-2-13B/70B-chat, at γ = 16. One denoising step (T = 1)
 - **Drafter size**: 7B, against EAGLE-2's ∼1B at 70B (§7.1, "∼7×"), and
   "over 20×" EAGLE's at 13–14B (Appendix A)
 - **Alignment data** (Appendix B.7): for Qwen, verifier completions at
@@ -186,17 +187,17 @@ an AR one.
 ## Connections
 
 The draft-then-verify arrangement and the SpS baseline's rule are
-Leviathan et al. (LIT-376), whose proof is reprinted as Theorem C.1. Chen
-et al. (LIT-375) is the other origin the paper cites. The diffusion
-formulation is MDLM's (LIT-702) and Shi et al.'s, the latter not in the
-record. DiffuLLaMA comes from converting LLaMA-2 to diffusion (LIT-381).
+Leviathan et al. ([LIT-376](../literature.d/LIT-376.md)), whose proof is reprinted as Theorem C.1. Chen
+et al. ([LIT-375](../literature.d/LIT-375.md)) is the other origin the paper cites. The diffusion
+formulation is MDLM's ([LIT-702](../literature.d/LIT-702.md)) and Shi et al.'s, the latter not in the
+record. DiffuLLaMA comes from converting LLaMA-2 to diffusion ([LIT-381](../literature.d/LIT-381.md)).
 DiffuCoder (arXiv 2506.20639) is not in the record. The direct
 predecessor is arXiv 2408.05636, filed concurrently. EAGLE and EAGLE-2
-are baselines and not in the record. EAGLE-3 (LIT-185) was attempted and
+are baselines and not in the record. EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) was attempted and
 dropped as not reproducible, with no detail. DistillSpec (arXiv
 2310.08461) is the alignment baseline in Appendix A.5 and not in the
-record. Targets are Qwen2.5 (LIT-406) and LLaMA-2. The benchmarks are
-MATH (LIT-411), HumanEval (LIT-388) and GPQA (LIT-416).
+record. Targets are Qwen2.5 ([LIT-406](../literature.d/LIT-406.md)) and LLaMA-2. The benchmarks are
+MATH ([LIT-411](../literature.d/LIT-411.md)), HumanEval ([LIT-388](../literature.d/LIT-388.md)) and GPQA ([LIT-416](../literature.d/LIT-416.md)).
 
 ## Recommendations
 
@@ -223,10 +224,10 @@ MATH (LIT-411), HumanEval (LIT-388) and GPQA (LIT-416).
 
 ## Bearing on the record
 
-**SOTA-227** (decode with a draft and an accept-reject rule). This paper
+**[SOTA-227](../practices.d/SOTA-227.md)** (decode with a draft and an accept-reject rule). This paper
 is adoption of that arrangement with a new drafter. It is not new
-evidence for SOTA-227's claims, and it is not a contradiction. Two of
-SOTA-227's sentences are incomplete in the light of it:
+evidence for [SOTA-227](../practices.d/SOTA-227.md)'s claims, and it is not a contradiction. Two of
+[SOTA-227](../practices.d/SOTA-227.md)'s sentences are incomplete in the light of it:
 
 - "Any model that exposes logits over the same vocabulary is admissible
   as the draft. The accept-reject rule — not the draft's quality — is
@@ -242,33 +243,33 @@ SOTA-227's sentences are incomplete in the light of it:
   score the drafted tokens. The reason given is the Leviathan rule's,
   and it does not bind the rule here. The paper's cross-tokenizer claim
   is untested
-- SOTA-227's batch-size condition gains nothing. Batch is not stated,
+- [SOTA-227](../practices.d/SOTA-227.md)'s batch-size condition gains nothing. Batch is not stated,
   the evident setting is 1, and self-selection spends more verifier
-  compute per step, which is exactly what SOTA-227 says erodes as batch
+  compute per step, which is exactly what [SOTA-227](../practices.d/SOTA-227.md) says erodes as batch
   grows
 
-**SOTA-229** (scale the draft's training data). This paper does not test
+**[SOTA-229](../practices.d/SOTA-229.md)** (scale the draft's training data). This paper does not test
 it and does not contradict it. Its "train-time scaling" (Figure 7) is
 optimizer steps on a fixed corpus of at most 4,096 completions, not a
 data range. The curve jumps in the first 5–10k steps and then flattens,
-which is the shape SOTA-229 says EAGLE's had, but on a different axis. It
-also leaves LIT-185 out as "not reproducible in our environment". That
-sentence is not evidence against LIT-185, because no configuration,
+which is the shape [SOTA-229](../practices.d/SOTA-229.md) says EAGLE's had, but on a different axis. It
+also leaves [LIT-185](../literature.d/LIT-185.md) out as "not reproducible in our environment". That
+sentence is not evidence against [LIT-185](../literature.d/LIT-185.md), because no configuration,
 numbers or error are given.
 
-**SOTA-157** (train the LM as masked diffusion). It does not move it. The
-drafters are AR models converted to diffusion (LIT-381; SOTA-232 is the
+**[SOTA-157](../practices.d/SOTA-157.md)** (train the LM as masked diffusion). It does not move it. The
+drafters are AR models converted to diffusion ([LIT-381](../literature.d/LIT-381.md); [SOTA-232](../practices.d/SOTA-232.md) is the
 practice that recommends conversion), used as proposers for an AR
 target. The paper's interest in diffusion is drafting latency, and it
 says nothing about diffusion as a training objective for the served
 model. DiffuLLaMA being the weaker drafter (Appendix A) is a small,
-confounded data point for SOTA-232's converted models. DiffuCoder had
+confounded data point for [SOTA-232](../practices.d/SOTA-232.md)'s converted models. DiffuCoder had
 more than twice the pretraining tokens, 130B against 60B.
 
-**SOTA-162** (MTP heads, drafts as a by-product). It does not move it. No
+**[SOTA-162](../practices.d/SOTA-162.md)** (MTP heads, drafts as a by-product). It does not move it. No
 MTP or Medusa drafter is compared.
 
-**LIT-376 and LIT-375**. SpS with a same-family 7B AR drafter reaches
+**[LIT-376](../literature.d/LIT-376.md) and [LIT-375](../literature.d/LIT-375.md)**. SpS with a same-family 7B AR drafter reaches
 only 1.29–1.70× mean speed-up at 70B, τ 1.70–1.94 (Table 2), with draft
 length unreported and no alignment. Read with care. It is the paper's
 weakest-looking baseline and the only one at matched drafter size, so it

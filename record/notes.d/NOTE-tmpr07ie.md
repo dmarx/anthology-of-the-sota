@@ -14,6 +14,7 @@ summary: >-
   than autoregressive drafting and is still 1.4× faster. Single runs
   throughout. Read in full at arXiv v2, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpr07ie: DFlash: Block Diffusion for Flash Speculative Decoding
 
@@ -155,7 +156,7 @@ not a language model of its own.
 | C7 | Conditioning on target features is what makes a small diffusion drafter work | weak | Table 10 against Table 1: τ about 3.4 against 6.5 on GSM8K, but the target and training data of the Table 10 drafter are unstated |
 | C8 | Speedups survive serving load | moderate | Tables 3, 5, 12: every DFlash cell is above 1× to concurrency 32, at about half the concurrency-1 figure. EAGLE-3-60 falls below 1× at 16 |
 | C9 | Sampled anchors and the decaying loss weight improve training | moderate for anchors, weak for the decay | Table 13 for anchors. Figure 5, a single curve pair, for the decay |
-| C10 | Autoregressive drafting "effectively caps achievable speedups at approximately 2−3×" | unsupported | §1, with no citation. The record's EAGLE-3 reading (NOTE-163) has up to 6.5× in EAGLE-3's own setup. This paper's own autoregressive runs top out at 2.27× (Table 1) and 2.4× (Table 9), in its own setups |
+| C10 | Autoregressive drafting "effectively caps achievable speedups at approximately 2−3×" | unsupported | §1, with no citation. The record's EAGLE-3 reading ([NOTE-163](NOTE-163.md)) has up to 6.5× in EAGLE-3's own setup. This paper's own autoregressive runs top out at 2.27× (Table 1) and 2.4× (Table 9), in its own setups |
 
 ## Method
 
@@ -200,17 +201,17 @@ EAGLE-3's training-time test.
 
 ## Connections
 
-The verification framework is speculative decoding (LIT-376, and LIT-375
+The verification framework is speculative decoding ([LIT-376](../literature.d/LIT-376.md), and [LIT-375](../literature.d/LIT-375.md)
 for sampling), which the paper cites through Leviathan et al. and relies on
 for its "lossless" claim. The conditioning comes from the EAGLE line, and
-EAGLE-3 (LIT-185, read as NOTE-163) is the only method compared: DFlash
+EAGLE-3 ([LIT-185](../literature.d/LIT-185.md), read as [NOTE-163](NOTE-163.md)) is the only method compared: DFlash
 keeps its multi-layer feature fusion and direct token prediction, moves the
 fusion from the input into every layer's keys and values, and replaces
 training-time test with anchor sampling. Medusa, EAGLE-1 and EAGLE-2 are
-cited and not compared. The diffusion side cites LLaDA (LIT-217) as the
+cited and not compared. The diffusion side cites LLaDA ([LIT-217](../literature.d/LIT-217.md)) as the
 first diffusion LM at scale, and block diffusion (Arriola et al., arXiv
 2503.09573), Fast-dLLM v2 and SDAR as its precedents. None of those three
-is in the record. The targets are Qwen3 (LIT-182), Qwen3.5, LLaMA-3.1 and
+is in the record. The targets are Qwen3 ([LIT-182](../literature.d/LIT-182.md)), Qwen3.5, LLaMA-3.1 and
 GPT-OSS.
 
 The sibling diffusion-drafter papers being filed alongside this one are
@@ -220,10 +221,10 @@ quality is not yet lossless". None of them is compared, "due to lack of
 open-source implementation". PARD and Samragh et al.'s "Your LLM knows the
 future" (arXiv 2507.11851), the source of the claim that target hidden
 states encode future tokens, are not in the record. Gemma 4's drafter
-(LIT-tmp6ag2m, NOTE-tmp0u60d) is a nearby design: it is autoregressive but
+([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md), [NOTE-tmp0u60d](NOTE-tmp0u60d.md)) is a nearby design: it is autoregressive but
 cross-attends to the target's cached keys and values, much as DFlash's
 layers attend to injected target features. DeepSeek-V4.1-Flash
-(LIT-tmpqqtcd) ships a separately trained block drafter, DSpark (arXiv
+([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)) ships a separately trained block drafter, DSpark (arXiv
 2607.05147), which is not in the record and whose relation to DFlash this
 reading could not check.
 
@@ -250,14 +251,14 @@ reading could not check.
 
 ## Bearing on the record
 
-**SOTA-227 (decode with a draft model and an accept-reject rule).** Use,
+**[SOTA-227](../practices.d/SOTA-227.md) (decode with a draft model and an accept-reject rule).** Use,
 not evidence for the rule itself, and two additions to the practice. First,
 its step 1 says to draft "by running the small model autoregressively",
 and its walltime formula charges γ·c for drafting. DFlash is a drafter
 that pays c once per block (Eq. 3, Figure 3), and Table 9 shows that this
 alone is worth 1.4× at fixed conditioning. Second, the practice says the
 throughput crossover is unmeasured beyond EAGLE-3's +40% at batch 64
-(LIT-185). Table 5 measures it: in SGLang without scheduling overlap,
+([LIT-185](../literature.d/LIT-185.md)). Table 5 measures it: in SGLang without scheduling overlap,
 EAGLE-3 with a 60-node tree is slower than plain decoding at concurrency 16
 (0.8–0.9×) and 32 (0.5–0.6×). Its 10-node tree holds 0.9–1.5× there, and
 DFlash 1.4–2.1×. The sign depends on how many tokens each cycle verifies, which
@@ -266,7 +267,7 @@ losslessness this paper claims is the practice's guarantee, inherited. The
 paper never states the rule it uses under sampling, so it is not
 independent evidence for the guarantee.
 
-**SOTA-229 (scale the draft's training data).** Partial support and one
+**[SOTA-229](../practices.d/SOTA-229.md) (scale the draft's training data).** Partial support and one
 scope correction. DFlash keeps two of the practice's three prescriptions,
 direct token prediction and multi-depth fusion, and Table 7 is a small
 controlled point for the second: five target layers beat three. It drops
@@ -280,7 +281,7 @@ drafters 800K, but the ablation target is not named, so the gap between
 Table 6's τ 5.99 and Table 1's 7.84–7.87 on MATH-500 is not a scaling
 measurement.
 
-**SOTA-162 (MTP heads, drafts as a by-product).** A weak counterpoint to
+**[SOTA-162](../practices.d/SOTA-162.md) (MTP heads, drafts as a by-product).** A weak counterpoint to
 "a draft model you did not have to train separately". On three Qwen3.5
 models (Table 11), the native MTP heads reach similar τ to DFlash's
 separately trained drafter (5.2–7.1 against 5.4–7.9) and roughly half its
@@ -289,13 +290,13 @@ speedup (1.2–1.7× against 1.7–3.5×). The MTP setup (draft length, scheduli
 evidence only that a drafter trained after the fact can beat the shipped
 heads on speed. It is not about MTP as a training objective.
 
-**SOTA-157 (train the language model as masked diffusion) and LIT-217
+**[SOTA-157](../practices.d/SOTA-157.md) (train the language model as masked diffusion) and [LIT-217](../literature.d/LIT-217.md)
 (LLaDA).** No evidence either way. The paper's premise is the opposite
 role for diffusion: diffusion models "typically underperform" as
 generators (§1, cited, not measured), so it confines them to drafting. It
 trains no standalone diffusion LM.
 
-**LIT-185 and NOTE-163 (EAGLE-3).** NOTE-163 records up to 6.5× for
+**[LIT-185](../literature.d/LIT-185.md) and [NOTE-163](NOTE-163.md) (EAGLE-3).** [NOTE-163](NOTE-163.md) records up to 6.5× for
 EAGLE-3 in its own setup. Here, with third-party Qwen3 checkpoints in the
 Transformers backend, EAGLE-3 reaches at most 2.27×, and the paper's §1
 says autoregressive drafting caps at "approximately 2−3×". That cap is not

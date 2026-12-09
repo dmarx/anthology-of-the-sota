@@ -25,7 +25,7 @@ keywords:
 implementations:
 - github.com/DariusFeher/dynamic-tokenization
 summary: >-
-  Feher, Vulić and Minixhofer (2024), ARXIV-2411.18553, ACL 2025. Merge
+  Feher, Vulić and Minixhofer (2024), [ARXIV-2411.18553](https://arxiv.org/abs/2411.18553), ACL 2025. Merge
   the most frequent adjacent subwords within each batch, up to word
   boundaries, and embed the merged tokens with a pretrained hypernetwork.
   On XLM-R with a LoRA adapter trained for it, word-level merging shortens
@@ -36,11 +36,12 @@ summary: >-
   before any merging, from the hypernetwork's embeddings alone. One seed
   throughout; the speed-up is a FLOP count, not a timing.
 ---
+<!-- inactive-ok-file: SOTA-tmpduqvi — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpp6nq0: Retrofitting Large Language Models with Dynamic Tokenization
 
 Darius Feher, Ivan Vulić and Benjamin Minixhofer (2024), University of
-Cambridge, ARXIV-2411.18553, submitted 27 November 2024, v3 June 2025,
+Cambridge, [ARXIV-2411.18553](https://arxiv.org/abs/2411.18553), submitted 27 November 2024, v3 June 2025,
 ACL 2025. Code on GitHub. It repurposes the embedding hypernetwork of
 Minixhofer et al.'s Zero-Shot Tokenizer Transfer (arXiv 2405.07883).
 
@@ -95,10 +96,10 @@ Minixhofer et al.'s Zero-Shot Tokenizer Transfer (arXiv 2405.07883).
 **Filed as the record's only measurement of changing a trained model's
 token boundaries at inference without retraining it, and of what that
 costs.** It answers a question the record's tokenizer practices set aside.
-SOTA-007 says the tokenizer "cannot be revised without retraining"; this
+[SOTA-007](../practices.d/SOTA-007.md) says the tokenizer "cannot be revised without retraining"; this
 paper revises it per batch on a frozen 7B decoder and pays for it in
 accuracy, so the sentence holds as a statement about cost, not
-possibility. Read in full: NOTE-tmpbj9ku.
+possibility. Read in full: [NOTE-tmpbj9ku](../notes.d/NOTE-tmpbj9ku.md).
 
 **Does compression cost quality? Yes, and the price depends on whether
 anything is trained.** With a LoRA adapter trained for merged inputs, an
@@ -110,7 +111,7 @@ and about 13 points at word level. The abstract calls the decoder result
 not support "minimal" for MMLU. It does for MT-Bench, where the reduction
 was 6%.
 
-**What the abstract omits** (DP-010). "Less than 2%" is absolute
+**What the abstract omits** ([DP-010](../../docs/design-principles.md#dp-10)). "Less than 2%" is absolute
 points against an adapter of a quarter the rank. "Substantially improving
 inference speed" is a FLOP estimate. "Promoting fairness across
 languages" refers to compute allocation: non-English inputs shrink more
@@ -119,7 +120,7 @@ there (Turkish −4.9, Arabic −3.8, English −1.6), so the accuracy gap
 between languages widens slightly.
 
 **What it does not move.** The record's compression optimum,
-SOTA-tmpduqvi, is about training compute at matched FLOPs. This paper
+[SOTA-tmpduqvi](../practices.d/SOTA-tmpduqvi.md), is about training compute at matched FLOPs. This paper
 trains nothing at a new compression and never reports bytes per token.
 For English the headroom it finds is small anyway: word-level merging
 shortens English MMLU prompts by 15% (682 to 578 tokens) and XNLI English

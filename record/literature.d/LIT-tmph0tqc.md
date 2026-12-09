@@ -22,7 +22,7 @@ keywords:
 - 'xlm-r'
 implementations: []
 summary: >-
-  Minixhofer, Ponti and Vulić (2024), ARXIV-2405.07883, NeurIPS 2024. A
+  Minixhofer, Ponti and Vulić (2024), [ARXIV-2405.07883](https://arxiv.org/abs/2405.07883), NeurIPS 2024. A
   3-layer hypernetwork, trained once per base model on randomly sampled
   UnigramLM tokenizers, composes each new token's embedding from the old
   embeddings of its pieces, so the model can be given a new tokenizer with
@@ -34,13 +34,14 @@ summary: >-
   TPU v4-32. Single runs, and the inference speedups are computed from
   sequence length, not timed.
 ---
+<!-- inactive-ok-file: SOTA-247, SOTA-tmpcglct — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmph0tqc: Zero-Shot Tokenizer Transfer
 
 Benjamin Minixhofer, Edoardo M. Ponti and Ivan Vulić (2024), Cambridge and
-Edinburgh, ARXIV-2405.07883, submitted 13 May 2024. NeurIPS 2024. The
+Edinburgh, [ARXIV-2405.07883](https://arxiv.org/abs/2405.07883), submitted 13 May 2024. NeurIPS 2024. The
 record read arXiv v2 (28 October 2025). The text gives no code address.
-Read in full: NOTE-tmpjemuv.
+Read in full: [NOTE-tmpjemuv](../notes.d/NOTE-tmpjemuv.md).
 
 ## Key takeaways
 
@@ -114,14 +115,14 @@ Read in full: NOTE-tmpjemuv.
 tokenizer, and as its only comparison of several embedding-initialization
 heuristics on one model.** Before it, the record's only method for changing
 a frozen model's vocabulary was Kaplan et al.'s detokenization read-out
-(LIT-412, SOTA-247). That method adds whole words to a vocabulary. This
+([LIT-412](LIT-412.md), [SOTA-247](../practices.d/SOTA-247.md)). That method adds whole words to a vocabulary. This
 paper replaces the whole vocabulary. They are rival answers to one
 question: how to give a new token an embedding the frozen network can use.
 Both build it from the model's own representation of the token's pieces.
-LIT-412 reads it from a hidden layer, and this paper trains a separate
+[LIT-412](LIT-412.md) reads it from a hidden layer, and this paper trains a separate
 composer. No paper in the record compares the two.
 
-**What the abstract compresses** (DP-010). "Comes close to the original
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "Comes close to the original
 models' performance in cross-lingual and coding tasks" holds for XLM-R
 on XNLI (−1.4 points) and not for Mistral-7B on code (−4.9 pass@1 points,
 −10.4 on Python) or on translated MMLU (−8 to −15). The introduction says
@@ -133,9 +134,9 @@ against 59.6). Every comparison is one run, and no speedup is timed.
 
 **What it does not bear on.** Its footnote 2 says sharing input and output
 embeddings "has been shown to be problematic", citing Chung et al.
-(LIT-tmpdm53d). What that paper measured was a 0.4-point gain from untying
+([LIT-tmpdm53d](LIT-tmpdm53d.md)). What that paper measured was a 0.4-point gain from untying
 in a multilingual encoder. ZeTT itself measures tying only as a property of
 the hypernetwork's training (Appendix B). It says nothing about whether a
-language model should tie (SOTA-tmpcglct). Nor does it say anything about
+language model should tie ([SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)). Nor does it say anything about
 choosing a vocabulary size to train with. Its one vocabulary-size sweep is
 over target tokenizers for a model already trained.

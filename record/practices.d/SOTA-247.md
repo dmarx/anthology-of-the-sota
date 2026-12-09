@@ -16,7 +16,9 @@ promote_when: >-
 consensus: unreplicated
 consensus_note: >-
   One group, one paper, one model. The technique it is measured against —
-  mean-embedding initialization — degrades the model, so the comparison is
+  mean-embedding initialization — degrades the model on Llama2-7B (on
+  XLM-R the same mean-of-pieces initialization, FVT, stays within 4.2 XNLI
+  points of the original, LIT-tmph0tqc), so the comparison is
   against a baseline rather than against a field position. Nobody has
   disagreed because nobody has tried it.
 title: "Add a multi-token word to a frozen model's vocabulary from the model's own detokenized representation of it"

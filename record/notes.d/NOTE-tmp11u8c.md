@@ -14,6 +14,7 @@ summary: >-
   sampling, which is never run. Read in full at arXiv v1, appendix
   included.
 ---
+<!-- inactive-ok-file: SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmp11u8c: DiffuSpec: Unlocking Diffusion Language Models for Speculative Decoding
 
@@ -158,13 +159,13 @@ half the first draft, and the clip to [20, 30] is what keeps it in range.
 
 ## Connections
 
-The accept-reject loop is Leviathan et al.'s (LIT-376), which the paper
+The accept-reject loop is Leviathan et al.'s ([LIT-376](../literature.d/LIT-376.md)), which the paper
 also cites for unbiasedness and which is its SPS baseline; Chen et al.
-(LIT-375) is the same algorithm. The drafter is a masked diffusion LM in
-the line of LLaDA (LIT-217), and Dream belongs to the adaptation route of
-Gong et al. (LIT-381), whom the paper cites for it. The target is
-Qwen2.5-32B (LIT-406), though the paper cites the Qwen2.5-Omni report for
-it. EAGLE-3 (LIT-185) is named and left out. EAGLE, EAGLE-2, Medusa, Hydra,
+([LIT-375](../literature.d/LIT-375.md)) is the same algorithm. The drafter is a masked diffusion LM in
+the line of LLaDA ([LIT-217](../literature.d/LIT-217.md)), and Dream belongs to the adaptation route of
+Gong et al. ([LIT-381](../literature.d/LIT-381.md)), whom the paper cites for it. The target is
+Qwen2.5-32B ([LIT-406](../literature.d/LIT-406.md)), though the paper cites the Qwen2.5-Omni report for
+it. EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) is named and left out. EAGLE, EAGLE-2, Medusa, Hydra,
 Lookahead, PLD, Token Recycling, SAMD, Spec-Bench and Dream itself are not
 in the record. The diffusion-drafter predecessor, Christopher et al.
 (arXiv 2408.05636), is being filed alongside this note.
@@ -189,11 +190,11 @@ in the record. The diffusion-drafter predecessor, Christopher et al.
 
 ## Bearing on the record
 
-**SOTA-227: evidence that extends it, and a sentence it should tighten.**
+**[SOTA-227](../practices.d/SOTA-227.md): evidence that extends it, and a sentence it should tighten.**
 The practice's step 1 says to draft "by running the small model
 autoregressively". DiffuSpec is a measured case where the drafter is not
 autoregressive and is not trained for the job, and the measured gain comes
-from the term SOTA-227's walltime formula calls `c`, the draft's cost per
+from the term [SOTA-227](../practices.d/SOTA-227.md)'s walltime formula calls `c`, the draft's cost per
 round. That is evidence for the practice, one group, one target, batch 1,
 greedy, a single evaluation. It is not adoption. The practice also says
 "Any model that exposes logits over the same vocabulary is admissible as
@@ -205,33 +206,33 @@ DLM and n-gram scores) and another in the ratio (Eq. 6), and claims the
 guarantee anyway (§4.4). It escapes only because it never samples. On
 "`gamma` fixed per loop leaves something on the table", the paper's
 adaptive length gains 0.10× over the best fixed length (Table 5) and 0.04×
-on its own (Table 2), a small effect against LIT-376's estimate of up to
+on its own (Table 2), a small effect against [LIT-376](../literature.d/LIT-376.md)'s estimate of up to
 ~60%, in a different drafter and setting. That does not contradict the
 estimate. It is the record's first measurement of an adaptive length, and
 it is small.
 
-**SOTA-229: no bearing.** DiffuSpec trains nothing, and its only
+**[SOTA-229](../practices.d/SOTA-229.md): no bearing.** DiffuSpec trains nothing, and its only
 training-based comparison is across targets. It neither tests nor competes
-with scaling a drafter's training data. EAGLE-3 (LIT-185) is excluded from
+with scaling a drafter's training data. EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) is excluded from
 it.
 
-**SOTA-162: no bearing.** Medusa and Hydra appear only as published
+**[SOTA-162](../practices.d/SOTA-162.md): no bearing.** Medusa and Hydra appear only as published
 numbers on another target. Nothing here measures MTP heads as drafters.
 
-**SOTA-157 and LIT-217: the "does not carry over" sort is incomplete.**
-SOTA-157 lists speculative decoding among the practices that "exist
+**[SOTA-157](../practices.d/SOTA-157.md) and [LIT-217](../literature.d/LIT-217.md): the "does not carry over" sort is incomplete.**
+[SOTA-157](../practices.d/SOTA-157.md) lists speculative decoding among the practices that "exist
 *because* generation is left-to-right and cached", which under a
-masked-diffusion decoder are "unnecessary" or "incoherent", and LIT-217's
+masked-diffusion decoder are "unnecessary" or "incoherent", and [LIT-217](../literature.d/LIT-217.md)'s
 standing section says the same. That holds when the diffusion model is the
 one being served. DiffuSpec runs the other direction: the diffusion model
 serves speculative decoding of an autoregressive target. This is not
-evidence for SOTA-157's recommendation, which is about how to train the
-served model, and Dream was not trained from scratch as SOTA-157 asks.
+evidence for [SOTA-157](../practices.d/SOTA-157.md)'s recommendation, which is about how to train the
+served model, and Dream was not trained from scratch as [SOTA-157](../practices.d/SOTA-157.md) asks.
 It is a use for a diffusion LM that the sort does not anticipate.
 
 **What it does not move.** No practice in the record is about batch size
 above 1 or sampling under a non-autoregressive drafter, and this paper
-measures neither. SOTA-227's batch-size condition is untouched.
+measures neither. [SOTA-227](../practices.d/SOTA-227.md)'s batch-size condition is untouched.
 
 ## Limitations
 

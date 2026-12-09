@@ -14,6 +14,7 @@ summary: >-
   diffusion LMs and did not help the one drafter trained for one step that
   could take more. Read in full at arXiv v1, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpw841k: Speculative Diffusion is a Tale of Two Tradeoffs
 
@@ -96,7 +97,7 @@ and Figure 4 is its evidence.
   vector it was sampled from
 - **Proposition 1.** Expected tokens per round = Σ_{n=0}^{B} µ^n, which is
   (1 − µ^{B+1})/(1 − µ) for µ ≠ 1, and the throughput is that divided by
-  c_d(K) + c_v (Eq. 7). This is SOTA-227's expected-length formula with a
+  c_d(K) + c_v (Eq. 7). This is [SOTA-227](../practices.d/SOTA-227.md)'s expected-length formula with a
   drafting cost that depends on steps rather than on draft length
 - **Calibration** (Appendix F.4, Dream-7B → Qwen2.5-32B, 50 GSM8K
   questions). d_K = 0.566, 0.517, 0.424 and 0.360 for K = 1 to 4, so
@@ -209,7 +210,7 @@ alone can be gamed by output length (§4.2).
   compares it to reasoning effort
 - **Acceptance leniency** — how far the accept-reject target is moved from
   the verifier toward the drafter: λ for linear acceptance, δ (a KL
-  budget) for Cactus. λ = 0 is the lossless rule of LIT-376
+  budget) for Cactus. λ = 0 is the lossless rule of [LIT-376](../literature.d/LIT-376.md)
 - **Linear acceptance** — target (1−λ)p + λq, chosen before the draft token
   is seen. Published earlier as collaborative decoding, linear
   interpolation and dynamic ensemble verification
@@ -219,14 +220,14 @@ alone can be gamed by output length (§4.2).
 ## Connections
 
 The accept-reject rule and the lenience idea are Leviathan et al.
-(LIT-376, Appendix A.5) and Chen et al. (LIT-375). Theorem 1 answers a
-question LIT-376 raised without answering: which relaxation to use. The
+([LIT-376](../literature.d/LIT-376.md), Appendix A.5) and Chen et al. ([LIT-375](../literature.d/LIT-375.md)). Theorem 1 answers a
+question [LIT-376](../literature.d/LIT-376.md) raised without answering: which relaxation to use. The
 drafter checkpoints are standalone diffusion LMs in the line of MDLM
-(LIT-702) and LLaDA (LIT-217). The paper cites LLaDA's confidence-threshold
+([LIT-702](../literature.d/LIT-702.md)) and LLaDA ([LIT-217](../literature.d/LIT-217.md)). The paper cites LLaDA's confidence-threshold
 sampling as one way to set diffusion effort, and that is how SDAR's effort
-is set here. The verifiers are Qwen2.5 (LIT-406), Qwen3 (LIT-182)
-and Gemma 4 (LIT-tmp6ag2m). The benchmarks are GSM8K (LIT-389), HumanEval
-(LIT-388) and GPQA (LIT-416). Of the other diffusion-drafter papers,
+is set here. The verifiers are Qwen2.5 ([LIT-406](../literature.d/LIT-406.md)), Qwen3 ([LIT-182](../literature.d/LIT-182.md))
+and Gemma 4 ([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)). The benchmarks are GSM8K ([LIT-389](../literature.d/LIT-389.md)), HumanEval
+([LIT-388](../literature.d/LIT-388.md)) and GPQA ([LIT-416](../literature.d/LIT-416.md)). Of the other diffusion-drafter papers,
 it evaluates DFlash (arXiv 2602.06036) as a released checkpoint, and cites
 Speculative Diffusion Decoding (arXiv 2408.05636), DiffuSpec (arXiv
 2510.02358), SpecDiff-2 (arXiv 2511.00606) and TiDAR (arXiv 2511.08923)
@@ -234,9 +235,9 @@ without running them. SpecDiff-2's appendix is cited for the claim that
 multi-step drafting "does not typically yield benefit". This paper's
 Appendix G.5 agrees for a one-step-trained drafter and disagrees for
 standalone diffusion models. DSpark, the drafter DeepSeek-V4.1-Flash
-ships (LIT-tmpqqtcd), is evaluated here as a Qwen3-8B checkpoint
+ships ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)), is evaluated here as a Qwen3-8B checkpoint
 (block 7). Tree-based verification, from SpecInfer, is declared
-orthogonal and out of scope. EAGLE-3 (LIT-185), Medusa and AR-drafter
+orthogonal and out of scope. EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)), Medusa and AR-drafter
 speculative decoding beyond Figure 2b's single pair are not compared.
 
 ## Recommendations
@@ -266,50 +267,50 @@ speculative decoding beyond Figure 2b's single pair are not compared.
 
 ## Bearing on the record
 
-**SOTA-227 (exact accept-reject decoding).** This is *evidence extending
+**[SOTA-227](../practices.d/SOTA-227.md) (exact accept-reject decoding).** This is *evidence extending
 it*, not contradicting it. Proposition 2 widens its admissible drafts: a
 drafter that samples several positions in parallel through a stochastic
 denoising trajectory keeps the exactness guarantee, as long as each token is
-checked against the vector it was drawn from. SOTA-227's step 1, "running
+checked against the vector it was drawn from. [SOTA-227](../practices.d/SOTA-227.md)'s step 1, "running
 the small model autoregressively", is therefore one case and not the rule.
 Its speedup formula charges the draft γ·c, cost proportional to draft length.
 For a diffusion drafter the round costs a + bK whatever the block length
 (Eq. 7, Figure 6). On Dream-7B → Qwen2.5-32B a K = 1 round already costs
-about as much as a verifier round. The paper also bears on SOTA-227's
+about as much as a verifier round. The paper also bears on [SOTA-227](../practices.d/SOTA-227.md)'s
 summary claim "nothing traded away". That claim is true of the rule
-SOTA-227 states. This paper is the record's first account of deliberately
+[SOTA-227](../practices.d/SOTA-227.md) states. This paper is the record's first account of deliberately
 trading it away, and its own Figure 5 suggests that with a well-trained
-drafter the trade is a bad one (C10). SOTA-227's batch-size condition gets
+drafter the trade is a bad one (C10). [SOTA-227](../practices.d/SOTA-227.md)'s batch-size condition gets
 nothing here: batch size is never stated or varied.
 
-**SOTA-229 (scale the draft model's training data, EAGLE-3).** Not
-evidence for or against. No drafter is trained, and EAGLE-3 (LIT-185) is
+**[SOTA-229](../practices.d/SOTA-229.md) (scale the draft model's training data, EAGLE-3).** Not
+evidence for or against. No drafter is trained, and EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) is
 not compared. The one indirect bearing is that the two drafters trained
 on the verifier's features, DFlash and DSpark, were the fastest at full
-accuracy. Speed from training a drafter for its target is SOTA-229's
+accuracy. Speed from training a drafter for its target is [SOTA-229](../practices.d/SOTA-229.md)'s
 premise, not its claim.
 
-**SOTA-157 (train as masked diffusion).** Its section on what would not carry
+**[SOTA-157](../practices.d/SOTA-157.md) (train as masked diffusion).** Its section on what would not carry
 over lists "speculative decoding" among techniques that are "unnecessary"
 or "incoherent" under a masked-diffusion decoder. This paper is the
 inverse arrangement: masked-diffusion models (Dream, SDAR) used *inside*
 speculative decoding as drafters for an AR verifier. It also argues that
 diffusion LMs need an AR verifier because their accuracy "plateaus" below
 AR models (§3.1, Table 1). That is *adoption-shaped evidence about the
-role a diffusion model plays*, not evidence for or against SOTA-157's
-training recommendation. SOTA-157's sentence holds for a model served on
+role a diffusion model plays*, not evidence for or against [SOTA-157](../practices.d/SOTA-157.md)'s
+training recommendation. [SOTA-157](../practices.d/SOTA-157.md)'s sentence holds for a model served on
 its own and is incomplete as a statement about diffusion models and
 speculative decoding.
 
-**SOTA-162 (MTP heads, drafts as a by-product).** No bearing. Nothing
+**[SOTA-162](../practices.d/SOTA-162.md) (MTP heads, drafts as a by-product).** No bearing. Nothing
 here uses a multi-token-prediction head.
 
-**LIT-217 (LLaDA).** Cited for confidence-threshold decoding only. Table 1's
+**[LIT-217](../literature.d/LIT-217.md) (LLaDA).** Cited for confidence-threshold decoding only. Table 1's
 standalone gaps are another data point for diffusion LMs at 7–8B trailing
 AR models of similar or larger size on GSM8K and HumanEval. They are not
 a controlled comparison, since the models differ in data and size.
 
-**LIT-tmpqqtcd (DeepSeek-V4.1-Flash).** That report ships DSpark as its
+**[LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md) (DeepSeek-V4.1-Flash).** That report ships DSpark as its
 drafter without measuring it. This paper is a third-party measurement of
 a DSpark checkpoint, on Qwen3-8B, not on DeepSeek's model. It is about
 4× faster than Qwen3-8B at near-full accuracy on GSM8K, read from Figure

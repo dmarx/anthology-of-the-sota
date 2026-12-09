@@ -13,6 +13,7 @@ summary: >-
   of a multi-layer branch go lazy. Read in full at arXiv v2, appendix
   included.
 ---
+<!-- inactive-ok-file: SOTA-144, SOTA-190, SOTA-275, SOTA-276 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmp9kqru: Depthwise Hyperparameter Transfer in Residual Networks: Dynamics and Scaling Limit
 
@@ -171,17 +172,17 @@ initial weights and a drift from learning (Equation 5).
 
 ## Connections
 
-It is the depth step after µP and µTransfer (LIT-148). The 1/√L
+It is the depth step after µP and µTransfer ([LIT-148](../literature.d/LIT-148.md)). The 1/√L
 multiplier itself comes from signal-propagation work at initialization,
 Stable ResNet and Hayou and Yang, none in the record. Tensor Programs VI
 (Yang et al., arXiv 2310.02244, filed separately) proposed the same
 multiplier for depth transfer five days later, as Depth-µP. CompleteP
-(LIT-150), by a group containing all five authors here, is the α = 1
-rule that Appendix M tries. Zheng et al. (LIT-462) recover the 1/√L rule
+([LIT-150](../literature.d/LIT-150.md)), by a group containing all five authors here, is the α = 1
+rule that Appendix M tries. Zheng et al. ([LIT-462](../literature.d/LIT-462.md)) recover the 1/√L rule
 as the case of a one-transformation residual branch and CompleteP as two or
 more. This paper's Appendix K.2 reaches by DMFT the deficiency that
-THEORY-037 explains with a cross term. The
-zero-initialized block outputs of Appendix M follow ReZero (LIT-047).
+[THEORY-037](../theory.d/THEORY-037.md) explains with a cross term. The
+zero-initialized block outputs of Appendix M follow ReZero ([LIT-047](../literature.d/LIT-047.md)).
 
 ## Recommendations
 
@@ -191,7 +192,7 @@ zero-initialized block outputs of Appendix M follow ReZero (LIT-047).
   training-optimization. *Status:* experimental. *Strength:* moderate for
   the direction, weak for the exponent (C1, C2). *Applies when:* residual
   networks, depths up to tens of layers, short training. Already covered by
-  SOTA-144, which picks a different exponent
+  [SOTA-144](../practices.d/SOTA-144.md), which picks a different exponent
 - **R2** — Select the learning rate after a few epochs of the proxy rather
   than a full run. *Strength:* weak (Figure B.3, two settings by eye)
 - **R3** — Do not take transfer under normalization as evidence that depth
@@ -200,64 +201,64 @@ zero-initialized block outputs of Appendix M follow ReZero (LIT-047).
 
 ## Bearing on the record
 
-**SOTA-144 (CompleteP): evidence for its premise, not independent of its
+**[SOTA-144](../practices.d/SOTA-144.md) (CompleteP): evidence for its premise, not independent of its
 source, and an early sight of its exponent.** C1 is a measurement of the
-sentence SOTA-144 opens with, that µP "across depth, as commonly used"
+sentence [SOTA-144](../practices.d/SOTA-144.md) opens with, that µP "across depth, as commonly used"
 does not transfer. Figure M.1 compared α = 1 with α = 1/2 two years before
-LIT-150 and found only α = 1 improving with depth. It is one figure with
-an unstated setup. All five authors are LIT-150's authors, so it adds
-nothing to the independence question SOTA-144's `consensus_note` tracks.
+[LIT-150](../literature.d/LIT-150.md) and found only α = 1 improving with depth. It is one figure with
+an unstated setup. All five authors are [LIT-150](../literature.d/LIT-150.md)'s authors, so it adds
+nothing to the independence question [SOTA-144](../practices.d/SOTA-144.md)'s `consensus_note` tracks.
 Nothing here bears on its token-budget `promote_when`. Every run is 20
 epochs or less.
 
-**SOTA-275: partial contradiction of its summary at the depths it was
-tested.** SOTA-275 says the `α = Θ(1/√L)` rule "measurably fails to
+**[SOTA-275](../practices.d/SOTA-275.md): partial contradiction of its summary at the depths it was
+tested.** [SOTA-275](../practices.d/SOTA-275.md) says the `α = Θ(1/√L)` rule "measurably fails to
 transfer" on Transformers and that applying it to a multi-transformation
 branch "is a mismatch rather than a conservative choice". This paper applied
 exactly that rule to ViTs, whose attention and MLP branches hold more than
 one transformation, and to two-conv ResNet-18 blocks. The learning rate
 transferred across depths 12 to 60 (Figure 3) and 18 to 42 (Figure B.6).
-The conditions differ from LIT-462's on every axis: vision not language,
+The conditions differ from [LIT-462](../literature.d/LIT-462.md)'s on every axis: vision not language,
 Adam not Muon, Shampoo or Sophia, depth at most 60 not 256, train accuracy
-after 20 epochs not LM loss. So this does not refute LIT-462's sweep. It does
+after 20 epochs not LM loss. So this does not refute [LIT-462](../literature.d/LIT-462.md)'s sweep. It does
 show the failure is not general to Transformers. And the paper's own
-Appendix K.2 agrees with the mechanism SOTA-275 relies on, by a different
+Appendix K.2 agrees with the mechanism [SOTA-275](../practices.d/SOTA-275.md) relies on, by a different
 route: under 1/√L the inner layers of a multi-layer branch stop learning in
 the limit. Its prediction is lazy inner layers, not a drifting optimum. On
-SOTA-275's `promote_when`, Figure 1b is a second group's sweep on a
+[SOTA-275](../practices.d/SOTA-275.md)'s `promote_when`, Figure 1b is a second group's sweep on a
 one-transformation branch in which the `k = 1` rule transfers. It has no
 `k ≥ 2` arm on that architecture, so the field is not met.
 
-**THEORY-037: evidence for the deficiency, contradiction of one
+**[THEORY-037](../theory.d/THEORY-037.md): evidence for the deficiency, contradiction of one
 prediction.** Appendix K.2 is an independent derivation, by DMFT, that a
 multi-layer branch under 1/√L behaves differently from a one-layer branch.
-That is the structural claim THEORY-037 makes. Its stated falsifiable
+That is the structural claim [THEORY-037](../theory.d/THEORY-037.md) makes. Its stated falsifiable
 prediction, that "the `k = 1` rule should fail to transfer" on such
-branches, held in LIT-462's LM sweep and did not show at ViT depths up
+branches, held in [LIT-462](../literature.d/LIT-462.md)'s LM sweep and did not show at ViT depths up
 to 60 here.
 
-**SOTA-276: evidence for its SGD exception.** Appendix M gives SGD's
+**[SOTA-276](../practices.d/SOTA-276.md): evidence for its SGD exception.** Appendix M gives SGD's
 learning rate as `η₀γ₀²L^{2α−1}N`. At α = 1/2 no depth factor is needed,
 and at α = 1 the rate grows linearly in L. That is the "additional
-α-dependent rescaling" SOTA-276 says SGD needs, in closed form, two years
-before LIT-462 and from another group. For Adam the paper is silent,
-so it neither tests nor contradicts SOTA-276's claim that a normalized
+α-dependent rescaling" [SOTA-276](../practices.d/SOTA-276.md) says SGD needs, in closed form, two years
+before [LIT-462](../literature.d/LIT-462.md) and from another group. For Adam the paper is silent,
+so it neither tests nor contradicts [SOTA-276](../practices.d/SOTA-276.md)'s claim that a normalized
 optimizer needs no change beyond the multiplier.
 
-**SOTA-143: its Conditions are incomplete.** They say depth is "not covered
-by the original result" and name LIT-150 as the extension. The first
+**[SOTA-143](../practices.d/SOTA-143.md): its Conditions are incomplete.** They say depth is "not covered
+by the original result" and name [LIT-150](../literature.d/LIT-150.md) as the extension. The first
 extension was this paper and Tensor Programs VI in 2023, with the 1/√L
 multiplier. The "Sequence and variations" chain goes from µP to CompleteP
 with no 1/√L step between.
 
-**SOTA-051 and SOTA-052: a qualification.** Both treat depth scaling as a
+**[SOTA-051](../practices.d/SOTA-051.md) and [SOTA-052](../practices.d/SOTA-052.md): a qualification.** Both treat depth scaling as a
 question of what reaches the residual stream at initialization. Appendix M
 notes that "even with zero initialization of the branch readout, the
 parameterization (the depth-scaling exponent α) still makes a difference in
 the dynamics". A zero-initialized branch does not settle the depth exponent.
 One figure. Not filed.
 
-**SOTA-190 (increase depth first): not evidence.** Figure B.1's preferred
+**[SOTA-190](../practices.d/SOTA-190.md) (increase depth first): not evidence.** Figure B.1's preferred
 depth of 9 to 12 is a CIFAR-10 CNN at a fixed 20 epochs and fixed learning
 rate, and the extrapolated 30 is a power-law fit. The authors expect the
 answer to move with training length and dataset.
@@ -291,13 +292,13 @@ measurements, and those are evidence, single-run and short.
 ## Open questions
 
 - Does the 1/√L rule's transfer on ViTs survive past depth 60, and with
-  longer training? LIT-462's drifting optimum appears at depths up to
+  longer training? [LIT-462](../literature.d/LIT-462.md)'s drifting optimum appears at depths up to
   256 in LMs
 - Was the Adam learning rate scaled with depth in the ViT runs? Tensor
   Programs VI's Depth-µP scales it by `1/√L` for Adam. If it was not, Figure
   3 is a different rule from the one published under that name
 - On a one-transformation branch, does α = 1 transfer as well as α = 1/2?
-  That is SOTA-275's untested side, and this paper's CNN is the natural
+  That is [SOTA-275](../practices.d/SOTA-275.md)'s untested side, and this paper's CNN is the natural
   testbed
 - Is the advantage of 1/√L over Pre-LN at depth 60 a transfer effect or
   only a depth-improvement effect?

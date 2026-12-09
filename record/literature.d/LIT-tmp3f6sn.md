@@ -23,7 +23,7 @@ implementations: []
 compared_against:
 - LIT-376
 summary: >-
-  Sandler, Christopher et al. (2025), ARXIV-2511.00606. A 7B masked-diffusion
+  Sandler, Christopher et al. (2025), [ARXIV-2511.00606](https://arxiv.org/abs/2511.00606). A 7B masked-diffusion
   model, fine-tuned to the target, drafts 16 or 32 tokens in one denoising
   pass for speculative decoding of Qwen2.5-72B and LLaMA-2-70B. On two A100s
   at an unstated batch, presumably 1, the mean speed-up is 3.93–4.39× against
@@ -37,7 +37,7 @@ summary: >-
 # LIT-tmp3f6sn: SpecDiff-2: Scaling Diffusion Drafter Alignment For Faster Speculative Decoding
 
 Sandler, Christopher, Hartvigsen and Fioretto (2025), University of
-Virginia, ARXIV-2511.00606, submitted 1 November 2025, read at v2
+Virginia, [ARXIV-2511.00606](https://arxiv.org/abs/2511.00606), submitted 1 November 2025, read at v2
 (4 November 2025). Marked "work under review". The successor to the same
 group's Speculative Diffusion Decoding (arXiv 2408.05636), which put a
 diffusion drafter in place of the autoregressive one. This paper's
@@ -48,7 +48,7 @@ addition is aligning that drafter to the target.
 - **The arrangement** (§4, §6): a pretrained masked-diffusion LM drafts
   γ tokens in a single denoising step (T = 1) from the prefix followed by
   γ masks. The drafter is DiffuCoder-7B for the Qwen2.5 targets (γ = 32)
-  and DiffuLLaMA-7B (LIT-381) for the LLaMA-2 targets (γ = 16). Each pair
+  and DiffuLLaMA-7B ([LIT-381](LIT-381.md)) for the LLaMA-2 targets (γ = 16). Each pair
   shares a tokenizer. More steps made the drafter slower without raising
   acceptance much (Appendix A.2, one figure, unaligned drafter)
 - **Streak-distillation** (§5.1, Definition 5.1): fine-tune the drafter
@@ -126,14 +126,14 @@ addition is aligning that drafter to the target.
 
 **Filed as the record's first diffusion drafter for speculative decoding,
 and as an instance of a lossless acceptance rule that needs no drafter
-probabilities.** The paper keeps LIT-376's draft-then-verify arrangement.
+probabilities.** The paper keeps [LIT-376](LIT-376.md)'s draft-then-verify arrangement.
 It runs that paper's rule as its SpS baseline, a 7B AR drafter at mean τ
 of 1.70–1.94, and beats its mean speed-up by 2.5–3.2×. It reprints that paper's proof
 as Theorem C.1. It then verifies its own drafts under a different rule,
 which the paper names but does not prove lossless. The record's check of
-that rule is in the takeaways. Read in full: NOTE-tmp0way2.
+that rule is in the takeaways. Read in full: [NOTE-tmp0way2](../notes.d/NOTE-tmp0way2.md).
 
-**What the abstract says that the body does not** (DP-010). "Improving
+**What the abstract says that the body does not** ([DP-010](../../docs/design-principles.md#dp-10)). "Improving
 tokens-per-second by up to an average of +55% over previous baselines"
 matches no number in the paper. The largest mean gains in the tables are
 +49.8% over EAGLE-2 (Qwen2.5-72B, temperature 1) and +45.5% over SpecDiff

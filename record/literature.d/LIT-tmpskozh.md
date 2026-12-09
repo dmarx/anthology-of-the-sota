@@ -25,7 +25,7 @@ extends:
 - LIT-548
 - LIT-148
 summary: >-
-  Yang, Yu, Zhu and Hayou (2023), ARXIV-2310.02244. Depth-µP: a 1/√L residual
+  Yang, Yu, Zhu and Hayou (2023), [ARXIV-2310.02244](https://arxiv.org/abs/2310.02244). Depth-µP: a 1/√L residual
   multiplier and, under Adam, a 1/√L hidden learning rate, argued to be the
   one depth parametrization that is stable, learns features and keeps
   adjacent layers diverse when each residual block holds one layer. The
@@ -36,12 +36,13 @@ summary: >-
   multiplier and learning rate transfers robustly. Its Megatron sweep
   (8–128 layers, about 4B tokens) transfers only at the end of training.
 ---
+<!-- inactive-ok-file: SOTA-144, SOTA-275 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpskozh: Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks
 
 Yang, Yu, Zhu and Hayou (2023), xAI, Princeton, Nvidia and the Simons
-Institute, ARXIV-2310.02244, submitted 3 October 2023. The paper that
-named Depth-µP, sixth in the Tensor Programs series. Read in full: NOTE-tmpzbrxn.
+Institute, [ARXIV-2310.02244](https://arxiv.org/abs/2310.02244), submitted 3 October 2023. The paper that
+named Depth-µP, sixth in the Tensor Programs series. Read in full: [NOTE-tmpzbrxn](../notes.d/NOTE-tmpzbrxn.md).
 
 ## Key takeaways
 
@@ -109,36 +110,36 @@ named Depth-µP, sixth in the Tensor Programs series. Read in full: NOTE-tmpzbrx
 ## Standing in the anthology
 
 **Filed as the origin of the `k = 1` row of a rule the record already
-holds.** SOTA-275 picks the depth parametrization from how many
+holds.** [SOTA-275](../practices.d/SOTA-275.md) picks the depth parametrization from how many
 transformations a residual branch holds, and calls the one-transformation
 case Depth-muP, citing it only through Zheng et al.'s re-derivation
-LIT-462. This is where that name and that case come from. It
-extends µP, introduced in Tensor Programs IV LIT-548 as the width
+[LIT-462](LIT-462.md). This is where that name and that case come from. It
+extends µP, introduced in Tensor Programs IV [LIT-548](LIT-548.md) as the width
 parametrization that keeps every layer learning features. Its whole
 analysis assumes that width scaling and then adds depth. It extends Tensor
-Programs V LIT-148 by asking for depth the question that paper
+Programs V [LIT-148](LIT-148.md) by asking for depth the question that paper
 answered for width, whether a small model's tuned learning rate is right
 for a large one. Its answer is yes for one-layer blocks and no robust
 answer for deeper ones.
 
 **What it shows about the alternative the record recommends.** CompleteP
-LIT-150, filed as SOTA-144, sets the multiplier to `1/L` with an
+[LIT-150](LIT-150.md), filed as [SOTA-144](../practices.d/SOTA-144.md), sets the multiplier to `1/L` with an
 unscaled Adam rate. In the two exponents this paper tracks, that is its
 `(α, γ) = (1, 0)`; CompleteP's other adjustments are not in it. Here,
 on one-layer blocks, it shifts the optimal learning rate and trains worse
-than Depth-µP, which is the half of SOTA-275's prediction that practice
+than Depth-µP, which is the half of [SOTA-275](../practices.d/SOTA-275.md)'s prediction that practice
 says nobody has tested. The scale is CIFAR-10 at width 256, the measure
 is training loss, and the authors are Depth-µP's. For two-layer blocks the
 paper never runs `1/L`. Its §9.2 identifies the same `ΔW²ΔW¹` cross term
-that THEORY-037 builds its account on, and then argues the opposite
+that [THEORY-037](../theory.d/THEORY-037.md) builds its account on, and then argues the opposite
 conclusion: that `α = 1` lacks feature diversity and that no parametrization
 of multiplier and learning rate transfers robustly. That is an argument.
 The measurements that later contradict its transfer half, CompleteP's and
 Zheng et al.'s, are newer and were run on Transformers. Bayer et al.
-(ARXIV-2309.16620), posted the week before, take up the same depth
+([ARXIV-2309.16620](https://arxiv.org/abs/2309.16620)), posted the week before, take up the same depth
 question and are not compared here.
 
-**What the abstract omits** (DP-010). "Show empirically it admits
+**What the abstract omits** ([DP-010](../../docs/design-principles.md#dp-10)). "Show empirically it admits
 depthwise hyperparameter transfer" means training loss on CIFAR-10 with
 frozen input and output layers. The introduction's "a full width and depth
 scaling recipe that guarantees maximal feature learning and hyperparameter

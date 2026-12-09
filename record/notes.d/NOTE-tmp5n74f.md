@@ -33,7 +33,7 @@ A catalogue of what happens when the middle layers of a frozen pretrained
 transformer are rewired at inference: skipped, replaced with copies of the
 centre layer, reversed, shuffled, run in parallel and averaged, or run in
 parallel and looped. Before it, the record had single-layer deletion and
-adjacent swaps on GPT-2 and Pythia (LIT-417). This adds block-wise
+adjacent swaps on GPT-2 and Pythia ([LIT-417](../literature.d/LIT-417.md)). This adds block-wise
 interventions, Llama2 up to 70B, an encoder (BERT-Large) and a ranking of
 the interventions against each other.
 
@@ -139,7 +139,7 @@ All Llama2-7B values are the normalized median, read off the plots.
 
 | id | claim | strength | support |
 |---|---|---|---|
-| C1 | The first and last few layers are fragile to skipping or swapping; middle layers are not | moderate | Figure 2: single-layer sweeps on Llama2 7B, 13B and 70B, LAMBADA only, one run each. Agrees with LIT-417 on other families |
+| C1 | The first and last few layers are fragile to skipping or swapping; middle layers are not | moderate | Figure 2: single-layer sweeps on Llama2 7B, 13B and 70B, LAMBADA only, one run each. Agrees with [LIT-417](../literature.d/LIT-417.md) on other families |
 | C2 | Middle layers share a representation space | weak | Figure 3 similarity maps plus C1. The paper notes high cosine similarity only "may suggest" sharing |
 | C3 | At least a few middle layers can be dropped "without catastrophic failure" | moderate as stated, weak as "graceful" | Figure 4. True at 1 to 3 layers; 5 skipped is about 0.6 of the normalized median and GSM8K fails by 3 |
 | C4 | Replacing middle layers with copies of the centre layer is the most harmful variant, so the middle layers do different things | moderate | Figures 5, 11, on Llama2-7B and BERT, and the A.5 plots for Mistral and Pythia. Single runs, but the gap is large |
@@ -170,17 +170,17 @@ All Llama2-7B values are the normalized median, read off the plots.
 
 ## Connections
 
-The single-layer sweep repeats Lad et al. (LIT-417) on a different
-family. LIT-417 is cited as the closest prior work, and this paper calls
+The single-layer sweep repeats Lad et al. ([LIT-417](../literature.d/LIT-417.md)) on a different
+family. [LIT-417](../literature.d/LIT-417.md) is cited as the closest prior work, and this paper calls
 its own set a superset. ShortGPT, Shortened LLaMA and STAT, which prune
 layers and in some cases retrain, are cited and not in the record.
 LayerShuffle, which trains with random layer order, is the training-time
 counterpart of the Random variant and is not in the record either.
 DenseFormer is cited for cross-layer similarity after depth-weighted
-averaging, and is not in the record. The recurrent-depth model of LIT-683 and SOTA-411 is the
+averaging, and is not in the record. The recurrent-depth model of [LIT-683](../literature.d/LIT-683.md) and [SOTA-411](../practices.d/SOTA-411.md) is the
 trained counterpart of the looped variants. The weight-sharing ablations
-of LIT-668 and LIT-711 are the trained counterpart of Middle Repeat. The
-tuned lens (LIT-569) and logit lens (LIT-570) read intermediate layers
+of [LIT-668](../literature.d/LIT-668.md) and [LIT-711](../literature.d/LIT-711.md) are the trained counterpart of Middle Repeat. The
+tuned lens ([LIT-569](../literature.d/LIT-569.md)) and logit lens ([LIT-570](../literature.d/LIT-570.md)) read intermediate layers
 directly and are not used here.
 
 ## Recommendations
@@ -201,35 +201,35 @@ directly and are not used here.
 
 ## Bearing on the record
 
-**THEORY-020 is the document this paper bears on most, and it is
-evidence.** THEORY-020 holds, from LIT-417 alone, that middle layers
+**[THEORY-020](../theory.d/THEORY-020.md) is the document this paper bears on most, and it is
+evidence.** [THEORY-020](../theory.d/THEORY-020.md) holds, from [LIT-417](../literature.d/LIT-417.md) alone, that middle layers
 tolerate deletion and reordering and the first and last do not. This
 paper finds the same on Llama2 7B, 13B and 70B, Mistral-7B and BERT,
 from a different group: single-layer skips and swaps (Figure 2), and
 block reordering beating block deletion (Figure 11). It does not support
-one sentence there. THEORY-020 says "Robustness increases with the number
+one sentence there. [THEORY-020](../theory.d/THEORY-020.md) says "Robustness increases with the number
 of layers. Deeper models tolerate more, which rules out the reading that
 this is small-model slack." Figure 12 shows Llama2 7B, 13B and 70B
 losing performance on the same curve against the fraction of layers
 skipped. So a deeper model tolerates more layers removed, and not a
 larger share of them. The two readings are compatible only if "more" is
-counted in layers. THEORY-020's "whether the shape survives at the
+counted in layers. [THEORY-020](../theory.d/THEORY-020.md)'s "whether the shape survives at the
 scales the practice registry mostly advises on is untested here" is now
 answered for one family at 70B, for skipping only.
 
-THEORY-020's refusal to license pruning is supported, not weakened.
+[THEORY-020](../theory.d/THEORY-020.md)'s refusal to license pruning is supported, not weakened.
 This paper suggests a latency trade, but it measures no latency, and the
 one example it computes sits at about 5% of the full model's normalized
-median. THEORY-020's "72-95% retention is a large loss" has a parallel
+median. [THEORY-020](../theory.d/THEORY-020.md)'s "72-95% retention is a large loss" has a parallel
 here: 5 skipped layers out of 32 cost about 40% of the normalized median.
 
-**THEORY-023 is not tested.** The paper partitions layers into three
-blocks by cosine similarity, against LIT-417's four stages. The two
+**[THEORY-023](../theory.d/THEORY-023.md) is not tested.** The paper partitions layers into three
+blocks by cosine similarity, against [LIT-417](../literature.d/LIT-417.md)'s four stages. The two
 partitions were drawn on different models by different methods, and
-neither is predicted in advance, which is what THEORY-023's
+neither is predicted in advance, which is what [THEORY-023](../theory.d/THEORY-023.md)'s
 promote_when asks for.
 
-**SOTA-411 gains outside support for one sentence, from the frozen
+**[SOTA-411](../practices.d/SOTA-411.md) gains outside support for one sentence, from the frozen
 side.** It says training at a single depth does not give a model that
 improves with more iterations. Here, repeating the middle layers of
 frozen Llama2-7B two or three times never beats the unmodified model
@@ -238,23 +238,23 @@ iterations and falls off after (Figure 10). That is evidence, though
 weak: one model, procedure undescribed. It concerns models not trained to
 iterate, which is exactly the case that sentence is about.
 
-**SOTA-403 is not moved.** Middle Repeat, the catastrophic variant, puts
+**[SOTA-403](../practices.d/SOTA-403.md) is not moved.** Middle Repeat, the catastrophic variant, puts
 the centre layer's trained weights into other layers' positions at
-inference. SOTA-403 is about weights tied from initialization and
+inference. [SOTA-403](../practices.d/SOTA-403.md) is about weights tied from initialization and
 trained that way. A reader could take "sharing weights among middle
 layers is catastrophic" (§3.3) as bearing on it. It does not, because
 nothing here was trained shared.
 
-**SOTA-190 and SOTA-125 are not moved.** They are about how to spend
+**[SOTA-190](../practices.d/SOTA-190.md) and [SOTA-125](../practices.d/SOTA-125.md) are not moved.** They are about how to spend
 parameters before training. A frozen model's tolerance of losing two or
 three middle layers says nothing about whether training them was worth
 it, and the paper makes no such claim.
 
-**LIT-417's "more layers means more robustness"** carries the same
-ambiguity as THEORY-020 and the same answer.
+**[LIT-417](../literature.d/LIT-417.md)'s "more layers means more robustness"** carries the same
+ambiguity as [THEORY-020](../theory.d/THEORY-020.md) and the same answer.
 
 No practice in the record covers layer pruning, skipping or reordering
-at inference. THEORY-020 declines one deliberately. This paper does not
+at inference. [THEORY-020](../theory.d/THEORY-020.md) declines one deliberately. This paper does not
 supply the missing measurement (quality at a measured latency, against a
 pruning method that repairs what it removes).
 
@@ -290,4 +290,4 @@ pruning method that repairs what it removes).
 - Does tolerance as a fraction of depth stay flat beyond Llama2, and
   why is Pythia-6.9B, with parallel attention and MLP, less tolerant?
 - Would a model trained with random layer order or parallel blocks keep
-  its quality under these interventions? That is the bridge to SOTA-411
+  its quality under these interventions? That is the bridge to [SOTA-411](../practices.d/SOTA-411.md)

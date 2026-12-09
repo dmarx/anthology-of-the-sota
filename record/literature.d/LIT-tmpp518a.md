@@ -25,7 +25,7 @@ keywords:
 - 'sglang'
 implementations: []
 summary: >-
-  Javat and Kazakov (2026), ARXIV-2607.12422. A LoRA adapter (10.1M
+  Javat and Kazakov (2026), [ARXIV-2607.12422](https://arxiv.org/abs/2607.12422). A LoRA adapter (10.1M
   trainable parameters) turns Qwen3-0.6B into a one-step block-diffusion
   drafter of 16 tokens for its own adapter-off self, verified greedily. In
   SGLang at concurrency 1 and temperature 0 it accepts 2.881 tokens a round
@@ -42,7 +42,7 @@ summary: >-
 # LIT-tmpp518a: Accepted Prefixes Are Not All You Need: A Negative Result on PEFT-Based Block-Diffusion Drafting
 
 Abdurrahman Javat and Allan Kazakov, Bahçeşehir University (2026),
-ARXIV-2607.12422, submitted 14 July 2026. Eight pages with appendix. No
+[ARXIV-2607.12422](https://arxiv.org/abs/2607.12422), submitted 14 July 2026. Eight pages with appendix. No
 code release is named.
 
 ## Key takeaways
@@ -58,7 +58,7 @@ code release is named.
   by the verifier itself
 - **Greedy only.** Verification is "exact greedy top-1 matching" (A.1), at
   temperature 0, so the lossless guarantee is the greedy one, not
-  SOTA-227's accept-reject rule under sampling. A local audit found the
+  [SOTA-227](../practices.d/SOTA-227.md)'s accept-reject rule under sampling. A local audit found the
   output identical to greedy decoding (Table 2, "exact audit 1.00")
 - **The headline comparison** (Table 3, native SGLang, tensor parallel 1,
   concurrency 1, 1,000 held-out prompts, up to 256 new tokens, n = 3
@@ -93,7 +93,7 @@ code release is named.
 **Filed as a negative result whose measured failure is larger than its
 diagnosis.** The paper's lesson is that a drafter must be cheaper to run
 than the verifier, and its cost model, (C_d + C_v)/A against the cost of a
-plain step, is SOTA-227's walltime formula in the case where the whole
+plain step, is [SOTA-227](../practices.d/SOTA-227.md)'s walltime formula in the case where the whole
 draft costs one target pass. On that model the result should have been a win. A single-pass
 full-backbone draft and a verify pass that each cost one greedy step would
 give A/2 = 1.44× at the measured 2.881 tokens. What was measured is 0.079×.
@@ -109,7 +109,7 @@ optimizations "would not change the algorithmic bottleneck" (A.4). That is
 true of the factor of two and untested for the rest.
 
 **What it can source, and what it cannot.** It is a measured instance of a
-condition SOTA-227 already states, that the only way to lose is drafting
+condition [SOTA-227](../practices.d/SOTA-227.md) already states, that the only way to lose is drafting
 overhead, with the overhead here coming from the serving path as much as
 from the draft model. It is one model at 0.6B, batch 1, greedy, one GPU
 the paper does not name, and one training recipe. It is a regime where
@@ -118,4 +118,4 @@ good drafter from a bad one by speed. It says nothing about block-diffusion
 drafters whose draft path is small, and says so. It is evidence for a
 `tiny-models` condition, that at this scale an optimized serving stack can
 make speculative decoding a slowdown, more than for the title's lesson.
-Read in full: NOTE-tmpm40rm.
+Read in full: [NOTE-tmpm40rm](../notes.d/NOTE-tmpm40rm.md).

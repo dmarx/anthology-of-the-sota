@@ -14,6 +14,7 @@ summary: >-
   13,268 tokens, mostly 13B, NLL only. Attention to BoS is never measured
   after an intervention. Read in full at arXiv v1, appendix included.
 ---
+<!-- inactive-ok-file: SOTA-343, SOTA-378, THEORY-063, THEORY-090, THEORY-117, THEORY-127 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmp50ji0: Spectral Filters, Dark Signals, and Attention Sinks
 
@@ -31,7 +32,7 @@ the unembedding's own basis, a model actually uses, and an answer for
 LLaMA-2. The bottom 5% of that spectrum, the part the logit lens almost
 cannot see, is not idle. It holds the vector that makes the BoS token an
 attention sink. Before this, the sink was known as a pattern of attention
-weights (LIT-191). After it, there is a named component that writes it
+weights ([LIT-191](../literature.d/LIT-191.md)). After it, there is a named component that writes it
 (an early MLP), a named place it is written (the U-dark band of the BoS
 state), and an intervention showing NLL depends on it.
 
@@ -153,7 +154,7 @@ second. It does not prove that the placement is *why* the band is dark.
 - **Dark signal** — an activation component in a dark subspace. Named by
   analogy with dark matter, which interacts with light only indirectly
 - **Attention sink** — here, the BoS token specifically. The paper treats
-  BoS as "by far" the main sink, where LIT-191's operational definition
+  BoS as "by far" the main sink, where [LIT-191](../literature.d/LIT-191.md)'s operational definition
   keeps the first four tokens
 - **Attention bar** — a token that later tokens attend to heavily and
   steadily, visible as a bright column in an attention map
@@ -162,21 +163,21 @@ second. It does not prove that the placement is *why* the band is dark.
 
 ## Connections
 
-It extends the logit lens (LIT-570), and parameter-space projection onto
+It extends the logit lens ([LIT-570](../literature.d/LIT-570.md)), and parameter-space projection onto
 the vocabulary after Dar et al. (not in the record). The tuned lens
-(LIT-569) is cited and not compared. The phenomenon is Xiao et al.'s
-attention sink (LIT-191), whose remedy of keeping initial tokens in a
+([LIT-569](../literature.d/LIT-569.md)) is cited and not compared. The phenomenon is Xiao et al.'s
+attention sink ([LIT-191](../literature.d/LIT-191.md)), whose remedy of keeping initial tokens in a
 rolling cache this paper explains at the level of a vector. Softmax
-off-by-one (LIT-413) appears in one footnote as a way a model might
-not need a sink. LASER (LIT-518) is cited as the nearest spectral work,
+off-by-one ([LIT-413](../literature.d/LIT-413.md)) appears in one footnote as a way a model might
+not need a sink. LASER ([LIT-518](../literature.d/LIT-518.md)) is cited as the nearest spectral work,
 which decomposes weight matrices by their own SVD where this paper uses
 the unembedding's. The framing of the residual stream as a channel with
 differentiated subspaces is Elhage et al.'s (not in the record).
 
 Not cited and contemporaneous: Sun et al.'s massive activations
-(LIT-190), thirteen days later, which find large input-independent
+([LIT-190](../literature.d/LIT-190.md)), thirteen days later, which find large input-independent
 activations at the first token of LLaMA-2 acting as an attention bias. The
-quantization account of no-op heads (LIT-414), June 2023, is not cited
+quantization account of no-op heads ([LIT-414](../literature.d/LIT-414.md)), June 2023, is not cited
 either.
 
 ## Recommendations
@@ -200,34 +201,34 @@ either.
 
 ## Bearing on the record
 
-**THEORY-019 — evidence, at the level of mechanism.** That account says
+**[THEORY-019](../theory.d/THEORY-019.md) — evidence, at the level of mechanism.** That account says
 a softmax head with nothing to attend to sheds its mass on globally visible
 positions. This paper does not test the *why*; it restates it. It does
 show *how* LLaMA-2 builds the sink: one MLP at layer 3 (13B), 1 (7B) or 2
 and 8 (70B) writes a large vector into the BoS state, in the band the
 unembedding barely reads, and NLL depends on that vector and not on the
 same band elsewhere (the swap). That is an intervention on the model's
-activations, which THEORY-019's evidence lacks: its positional case
+activations, which [THEORY-019](../theory.d/THEORY-019.md)'s evidence lacks: its positional case
 is the linebreak substitution and the cache eviction, both on inputs. It
-also bears on THEORY-019's admission that it "does not explain why
+also bears on [THEORY-019](../theory.d/THEORY-019.md)'s admission that it "does not explain why
 four". This paper says BoS is "by far" the main sink in LLaMA-2, which
 suggests four is a property of streaming with RoPE-rotated caches rather
 than four sinks. That is a footnote observation, not a measurement.
 
-**LIT-190 — independent corroboration, not yet joined.** Two groups, two
+**[LIT-190](../literature.d/LIT-190.md) — independent corroboration, not yet joined.** Two groups, two
 weeks apart, found large, input-independent activations in LLaMA-2 that
 serve attention: Sun et al. at a few token positions, acting as an
 attention bias, and this paper at BoS, serving the sink. Sun et al. locate
 theirs at specific feature dimensions; this paper locates its vector in a
 spectral band. Both can hold at once, and neither paper checks it.
 
-**SOTA-134 — not moved.** No gated model is studied. The paper's
+**[SOTA-134](../practices.d/SOTA-134.md) — not moved.** No gated model is studied. The paper's
 evidence is that an ungated model depends on its sink, which is the
 practice's existing corollary ("a model without this gate needs its sinks
 protected"). It is now that corollary with an activation-level
 intervention behind it, on three LLaMA-2 sizes.
 
-**SOTA-317 — evidence from a different object.** That practice says not
+**[SOTA-317](../practices.d/SOTA-317.md) — evidence from a different object.** That practice says not
 to rank singular directions by magnitude when deciding what to discard,
 because the small end of a non-square matrix can carry function. Here the
 smallest 5% of the unembedding spectrum, used as a basis for activations,
@@ -235,42 +236,42 @@ carries the sink, and a filter that keeps it (Ω) beats one that drops it
 (Φ). It is not weight pruning: the matrices are unchanged and
 activations are projected. Read it as a second instrument reaching the
 practice's instruction, check the small end, not as a replication of
-LIT-517's result.
+[LIT-517](../literature.d/LIT-517.md)'s result.
 
-**THEORY-063 and LIT-526 — same spectrum, possible confound.** The
+**[THEORY-063](../theory.d/THEORY-063.md) and [LIT-526](../literature.d/LIT-526.md) — same spectrum, possible confound.** The
 right singular vectors of `W_u` are the eigenvectors of the uncentered
-second moment of the unembedding rows, which is the matrix LIT-526
-orders its spectrum by. THEORY-063 reports that contextual concept
+second moment of the unembedding rows, which is the matrix [LIT-526](../literature.d/LIT-526.md)
+orders its spectrum by. [THEORY-063](../theory.d/THEORY-063.md) reports that contextual concept
 directions concentrate in its low-variance tail. This paper finds, in the
 same family (LLaMA-2), that the tail holds a large input-independent sink
 vector on BoS and a raised U-dark share on heavily attended tokens. A
 difference-of-means direction built from states that include such tokens
 could pick up tail mass from the sink rather than from the concept.
-Whether LIT-526 excluded those positions was not checked here. That is
+Whether [LIT-526](../literature.d/LIT-526.md) excluded those positions was not checked here. That is
 a question for its note, not a refutation. It also adds a fourth case to
-THEORY-063's count of results in which the small end of a spectrum
+[THEORY-063](../theory.d/THEORY-063.md)'s count of results in which the small end of a spectrum
 carries more than its magnitude suggests, and this one is on the same
 matrix.
 
-**SOTA-378 and THEORY-090 — a caution for intermediate layers, not a
+**[SOTA-378](../practices.d/SOTA-378.md) and [THEORY-090](../theory.d/THEORY-090.md) — a caution for intermediate layers, not a
 contest.** Whitening by the inverse unembedding covariance amplifies the
 low-variance tail most. At the final layer this paper finds the sink
 vector already erased (§5), so the practice's stated domain, output space,
-is untouched. The extension that THEORY-090's `promote_when` asks for,
+is untouched. The extension that [THEORY-090](../theory.d/THEORY-090.md)'s `promote_when` asks for,
 intermediate layers, is exactly where the BoS state carries a large dark
 vector. An intermediate-layer test of whitened directions should exclude
 the first position or show that it does not matter. The practice's
 covariance is presumably centered and this paper's spectrum is not, so the
 tails are similar and not identical.
 
-**SOTA-343 — not moved.** It extends the logit lens and does not compare
+**[SOTA-343](../practices.d/SOTA-343.md) — not moved.** It extends the logit lens and does not compare
 with the tuned lens.
 
-**THEORY-117 — no bearing.** Its attention bars are the kind of token
+**[THEORY-117](../theory.d/THEORY-117.md) — no bearing.** Its attention bars are the kind of token
 the separator debate is about, but the paper does not say which tokens
 they are, and its result is that it cannot tell whether they are sinks.
 
-**THEORY-127 — consistent, not tested.** That account says removing a
+**[THEORY-127](../theory.d/THEORY-127.md) — consistent, not tested.** That account says removing a
 sink is harmful when nothing replaces it. This paper removes the sink
 from a model trained with one and NLL rises, which both accounts predict.
 No QK-norm model is studied.
@@ -303,10 +304,10 @@ model family.
 - Does filtering the U-dark band of the BoS state remove the attention to
   BoS, or only raise NLL? The paper's argument needs the first and
   measures the second
-- Are the U-dark BoS vector and LIT-190's massive activations the same
+- Are the U-dark BoS vector and [LIT-190](../literature.d/LIT-190.md)'s massive activations the same
   object? Project the massive-activation dimensions onto `V_u`
-- Does a model trained with an output gate (SOTA-134), a sink token or
-  softmax off-by-one (LIT-413) still use its dark band, and for what? This
+- Does a model trained with an output gate ([SOTA-134](../practices.d/SOTA-134.md)), a sink token or
+  softmax off-by-one ([LIT-413](../literature.d/LIT-413.md)) still use its dark band, and for what? This
   is the paper's own motivating hypothesis, global features kept out of
   the next-token prediction, which the sink displaced and nobody tested
 - Does Ω filtering at every layer at once keep NLL low, and at what

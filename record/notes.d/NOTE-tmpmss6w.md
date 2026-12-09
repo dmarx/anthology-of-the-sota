@@ -141,25 +141,25 @@ recorded under Assumptions and Key results.
 
 ## Connections
 
-The sliding window is cited to Longformer (LIT-033), which used it with
-per-token global attention rather than whole global layers. GQA is LIT-100.
-RMSNorm is cited to LIT-023. QK-norm is credited to Dehghani et al.
-(LIT-088), Wortsman et al. (LIT-155) and Chameleon (not in the record).
-Context extension follows positional interpolation (LIT-192). The
-distillation cites Hinton et al. (LIT-680) and on-policy distillation
+The sliding window is cited to Longformer ([LIT-033](../literature.d/LIT-033.md)), which used it with
+per-token global attention rather than whole global layers. GQA is [LIT-100](../literature.d/LIT-100.md).
+RMSNorm is cited to [LIT-023](../literature.d/LIT-023.md). QK-norm is credited to Dehghani et al.
+([LIT-088](../literature.d/LIT-088.md)), Wortsman et al. ([LIT-155](../literature.d/LIT-155.md)) and Chameleon (not in the record).
+Context extension follows positional interpolation ([LIT-192](../literature.d/LIT-192.md)). The
+distillation cites Hinton et al. ([LIT-680](../literature.d/LIT-680.md)) and on-policy distillation
 (Agarwal et al., not in the record). The vision encoder is SigLIP
-(LIT-605). The predecessors, Gemma (arXiv 2403.08295) and Gemma 2 (arXiv
-2408.00118), are being filed separately. Gemma 3n (LIT-545) and Gemma 4
-(LIT-tmp6ag2m) are the successors: Gemma 4 keeps 5:1 "following" Gemma 3
-and the same two RoPE bases, and adds p-RoPE (LIT-210) on the global
+([LIT-605](../literature.d/LIT-605.md)). The predecessors, Gemma (arXiv 2403.08295) and Gemma 2 (arXiv
+2408.00118), are being filed separately. Gemma 3n ([LIT-545](../literature.d/LIT-545.md)) and Gemma 4
+([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)) are the successors: Gemma 4 keeps 5:1 "following" Gemma 3
+and the same two RoPE bases, and adds p-RoPE ([LIT-210](../literature.d/LIT-210.md)) on the global
 layers.
 
 The same layout, one global layer to several windowed ones, is in RNoPE-SWA
-(LIT-208) and SWAN-GPT (LIT-209), both at 1:3 and both without RoPE on the
-global layers. LIT-208 ablated 1:1, 1:3 and 1:7 and found 1:3 best. It
+([LIT-208](../literature.d/LIT-208.md)) and SWAN-GPT ([LIT-209](../literature.d/LIT-209.md)), both at 1:3 and both without RoPE on the
+global layers. [LIT-208](../literature.d/LIT-208.md) ablated 1:1, 1:3 and 1:7 and found 1:3 best. It
 also found that a larger RoPE base in the local layers hurt, which Gemma 3
-avoids by keeping 10k there. Olmo 3 (LIT-130) uses 3:1 sliding-window
-layers with a 4K window. LIT-801 trained 26 7B models on identical data
+avoids by keeping 10k there. Olmo 3 ([LIT-130](../literature.d/LIT-130.md)) uses 3:1 sliding-window
+layers with a 4K window. [LIT-801](../literature.d/LIT-801.md) trained 26 7B models on identical data
 and found GQA with sliding windows costs long-context extension far more
 than either alone.
 
@@ -173,7 +173,7 @@ than either alone.
   much longer than the window
 - **R2** — Give the global and local layers separate RoPE bases: raise the
   global base for long context and keep the local base small. *Strength:*
-  weak. Not ablated here. LIT-208's local-base result supports the local
+  weak. Not ablated here. [LIT-208](../literature.d/LIT-208.md)'s local-base result supports the local
   half
 - **R3** — When reporting a KV-saving layout, report the cache for the
   shipped configuration and a long-context score against global attention.
@@ -182,49 +182,49 @@ than either alone.
 ## Bearing on the record
 
 **No practice in the record recommends the layout this paper ships.**
-SOTA-132 interleaves *linear* attention with global attention at 3:1, and
+[SOTA-132](../practices.d/SOTA-132.md) interleaves *linear* attention with global attention at 3:1, and
 its Sequence section says that Griffin and Samba put local attention in the
 minority layers, the reverse of its own layouts. Gemma 3 is a third
 arrangement, local attention in the majority and softmax throughout, and it
-is not a linear-attention hybrid, so it is no evidence for SOTA-132.
-SOTA-153 is about dropping positional encoding from the global layers of
+is not a linear-attention hybrid, so it is no evidence for [SOTA-132](../practices.d/SOTA-132.md).
+[SOTA-153](../practices.d/SOTA-153.md) is about dropping positional encoding from the global layers of
 such a hybrid. Gemma 3 keeps RoPE there with a base of 1M, so it is not an
-adopter. It does respect SOTA-153's main condition, that the local layers
-stay local: LIT-208 found a larger base on the windowed layers hurt, and
-Gemma 3 raises the base only on the global ones. SOTA-176 makes the window the only dial inside one layer and does
+adopter. It does respect [SOTA-153](../practices.d/SOTA-153.md)'s main condition, that the local layers
+stay local: [LIT-208](../literature.d/LIT-208.md) found a larger base on the windowed layers hurt, and
+Gemma 3 raises the base only on the global ones. [SOTA-176](../practices.d/SOTA-176.md) makes the window the only dial inside one layer and does
 not apply. The paper is the natural source for a practice on the
 sliding-window and global interleave itself. It is evidence for one, weak:
 ablated, but on validation perplexity at 2B and 9B, single runs.
 
-**SOTA-109's long-context condition** says GQA and sliding-window layers
+**[SOTA-109](../practices.d/SOTA-109.md)'s long-context condition** says GQA and sliding-window layers
 together "cost long context more than the sum of their parts", from
-LIT-801. Gemma 3 ships both, plus QK-norm and post-norm, the four features
-LIT-801 found costly, and extends from 32K to 128K. Its RULER at 128K (27B
+[LIT-801](../literature.d/LIT-801.md). Gemma 3 ships both, plus QK-norm and post-norm, the four features
+[LIT-801](../literature.d/LIT-801.md) found costly, and extends from 32K to 128K. Its RULER at 128K (27B
 PT 72.9, IT 66.0) has no comparison model, so it neither confirms nor
-contradicts LIT-801. It is adoption, and a reminder that LIT-801's windows
+contradicts [LIT-801](../literature.d/LIT-801.md). It is adoption, and a reminder that [LIT-801](../literature.d/LIT-801.md)'s windows
 were 4K at 3:1 with a 4K or 8K pretraining length, not 1,024 at 5:1 with
 32K.
 
-**SOTA-179** describes raising the RoPE base as "copied everywhere since"
+**[SOTA-179](../practices.d/SOTA-179.md)** describes raising the RoPE base as "copied everywhere since"
 Code Llama. Gemma 3 raises it only on the global layers and keeps 10k on
-the local ones. That is adoption of the base-raising SOTA-179 argues
-against, in a narrower form. SOTA-179 already records Gemma 4's
+the local ones. That is adoption of the base-raising [SOTA-179](../practices.d/SOTA-179.md) argues
+against, in a narrower form. [SOTA-179](../practices.d/SOTA-179.md) already records Gemma 4's
 combination of p-RoPE with the 1M base, and Gemma 3 is where that 1M
 global base first appears in the family.
 
-**SOTA-151** (rescale RoPE rather than fine-tune at length): Gemma 3 is an
-adopter. It interpolates by 8, the factor at which SOTA-151 says uniform
+**[SOTA-151](../practices.d/SOTA-151.md)** (rescale RoPE rather than fine-tune at length): Gemma 3 is an
+adopter. It interpolates by 8, the factor at which [SOTA-151](../practices.d/SOTA-151.md) says uniform
 interpolation "stalls ... even with fine-tuning", and Figure 7 shows its
-models degrading past 128K. That fits SOTA-151's case for YaRN without
-testing it. **SOTA-139** (extend the context in stages): adoption, 32K then
+models degrading past 128K. That fits [SOTA-151](../practices.d/SOTA-151.md)'s case for YaRN without
+testing it. **[SOTA-139](../practices.d/SOTA-139.md)** (extend the context in stages): adoption, 32K then
 128K, with no ablation.
 
-**SOTA-192** (QK-norm): adoption, replacing Gemma 2's soft-capping, with no
-ablation. LIT-801 reports QK-norm as the largest single cost to
+**[SOTA-192](../practices.d/SOTA-192.md)** (QK-norm): adoption, replacing Gemma 2's soft-capping, with no
+ablation. [LIT-801](../literature.d/LIT-801.md) reports QK-norm as the largest single cost to
 long-context extension, and Gemma 3 has it.
 
 **Distillation**: no practice in the record covers pretraining a language
-model by distillation. SOTA-420 is about classifiers. Figure 8 is one run
+model by distillation. [SOTA-420](../practices.d/SOTA-420.md) is about classifiers. Figure 8 is one run
 against the folk claim that a smaller teacher is better, and §5.4 gives
 no citation for that claim.
 
@@ -258,7 +258,7 @@ no citation for that claim.
 - Does 5:1 with 1,024 windows hold long-context retrieval against global
   attention at matched size and data? RULER at 128K for a global-only twin
   would answer it
-- How much of LIT-801's GQA-and-window cost applies at a 1,024 window and
+- How much of [LIT-801](../literature.d/LIT-801.md)'s GQA-and-window cost applies at a 1,024 window and
   5:1, with 32K pretraining?
 - What is the released 27B's KV cache in bf16 at 32K and 128K, and why does
   Table 3 differ from Figure 5?

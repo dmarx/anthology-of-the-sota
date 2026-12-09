@@ -8,10 +8,14 @@ consensus_note: >-
   Three labs ship it — DeepSeek-V3 and V4, Kimi K3, Qwen3-Next and Qwen3.8 —
   and each report names it as settled rather than arguing for it. Not
   `converged`: Olmo 3, Llama 3 and the Falcon line do not carry an MTP head,
-  and no adopter ablates it. The one other measurement, LIT-tmpgswbk's
-  Table 5 at 260M active parameters, is null for both MTP (loss 2.554 to
-  2.556) and DeepSeek-V3's sequential MTP (2.555), consistent with LIT-163's
-  finding that the benefit grows with size. DeepSeek-V4.1-Flash (LIT-tmpqqtcd) is the first
+  and no adopter ablates it. Two outside measurements exist.
+  LIT-tmpgswbk's Table 5 at 260M active parameters is null for both MTP
+  (loss 2.554 to 2.556) and DeepSeek-V3's sequential MTP (2.555).
+  LIT-tmp0vi0r ran DeepSeek-style MTP (K = 3) against a next-token baseline
+  at four dense sizes from 167M to 1.2B, one run each: MTP had worse
+  in-domain perplexity at every size and a lower zero-shot average below
+  1.2B, level at 1.2B (56.80 against 56.75). Both fit LIT-163's finding
+  that the benefit grows with size. DeepSeek-V4.1-Flash (LIT-tmpqqtcd) is the first
   adopter in the record to drop it: it omits MTP from backbone pretraining
   and drafts with a separately trained module, and gives no reason.
 title: 'Train with auxiliary multi-token-prediction heads alongside next-token prediction'
@@ -37,7 +41,7 @@ implementations: []
 summary: >-
   Gloeckle et al. (2024), [LIT-163](../literature.d/LIT-163.md) — predict the next n tokens through n
   independent heads on a shared trunk, as an auxiliary task rather than a
-  replacement. No training-time overhead, the benefit grows with model size
+  replacement. No training-time overhead for its parallel heads, the benefit grows with model size
   and survives multi-epoch training, and the extra heads are a draft model
   you already trained.
 ---
@@ -62,8 +66,10 @@ Two properties, and both are the kind that usually fail:
 - **It survives multi-epoch training**, which is where auxiliary supervision
   normally stops paying.
 
-Reported at no overhead in training time, for code and natural language
-alike; strongest on generative benchmarks, with 13B models solving 12% more
+Reported at no overhead in training time for its parallel heads, for
+code and natural language alike (DeepSeek-style sequential heads, K = 3,
+cost 26% more matmul FLOPs per token and 21% lower throughput than
+next-token training at 1.2B in LIT-tmp0vi0r's Table 5); strongest on generative benchmarks, with 13B models solving 12% more
 HumanEval and 17% more MBPP than comparable next-token models. Small
 algorithmic tasks suggest the mechanism: multi-token prediction favours
 induction heads.

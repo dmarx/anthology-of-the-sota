@@ -15,6 +15,7 @@ summary: >-
   full at arXiv v3, appendices included.
 ---
 
+<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-294, SOTA-326, SOTA-417, SOTA-418, SOTA-421, THEORY-090, THEORY-108 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-tmprugf1: Compute Optimal Tokenization
 
 Read in full from the arXiv v3 PDF (20 November 2026, the TMLR version)
@@ -125,7 +126,7 @@ it (SuperBPE, BLT at 8–12) costs loss at equal compute.
 | id | claim | strength | support |
 |---|---|---|---|
 | C1 | The compute-optimal ratio of training bytes to non-embedding parameters is about constant across compression rates | moderate–strong | β = 0.479 [0.458, 0.500] latent over 6 rates and 9 budgets, 0.446 [0.387, 0.506] subword over 5. Single runs per point, fixed hyperparameters, one corpus |
-| C2 | On English web text that ratio is about 60 | moderate | Figure 3, Tables 3 and 8 (58.8–62.1) at 1e20. One corpus and evaluation set. Fixed learning rate, a design THEORY-108 says can move allocation exponents |
+| C2 | On English web text that ratio is about 60 | moderate | Figure 3, Tables 3 and 8 (58.8–62.1) at 1e20. One corpus and evaluation set. Fixed learning rate, a design [THEORY-108](../theory.d/THEORY-108.md) says can move allocation exponents |
 | C3 | At fixed compute there is an optimal compression rate, and too high and too low both cost loss | strong for latent, moderate for subword | Table 10: T = 4 lowest at every budget, T = 1 and T = 12 clearly worse. Table 2: SuperBPE worse than BPE at every budget, characters far worse |
 | C4 | The optimal compression rate falls as compute grows | weak | Fitted δ > 0 in both families, CIs exclude zero. No latent grid point shows it. Subword pointwise differences about 0.001 BPB, single runs. Latent and subword δ disagree fourfold |
 | C5 | The trends found with BLT hold for subword tokenizers | moderate for C1, weak for C4 | Same sign of β and δ, different δ. Table 8's subword T* of 5.36 is put down to a poor fit at the character end |
@@ -152,23 +153,23 @@ it (SuperBPE, BLT at 8–12) costs loss at equal compute.
 
 ## Connections
 
-It extends Chinchilla (LIT-068): the equal scaling of parameters and
+It extends Chinchilla ([LIT-068](../literature.d/LIT-068.md)): the equal scaling of parameters and
 data reappears (α near 0.5), and the paper states that the 20 tokens per
 parameter "holds only under compression rate specific to a BPE
-tokenizer". It cites Kaplan et al. (LIT-028), and Pearce and Song
-(LIT-688) and Porian et al. (LIT-690) for the point that whether
+tokenizer". It cites Kaplan et al. ([LIT-028](../literature.d/LIT-028.md)), and Pearce and Song
+([LIT-688](../literature.d/LIT-688.md)) and Porian et al. ([LIT-690](../literature.d/LIT-690.md)) for the point that whether
 embeddings are counted is one cause of the Kaplan–Chinchilla gap. That
 is why its allocation law counts only non-embedding parameters while
 counting all compute. Its comparison partner is Tao et al.'s
-vocabulary scaling law (ARXIV-2407.13623, being filed alongside this
+vocabulary scaling law ([ARXIV-2407.13623](https://arxiv.org/abs/2407.13623), being filed alongside this
 note), which found that larger models want larger vocabularies.
 Appendix E puts the disagreement down to vocabulary cost growing with
 compression in Tao et al.'s design, to BPE reaching only T of about 3 to
-4.5, and to evaluation context matched in tokens. H-Net (LIT-679) is
+4.5, and to evaluation context matched in tokens. H-Net ([LIT-679](../literature.d/LIT-679.md)) is
 cited as one of the hierarchical models that "can surpass" subword
 models with enough compute. The paper's instrument, the Byte Latent
-Transformer (ARXIV-2412.09871), from the same group, is not in the
-record. SuperBPE (ARXIV-2503.13423) is not in the record either.
+Transformer ([ARXIV-2412.09871](https://arxiv.org/abs/2412.09871)), from the same group, is not in the
+record. SuperBPE ([ARXIV-2503.13423](https://arxiv.org/abs/2503.13423)) is not in the record either.
 
 ## Recommendations
 
@@ -192,16 +193,16 @@ record. SuperBPE (ARXIV-2503.13423) is not in the record either.
 
 ## Bearing on the record
 
-**SOTA-096 (`num_tokens ~ 20 * num_params`): evidence that the exponent
+**[SOTA-096](../practices.d/SOTA-096.md) (`num_tokens ~ 20 * num_params`): evidence that the exponent
 holds, and a correction of the unit.** The allocation exponent is
 reproduced a third time (α = 0.475 latent, 0.501 subword), beside
-LIT-068 and LIT-690. The paper also shows the ratio is in tokens of a
+[LIT-068](../literature.d/LIT-068.md) and [LIT-690](../literature.d/LIT-690.md). The paper also shows the ratio is in tokens of a
 particular tokenizer. At compression T it is about 60/T tokens per
 non-embedding parameter on this corpus: about 13 at BPE's 4.57. The
 practice's body says nothing about the tokenizer. That is incomplete,
 not wrong.
 
-**SOTA-007 (BPE): evidence on the trade its body describes.** The body
+**[SOTA-007](../practices.d/SOTA-007.md) (BPE): evidence on the trade its body describes.** The body
 says larger vocabularies buy shorter sequences and pay in embedding
 size. This paper separates compression from vocabulary cost and finds an
 interior optimum in compression. Llama 3's 128k BPE at 4.57 sits just
@@ -209,50 +210,50 @@ above it on English. SuperBPE's 6.16 is worse at every budget. Masked BPE
 at 3.71 is marginally better at 2e21. It does not contest BPE. Its
 subword results are all BPE variants, characters, and SuperBPE.
 
-**SOTA-418 (two-stage H-Net over BPE): evidence of a second kind.**
+**[SOTA-418](../practices.d/SOTA-418.md) (two-stage H-Net over BPE): evidence of a second kind.**
 Tables 2 and 10 give a modified BLT and BPE scored alike at the same
 budgets. BLT trails by 0.039 BPB at 1e19 and by 0.002 at 2e21. The gap
 shrinks at every step. This is a single-stage, entropy-patched hierarchy
 without hash embeddings, from a different group (Meta, not H-Net's), at
-up to 2e21 FLOPs, single runs. It does not test SOTA-418's two-stage
+up to 2e21 FLOPs, single runs. It does not test [SOTA-418](../practices.d/SOTA-418.md)'s two-stage
 recipe. It does falsify the consensus note's "The record holds no other
 byte-level or tokenizer-free model", and it is consistent with
 "hierarchical, given enough compute".
 
-**SOTA-293 and the non-embedding convention: evidence for the reason
+**[SOTA-293](../practices.d/SOTA-293.md) and the non-embedding convention: evidence for the reason
 given in its last paragraph.** The allocation law is fitted on
 non-embedding parameters because that is what transfers across
 tokenizers. Table 6 shows why it matters at the small end: the
 non-embedding network is 27% of a 25M-global BPE model's compute and 93%
 at 6.4B. Appendix F.1 says ρ* is steadiest above 1e20, where the global
-module dominates. Neither contradicts SOTA-293, which is about reporting
+module dominates. Neither contradicts [SOTA-293](../practices.d/SOTA-293.md), which is about reporting
 size, not fitting laws.
 
-**THEORY-108 and SOTA-421: a caveat on this paper, from the record.** The
+**[THEORY-108](../theory.d/THEORY-108.md) and [SOTA-421](../practices.d/SOTA-421.md): a caveat on this paper, from the record.** The
 learning rate and batch are fixed across all sizes, one of the three
-causes THEORY-108 holds responsible for about 0.1 of exponent drift
+causes [THEORY-108](../theory.d/THEORY-108.md) holds responsible for about 0.1 of exponent drift
 each. Compute is counted exactly, so the head-FLOPs cause does not apply.
 Warmup is not reported. The constancy of ρ* across compression is a
 within-setup comparison and is less exposed than the value 60 or α.
 
 **Embeddings and vocabulary (the questions this batch reads for).** The
-paper does not test tying, so it has no bearing on LIT-711's untied
-embeddings, on Gemma's tied 256k table (LIT-tmpdxc9g, NOTE-tmpsdu92) or
-on the tied-embedding case LIT-606 and THEORY-090 use. It does not vary
+paper does not test tying, so it has no bearing on [LIT-711](../literature.d/LIT-711.md)'s untied
+embeddings, on Gemma's tied 256k table ([LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md), [NOTE-tmpsdu92](NOTE-tmpsdu92.md)) or
+on the tied-embedding case [LIT-606](../literature.d/LIT-606.md) and [THEORY-090](../theory.d/THEORY-090.md) use. It does not vary
 vocabulary size at fixed compression. Its one comparison close to that,
 characters (148k) against bytes (256) in Appendix F.5, is a figure with
 no numbers, and says only that the large table costs more at small
 compute. So its sentence on vocabulary size (C8) is not evidence for a
-vocabulary-size practice. LIT-119 (32k, tied), LIT-681 (Cramming),
-SOTA-125 and LIT-545 are untouched. BLT's hash n-gram embeddings, the
-family SOTA-326's n-gram memory belongs to, were removed here for a
-reason of experimental control and never measured, so SOTA-326 is
+vocabulary-size practice. [LIT-119](../literature.d/LIT-119.md) (32k, tied), [LIT-681](../literature.d/LIT-681.md) (Cramming),
+[SOTA-125](../practices.d/SOTA-125.md) and [LIT-545](../literature.d/LIT-545.md) are untouched. BLT's hash n-gram embeddings, the
+family [SOTA-326](../practices.d/SOTA-326.md)'s n-gram memory belongs to, were removed here for a
+reason of experimental control and never measured, so [SOTA-326](../practices.d/SOTA-326.md) is
 untouched too.
 
-**SOTA-417 (filter by tokenizer compression) and SOTA-294 (fit the
-tokenizer to a narrow corpus):** no bearing. SOTA-417's threshold is
+**[SOTA-417](../practices.d/SOTA-417.md) (filter by tokenizer compression) and [SOTA-294](../practices.d/SOTA-294.md) (fit the
+tokenizer to a narrow corpus):** no bearing. [SOTA-417](../practices.d/SOTA-417.md)'s threshold is
 about documents under one tokenizer, and this paper about the tokenizer's
-rate on a whole corpus. SOTA-305's rule for image tokenizers, compare
+rate on a whole corpus. [SOTA-305](../practices.d/SOTA-305.md)'s rule for image tokenizers, compare
 only at equal rate, is the image analogue of this paper's evaluation at
 matched bytes.
 
@@ -281,7 +282,7 @@ matched bytes.
 ## Open questions
 
 - Does ρ* ≈ 60 survive per-size learning-rate and batch tuning, the
-  protocol SOTA-421 recommends?
+  protocol [SOTA-421](../practices.d/SOTA-421.md) recommends?
 - At fixed compression, what does vocabulary size alone do? Masked BPE
   with the unused embedding rows actually removed would answer that
 - Does the falling T* appear in measured grid points at 1e22 and beyond,

@@ -33,7 +33,7 @@ keywords:
 implementations:
 - github.com/facebookresearch/MobileLLM
 summary: >-
-  Liu et al. (2024), ARXIV-2402.14905. Four design choices for 125M and 350M
+  Liu et al. (2024), [ARXIV-2402.14905](https://arxiv.org/abs/2402.14905). Four design choices for 125M and 350M
   decoders (SwiGLU, deep and thin, tied input and output embeddings, GQA),
   each added in turn at 0.25T tokens and scored once on an eight-task
   zero-shot average, plus a repeated-block layer sharing. Tying saves 16.4M of
@@ -48,9 +48,9 @@ summary: >-
 # LIT-tmpq7bt1: MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases
 
 Liu, Zhao, Iandola, Lai, Tian, Fedorov, Xiong, Chang, Shi, Krishnamoorthi,
-Lai and Chandra (2024), Meta, ARXIV-2402.14905, submitted 22 February 2024.
+Lai and Chandra (2024), Meta, [ARXIV-2402.14905](https://arxiv.org/abs/2402.14905), submitted 22 February 2024.
 ICML 2024. Pretraining code on GitHub. Read in full at arXiv v2 (27 June
-2024): NOTE-tmpld4h3.
+2024): [NOTE-tmpld4h3](../notes.d/NOTE-tmpld4h3.md).
 
 ## Key takeaways
 
@@ -144,13 +144,13 @@ and gaps of 0.2 to 0.6 points where neighbouring configurations in its own
 tables move by 0.5. What it shows at 125M is that tying is close to free, and
 at 350M that it costs 0.6 unless the saving is spent, which was not shown.
 
-**The depth claim needs its denominator** (DP-010). The paper sets its result
-against Kaplan et al. (LIT-028), who found shape matters little once
+**The depth claim needs its denominator** ([DP-010](../../docs/design-principles.md#dp-10)). The paper sets its result
+against Kaplan et al. ([LIT-028](LIT-028.md)), who found shape matters little once
 *non-embedding* parameters are fixed. MobileLLM fixes all-in parameters with
 untied embeddings, so a deeper, thinner model is also a model with more
 non-embedding parameters, and the paper does not separate the two. The
-direction agrees with Tay et al.'s DeepNarrow (LIT-052) and with Falcon-H1-Tiny
-(LIT-119). This sweep adds no throughput measurement, and its gains stop
+direction agrees with Tay et al.'s DeepNarrow ([LIT-052](LIT-052.md)) and with Falcon-H1-Tiny
+([LIT-119](LIT-119.md)). This sweep adds no throughput measurement, and its gains stop
 around 24 to 32 layers.
 
 **The abstract's sentences against the body.** "Contrary to prevailing belief

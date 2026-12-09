@@ -15,6 +15,7 @@ summary: >-
   metric is fully tokenizer-agnostic. Read in full, appendices included.
 ---
 
+<!-- inactive-ok-file: SOTA-208, SOTA-293, SOTA-294, SOTA-417, SOTA-418, THEORY-090, THEORY-126 — Proposed/Superseded; cited as related work, its status noted where it bears -->
 # NOTE-tmpjizjv: Tokenizer Myths and Where To Find Them
 
 Read in full from the arXiv v1 PDF (3 November 2026) as extracted text: six
@@ -186,17 +187,17 @@ that principle costs P3. Myth #1 is a counterexample to the compensation
 Delétang et al. expected between fewer symbols and a larger alphabet.
 Paloma had already said byte normalization only partly corrects for
 vocabulary. The paper quotes eight sources calling BPB tokenizer-agnostic,
-among them the Pile (LIT-426), BLT (ARXIV-2412.09871), SuperBPE
-(ARXIV-2503.13423) and Limisiewicz et al. (ARXIV-2605.01188). It lists the
-H-Net paper (LIT-679) among the byte-level models compared with subword
+among them the Pile ([LIT-426](../literature.d/LIT-426.md)), BLT ([ARXIV-2412.09871](https://arxiv.org/abs/2412.09871)), SuperBPE
+([ARXIV-2503.13423](https://arxiv.org/abs/2503.13423)) and Limisiewicz et al. ([ARXIV-2605.01188](https://arxiv.org/abs/2605.01188)). It lists the
+H-Net paper ([LIT-679](../literature.d/LIT-679.md)) among the byte-level models compared with subword
 baselines in bits per byte. The decomposition of Eq. 6 continues the
 first author's line on metrics that hide or create structure:
-LIT-471 showed that a discontinuous metric can manufacture emergence from
+[LIT-471](../literature.d/LIT-471.md) showed that a discontinuous metric can manufacture emergence from
 smooth per-token improvement. This paper shows the converse case: a
 continuous code length can move with no change in what a task reads. The
-µP family of Appendix H is LIT-148, LIT-548, LIT-149 and LIT-150. Gopher
-(LIT-617) is cited for using BPB against models with other tokenizers.
-ARXIV-2501.16975 is cited once, for lower loss with larger input
+µP family of Appendix H is [LIT-148](../literature.d/LIT-148.md), [LIT-548](../literature.d/LIT-548.md), [LIT-149](../literature.d/LIT-149.md) and [LIT-150](../literature.d/LIT-150.md). Gopher
+([LIT-617](../literature.d/LIT-617.md)) is cited for using BPB against models with other tokenizers.
+[ARXIV-2501.16975](https://arxiv.org/abs/2501.16975) is cited once, for lower loss with larger input
 vocabularies, and its comparison unit is not examined.
 
 ## Recommendations
@@ -223,7 +224,7 @@ vocabularies, and its comparison unit is not examined.
 
 ## Bearing on the record
 
-**SOTA-418 — incomplete, not contradicted.** Its third instruction rests
+**[SOTA-418](../practices.d/SOTA-418.md) — incomplete, not contradicted.** Its third instruction rests
 in part on "0.715 against 0.730 bits/byte at 1.3B FLOPs" between H-Net and a
 GPT-2 BPE Transformer, and it describes the arms as matched in bytes per
 batch and FLOPs per byte. By C1 those two pairs do not start level. A
@@ -238,23 +239,23 @@ against 55.5) is a task score and is untouched. The practice should say
 its bits-per-byte margin is not a tokenizer-neutral quantity, and should
 put the weight on the downstream average. Contradiction of the margin
 would need the head start measured at the end of training, which this
-paper does not do. SOTA-007's sentence that H-Net "beats" BPE with two
-stages cites SOTA-418 and inherits the same qualification.
+paper does not do. [SOTA-007](../practices.d/SOTA-007.md)'s sentence that H-Net "beats" BPE with two
+stages cites [SOTA-418](../practices.d/SOTA-418.md) and inherits the same qualification.
 
-**SOTA-294 — supported in its reasoning.** It defends judging
+**[SOTA-294](../practices.d/SOTA-294.md) — supported in its reasoning.** It defends judging
 SimpleStories by a model judge rather than perplexity because "a smaller
 vocabulary changes what perplexity even means". This paper gives the exact
 reason (Eqs. 3 and 5) and shows that bits per byte does not escape it
 either. It is evidence for the caution, and not for the practice's claim,
 which this paper does not test.
 
-**SOTA-007 — its vocabulary-size trade is untouched.** "Larger means
+**[SOTA-007](../practices.d/SOTA-007.md) — its vocabulary-size trade is untouched.** "Larger means
 shorter sequences ... and a larger embedding and output layer" is a cost
 statement and stands. This paper offers no evidence on which size is
 better. It removes two ways of deciding, BPB and L_u, and undermines the
 evidence for one published law.
 
-**SOTA-200 and THEORY-040 — consistent, with one condition to add if
+**[SOTA-200](../practices.d/SOTA-200.md) and [THEORY-040](../theory.d/THEORY-040.md) — consistent, with one condition to add if
 they are ever applied across tokenizers.** Both recommend rescoring under
 a continuous metric or proper scoring rule to see whether emergence is
 real. Eq. 6 shows the converse failure: a code length on the correct
@@ -262,33 +263,33 @@ answer can move with nothing that accuracy reads. In the record's cases
 the rescoring is within one model family's tokenizer, so nothing changes.
 Across tokenizers, the decision term is the proper score to use (R3).
 
-**SOTA-417 — not affected.** Its threshold is a tokens-per-character
+**[SOTA-417](../practices.d/SOTA-417.md) — not affected.** Its threshold is a tokens-per-character
 ratio under one tokenizer, and the practice already says it must be
 re-derived for each tokenizer.
 
 **Same-tokenizer BPB comparisons in the record are not affected.** The
-BPB figures in SOTA-132, SOTA-135, SOTA-208, LIT-162, LIT-799 and
-THEORY-126 compare architectures under one tokenizer. N_τ/B is then common
+BPB figures in [SOTA-132](../practices.d/SOTA-132.md), [SOTA-135](../practices.d/SOTA-135.md), [SOTA-208](../practices.d/SOTA-208.md), [LIT-162](../literature.d/LIT-162.md), [LIT-799](../literature.d/LIT-799.md) and
+[THEORY-126](../theory.d/THEORY-126.md) compare architectures under one tokenizer. N_τ/B is then common
 to both arms and the head start cancels. The paper's critique is about
 comparisons across tokenizers.
 
 **Embeddings and vocabulary (the questions open in the record).** The
 paper does not test tying. Its only contact is Appendix H's assumption of
 an untied readout, under which initial logits are independent across
-tokens. It does not bear on LIT-711, LIT-681 or THEORY-090's Gemma-2B case.
+tokens. It does not bear on [LIT-711](../literature.d/LIT-711.md), [LIT-681](../literature.d/LIT-681.md) or [THEORY-090](../theory.d/THEORY-090.md)'s Gemma-2B case.
 On vocabulary size its trained-model data (TokEval, 64K–200K) counts
 embedding parameters and lets them vary from 0.98B to 1.60B. That matches
 neither parameters nor compute, so it cannot set a size, and the paper
-does not try. It bears on SOTA-293 only indirectly: it is one more case
+does not try. It bears on [SOTA-293](../practices.d/SOTA-293.md) only indirectly: it is one more case
 where the vocabulary changes the parameter count by more than half
 (0.98B to 1.60B at fixed layers). It is not a tiny-model case. Tao et al.'s
-vocabulary law (ARXIV-2407.13623) is filed alongside this paper. Its
+vocabulary law ([ARXIV-2407.13623](https://arxiv.org/abs/2407.13623)) is filed alongside this paper. Its
 correlation evidence and its downstream test are both weakened here (C7,
-C9, C10). The paper names it and Limisiewicz et al. (ARXIV-2605.01188) as
+C9, C10). The paper names it and Limisiewicz et al. ([ARXIV-2605.01188](https://arxiv.org/abs/2605.01188)) as
 reaching opposite prescriptions, with no explanation from either.
 
 **Kind of evidence.** Contradiction, of claims in sources rather than of
-any practice: the Pile's stated invariance (LIT-426), and Tao et al.'s
+any practice: the Pile's stated invariance ([LIT-426](../literature.d/LIT-426.md)), and Tao et al.'s
 fit and test. Evidence, by algebra and exact counting, for an evaluation
 practice the record does not yet hold (R1). No adoption.
 
@@ -317,7 +318,7 @@ practice the record does not yet hold (R1). No adoption.
 
 - How large is the tokenizer's share of a BPB gap at the end of training?
   Measuring BPB minus the untrained reference's BPB on a tokenizer sweep
-  with compute matched would answer it, and would say whether SOTA-418's
+  with compute matched would answer it, and would say whether [SOTA-418](../practices.d/SOTA-418.md)'s
   0.015 bits-per-byte margin means anything
 - Does the decision term's advantage over code length (C5) hold on
   TokSuite, and on generative benchmarks where the rendering term is not
@@ -325,5 +326,5 @@ practice the record does not yet hold (R1). No adoption.
 - What vocabulary size wins downstream when parameters including
   embeddings, or compute, are held fixed and several seeds are run? This
   paper argues no loss-based metric can answer that alone
-- Why do ARXIV-2407.13623 and ARXIV-2605.01188 reach opposite
+- Why do [ARXIV-2407.13623](https://arxiv.org/abs/2407.13623) and [ARXIV-2605.01188](https://arxiv.org/abs/2605.01188) reach opposite
   prescriptions? This paper raises the question and leaves it open

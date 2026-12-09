@@ -21,7 +21,7 @@ keywords:
 - 'vocabulary scaling laws'
 implementations: []
 summary: >-
-  Schaeffer and Koyejo (2026), ARXIV-2611.04215. Bits per byte is not
+  Schaeffer and Koyejo (2026), [ARXIV-2611.04215](https://arxiv.org/abs/2611.04215). Bits per byte is not
   neutral across tokenizers. For a uniform (untrained) model it equals
   tokens per byte times log V, which on English web text with BPE is lowest
   at V = 24,114 (3.24 against 3.93 at 2^20). That is computed exactly from
@@ -35,11 +35,12 @@ summary: >-
   0.057 within model size. The units-error refit is unreleased.
 ---
 
+<!-- inactive-ok-file: SOTA-418 — Proposed; cited as related work, its status noted where it bears -->
 # LIT-tmps8wjj: Tokenizer Myths and Where To Find Them
 
-Rylan Schaeffer and Sanmi Koyejo (2026), Stanford, ARXIV-2611.04215,
+Rylan Schaeffer and Sanmi Koyejo (2026), Stanford, [ARXIV-2611.04215](https://arxiv.org/abs/2611.04215),
 submitted 3 November 2026. A preprint. The reanalysis code is described as
-"will be released". Read in full: NOTE-tmpjizjv.
+"will be released". Read in full: [NOTE-tmpjizjv](../notes.d/NOTE-tmpjizjv.md).
 
 ## Key takeaways
 
@@ -51,7 +52,7 @@ submitted 3 November 2026. A preprint. The reanalysis code is described as
   on French, 504 on Hindi and 117,360 on Russian, and on Chinese there is
   none up to 2^20. SuperBPE (t = 2^18) scores below BPE at every size above
   t, by 1.74 BPB at 1.05M. The released 200K BPE and SuperBPE tokenizers of
-  ARXIV-2503.13423 differ by 0.88 BPB at initialization. Every BPE point is
+  [ARXIV-2503.13423](https://arxiv.org/abs/2503.13423) differ by 0.88 BPB at initialization. Every BPE point is
   an exact token count, not a fit (Appendix B)
 - **The untrained models are uniform distributions, not networks.**
   Appendix H argues that a µP-style random initialization is close to
@@ -67,7 +68,7 @@ submitted 3 November 2026. A preprint. The reanalysis code is described as
   0.2295 at every V while BPB moves from 4.34 to 10.00. On answer text, BPB
   is lowest between 8K and 39K across five benchmarks and accuracy is flat
 - **On trained models the correlation is weak, and the comparison is not
-  controlled for size.** TokEval's std-1B runs (ARXIV-2608.18062): one
+  controlled for size.** TokEval's std-1B runs ([ARXIV-2608.18062](https://arxiv.org/abs/2608.18062)): one
   24-layer, width-1,536 network trained with 85 tokenizers on the same
   documents in the same order. The vocabulary (64K–200K) moves the
   parameter count from 0.98B to 1.60B and the token count from 9.0B to
@@ -102,7 +103,7 @@ submitted 3 November 2026. A preprint. The reanalysis code is described as
   probabilities only. A rendering term is unavoidable in BPB on generative
   benchmarks
 - **Myth #3: tokenizer-agnostic metrics agree.** The unigram-normalized loss
-  L_u of Roh et al. and Tao et al. (ARXIV-2407.13623) equals bytes per token
+  L_u of Roh et al. and Tao et al. ([ARXIV-2407.13623](https://arxiv.org/abs/2407.13623)) equals bytes per token
   times the gap between the model's BPB and its unigram model's BPB (Eq. 8),
   so a per-token denominator returns. Tao et al.'s r = 0.989 between L_u and
   bits per character pools six model sizes (33M–1.13B non-vocabulary
@@ -132,7 +133,7 @@ submitted 3 November 2026. A preprint. The reanalysis code is described as
   models. For a fixed architecture it needs the class to contain the copy
   model. A fixed k-byte block tokenizer gives exactly 8 bits per byte for
   every k, so the head start comes from a vocabulary learned from data
-- **Discussion**: ARXIV-2407.13623 and ARXIV-2605.01188 reach "opposing
+- **Discussion**: [ARXIV-2407.13623](https://arxiv.org/abs/2407.13623) and [ARXIV-2605.01188](https://arxiv.org/abs/2605.01188) reach "opposing
   prescriptions" for scaling vocabulary size, and neither explains why. The
   closing claim that intelligence is discrimination rather than compression
   far from the data distribution is a conjecture, and no experiment tests it
@@ -145,7 +146,7 @@ are scored. Two of its three myths are settled by algebra and by exact
 token counts. Only the trained-model half of Myth #2 and the reanalysis of
 Myth #3 depend on data, and both use other groups' released runs.
 
-**What the abstract compresses** (DP-010). "BPB prefers some tokenizers" is
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "BPB prefers some tokenizers" is
 shown at initialization, and the paper itself calls the 24K location "a
 stress test of the metric rather than a recommendation". How much of a
 trained model's BPB gap is the head start is never measured. "Correlates
@@ -154,13 +155,13 @@ counts move with the tokenizer, on scores close to their noise floor, and
 on in-domain text. The held-out BPB the reply proposed tracks GSM8K at
 −0.65, and that number is in Appendix F.
 
-**What it bears on in the record.** SOTA-418 rests part of its case on
+**What it bears on in the record.** [SOTA-418](../practices.d/SOTA-418.md) rests part of its case on
 bits per byte across a byte-level model and a GPT-2 BPE Transformer (0.715
 against 0.730), which is the comparison Myth #1 says starts unequal.
-SOTA-418's downstream average (58.2 against 55.5) is not affected. The
-paper cites the H-Net paper, LIT-679, among the byte-level models that compare
-with subword baselines in bits per byte. It quotes the Pile, LIT-426, for the
+[SOTA-418](../practices.d/SOTA-418.md)'s downstream average (58.2 against 55.5) is not affected. The
+paper cites the H-Net paper, [LIT-679](LIT-679.md), among the byte-level models that compare
+with subword baselines in bits per byte. It quotes the Pile, [LIT-426](LIT-426.md), for the
 claim that bits per byte is invariant to tokenization, which is the folk
 wisdom of Myth #1. No practice in the record sets vocabulary size, and this
 paper supplies none. What it does is remove two ways of choosing one, BPB
-and L_u, and the evidence behind the law of ARXIV-2407.13623.
+and L_u, and the evidence behind the law of [ARXIV-2407.13623](https://arxiv.org/abs/2407.13623).

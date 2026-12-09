@@ -27,7 +27,7 @@ compared_against:
 - LIT-604
 - LIT-603
 summary: >-
-  Press and Wolf (2016), ARXIV-1608.05859. Set the input embedding equal to
+  Press and Wolf (2016), [ARXIV-1608.05859](https://arxiv.org/abs/1608.05859). Set the input embedding equal to
   the output (softmax) matrix of a word-level LSTM language model. On Penn
   Treebank, against the Zaremba et al. models at their own hyperparameters,
   test perplexity falls from 78.4 to 74.3 for the 2×1500 dropout model
@@ -43,7 +43,7 @@ summary: >-
 
 # LIT-tmpu262a: Using the Output Embedding to Improve Language Models
 
-Press and Wolf (2016), Tel-Aviv University, ARXIV-1608.05859, submitted
+Press and Wolf (2016), Tel-Aviv University, [ARXIV-1608.05859](https://arxiv.org/abs/1608.05859), submitted
 20 August 2016. Read here at v3 (21 February 2017), the EACL 2017 version.
 Developed concurrently with Inan, Khosravi and Socher (arXiv 1611.01462),
 who reached the same tie from a different argument and are not in the
@@ -109,7 +109,7 @@ record.
 embeddings, at the scale where it was measured.** Every comparison holds
 the architecture, data and hyperparameters fixed and changes only the tie,
 which is more than the model reports in the record that adopt it do
-(DP-005). It is also small: the largest language model is 66M parameters,
+([DP-005](../../docs/design-principles.md#dp-5)). It is also small: the largest language model is 66M parameters,
 all of them recurrent and word-level, on PTB, text8, BBC and IMDB, and
 each arm is one run with no variance reported. The hyperparameters are
 Zaremba et al.'s, tuned for the untied model, which if anything
@@ -117,9 +117,9 @@ handicaps the tied one. Parameters are not matched. The tied model is
 always smaller and the comparison is at equal compute and equal tokens.
 Embedding parameters are counted in every size the paper reports, and the
 tie is what moves them: by the difference in Table 6, the small PTB model's
-softmax matrix is 2.0M of its 4.65M parameters, 43% of the model. Read in full: NOTE-tmpg1oqz.
+softmax matrix is 2.0M of its 4.65M parameters, 43% of the model. Read in full: [NOTE-tmpg1oqz](../notes.d/NOTE-tmpg1oqz.md).
 
-**What the abstract compresses** (DP-010). "A significant reduction in
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "A significant reduction in
 perplexity" is not tested for significance and rests on single runs. The
 "variety of neural network language models" is three LSTM-family models on
 PTB, and on the other three datasets only the small unregularized one,
@@ -131,7 +131,7 @@ test BLEU. "Less than half" holds only for three-way tying, which needs a
 joint subword vocabulary with most of its entries shared.
 
 **It compares the tie against word2vec's choice not to tie.** The
-skip-gram model of Mikolov et al. (LIT-604, LIT-603) keeps separate input
+skip-gram model of Mikolov et al. ([LIT-604](LIT-604.md), [LIT-603](LIT-603.md)) keeps separate input
 and output vectors and returns the input ones. Training it tied on text8
 cuts every word-similarity score (Table 2), confirming Goldberg and Levy's
 argument that skip-gram needs two matrices, while the LSTM language model

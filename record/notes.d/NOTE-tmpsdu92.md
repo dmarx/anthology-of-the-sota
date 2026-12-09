@@ -14,6 +14,7 @@ summary: >-
   Read in full at arXiv v4, appendix included.
 ---
 
+<!-- inactive-ok-file: SOTA-tmp2dktx, SOTA-tmpcglct — Proposed; cited as related work, its status noted where it bears -->
 <!-- inactive-ok-file: LIT-848 — Deferred, named for the evaluation it supplies -->
 <!-- inactive-ok-file: SOTA-023 — Superseded, named as the predecessor the comparison is about -->
 <!-- inactive-ok-file: SOTA-024 — Superseded, named as the predecessor the comparison is about -->
@@ -256,13 +257,17 @@ by a model report. Neither practice moves.
 for or against tying input and output embeddings. That is a [DP-007](../../docs/design-principles.md#dp-7) gap.
 Shipped models differ (Gemma ties, LLaMA-2 does not), and no document in
 the record argues either way. Gemma's reason is size. At 2B, untying
-would add 525M parameters to 2.51B, about 21%. The record's only
-measurement near it points the other way. [LIT-711](../literature.d/LIT-711.md) lists untied embeddings
-among the small changes that helped, in a 223M encoder-decoder. Gemma is
-not evidence for filing either direction.
+would add 525M parameters to 2.51B, about 21%. Gemma is not evidence for
+filing either direction. Since this note was written the record has filed
+the practice, [SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md), from controlled comparisons at 350M and
+below. [LIT-711](../literature.d/LIT-711.md)'s "untied embeddings", which this note first read as
+pointing the other way, untie the encoder from the decoder: in its
+Table 1, keeping the decoder's input and output tied was the best arm.
 
 **The 256k vocabulary — no practice, and one reporting practice.** No
-practice in the record sets vocabulary size. The paper's own justification
+practice in the record set vocabulary size when this note was written.
+[SOTA-tmp2dktx](../practices.d/SOTA-tmp2dktx.md), filed since, is Proposed and contested; it puts a
+compute-optimal model of 3B non-vocabulary parameters near 40K. The paper's own justification
 does not fit its own model. The Table 2 caption says the vocabulary is
 large because Gemini's "is designed to work on large quantities of
 languages". The data is "primarily-English" and the models are not

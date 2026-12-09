@@ -179,7 +179,13 @@ not argue against it.
 **It does not establish n-gram memory against the alternatives.** The
 report compares table placements and table sizes with each other and
 against no table. It does not compare against the same parameters spent on
-width, depth or a larger unigram vocabulary.
+width, depth or a larger unigram vocabulary. The one comparison against a
+larger dense backbone is [LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md)'s, with a gateless table at the
+input: a 400M model with a 12.8M-row table is level in loss with a 1B
+baseline at 400B tokens. That matches tokens, not parameters, and is loss
+only. On OLMoE at 1.3B and 7B total, the same table on top lowers loss by
+0.08 and raises the downstream average by 1.4 and 0.7 points, single
+runs.
 
 ## Known implementations
 

@@ -30,7 +30,7 @@ compared_against:
 - LIT-160
 - LIT-tmpco7id
 summary: >-
-  Huang et al. (ByteDance Seed, 2025), ARXIV-2501.16975, ICML 2025. Keeps
+  Huang et al. (ByteDance Seed, 2025), [ARXIV-2501.16975](https://arxiv.org/abs/2501.16975), ICML 2025. Keeps
   the tokenizer and the output vocabulary, and adds to the input embedding
   the sum of hashed 2- and 3-gram embeddings from tables of up to 12.8M
   rows. Single runs, tokens and FLOPs matched, total parameters not: on
@@ -47,7 +47,7 @@ summary: >-
 # LIT-tmpgswbk: Over-Tokenized Transformer: Vocabulary is Generally Worth Scaling
 
 Huang, Zhu, Wu, Zeng, Wang, Min and Zhou, ByteDance Seed (2025) —
-ARXIV-2501.16975, submitted 28 January 2025, v2 23 May 2025, published at
+[ARXIV-2501.16975](https://arxiv.org/abs/2501.16975), submitted 28 January 2025, v2 23 May 2025, published at
 ICML 2025 (PMLR 267). No code release is named.
 
 ## Key takeaways
@@ -115,13 +115,13 @@ ICML 2025 (PMLR 267). No code release is named.
 ## Standing in the anthology
 
 **Filed as the earliest n-gram input-memory paper in the record, and the
-one that frames it as vocabulary.** Engram (LIT-tmpco7id) names
+one that frames it as vocabulary.** Engram ([LIT-tmpco7id](LIT-tmpco7id.md)) names
 OverEncoding as the n-gram embedding work before it. Its §3.2 ran
 OverEncoding as the baseline for adding memory on top of a fixed 3B MoE,
 and found it gained less than Engram from the same number of table
 parameters. That comparison is Engram's, not this paper's. The Qwen report
-LIT-152 credits the n-gram generalization of lookup memory to this paper
-among others. The design differences that matter for SOTA-326 are that OE
+[LIT-152](LIT-152.md) credits the n-gram generalization of lookup memory to this paper
+among others. The design differences that matter for [SOTA-326](../practices.d/SOTA-326.md) are that OE
 has no gate and is read at the input, before the first layer, where Engram
 and Qwen read a gated table at layer 2.
 
@@ -136,15 +136,15 @@ with the original Transformer to align with the tied weight design". It does
 not say whether the OLMo2 and OLMoE baselines tie.
 
 **The baselines and the MTP arms.** The dense runs keep OLMo 2's training
-configuration (LIT-154) with the architecture resized to 151M, 400M and
+configuration ([LIT-154](LIT-154.md)) with the architecture resized to 151M, 400M and
 1B, and compare OE against those rebuilt baselines rather than against
-released checkpoints. Table 5 ran MTP (LIT-163) and DeepSeek-V3's
-sequential MTP (LIT-160) on OLMoE-1.3B at 500B tokens: neither moved loss
-or the downstream average at that size, which fits LIT-163's own
+released checkpoints. Table 5 ran MTP ([LIT-163](LIT-163.md)) and DeepSeek-V3's
+sequential MTP ([LIT-160](LIT-160.md)) on OLMoE-1.3B at 500B tokens: neither moved loss
+or the downstream average at that size, which fits [LIT-163](LIT-163.md)'s own
 finding that MTP's benefit grows with model size. Sequential MTP stacked on OE
 added 1.3 points of average.
 
-**What the abstract omits** (DP-010). "Comparable to double-sized
+**What the abstract omits** ([DP-010](../../docs/design-principles.md#dp-10)). "Comparable to double-sized
 baselines with no additional cost" counts cost in FLOPs. The OE model holds
 billions more parameters than the baseline it matches, training throughput
 falls 4.6–8.3%, and batch-1 decode falls 7%. "Regardless of model size" is
@@ -153,4 +153,4 @@ true of loss on five models. On MoE the downstream gain halves from 1.3B to
 to learn for smaller models", has only the synthetic grammar behind it.
 Every comparison is a single run, and no seeds or error bars are reported.
 
-Read in full — NOTE-tmp5isgj.
+Read in full — [NOTE-tmp5isgj](../notes.d/NOTE-tmp5isgj.md).

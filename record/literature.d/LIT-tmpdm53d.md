@@ -31,7 +31,7 @@ extends:
 compared_against:
 - LIT-668
 summary: >-
-  Chung, Févry, Tsai, Johnson and Ruder (2020), ARXIV-2010.12821, ICLR 2021.
+  Chung, Févry, Tsai, Johnson and Ruder (2020), [ARXIV-2010.12821](https://arxiv.org/abs/2010.12821), ICLR 2021.
   Encoder-only MLM, mBERT architecture (12 layers, d = 768, 120k vocabulary,
   177M parameters, 26B Wikipedia tokens), one pre-training run per arm and
   three fine-tuning runs averaged on XTREME dev sets. Untying at equal width
@@ -44,10 +44,11 @@ summary: >-
   layers beating it.
 ---
 
+<!-- inactive-ok-file: SOTA-293 — Proposed; cited as related work, its status noted where it bears -->
 # LIT-tmpdm53d: Rethinking Embedding Coupling in Pre-trained Language Models
 
 Chung, Févry, Tsai, Johnson and Ruder (2020), Google Research and DeepMind,
-ARXIV-2010.12821. Submitted 24 October 2020. The record read arXiv v1, marked
+[ARXIV-2010.12821](https://arxiv.org/abs/2010.12821). Submitted 24 October 2020. The record read arXiv v1, marked
 "Preprint. Under review". The paper appeared at ICLR 2021, and that version
 was not compared with v1. The paper promises to release the RemBERT
 checkpoint and code (§5).
@@ -114,9 +115,9 @@ checkpoint and code (§5).
 **Filed as the record's only controlled measurement of embedding tying and
 of embedding width in a transformer pre-trained for transfer**, and
 filed for the coordinated reading on tying and vocabulary size. It extends
-LIT-670, the BERT paper. Its baseline is the multilingual BERT model released
+[LIT-670](LIT-670.md), the BERT paper. Its baseline is the multilingual BERT model released
 with BERT, rebuilt (12 layers, d = 768, coupled 120k embeddings), and
-RemBERT is that model rebalanced. It is compared against LIT-668, ALBERT,
+RemBERT is that model rebalanced. It is compared against [LIT-668](LIT-668.md), ALBERT,
 directly: Appendix A.5 runs ALBERT's factorized embedding, a shared 128-wide
 embedding projected to the hidden width, on the multilingual baseline and
 finds XNLI falls 2.6 points, where ALBERT reported 0.8 on English MNLI with
@@ -125,7 +126,7 @@ a 30k vocabulary. The paper's own fix is to factorize only the input side.
 **What it measures on tying, and what it does not.** The tying result is one
 pair of runs: untied at equal width is +0.4 on average, mixed across tasks,
 at a cost of 92M pre-training parameters. That is weak evidence for untying,
-in the same direction as LIT-711's encoder-decoder result. It is not the
+in the same direction as [LIT-711](LIT-711.md)'s encoder-decoder result. It is not the
 paper's subject. The paper's subject is that untying frees the two widths,
 and its gains come from shrinking the input table and widening the
 discarded output table. Neither move has a decoder-only reading, because a
@@ -139,7 +140,7 @@ motivates the work, and Table 12's 0.8 against 2.6 contrast puts two
 vocabularies in different papers, models and tasks side by side. Neither is
 a vocabulary-size result.
 
-**What the abstract and conclusion compress** (DP-010). "Input embeddings
+**What the abstract and conclusion compress** ([DP-010](../../docs/design-principles.md#dp-10)). "Input embeddings
 can be safely reduced" holds only after the saved parameters are spent: on
 its own, the reduction costs 2.1 points (Table 6). "Dramatically better
 performance … with the same number of parameters during fine-tuning" is
@@ -147,7 +148,7 @@ parameter-matched and not compute-matched. The 77M moved out of an
 embedding lookup, which costs no FLOPs, and into eleven Transformer layers,
 which do. Appendix A.1 argues parameter count is the right efficiency
 measure because performance rises with it. A lookup table and a layer are
-not the same kind of parameter. SOTA-293 asks tiny-model reports to count
+not the same kind of parameter. [SOTA-293](../practices.d/SOTA-293.md) asks tiny-model reports to count
 embedding parameters, because leaving them out hides most of the model.
 This paper shows the all-in count misleading the other way: 177M and 178M
 all-in, with 77M of the first in a lookup table, are not the same model in

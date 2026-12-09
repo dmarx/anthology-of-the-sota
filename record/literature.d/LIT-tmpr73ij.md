@@ -28,7 +28,7 @@ implementations:
 extends:
 - LIT-068
 summary: >-
-  Limisiewicz et al. (2026, TMLR), ARXIV-2605.01188. 988 latent-tokenized
+  Limisiewicz et al. (2026, TMLR), [ARXIV-2605.01188](https://arxiv.org/abs/2605.01188). 988 latent-tokenized
   (BLT, without its hash embeddings) and 320 subword models, 25M to 6.4B
   non-embedding parameters, at budgets from 5e18 to 2e21 FLOPs, one run per grid point,
   learning rate and batch fixed across sizes. On English (DCLM, scored in
@@ -43,11 +43,12 @@ summary: >-
   never varied at fixed compression.
 ---
 
+<!-- inactive-ok-file: SOTA-418, SOTA-421, THEORY-108 — Proposed; cited as related work, its status noted where it bears -->
 # LIT-tmpr73ij: Compute Optimal Tokenization
 
 Limisiewicz, Pagnoni, Iyer, Lewis, Mehta, Liu, Li, Ghosh and Zettlemoyer
 (2026), FAIR at Meta and the University of Washington,
-ARXIV-2605.01188. First submitted 2 May 2026. Read at v3 (20 November
+[ARXIV-2605.01188](https://arxiv.org/abs/2605.01188). First submitted 2 May 2026. Read at v3 (20 November
 2026), the version accepted at Transactions on Machine Learning Research.
 Code is public.
 
@@ -118,16 +119,16 @@ Code is public.
 ## Standing in the anthology
 
 **Filed as the record's measurement of what a tokenizer's compression
-does to compute-optimal training.** It extends LIT-068: Chinchilla's
+does to compute-optimal training.** It extends [LIT-068](LIT-068.md): Chinchilla's
 equal scaling of data and parameters holds here (α = 0.475 latent, 0.501
 subword), and the paper's change is to measure the data in bytes. Its
 evidence is that tokens per parameter move with compression and bytes
 per parameter do not. So Chinchilla's roughly 20 tokens per parameter
-(SOTA-096) is a fact about Chinchilla's tokenizer. This paper puts the
+([SOTA-096](../practices.d/SOTA-096.md)) is a fact about Chinchilla's tokenizer. This paper puts the
 compression-free form at about 60 bytes per non-embedding parameter on
-English web text. Read in full: NOTE-tmprugf1.
+English web text. Read in full: [NOTE-tmprugf1](../notes.d/NOTE-tmprugf1.md).
 
-**What the abstract compresses** (DP-010). "The optimal compression rate
+**What the abstract compresses** ([DP-010](../../docs/design-principles.md#dp-10)). "The optimal compression rate
 ... decreases with compute" is a fitted trend. No grid point shows it for
 the latent models, where T = 4 wins everywhere. For the subword models
 the authors write that the claim "rests on the statistically confirmed
@@ -149,16 +150,16 @@ trails by 0.039 at 1e19, 0.014 at 1e20 and 0.002 at 2e21. The gap closes
 steadily as compute grows. The paper never sets the two tables side by
 side. It is single runs, and it is a BLT without the hash embeddings the
 original relied on. It is the record's second hierarchical byte-level
-model compared with BPE at matched compute, beside H-Net (LIT-679,
-SOTA-418).
+model compared with BPE at matched compute, beside H-Net ([LIT-679](LIT-679.md),
+[SOTA-418](../practices.d/SOTA-418.md)).
 
 **Hyperparameters were fixed across sizes**, and the authors say so
-(§7.2). THEORY-108 holds that fixed hyperparameters, a warmup longer than
+(§7.2). [THEORY-108](../theory.d/THEORY-108.md) holds that fixed hyperparameters, a warmup longer than
 a small model's run and uncounted head compute move a fitted allocation
 exponent by about 0.1 each. This paper counts head compute exactly, so
 only the first applies. The comparison across compression rates is made
 inside one shared setup, which protects the constancy of ρ* better than
-its value. SOTA-421 recommends against this design.
+its value. [SOTA-421](../practices.d/SOTA-421.md) recommends against this design.
 
-**Byte Latent Transformer** (Pagnoni et al. 2025, ARXIV-2412.09871), the
+**Byte Latent Transformer** (Pagnoni et al. 2025, [ARXIV-2412.09871](https://arxiv.org/abs/2412.09871)), the
 paper's instrument and from the same group, is not in the record.

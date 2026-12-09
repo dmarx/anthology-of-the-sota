@@ -103,3 +103,11 @@ smallness, not to abolish the other count.
 **Nobody has surveyed the field.** The evidence that this is a live problem
 is two papers in this record using opposite conventions, and one citation.
 That is enough to recommend the fix and not enough to say how often it bites.
+
+The all-in count alone can also hide what moved. Chung et al.
+([LIT-tmpdm53d](../literature.d/LIT-tmpdm53d.md)) compare 178M against 177M all-in, but the larger model
+moved 77M parameters out of a lookup table into eleven more layers, about
+twice the per-token compute. MobileLLM ([LIT-tmpq7bt1](../literature.d/LIT-tmpq7bt1.md)) holds all-in size
+fixed across a depth sweep, so depth and non-embedding size rise
+together. When parameters move between embedding tables and layers,
+report the non-embedding count or the compute beside the all-in one.

@@ -14,6 +14,7 @@ summary: >-
   repeat-count table. Read in full at arXiv v2, appendix included.
 ---
 
+<!-- inactive-ok-file: SOTA-125, SOTA-190, SOTA-293, SOTA-294, SOTA-322, SOTA-326, SOTA-403, SOTA-417, SOTA-419, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-tmpld4h3: MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases
 
 Read in full from the arXiv v2 PDF (27 June 2024, the ICML 2024 version) as
@@ -160,12 +161,12 @@ and against Kaplan et al., which is the part its design does not isolate.
 
 Embedding sharing is attributed to OPT (Zhang et al., 2022), not in the
 record. Press and Wolf's original tying paper is not cited. GQA is Ainslie
-et al. (LIT-100), used here to save parameters rather than KV cache. SwiGLU
-is from the GLU variants paper (LIT-030), cited via Dauphin et al. The depth
-claim is set against Kaplan et al. (LIT-028). The paper does not cite Tay et
-al. (LIT-052), whose DeepNarrow result says the same thing on T5. The
+et al. ([LIT-100](../literature.d/LIT-100.md)), used here to save parameters rather than KV cache. SwiGLU
+is from the GLU variants paper ([LIT-030](../literature.d/LIT-030.md)), cited via Dauphin et al. The depth
+claim is set against Kaplan et al. ([LIT-028](../literature.d/LIT-028.md)). The paper does not cite Tay et
+al. ([LIT-052](../literature.d/LIT-052.md)), whose DeepNarrow result says the same thing on T5. The
 weight-sharing related work cites Subformer and the sliced recursive
-transformer and not ALBERT (LIT-668) or the Universal Transformer.
+transformer and not ALBERT ([LIT-668](../literature.d/LIT-668.md)) or the Universal Transformer.
 MobileLLM-R1, a later reasoning model from the same group, is mentioned in
 the record's curation journal and not filed.
 
@@ -192,80 +193,80 @@ the record's curation journal and not filed.
 
 **Tied embeddings: evidence, and the first controlled measurement the record
 holds on a decoder.** The record has no practice on tying, which
-NOTE-tmpsdu92 calls a DP-007 gap. This paper is a source for one, at weak
+[NOTE-tmpsdu92](NOTE-tmpsdu92.md) calls a [DP-007](../../docs/design-principles.md#dp-7) gap. This paper is a source for one, at weak
 strength: −0.2 at 125M and −0.6 at 350M at equal shape, recovered at 125M
-by two layers. It is not contradiction of LIT-711, whose untied-embeddings
-row is a 223M encoder-decoder and, by NOTE-367's reading, unties the encoder
-from the decoder rather than input from output. LIT-711's summary sentence
+by two layers. It is not contradiction of [LIT-711](../literature.d/LIT-711.md), whose untied-embeddings
+row is a 223M encoder-decoder and, by [NOTE-367](NOTE-367.md)'s reading, unties the encoder
+from the decoder rather than input from output. [LIT-711](../literature.d/LIT-711.md)'s summary sentence
 lists "untied embeddings" among the changes that helped without saying which
-tying, and a reader will take it as this question. Cramming (LIT-681) found
+tying, and a reader will take it as this question. Cramming ([LIT-681](../literature.d/LIT-681.md)) found
 untied embeddings did not help a BERT-style model at a one-day budget, the
-same direction as this paper. Gemma 1 (LIT-tmpdxc9g) ties a 256k vocabulary
-at 2B "to reduce model size" and ablates nothing: adoption (DP-005). This
+same direction as this paper. Gemma 1 ([LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md)) ties a 256k vocabulary
+at 2B "to reduce model size" and ablates nothing: adoption ([DP-005](../../docs/design-principles.md#dp-5)). This
 paper does not reach Gemma's case. Its vocabulary is 32k, and at 2B a
-256k-entry tied table is about a fifth of the model. Falcon-H1-Tiny (LIT-119)
+256k-entry tied table is about a fifth of the model. Falcon-H1-Tiny ([LIT-119](../literature.d/LIT-119.md))
 ties a 32k vocabulary at 90M, close to this paper's setting, without an
-ablation. LIT-606 and THEORY-090 use Gemma-2B as their tied-embedding case
+ablation. [LIT-606](../literature.d/LIT-606.md) and [THEORY-090](../theory.d/THEORY-090.md) use Gemma-2B as their tied-embedding case
 for a geometry argument. Nothing here bears on that.
 
 **Vocabulary size: no evidence.** The vocabulary is fixed at 32k throughout.
 The paper says only that at 125M two untied 32k tables are over 20% of the
-model and in LLaMA-7B 3.7%. No tokenizer practice moves (SOTA-007, SOTA-294,
-SOTA-417).
+model and in LLaMA-7B 3.7%. No tokenizer practice moves ([SOTA-007](../practices.d/SOTA-007.md), [SOTA-294](../practices.d/SOTA-294.md),
+[SOTA-417](../practices.d/SOTA-417.md)).
 
-**SOTA-293** (count embedding parameters in a tiny model's size): this paper
-counts them, all-in, and states it. That is the convention SOTA-293 asks for.
-It is also a demonstration of the condition SOTA-293 states, that
+**[SOTA-293](../practices.d/SOTA-293.md)** (count embedding parameters in a tiny model's size): this paper
+counts them, all-in, and states it. That is the convention [SOTA-293](../practices.d/SOTA-293.md) asks for.
+It is also a demonstration of the condition [SOTA-293](../practices.d/SOTA-293.md) states, that
 non-embedding parameters are the comparable figure for analysis. MobileLLM
 counts all-in for the depth sweep too, and that is what lets depth and
 non-embedding size rise together. It is a second group following the
-convention, the case SOTA-293's promote_when names, though it does not argue
+convention, the case [SOTA-293](../practices.d/SOTA-293.md)'s promote_when names, though it does not argue
 for it.
 
-**SOTA-190** (increase depth first): corroboration of the direction from a
+**[SOTA-190](../practices.d/SOTA-190.md)** (increase depth first): corroboration of the direction from a
 third group, decoder-only at 125M and 350M, single runs and no throughput.
 It does not meet promote_when, which asks for a scale where model parallelism
 binds. Two cautions for any revision: the gain flattens past about 24 to 32
-layers (49.4 at 24 layers, 48.9 at 28, 49.8 at 32 at 350M), as LIT-711's
+layers (49.4 at 24 layers, 48.9 at 28, 49.8 at 32 at 350M), as [LIT-711](../literature.d/LIT-711.md)'s
 sweep did past 18; and the sweep fixes all-in parameters, so part of what it
 credits to depth may be non-embedding capacity. The paper's own appendix
 says the optimum is "near 30 layers", not "deeper is better".
 
-**SOTA-125** (depth and SSM width before MLP width at a tiny budget): the
+**[SOTA-125](../practices.d/SOTA-125.md)** (depth and SSM width before MLP width at a tiny budget): the
 depth half gains an outside group at a second tiny scale. promote_when asks
 for the trade "run on a hybrid from another group, or at a second tiny
 scale". This is a pure transformer at 125M and 350M, so it answers the
-second clause for the depth half only, and the SSM half is untouched. The 50-layer throughput cost SOTA-125 records has a counterpart
+second clause for the depth half only, and the SSM half is untouched. The 50-layer throughput cost [SOTA-125](../practices.d/SOTA-125.md) records has a counterpart
 here only for the shared variant, where Table 7 measures 60 effective layers
 at 2.6% more execution time than 30.
 
-**SOTA-322** (trade heads for depth): this paper goes the other way at fixed
+**[SOTA-322](../practices.d/SOTA-322.md)** (trade heads for depth): this paper goes the other way at fixed
 size, more depth and fewer heads, because head dimension is held at 64. Table
-13 is the nearest thing to SOTA-322's axis. At fixed depth and width, 16
+13 is the nearest thing to [SOTA-322](../practices.d/SOTA-322.md)'s axis. At fixed depth and width, 16
 heads beat 32 and 8 at both sizes. That is a peak, not a monotone gain from
-more heads. It is a different design from SOTA-322's (head dimension falls
+more heads. It is a different design from [SOTA-322](../practices.d/SOTA-322.md)'s (head dimension falls
 there), so it is weak counter-evidence on a language model and does not
-settle the contradiction SOTA-322 records with SOTA-190.
+settle the contradiction [SOTA-322](../practices.d/SOTA-322.md) records with [SOTA-190](../practices.d/SOTA-190.md).
 
-**SOTA-109** (prefer GQA): evidence that GQA costs little at small scale too,
+**[SOTA-109](../practices.d/SOTA-109.md)** (prefer GQA): evidence that GQA costs little at small scale too,
 measured as parameters rather than cache. 4 KV heads matched 16 at 125M and
 lost 0.2 at 350M, on 8- and 15-layer models. The ratio between 1 and 16 KV
 heads is not monotone in its table. Nothing here bears on long context, which
-is SOTA-109's condition.
+is [SOTA-109](../practices.d/SOTA-109.md)'s condition.
 
-**SOTA-403** (share attention, not the feed-forward): different question,
-and a positive result for sharing where LIT-711 found sharing costs quality.
+**[SOTA-403](../practices.d/SOTA-403.md)** (share attention, not the feed-forward): different question,
+and a positive result for sharing where [LIT-711](../literature.d/LIT-711.md) found sharing costs quality.
 MobileLLM shares whole blocks, attention and feed-forward together, and does
 not split them. Its comparison is at equal parameters with twice the compute,
-where LIT-711's was at equal shape with fewer parameters, so the two do not
-conflict. SOTA-403's consensus note says nothing shipped at current scale shares
+where [LIT-711](../literature.d/LIT-711.md)'s was at equal shape with fewer parameters, so the two do not
+conflict. [SOTA-403](../practices.d/SOTA-403.md)'s consensus note says nothing shipped at current scale shares
 layers. MobileLLM-LS is a published model family that does, at 125M and
 350M, whole blocks. That is not current scale, and this note did not check
-whether the -LS checkpoints were released; the paper releases code. SOTA-419, which allows an architecture change under fixed compute
+whether the -LS checkpoints were released; the paper releases code. [SOTA-419](../practices.d/SOTA-419.md), which allows an architecture change under fixed compute
 only where it cuts step time, is the opposite budget from this one: here
 weights are scarce and compute is not.
 
-**SOTA-326 and LIT-545** (embedding tables as cheap memory): no bearing.
+**[SOTA-326](../practices.d/SOTA-326.md) and [LIT-545](../literature.d/LIT-545.md)** (embedding tables as cheap memory): no bearing.
 Both add token-indexed parameters because they are cheap to store off
 accelerator. This paper removes them because on a phone the weight bytes are
 the constraint.

@@ -13,6 +13,7 @@ summary: >-
   rests on a synthetic grammar. Read in full at arXiv v2, appendix included.
 ---
 
+<!-- inactive-ok-file: SOTA-293 — Proposed; cited as related work, its status noted where it bears -->
 <!-- inactive-ok-file: SOTA-326, SOTA-tmpeitjy, THEORY-tmpyj4as — Proposed. The n-gram memory practices and the theory this reading is set against; nothing here depends on their being adopted -->
 
 # NOTE-tmp5isgj: Over-Tokenized Transformer: Vocabulary is Generally Worth Scaling
@@ -166,14 +167,14 @@ one in the backward pass (§3.3).
 Built on hashed n-gram embeddings for RNNs (Huang et al., 2021) and
 N-Grammer (Roy et al., 2022), neither in the record. Motivated by Tao et
 al., arXiv 2407.13623, on scaling vocabulary with model size, which is
-being filed beside this note. The dense baselines follow OLMo 2 (LIT-154).
+being filed beside this note. The dense baselines follow OLMo 2 ([LIT-154](../literature.d/LIT-154.md)).
 The MoE baselines follow OLMoE (not in the record). The MTP arms are
-Gloeckle et al. (LIT-163) and DeepSeek-V3 (LIT-160). BLT is acknowledged as
-concurrent work using n-gram hash embeddings on bytes. Engram (LIT-tmpco7id)
+Gloeckle et al. ([LIT-163](../literature.d/LIT-163.md)) and DeepSeek-V3 ([LIT-160](../literature.d/LIT-160.md)). BLT is acknowledged as
+concurrent work using n-gram hash embeddings on bytes. Engram ([LIT-tmpco7id](../literature.d/LIT-tmpco7id.md))
 is the next design in the line: it adds a context-aware gate and a
 convolution, reads the table at layer 2 instead of the input, and in its
 §3.2 runs OverEncoding as the baseline for memory added on top of a fixed
-MoE. The Qwen3.8-Next report (LIT-152) cites this paper among the sources
+MoE. The Qwen3.8-Next report ([LIT-152](../literature.d/LIT-152.md)) cites this paper among the sources
 of n-gram lookup memory.
 
 ## Recommendations
@@ -196,24 +197,24 @@ of n-gram lookup memory.
 
 ## Bearing on the record
 
-**SOTA-326 — evidence for the "on top" form, and none on the contest.**
-SOTA-326 says to add n-gram memory as one early table, on top of the
+**[SOTA-326](../practices.d/SOTA-326.md) — evidence for the "on top" form, and none on the contest.**
+[SOTA-326](../practices.d/SOTA-326.md) says to add n-gram memory as one early table, on top of the
 expert budget. OE on OLMoE is that shape: one read, at the input, with the
 expert set unchanged. The table lowered loss by about 0.08 at both MoE
 sizes. That is evidence for adding the table on top, from a third group,
 with a design that has no gate. It does not test the second instruction's
-alternative, because no experts were removed. It bears on SOTA-326's
+alternative, because no experts were removed. It bears on [SOTA-326](../practices.d/SOTA-326.md)'s
 warning that loss overstates the gain: on OLMoE-1.3B loss fell 0.082 and
 the downstream average rose 1.4 points, and at 7B loss fell 0.076 and the
 average rose 0.7. The authors read that as overlap between expert and
-table sparsity, which is the same reading that runs through SOTA-326's
+table sparsity, which is the same reading that runs through [SOTA-326](../practices.d/SOTA-326.md)'s
 second instruction, and they do not test it. On placement it says nothing
 directly: OE is read before layer 1 and no other depth was tried. Engram's
 §3.2 found OverEncoding gained less than Engram from the same memory, which
-fits SOTA-326's choice of layer 2 over the input but is confounded with
+fits [SOTA-326](../practices.d/SOTA-326.md)'s choice of layer 2 over the input but is confounded with
 Engram's gate.
 
-It also falsifies a sentence in SOTA-326. "It does not compare against the
+It also falsifies a sentence in [SOTA-326](../practices.d/SOTA-326.md). "It does not compare against the
 same parameters spent on width, depth or a larger unigram vocabulary" is
 true of the Qwen report, and the record now holds a paper that does a
 version of the first two. Figure 1 compares OE against larger dense
@@ -221,13 +222,13 @@ backbones: a 400M model with a 12.8M-row table is level in loss with a 1B
 baseline. That comparison matches tokens, not parameters or FLOPs, and is
 loss only.
 
-**SOTA-tmpeitjy — no evidence.** No expert-for-table trade is run. The
+**[SOTA-tmpeitjy](../practices.d/SOTA-tmpeitjy.md) — no evidence.** No expert-for-table trade is run. The
 diminishing downstream gain on MoE is compatible with either side of the
 contest. Adding 13.1B on top of a 1.3B MoE is far beyond the 20–25% share
-SOTA-tmpeitjy recommends, and no paper has run that share against an
+[SOTA-tmpeitjy](../practices.d/SOTA-tmpeitjy.md) recommends, and no paper has run that share against an
 equally large table on top.
 
-**THEORY-tmpyj4as — a rival account, not a test.** The paper's own
+**[THEORY-tmpyj4as](../theory.d/THEORY-tmpyj4as.md) — a rival account, not a test.** The paper's own
 explanation (§3.1) is that a larger input vocabulary "enhances the
 representational capacity of the feature mapping". That is capacity at
 the input, not depth freed above it. Nothing here measures either. Three
@@ -237,47 +238,47 @@ parameters, which the theory would predict. A 2-gram table without the
 1-gram embedding is worse than none (Table 3), which a pure assembly
 account does not obviously predict. And the in-house gains are largest on
 knowledge benchmarks (TriviaQA +9.3, C-Eval +7.0), which fits the
-stored-knowledge reading THEORY-tmpyj4as names as its alternative at least
+stored-knowledge reading [THEORY-tmpyj4as](../theory.d/THEORY-tmpyj4as.md) names as its alternative at least
 as well as it fits depth. So this is a second, untested mechanism, not
 evidence for or against the depth account.
 
-**LIT-152 and LIT-tmpco7id — the design they inherit.** Both papers'
+**[LIT-152](../literature.d/LIT-152.md) and [LIT-tmpco7id](../literature.d/LIT-tmpco7id.md) — the design they inherit.** Both papers'
 n-gram memory descends from this line. The difference that matters is the
 gate: OE sums ungated lookups at the input, and Engram (taken up by Qwen)
 gates them on a contextual hidden state at layer 2. Engram's §3.2 is the
 only comparison of the two, and it is Engram's measurement.
 
-**SOTA-162 — a second measurement of MTP, null at small scale.**
-SOTA-162's consensus note says no adopter ablates MTP, "so what the record
+**[SOTA-162](../practices.d/SOTA-162.md) — a second measurement of MTP, null at small scale.**
+[SOTA-162](../practices.d/SOTA-162.md)'s consensus note says no adopter ablates MTP, "so what the record
 has is wide adoption without a second measurement". This paper is not an
 adopter, but it is a second measurement: at OLMoE-1.3B (260M active, 500B
 tokens) neither MTP nor DeepSeek-V3's sequential MTP moved loss or
-downstream. That is consistent with LIT-163's finding that the benefit
+downstream. That is consistent with [LIT-163](../literature.d/LIT-163.md)'s finding that the benefit
 grows with size. Stacked on OE, sequential MTP added 1.3 points of
 average. One run each.
 
-**SOTA-007 — the cost sentence is incomplete.** SOTA-007 says a larger
+**[SOTA-007](../practices.d/SOTA-007.md) — the cost sentence is incomplete.** [SOTA-007](../practices.d/SOTA-007.md) says a larger
 vocabulary means "a larger embedding and output layer whose cost is paid on
 every token". That is true of the output layer. The input embedding is a
 lookup, and its per-token compute does not grow with its size, which is
 the premise of this paper (Table 8: +0.38% FLOPs for a 250-fold larger
 input vocabulary). Its cost is memory.
 
-**SOTA-293 — an instance at the other end.** SOTA-293 asks tiny-model
+**[SOTA-293](../practices.d/SOTA-293.md) — an instance at the other end.** [SOTA-293](../practices.d/SOTA-293.md) asks tiny-model
 reports to count embedding parameters. This paper's Figure 1 plots against
 "dense parameters" and leaves out tables that are most of the model,
 while Table 1 prints them. It is not a tiny-model report and does not meet
-SOTA-293's `promote_when`, but it is the same ambiguity at 151M to 1B: a
+[SOTA-293](../practices.d/SOTA-293.md)'s `promote_when`, but it is the same ambiguity at 151M to 1B: a
 "400M" OE model holds several billion parameters.
 
-**Tying and vocabulary size (LIT-711, LIT-tmpdxc9g, NOTE-tmpsdu92).** No
+**Tying and vocabulary size ([LIT-711](../literature.d/LIT-711.md), [LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md), [NOTE-tmpsdu92](NOTE-tmpsdu92.md)).** No
 evidence on tying: nothing is tied or untied as an experimental variable.
 On vocabulary size it measures only the input side, with the base
-tokenizer fixed, and its output-side claim is synthetic. So NOTE-tmpsdu92's
+tokenizer fixed, and its output-side claim is synthetic. So [NOTE-tmpsdu92](NOTE-tmpsdu92.md)'s
 "No practice in the record sets vocabulary size" stands, and this paper
 alone could not source one for the output vocabulary.
 
-**LIT-545 — a different shape.** Gemma 3n's per-layer embeddings are
+**[LIT-545](../literature.d/LIT-545.md) — a different shape.** Gemma 3n's per-layer embeddings are
 token-keyed tables at every layer. OE is n-gram-keyed and read once at the
 input. They share only the off-accelerator storage argument, which this
 paper makes in §3.3 and measures with CPU offload in Table 7.
@@ -314,7 +315,7 @@ paper makes in §3.3 and measures with CPU offload in Table 7.
   parameters spent on the dense backbone or on experts? Figure 1 matches
   tokens, and Table 1 adds parameters
 - Does the log-linear fit hold on downstream accuracy, and past 12.8M rows?
-  Qwen (LIT-152, Table 9) saw loss keep falling while GSM8K fell
+  Qwen ([LIT-152](../literature.d/LIT-152.md), Table 9) saw loss keep falling while GSM8K fell
 - Does a larger *output* vocabulary hurt small models on natural language,
   with the base tokenizer changed rather than MTP heads added?
 - How much of Engram's advantage over OE is the gate, and how much is

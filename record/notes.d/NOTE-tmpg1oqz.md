@@ -14,6 +14,7 @@ summary: >-
   in word2vec. Vocabulary size is never varied.
 ---
 
+<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-326, SOTA-378, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-tmpg1oqz: Using the Output Embedding to Improve Language Models
 
 Read in full from the arXiv v3 PDF (21 February 2017) as extracted text: the
@@ -154,15 +155,15 @@ source and target subwords.
 The language models are Zaremba et al.'s small and large LSTMs, and the
 dropout variant is Gal's Bayesian dropout; the strongest model is a
 recurrent highway network (Zilly et al.). None of these is in the record.
-The word2vec experiments test skip-gram (LIT-604, LIT-603) tied against its
+The word2vec experiments test skip-gram ([LIT-604](../literature.d/LIT-604.md), [LIT-603](../literature.d/LIT-603.md)) tied against its
 usual untied form, and confirm Goldberg and Levy's argument that its two
 matrices must differ. The NMT experiments segment with joint BPE as in
-Sennrich et al. (LIT-003). Inan, Khosravi and Socher reached the same tie
+Sennrich et al. ([LIT-003](../literature.d/LIT-003.md)). Inan, Khosravi and Socher reached the same tie
 concurrently, from a loss framework built on distillation's soft targets
-(LIT-680). Their paper is not in the record. The tie was then adopted
+([LIT-680](../literature.d/LIT-680.md)). Their paper is not in the record. The tie was then adopted
 broadly, and three adopters in the record state it without measuring it:
-Gemma (LIT-tmpdxc9g), Falcon-H1-Tiny (LIT-119), and the T5 baseline of
-Narang et al. (LIT-711), which ties and then tests untying.
+Gemma ([LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md)), Falcon-H1-Tiny ([LIT-119](../literature.d/LIT-119.md)), and the T5 baseline of
+Narang et al. ([LIT-711](../literature.d/LIT-711.md)), which ties and then tests untying.
 
 ## Recommendations
 
@@ -188,29 +189,29 @@ Narang et al. (LIT-711), which ties and then tests untying.
 
 ## Bearing on the record
 
-**No practice cites it, and no practice covers tying.** NOTE-tmpsdu92 says
+**No practice cites it, and no practice covers tying.** [NOTE-tmpsdu92](NOTE-tmpsdu92.md) says
 so for Gemma: the record has no practice for or against tying input and
-output embeddings, a DP-007 gap. This paper is the evidence a practice on
+output embeddings, a [DP-007](../../docs/design-principles.md#dp-7) gap. This paper is the evidence a practice on
 the tie would need, and it is evidence, not adoption: every comparison
 changes only the tie. Its limits set the practice's conditions. It is
 recurrent, word-level, at most 66M parameters, single runs, with a
 vocabulary it never varies.
 
-**NOTE-tmpsdu92 is now incomplete.** Its "Tied embeddings" paragraph says
+**[NOTE-tmpsdu92](NOTE-tmpsdu92.md) is now incomplete.** Its "Tied embeddings" paragraph says
 that the record's only measurement near the question points the other way:
-LIT-711 lists untied embeddings among the small changes that helped, in a
+[LIT-711](../literature.d/LIT-711.md) lists untied embeddings among the small changes that helped, in a
 223M encoder-decoder. This paper is a measurement in the other direction,
 at smaller scale and in a different architecture, and the record now holds
-both. LIT-711's note gives neither the untied row's numbers nor which of
+both. [LIT-711](../literature.d/LIT-711.md)'s note gives neither the untied row's numbers nor which of
 its baseline's ties was removed, so the two cannot be set side by side
 from the record. If the baseline shares encoder, decoder and softmax
 embeddings, as T5 does, it is this paper's three-way tie, which here cost
 no BLEU in two translation pairs. Both are single-codebase results at one
 scale. Cramming
-(LIT-681) also lists untied embeddings among the changes that did not help
+([LIT-681](../literature.d/LIT-681.md)) also lists untied embeddings among the changes that did not help
 at its budget, a third single run.
 
-**LIT-tmpdxc9g (Gemma) and LIT-119 (Falcon-H1-Tiny): adoption, with this
+**[LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md) (Gemma) and [LIT-119](../literature.d/LIT-119.md) (Falcon-H1-Tiny): adoption, with this
 paper as the evidence for the reason given.** Gemma ties "to reduce model
 size", and at 2B its tied 256k embedding is 21% of the model. That is the
 trade this paper measured, a smaller model at no loss, but at word level and
@@ -218,23 +219,23 @@ trade this paper measured, a smaller model at no loss, but at word level and
 ties at 90M with a 32k vocabulary, closer to the scale tested here but in a
 hybrid SSM, not an LSTM. Neither report compares tied with untied.
 
-**SOTA-293: confirms its arithmetic from another angle.** It says embedding
+**[SOTA-293](../practices.d/SOTA-293.md): confirms its arithmetic from another angle.** It says embedding
 parameters dominate tiny models and must be counted. In Table 6 the softmax
 matrix is 2.0M of the small model's 4.65M, and the tie alone moves the
 all-in size by 43% (4.65M → 2.65M). A tied and an untied model of the same
 architecture differ by that much in an all-in count and not at all in a
 non-embedding one. The paper counts embeddings throughout, which is
-SOTA-293's convention. It is not a second group stating the convention, so
-it does not meet SOTA-293's `promote_when`.
+[SOTA-293](../practices.d/SOTA-293.md)'s convention. It is not a second group stating the convention, so
+it does not meet [SOTA-293](../practices.d/SOTA-293.md)'s `promote_when`.
 
-**SOTA-125: no bearing on its claim.** SOTA-125 trades depth and state width
+**[SOTA-125](../practices.d/SOTA-125.md): no bearing on its claim.** [SOTA-125](../practices.d/SOTA-125.md) trades depth and state width
 against MLP width at a fixed 90M budget. The tie is a different way to free
 parameters under a budget, and this paper does not compare the two.
 
-**LIT-606, THEORY-090 and SOTA-378: a fact about their tied case, not a test
+**[LIT-606](../literature.d/LIT-606.md), [THEORY-090](../theory.d/THEORY-090.md) and [SOTA-378](../practices.d/SOTA-378.md): a fact about their tied case, not a test
 of them.** They treat Gemma-2B as the tied-embedding model where Euclidean
 cosine fails and whitening by the unembedding covariance works, and
-SOTA-378 records that the authors attribute the difference to the tie.
+[SOTA-378](../practices.d/SOTA-378.md) records that the authors attribute the difference to the tie.
 Table 4 here measures that a tied matrix takes its geometry mostly from the
 output role (Out–Tied 0.65 and 0.77 in LSTMs). If that holds at Gemma's
 scale, the tied matrix is an unembedding that the input side reuses, which
@@ -242,11 +243,11 @@ is consistent with whitening by the unembedding covariance being the right
 operation for it. That is an inference across a roughly 40-fold scale gap and a
 change of architecture, and this paper does not test it.
 
-**SOTA-007: no bearing on BPE, one fact about joint vocabularies.** The NMT
-runs learn BPE on the union of both languages, following LIT-003, and Table 1
+**[SOTA-007](../practices.d/SOTA-007.md): no bearing on BPE, one fact about joint vocabularies.** The NMT
+runs learn BPE on the union of both languages, following [LIT-003](../literature.d/LIT-003.md), and Table 1
 shows 85–90% of subwords shared. Three-way tying depends on that sharing.
 
-**LIT-545 and SOTA-326: no bearing.** Per-layer and n-gram embeddings add
+**[LIT-545](../literature.d/LIT-545.md) and [SOTA-326](../practices.d/SOTA-326.md): no bearing.** Per-layer and n-gram embeddings add
 input-side tables. This paper ties the one input table to the output and
 says nothing about extra input tables.
 

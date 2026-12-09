@@ -40,6 +40,8 @@ summary: >-
 extended_by:
 - LIT-152
 - LIT-tmpqqtcd
+compared_against:
+- LIT-tmpgswbk
 ---
 
 <!-- inactive-ok-file: SOTA-326, SOTA-tmpeitjy, THEORY-tmpyj4as — Proposed. The first is the practice this paper contests; the other two are filed from it in this contribution -->
@@ -141,3 +143,5 @@ probed only on the final tokens of named entities. Filed as
 [THEORY-tmpyj4as](../theory.d/THEORY-tmpyj4as.md), `Proposed`, with what would test it.
 
 Read — [NOTE-tmp3okgn](../notes.d/NOTE-tmp3okgn.md).
+
+Its §3.2 baseline, OverEncoding, is now in the record as [LIT-tmpgswbk](LIT-tmpgswbk.md): a gateless hashed n-gram table summed into the input embedding, which gained less than Engram from the same table parameters on top of the fixed 3B MoE.

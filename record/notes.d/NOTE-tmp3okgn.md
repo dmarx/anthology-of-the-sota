@@ -125,8 +125,8 @@ model holds some of each.
 
 The hashing follows hash embeddings (Tito Svenstrup et al., 2017). The
 n-gram embedding line runs through N-Grammer (Roy et al., 2022),
-OverEncoding (Huang et al., 2025) and SCONE (Yu et al., 2025), none of
-them in the record. OverEncoding is the only baseline run (§3.2). SCONE is
+OverEncoding (Huang et al., 2025; since filed as [LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md)) and SCONE
+(Yu et al., 2025), the second not in the record. OverEncoding is the only baseline run (§3.2). SCONE is
 excluded for using extra training compute. The backbone is DeepSeekMoE
 ([LIT-170](../literature.d/LIT-170.md)) with mHC ([LIT-140](../literature.d/LIT-140.md)). The paper puts per-layer embeddings (Gemma
 3n, [LIT-545](../literature.d/LIT-545.md)) and RWKV's DeepEmbed in the token-keyed branch of the same

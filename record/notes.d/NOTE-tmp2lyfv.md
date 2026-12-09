@@ -14,6 +14,7 @@ summary: >-
   Encoder-only throughout. Read in full at arXiv v1, appendix included.
 ---
 
+<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-326, SOTA-403, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-tmp2lyfv: Rethinking Embedding Coupling in Pre-trained Language Models
 
 Read in full from the arXiv v1 PDF (24 October 2020, "Preprint. Under
@@ -144,8 +145,8 @@ That account is supported by correlations only.
 
 ## Connections
 
-The baseline is the multilingual BERT of LIT-670. The factorized embedding
-it tests and rejects for multilingual models is ALBERT's (LIT-668), from
+The baseline is the multilingual BERT of [LIT-670](../literature.d/LIT-670.md). The factorized embedding
+it tests and rejects for multilingual models is ALBERT's ([LIT-668](../literature.d/LIT-668.md)), from
 which it also takes the decision to train without dropout. Tying itself
 comes from Press & Wolf (arXiv 1608.05859, being filed in this batch) and
 Inan et al., neither of whose evidence this paper re-examines. It notes
@@ -154,9 +155,9 @@ Inan et al., neither of whose evidence this paper re-examines. It notes
 the record. The over-specialization account comes from Zhang et al. (2020)
 and Tamkin et al. (2020), and the probing suite from Tenney et al. (2019),
 none in the record. It justifies parameter count as the efficiency measure
-by scaling laws (LIT-028) and T5 (LIT-425). LIT-711, a year later, ran an
+by scaling laws ([LIT-028](../literature.d/LIT-028.md)) and T5 ([LIT-425](../literature.d/LIT-425.md)). [LIT-711](../literature.d/LIT-711.md), a year later, ran an
 untying arm in a 223M encoder-decoder and found it helped modestly.
-Cramming (LIT-681) tried untied and factorized embeddings in a BERT trained
+Cramming ([LIT-681](../literature.d/LIT-681.md)) tried untied and factorized embeddings in a BERT trained
 for one day and found neither helped. The three are consistent: untying at
 equal width is at most a small effect.
 
@@ -183,55 +184,55 @@ equal width is at most a small effect.
 **On tying in decoder-only models, this paper is not evidence either way.**
 Its tying result (C1) is one encoder pair, +0.4 with mixed signs. Its large
 gains come from widths that untying permits in a model whose output table
-is discarded. NOTE-tmpsdu92 says the record has no practice on tying and
-that "The record's only measurement near it points the other way. LIT-711
+is discarded. [NOTE-tmpsdu92](NOTE-tmpsdu92.md) says the record has no practice on tying and
+that "The record's only measurement near it points the other way. [LIT-711](../literature.d/LIT-711.md)
 lists untied embeddings among the small changes that helped, in a 223M
 encoder-decoder." That sentence is now incomplete. This paper is a second
 measurement in the same direction and of the same size, in an encoder. It
-still says nothing about Gemma's 2B decoder (LIT-tmpdxc9g), which tied "to
+still says nothing about Gemma's 2B decoder ([LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md)), which tied "to
 reduce model size", and it is not evidence for filing a tying practice for
-decoders. LIT-711's "untied embeddings" among small wins is consistent with
-C1. LIT-681's finding that untied embeddings did not help in a one-day
+decoders. [LIT-711](../literature.d/LIT-711.md)'s "untied embeddings" among small wins is consistent with
+C1. [LIT-681](../literature.d/LIT-681.md)'s finding that untied embeddings did not help in a one-day
 BERT is consistent with it too. Both are single runs.
 
 **On vocabulary size, no evidence.** The vocabulary is held at 120k (30k
 in English, 250k for RemBERT) and never varied. Table 1's embedding shares
 are arithmetic, and Table 12's 0.8 against 2.6 compares across papers.
 
-**On counting embedding parameters, a complement to SOTA-293.** SOTA-293
+**On counting embedding parameters, a complement to [SOTA-293](../practices.d/SOTA-293.md).** [SOTA-293](../practices.d/SOTA-293.md)
 asks tiny-model reports to print the all-in count, because the embedding
 table can be most of a small model. This paper reports all-in counts
 throughout and separates pre-training from fine-tuning counts, which
-SOTA-293 would want. It also shows the all-in count misleading in the other
+[SOTA-293](../practices.d/SOTA-293.md) would want. It also shows the all-in count misleading in the other
 direction. Its headline comparison is 178M against 177M all-in, with 77M of
 the smaller model's parameters in a lookup table and the larger model
 running 23 layers instead of 12. The count matches and the compute does
-not. That is adoption of SOTA-293's convention and evidence that the
+not. That is adoption of [SOTA-293](../practices.d/SOTA-293.md)'s convention and evidence that the
 convention needs a compute figure beside it, which R4 states. It does not
-contradict SOTA-293, whose subject is reporting, not comparison.
+contradict [SOTA-293](../practices.d/SOTA-293.md), whose subject is reporting, not comparison.
 
 **On spending parameters on depth.** Table 6's depth arm beats its width arm
-(66.2 against 64.5), at 178M against 168M fine-tuning parameters. SOTA-125
-recommends depth before width at a fixed tiny budget from LIT-119's 90M
+(66.2 against 64.5), at 178M against 168M fine-tuning parameters. [SOTA-125](../practices.d/SOTA-125.md)
+recommends depth before width at a fixed tiny budget from [LIT-119](../literature.d/LIT-119.md)'s 90M
 ablations. This is a 177M encoder and a non-matched pair, so it is weak
 corroboration at a different scale, not a source.
 
-**On ALBERT and on dropout.** It corrects the transfer of LIT-668's
-factorized embedding to multilingual models (C8), and SOTA-403, which is
+**On ALBERT and on dropout.** It corrects the transfer of [LIT-668](../literature.d/LIT-668.md)'s
+factorized embedding to multilingual models (C8), and [SOTA-403](../practices.d/SOTA-403.md), which is
 about ALBERT's layer sharing, is untouched. It trains without dropout
-because ALBERT did, which is adoption for SOTA-240's negative half and
+because ALBERT did, which is adoption for [SOTA-240](../practices.d/SOTA-240.md)'s negative half and
 not evidence.
 
-**On embedding geometry.** LIT-606 and THEORY-090 treat Gemma-2B as the
+**On embedding geometry.** [LIT-606](../literature.d/LIT-606.md) and [THEORY-090](../theory.d/THEORY-090.md) treat Gemma-2B as the
 tied case where raw cosine between concept directions fails and whitening
 works. Table 8 here is independent evidence that tying makes one matrix do
 two jobs that come apart when allowed to: untied, the output embedding
 loses lexical similarity (MEN 39.2 input against 27.7 output) and loses
-more as it widens. That is consistent with THEORY-090's reading that tied
+more as it widens. That is consistent with [THEORY-090](../theory.d/THEORY-090.md)'s reading that tied
 geometry is a special case. It does not test the whitened product.
 
-**On large embedding tables kept outside the compute path.** SOTA-326 and
-LIT-545 put parameters in lookup tables because a table costs memory but no
+**On large embedding tables kept outside the compute path.** [SOTA-326](../practices.d/SOTA-326.md) and
+[LIT-545](../literature.d/LIT-545.md) put parameters in lookup tables because a table costs memory but no
 FLOPs. This paper moves parameters the other way, out of a table and into
 layers, and gains at equal parameter count. The two are consistent: a table
 parameter is cheap and a layer parameter is not, which is why a

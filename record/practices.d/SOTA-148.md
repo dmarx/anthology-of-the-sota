@@ -11,10 +11,12 @@ promote_when: >-
   it is why this is filed rather than deferred.
 consensus: emerging
 consensus_note: >-
-  Two labs now. The method (LIT-171) and the 671B model that adopted it
+  Three labs now. The method (LIT-171) and the 671B model that adopted it
   (LIT-160) are DeepSeek-AI's, and Kimi K3 (LIT-131) adopts it at 2.8T with
-  896 experts and rewrites the update rule to hold there. Adoption and
-  extension by an outside group, still with no head-to-head against an
+  896 experts and rewrites the update rule to hold there. Zyphra's ZAYA1-8B
+  (LIT-tmp7fdgw) adopts it at 8.4B with 16 experts and updates the bias
+  with AdamW on the load error, claiming faster convergence without a
+  number. Adoption and extension by outside groups, still with no head-to-head against an
   auxiliary-loss control from anyone but the originating lab.
 title: 'Balance mixture-of-experts load with a bias on the routing scores, not an auxiliary loss'
 version: 3

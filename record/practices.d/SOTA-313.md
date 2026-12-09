@@ -10,7 +10,10 @@ consensus_note: >-
   ordering flipping twice — but it is a single source and nobody has surveyed
   how often published comparisons vary the procedure. What is established is
   that the procedure can decide the winner; what is unknown is how often it
-  does.
+  does. A second instance, on another axis: Gemma 1 (LIT-tmpdxc9g) scores
+  the same base models in its own setup and in HuggingFace's, and the
+  ordering against Mistral 7B reverses on three of the five benchmarks
+  both tables share. The harness differences are not stated.
 title: 'Treat the inference-time decision procedure as part of what you are comparing, and report the ordering under each one'
 version: 1
 tags:

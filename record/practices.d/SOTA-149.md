@@ -10,7 +10,10 @@ consensus_note: >-
   "Stable LatentMoE" (LIT-131) is 16 routed of 896, which is the same design
   pushed past what the original paper tried. Qwen and NVIDIA build sparse
   models (LIT-182, LIT-183) without the record knowing whether they segment
-  this finely, so this is spreading rather than settled.
+  this finely, so this is spreading rather than settled. ZAYA1-8B
+  (LIT-tmp7fdgw) is a counter-adoption: top-1 of 16 with no shared
+  expert, crediting an MLP router for making both unnecessary, and
+  describing a FLOP-matched comparison without reporting it.
 title: 'Build the sparse layers from many small experts plus an always-on shared one, not a few large ones'
 version: 1
 tags:

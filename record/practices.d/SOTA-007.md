@@ -26,6 +26,7 @@ implementations:
 - llama2
 ---
 
+<!-- inactive-ok-file: SOTA-tmp2dktx, SOTA-tmpduqvi — Proposed; cited as related work, its status noted where it bears -->
 <!-- inactive-ok-file: SOTA-418 — Proposed; named as the controlled challenge to this
      default, which is what its standing says about it -->
 
@@ -62,7 +63,7 @@ That property — open vocabulary at a bounded size — is why almost every mode
 this record tokenises this way. The exception is H-Net ([LIT-679](../literature.d/LIT-679.md)), a
 byte-level model that learns its own chunk boundaries. At matched data and
 FLOPs it ties a BPE Transformer with one stage of chunking and beats it with
-two, up to 1.3B-equivalent FLOPs and at twice the wall-clock
+two on downstream average, up to 1.3B-equivalent FLOPs and at twice the wall-clock
 ([SOTA-418](SOTA-418.md)). That is one group at small scale. It is a
 controlled challenge to this default, not a replacement for it.
 
@@ -70,7 +71,14 @@ controlled challenge to this default, not a replacement for it.
 
 The vocabulary size is a real trade and it is set once, before training.
 Larger means shorter sequences and so cheaper attention, and a larger
-embedding and output layer whose cost is paid on every token. Smaller means
+output layer whose cost is paid on every token. The input embedding is a
+lookup whose per-token compute does not grow with V, so it costs memory,
+not FLOPs ([LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md)). Shorter sequences also mean less compute per
+byte for the whole network, and that has an optimum: at fixed training
+compute, English loss is lowest near four bytes per token, and SuperBPE
+at 6.16 is worse than BPE at every budget from 1e19 to 2e21 ([LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md),
+[SOTA-tmpduqvi](SOTA-tmpduqvi.md)). How the optimum moves with model size is [SOTA-tmp2dktx](SOTA-tmp2dktx.md),
+whose constants are contested. Smaller means
 the reverse, plus worse handling of anything the merges did not reach.
 
 The merges are also fit to a corpus, so a tokeniser trained on one

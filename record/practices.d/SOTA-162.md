@@ -8,8 +8,12 @@ consensus_note: >-
   Three labs ship it — DeepSeek-V3 and V4, Kimi K3, Qwen3-Next and Qwen3.8 —
   and each report names it as settled rather than arguing for it. Not
   `converged`: Olmo 3, Llama 3 and the Falcon line do not carry an MTP head,
-  and no adopter ablates it, so what the record has is wide adoption without
-  a second measurement.
+  and no adopter ablates it. The one other measurement, LIT-tmpgswbk's
+  Table 5 at 260M active parameters, is null for both MTP (loss 2.554 to
+  2.556) and DeepSeek-V3's sequential MTP (2.555), consistent with LIT-163's
+  finding that the benefit grows with size. DeepSeek-V4.1-Flash (LIT-tmpqqtcd) is the first
+  adopter in the record to drop it: it omits MTP from backbone pretraining
+  and drafts with a separately trained module, and gives no reason.
 title: 'Train with auxiliary multi-token-prediction heads alongside next-token prediction'
 version: 2
 history:

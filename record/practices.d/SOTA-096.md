@@ -83,6 +83,14 @@ corpus must be repeated, the trade changes
 ([SOTA-124](SOTA-124.md)'s question), and the
 scaling law was fit in a regime where fresh tokens were assumed.
 
+The ratio is in tokens of the tokenizer it was fitted with. Limisiewicz
+et al. ([LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md)) vary compression at fixed parameter count and find
+the invariant is bytes: about 60 training bytes per non-embedding
+parameter on English web text, with the equal-proportion exponents again
+(0.475 to 0.501). At 4.57 bytes per token that is about 13 tokens per
+parameter. Moving a recipe to a tokenizer of different compression moves
+the token ratio with it.
+
 The batch-size claim that used to sit beside this one under the same citation
 ([SOTA-097](SOTA-097.md)) is Kaplan's, not Chinchilla's, and now says so.
 

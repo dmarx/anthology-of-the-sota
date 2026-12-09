@@ -2,7 +2,7 @@
 number: 138
 status: Active
 title: 'Train sparse attention natively with a learned top-k indexer, warmed up under dense attention'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-09-07'
@@ -12,13 +12,25 @@ history:
     generations from one laboratory, plus the from-scratch evidence of
     NSA" — while the field named only the retrofit. The recommendation is
     unchanged.
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Records that DeepSeek-V4.1-Flash (LIT-tmpqqtcd) trained sparse
+    attention from scratch with no dense warm-up, without a comparison.
+    Title, recommendation and status unchanged; whether the warm-up
+    belongs in the title is left open. On reading LIT-142 in full
+    (NOTE-tmpp1b0w): removed the unsourced claim that an uninitialised
+    indexer selects noise, scoped the context range to what each paper
+    evaluated, and recorded that the parity evidence is a comparison of
+    two checkpoints with no matched dense control.
 tags:
 - attention-techniques
 date: '2026-09-05'
 source:
 # LIT-142 introduces the indexer and the warm-up. LIT-143's from-scratch
 # result — a natively trained sparse attention matching full attention — is
-# the independent evidence the Conditions section already leans on. V4
+# the from-scratch evidence the Conditions section leans on, from the same
+# laboratory and with no separate indexer. V4
 # (LIT-139) keeps the shape at 1M and is adoption (ADR-017).
 - LIT-142
 - LIT-143
@@ -26,8 +38,11 @@ introduced_by:
 - LIT-142
 summary: >-
   DeepSeek-AI (2025), [LIT-142](../literature.d/LIT-142.md) — a small FP8 indexer scores past tokens and only the top-k enter attention; initialised for 2.1B tokens with dense attention on and the rest frozen; V4 repeats the pattern with a 1T-token dense warm-up.
+extended_by:
+- SOTA-tmp2gvcs
 ---
 
+<!-- inactive-ok-file: SOTA-tmp0uzes — Proposed, named as a practice this document bears on or sits beside -->
 # SOTA-138: Train sparse attention natively with a learned top-k indexer, warmed up under dense attention
 
 ## Source
@@ -53,11 +68,26 @@ warm-up is the top-k selector switched on and every parameter trained.
 
 Conditions: two production generations from one laboratory, plus the
 from-scratch evidence of NSA ([LIT-143](../literature.d/LIT-143.md)) that a natively trained sparse
-attention matches full attention. The warm-up matters because an
-uninitialised indexer selects noise; the length of the warm-up scaled from
-2.1B tokens for a retrofit to 1T for pretraining. Evaluated at 64K–1M
-contexts; below that the KV cache is not the bottleneck and the indexer is
-overhead.
+attention matches full attention. [LIT-142](../literature.d/LIT-142.md) gives the warm-up only as the step
+that initialises the indexer, fitting it to the frozen model's own dense
+attention, and neither ablates nor explains it. Its sparse-stage loss
+covers only the tokens the indexer has selected, which is one reason (this
+record's, not the paper's) a whole-sequence fit might be needed first. The
+length of the warm-up scaled from 2.1B tokens for a retrofit to 1T for pretraining. The lab that introduced
+the warm-up then dropped it: DeepSeek-V4.1-Flash ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)) trained
+sparse attention from scratch at 64K "without any dense attention warmup
+stages", for 45T tokens "with no instability". No warmed-up comparison is
+reported, so this shows a from-scratch run can succeed without the
+warm-up, not that the warm-up buys nothing. NSA has no separate indexer
+(its selection reuses the compression branch's attention scores) and no
+dense warm-up either. <!-- inactive-ok: SOTA-tmp2gvcs — Proposed, the from-scratch counterpart filed beside this practice -->[SOTA-tmp2gvcs](SOTA-tmp2gvcs.md) files the from-scratch case. V3.2
+was evaluated up to 128K and V4 ([LIT-139](../literature.d/LIT-139.md)) to 1M. At short context V3.2
+does not run DSA for prefill at all, but simulates it with masked MHA
+because that is faster. [LIT-142](../literature.d/LIT-142.md)'s evidence that DSA matches dense
+attention is a comparison of two released checkpoints (one benchmark
+sentence with no numbers, a ChatbotArena Elo "closely matched", and AA-LCR
+four points higher), with no dense model given the same 943.7B
+continued-training tokens.
 
 ## Sequence
 
@@ -70,8 +100,11 @@ the wrong hand-chosen escape lost to dense attention outright, is the argument
 for learning the pattern instead → NSA ([LIT-143](../literature.d/LIT-143.md), February 2025): compression, selection and a sliding window,
 trained from scratch → DSA (this practice, December 2025): one learned
 indexer retrofitted by continued pretraining → CSA and HCA ([LIT-139](../literature.d/LIT-139.md), 2026):
-compress, then index, with a heavily compressed dense branch beside it.
+compress, then index, with a heavily compressed dense branch beside it →
+IndexCache ([LIT-tmp78mbj](../literature.d/LIT-tmp78mbj.md), March 2026): one indexer's top-k reused by the
+layers after it, each keeping its own cache ([SOTA-tmp0uzes](SOTA-tmp0uzes.md)) → CSA2 ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md), 2026): the indexer's keys and cache shared across
+groups of layers, some of which rescore them.
 
 ## Known implementations
 
-- DeepSeek-V3.2, DeepSeek-V4-Pro, DeepSeek-V4-Flash
+- DeepSeek-V3.2, DeepSeek-V4-Pro, DeepSeek-V4-Flash, DeepSeek-V4.1-Flash

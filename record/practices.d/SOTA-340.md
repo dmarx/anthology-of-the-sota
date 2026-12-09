@@ -37,6 +37,8 @@ summary: >-
   actually serve, and pay for it in accuracy only where it buys speed.
 ---
 
+<!-- inactive-ok-file: SOTA-tmpqgh9n — Proposed, named as the offloaded regime this practice's batch ceiling does not reach -->
+
 # SOTA-340: Expect weight-only 4-bit quantization to speed up batched serving only while the batch keeps the matmul memory-bound, and use a kernel built to stay there
 
 ## Source
@@ -77,3 +79,11 @@ at batch 1, 2.74× at 16 and 1.20× at 128.
 - **Sharding shrinks it.** Split over eight A100s, Llama-2-70B gains 1.38×
   at batch 1, against 2.55× on two
 - **Kernel authors' own benchmarks**, on Ampere-class GPUs
+- **Offloaded weights are a different regime.** When the weights stream
+  from host memory or disk rather than sitting in HBM, the cost is bytes
+  over PCIe and disk, not the matmul roofline. Sheng et al. ([LIT-tmpzq3z5](../literature.d/LIT-tmpzq3z5.md))
+  dequantize 4-bit group-wise weights and KV cache to FP16 before compute,
+  so the kernel gains nothing. On OPT-175B on one T4 that still raised
+  throughput from 0.69 to 1.12 token/s at an effective batch of 144,
+  because the compressed model fit in DRAM and left the disk. The batch
+  ceiling here applies to resident weights ([SOTA-tmpqgh9n](SOTA-tmpqgh9n.md))

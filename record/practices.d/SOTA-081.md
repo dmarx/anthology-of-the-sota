@@ -38,7 +38,11 @@ worth knowing rather than deduplicating.
 
 ## Condition, and what the compiler changes about it
 
-It pays where the operations are memory-bound and adjacent in the graph. It
+It pays where the operations are memory-bound and adjacent in the graph.
+OpenELM ([LIT-tmp6li53](../literature.d/LIT-tmp6li53.md), Table 8) gives a controlled instance on one
+RTX 4090. Swapping only the normalization, OLMo-1.2B generates 203 tokens
+a second with fused LayerNorm and 171 with an unfused RMSNorm, and
+OpenELM-1.1B rises from 92 to 113 with Apex's fused RMSNorm. It
 does nothing for a matmul, which is already compute-bound, and it cannot
 cross a boundary where a tensor is genuinely needed later — a residual whose
 input is used again downstream has to be materialised.

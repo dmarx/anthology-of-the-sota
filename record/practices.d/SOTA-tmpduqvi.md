@@ -90,6 +90,14 @@ embedding rows and disable merges, so their embedding cost is BPE's.
 
 ## Conditions
 
+- **An optimum over compression, not a ranking of tokenizers.** Schmidt
+  et al. (LIT-tmpgowld) vary algorithm, pre-tokenization and segmentation
+  across 54 models of 350M, single runs, and find corpus token count
+  correlates with downstream accuracy at r = +0.24, the wrong sign for
+  "fewer tokens is better". On one BPE vocabulary, re-segmenting by
+  shortest path cut tokens about 1% and cost 2.5 points (49.0 to 46.5).
+  This practice holds the tokenizer's construction fixed; it does not
+  compare tokenizers that differ in other ways.
 - **English web text.** Per-language results are at one budget and the
   bytes-per-parameter constant runs from 57.8 to 96.3 across languages.
 - **The optimum may fall with compute.** Law II fits one that does, but no

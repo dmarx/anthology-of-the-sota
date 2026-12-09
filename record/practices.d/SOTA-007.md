@@ -78,7 +78,11 @@ byte for the whole network, and that has an optimum: at fixed training
 compute, English loss is lowest near four bytes per token, and SuperBPE
 at 6.16 is worse than BPE at every budget from 1e19 to 2e21 ([LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md),
 [SOTA-tmpduqvi](SOTA-tmpduqvi.md)). How the optimum moves with model size is [SOTA-tmp2dktx](SOTA-tmp2dktx.md),
-whose constants are contested. Smaller means
+whose constants are contested. Compression is not the whole of it:
+across 54 models of 350M, BPE, Unigram and WordPiece were statistically
+level and token count correlated with accuracy at r = +0.24, the wrong
+sign (LIT-tmpgowld). BPE is a default nothing in the record has beaten at
+small scale in English, not a measured best. Smaller means
 the reverse, plus worse handling of anything the merges did not reach.
 
 The merges are also fit to a corpus, so a tokeniser trained on one

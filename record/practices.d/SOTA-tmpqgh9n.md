@@ -28,7 +28,7 @@ consensus_note: >-
 implementations:
 - FlexGen
 summary: >-
-  Sheng, Zheng et al. (2023), LIT-tmpzq3z5. When the weights must stream in
+  Sheng, Zheng et al. (2023), [LIT-tmpzq3z5](../literature.d/LIT-tmpzq3z5.md). When the weights must stream in
   from CPU memory or disk, the batch is what amortizes each weight load, and
   a GPU-resident KV cache is what caps it. In one runtime, on OPT-30B and a
   16 GB T4, keeping cache and activations on the CPU with blocks of 48×3
@@ -41,8 +41,8 @@ summary: >-
 
 ## Source
 
-Sheng, Zheng et al. (2023), LIT-tmpzq3z5 — §4.2, §6.1 (Tables 2 and 4),
-Appendix A.4 (Tables 15, 19, 21, 24). Read, as NOTE-tmppgo9u.
+Sheng, Zheng et al. (2023), [LIT-tmpzq3z5](../literature.d/LIT-tmpzq3z5.md) — §4.2, §6.1 (Tables 2 and 4),
+Appendix A.4 (Tables 15, 19, 21, 24). Read, as [NOTE-tmppgo9u](../notes.d/NOTE-tmppgo9u.md).
 
 ## The practice
 
@@ -63,7 +63,7 @@ latency does not matter:
 - **If the weights and cache still spill to disk, compress both to 4 bits
   group-wise to fit in DRAM** — and only then
 
-The instruction and its evidence come from LIT-tmpzq3z5, which introduced
+The instruction and its evidence come from [LIT-tmpzq3z5](../literature.d/LIT-tmpzq3z5.md), which introduced
 the block schedule as the alternative to the row-by-row order every existing
 offloader used. Its matched evidence is an ablation inside its own runtime.
 On OPT-30B with a 512-token prompt, the full policy (GPU batch 48, three
@@ -96,7 +96,7 @@ perplexity.
   CPU attention off
 - **One group, OPT models, dummy weights, equal-length prompts.** The KV
   arithmetic assumes full multi-head attention. With grouped-query or
-  latent attention (SOTA-109, SOTA-147) the cache is several times smaller,
+  latent attention ([SOTA-109](SOTA-109.md), [SOTA-147](SOTA-147.md)) the cache is several times smaller,
   and the balance between cache and weight traffic, which the paper's
   175B runtime puts at 7,046 against 3,047 s of decoding, moves
 - **The accuracy evidence for 4 bits is thin.** Two metrics, weights and
@@ -104,14 +104,14 @@ perplexity.
 
 ## What this does not say
 
-**It is not a serving practice.** SOTA-105 and SOTA-113 assume the weights
+**It is not a serving practice.** [SOTA-105](SOTA-105.md) and [SOTA-113](SOTA-113.md) assume the weights
 are resident and spend freed memory on concurrent requests. This is the
 other end, where the weights stream in and the job is throughput over hours.
 
 **It does not say the LP search is needed.** The paper's own "no policy
 search" rows are hand-changed policies, and the authors note manual tuning
 often beats the search. The instruction is the placement and the schedule.
-The cost-model habit it shares with SOTA-228 is that practice's, from
+The cost-model habit it shares with [SOTA-228](SOTA-228.md) is that practice's, from
 Pope et al., not this one's.
 
 ## Known implementations

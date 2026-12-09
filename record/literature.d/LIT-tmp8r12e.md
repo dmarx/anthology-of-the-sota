@@ -32,7 +32,7 @@ keywords:
 implementations:
 - Gemma 3
 summary: >-
-  Gemma Team, Google DeepMind (2025), ARXIV-2503.19786. Dense 1B, 4B, 12B
+  Gemma Team, Google DeepMind (2025), [ARXIV-2503.19786](https://arxiv.org/abs/2503.19786). Dense 1B, 4B, 12B
   and 27B models, distilled on 2T to 14T tokens, 128K context (1B 32K).
   Five sliding-window layers of 1,024 tokens per global layer. Two ablations
   on unnamed 2B and 9B text-only models, one curve per setting and no
@@ -46,7 +46,7 @@ summary: >-
 
 # LIT-tmp8r12e: Gemma 3 Technical Report
 
-Gemma Team, Google DeepMind (2025), ARXIV-2503.19786, v1 submitted 25
+Gemma Team, Google DeepMind (2025), [ARXIV-2503.19786](https://arxiv.org/abs/2503.19786), v1 submitted 25
 March 2025 (the version read; the PDF is dated 12 March). Sixteen co-first
 authors and a long alphabetical list. Weights released. Ten pages of text,
 then references, contributors and a six-page appendix of tables.
@@ -66,7 +66,7 @@ then references, contributors and a six-page appendix of tables.
   1M, local layers keep 10k
 - **Context extension** (§5.3): pretraining at 32K, then scaling the 4B,
   12B and 27B to 128K "at the end of pre-training" with positional
-  interpolation (LIT-192's method) applied to the global layers, factor 8,
+  interpolation ([LIT-192](LIT-192.md)'s method) applied to the global layers, factor 8,
   which "we find ... to work well in practice". No other factor is shown.
   The 1B stays at 32K
 - **Local:global ratio** (§5.2, Figure 3): validation perplexity at 1:1,
@@ -124,7 +124,7 @@ then references, contributors and a six-page appendix of tables.
 ## Standing in the anthology
 
 **Filed as the report that measures the local:global layout it ships,
-weakly** (DP-005). Unlike most model reports, it ablates its main
+weakly** ([DP-005](../../docs/design-principles.md#dp-5)). Unlike most model reports, it ablates its main
 architectural change: the ratio, the window and the memory each have a
 figure. The ablations are validation perplexity on 2B and 9B text-only
 models, one curve per setting with no seeds, on an axis where the whole
@@ -134,29 +134,29 @@ long-context task. So the evidence is that the layout costs little
 short-context perplexity at 2B to 9B and saves a computable amount of
 cache, not that it holds long-context quality.
 
-**The window comes from Longformer** (LIT-033), which the report cites for
+**The window comes from Longformer** ([LIT-033](LIT-033.md)), which the report cites for
 "local sliding window self-attention". Longformer gave each layer a window
 plus a few task-chosen global tokens. Gemma 3 makes whole layers global
 instead, and reaches long range through one layer in six.
 
-**It combines every feature LIT-801 found costly for long-context
-extension**: GQA, sliding-window layers, QK-norm and post-norm. LIT-801
+**It combines every feature [LIT-801](LIT-801.md) found costly for long-context
+extension**: GQA, sliding-window layers, QK-norm and post-norm. [LIT-801](LIT-801.md)
 measured GQA and windows together costing about 9 HELMET points at 32K
 over windows alone, at 7B with 4K windows at 3:1. Gemma 3 ships that
 combination at a 1,024 window and 5:1, extends from 32K to 128K, and gets
 RULER 128K of 72.9 (27B PT). There is no comparison model, so that is not
-evidence against LIT-801. It is a released model with all four features
+evidence against [LIT-801](LIT-801.md). It is a released model with all four features
 and no reported cost, because nothing was measured that would show one.
 
 **Two RoPE bases, one per layer type.** The global base rises from 10k to
-1M and the local base stays at 10k. This is the base-raising that LIT-210
+1M and the local base stays at 10k. This is the base-raising that [LIT-210](LIT-210.md)
 proposes truncation in place of, applied only to the layers that see long
-range. Keeping the local base small also meets LIT-208's condition that
+range. Keeping the local base small also meets [LIT-208](LIT-208.md)'s condition that
 the local layers stay local. Neither paper is cited and the split is not
-ablated. Gemma 4 (LIT-tmp6ag2m) keeps the same bases and the same 5:1, and
+ablated. Gemma 4 ([LIT-tmp6ag2m](LIT-tmp6ag2m.md)) keeps the same bases and the same 5:1, and
 adds p-RoPE on the global layers.
 
-**What the abstract says that the body does not** (DP-010). "Gemma3-27B-IT
+**What the abstract says that the body does not** ([DP-010](../../docs/design-principles.md#dp-10)). "Gemma3-27B-IT
 comparable to Gemini-1.5-Pro across benchmarks": in Table 6 it is below on
 seven of ten rows (GPQA Diamond 42.4 against 59.1, SimpleQA 10.0 against
 24.9), level on Bird-SQL and above on MATH and HiddenMath. "Gemma3-4B-IT
@@ -168,4 +168,4 @@ attributes the KV saving to the ratio and the window. The memory figure
 for the ratio that ships is computed, and the 60% and 15% are for a 2B
 with global attention only and at 3:1.
 
-**Read in full: NOTE-tmpmss6w.**
+**Read in full: [NOTE-tmpmss6w](../notes.d/NOTE-tmpmss6w.md).**

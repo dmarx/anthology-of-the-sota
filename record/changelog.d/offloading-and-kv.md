@@ -14,6 +14,11 @@
   ablated in the source: cross-layer KV sharing with re-selection
   ([SOTA-tmpih9oi](record/practices.d/SOTA-tmpih9oi.md)), an FP4 QAT main KV cache ([SOTA-tmpzl9pt](record/practices.d/SOTA-tmpzl9pt.md)), and trained
   reasoning-effort control ([SOTA-tmple5w7](record/practices.d/SOTA-tmple5w7.md)).
+- [SOTA-tmp2gvcs](record/practices.d/SOTA-tmp2gvcs.md) (`Proposed`, extends [SOTA-138](record/practices.d/SOTA-138.md)): train sparse attention
+  from scratch without a dense warm-up, and keep the warm-up for
+  retrofitting an indexer onto a trained dense model. No paper compares the
+  two; promoted when one does.
+- Read notes for DeepSeek-V3.2 ([NOTE-tmpp1b0w](record/notes.d/NOTE-tmpp1b0w.md)) and NSA ([NOTE-tmp5ju11](record/notes.d/NOTE-tmp5ju11.md)).
 
 ### Changed
 
@@ -26,3 +31,10 @@
   choices the successor dropped.
 - [SOTA-340](record/practices.d/SOTA-340.md) gains a condition for offloaded weights. [SOTA-228](record/practices.d/SOTA-228.md) lists the
   offloading and expert-paging practices as answers outside its regime.
+- On reading [LIT-142](record/literature.d/LIT-142.md) and [LIT-143](record/literature.d/LIT-143.md) in full: [SOTA-138](record/practices.d/SOTA-138.md) no longer claims an
+  uninitialised indexer selects noise (unsourced), scopes its context range
+  to what each paper evaluated, and records that DSA's parity evidence has
+  no matched dense control. [LIT-143](record/literature.d/LIT-143.md) gives NSA's speedups as kernel and
+  computed figures and its quality as single-run averages. [LIT-142](record/literature.d/LIT-142.md) gains
+  its post-training takeaways and two tags. [LIT-174](record/literature.d/LIT-174.md) no longer puts NSA on
+  MLA.

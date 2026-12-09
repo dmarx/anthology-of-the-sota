@@ -190,7 +190,7 @@ Llama 3 herd ([LIT-179](../literature.d/LIT-179.md)) is the main comparison. On-
 MiniLLM), WARP model merging, Bello et al.'s logit capping and Mistral 7B
 are cited and not in the record.
 
-The family continues. Gemma 1 (LIT-tmpdxc9g) is the predecessor whose
+The family continues. Gemma 1 ([LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md)) is the predecessor whose
 data filtering, tokenizer, control tokens and RLHF algorithm this report
 reuses, and Gemma 3 ([LIT-tmp8r12e](../literature.d/LIT-tmp8r12e.md)) is the successor. Gemma 4 ([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)) keeps the
 local–global layout, at 5:1, and the pre- and post-norm, and adds

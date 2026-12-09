@@ -33,7 +33,7 @@ compared_against:
 - LIT-069
 - LIT-099
 summary: >-
-  Gemma Team, Google DeepMind (2024), ARXIV-2403.08295. Two dense decoders
+  Gemma Team, Google DeepMind (2024), [ARXIV-2403.08295](https://arxiv.org/abs/2403.08295). Two dense decoders
   at 8k context. 2B uses multi-query attention and has 2.51B parameters
   all-in, 0.52B of them in a tied 256k-token embedding. 7B uses multi-head
   attention and has 8.54B. They are trained on 3T and 6T mostly English
@@ -49,7 +49,7 @@ summary: >-
 # LIT-tmpdxc9g: Gemma: Open Models Based on Gemini Research and Technology
 
 Gemma Team, Google DeepMind (2024), first listed core contributor Thomas
-Mesnard, ARXIV-2403.08295. v1 submitted 13 March 2024. The version read
+Mesnard, [ARXIV-2403.08295](https://arxiv.org/abs/2403.08295). v1 submitted 13 March 2024. The version read
 is v4 (16 April 2024), whose body reports the Gemma 1.1 instruction-tuned
 models and moves the 1.0 results to an appendix. Pretrained and
 instruction-tuned weights are released at both sizes; the paper points to
@@ -128,23 +128,23 @@ Kaggle for where.
 ## Standing in the anthology
 
 **Filed as the first Gemma report.** The record holds the Gemma 4 report
-(LIT-tmp6ag2m) and Gemma 3n's documentation (LIT-545). Gemma 2 (arXiv
+([LIT-tmp6ag2m](LIT-tmp6ag2m.md)) and Gemma 3n's documentation ([LIT-545](LIT-545.md)). Gemma 2 (arXiv
 2408.00118) and Gemma 3 (arXiv 2503.19786) are being filed alongside.
-Gemma 1 extends the Gemini report (LIT-510), and the title says so. Gemma
+Gemma 1 extends the Gemini report ([LIT-510](LIT-510.md)), and the title says so. Gemma
 uses a subset of Gemini's tokenizer, "the same evaluation methodology as
 in Gemini" for most automated benchmarks, Gemini's staged data mixture
-and Gemini's Bradley–Terry reward modelling. LIT-510 is in the record for
+and Gemini's Bradley–Terry reward modelling. [LIT-510](LIT-510.md) is in the record for
 its evaluation appendices. Gemma inherits the methodology and not the
 sweeps. It is also the model the record's main RoPE analysis took apart:
-LIT-210 studies the frequencies of a trained Gemma 7B.
+[LIT-210](LIT-210.md) studies the frequencies of a trained Gemma 7B.
 
-**Adoption throughout, evidence almost nowhere** (DP-005). The report
+**Adoption throughout, evidence almost nowhere** ([DP-005](../../docs/design-principles.md#dp-5)). The report
 lists MQA or MHA, RoPE, GeGLU, RMSNorm, tied embeddings and a 256k
 vocabulary as choices and measures none of them. The one choice it says
 was ablated, MQA at the small size, has its ablations described in a
-clause and not shown. Read in full: NOTE-tmpsdu92.
+clause and not shown. Read in full: [NOTE-tmpsdu92](../notes.d/NOTE-tmpsdu92.md).
 
-**What the abstract omits** (DP-010). "Outperforms similarly sized open
+**What the abstract omits** ([DP-010](../../docs/design-principles.md#dp-10)). "Outperforms similarly sized open
 models on 11 out of 18 text-based tasks" is 10 strict wins and a tie on
 BoolQ, at 83.2 each, where Mistral's figure is the Gemma team's own run.
 Several wins are inside a point: HellaSwag 81.2 against 81.0, AGIEval 41.7
@@ -156,16 +156,16 @@ in someone else's harness, three of the five shared orderings against
 Mistral reverse.
 
 **Compared against PaLM and PaLM 2 on memorization.** The memorization
-method is PaLM 2's (LIT-099), and Figure 2 places Gemma 2B and 7B beside
-the closest-sized PaLM (LIT-069) and PaLM 2 models. On the shared-subset
+method is PaLM 2's ([LIT-099](LIT-099.md)), and Figure 2 places Gemma 2B and 7B beside
+the closest-sized PaLM ([LIT-069](LIT-069.md)) and PaLM 2 models. On the shared-subset
 measure PaLM 2 used, Gemma shows "much lower" rates, which the paper puts
 down to less overlap with PaLM's data. On a "total memorization" estimate
 over the whole pretraining set, whose computation is not described, Gemma
 "memorizes training data at a comparable rate to PaLM".
 
 **What it does not move.** The record's measurements of the choices Gemma
-lists stay where they were: GQA against MQA and MHA (SOTA-109), RoPE
-(SOTA-063), GLU activations (SOTA-034), RMSNorm (SOTA-182) and pre-norm
-placement (SOTA-032). None of them gains or loses evidence here. The
+lists stay where they were: GQA against MQA and MHA ([SOTA-109](../practices.d/SOTA-109.md)), RoPE
+([SOTA-063](../practices.d/SOTA-063.md)), GLU activations ([SOTA-034](../practices.d/SOTA-034.md)), RMSNorm ([SOTA-182](../practices.d/SOTA-182.md)) and pre-norm
+placement ([SOTA-032](../practices.d/SOTA-032.md)). None of them gains or loses evidence here. The
 paper gives the record a counter-adopter of GQA, one more adopter for each
 of the others and nothing to weigh.

@@ -49,7 +49,7 @@ summary: >-
 Gemma Team, Google DeepMind (2024), [ARXIV-2408.00118](https://arxiv.org/abs/2408.00118), submitted 31 July
 2024; read at v3 (2 October 2024). Core contributors listed first are
 Riviere, Pathak, Sessa and Hardin. Weights released. The second generation
-of the Gemma family. It extends Gemma 1 (LIT-tmpdxc9g) directly: the
+of the Gemma family. It extends Gemma 1 ([LIT-tmpdxc9g](LIT-tmpdxc9g.md)) directly: the
 same tokenizer, data filtering, 8192-token context, RoPE, GeGLU, control
 tokens and RLHF algorithm, with the attention layout, soft-caps, double
 norm, depth and pretraining distillation as the changes (§2–§4). Gemma 3

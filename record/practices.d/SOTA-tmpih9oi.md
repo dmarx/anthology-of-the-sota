@@ -22,17 +22,21 @@ introduced_by:
 # The combination (share the cache across layers, but decouple that from
 # sharing the top-k selection) is this paper's, and it says so in §2.3. Its
 # parts are older. Cross-Layer Attention (LIT-tmprbw04) for sharing KV
-# between adjacent layers is in the record, as SOTA-tmp0qhqj. YOCO (Sun et al.,
-# 2024) for projecting the upper half's KV from the lower half, and
-# IndexCache (Bai et al., 2026) for reusing top-k indices across layers.
+# between adjacent layers is in the record, as SOTA-tmp0qhqj. YOCO (LIT-tmplw6hm)
+# for projecting the upper half's KV from the lower half is SOTA-tmp7lskb, and
+# IndexCache (LIT-tmp78mbj) for reusing top-k indices across layers is
+# SOTA-tmp0uzes.
 - LIT-tmpqqtcd
 extends:
 - SOTA-tmp0qhqj
+- SOTA-tmp0uzes
 consensus: unreplicated
 consensus_note: >-
   One model from one lab, DeepSeek-V4.1-Flash (LIT-tmpqqtcd). The
   ingredients have earlier proposals. Cross-Layer Attention (LIT-tmprbw04)
-  is in the record; YOCO, IndexCache, YOIO and HySparse are not. Gemma 4
+  and IndexCache (LIT-tmp78mbj) are in the record, each testing one
+  ingredient: CLA shares the cache between pairs, IndexCache shares the
+  selection with per-layer caches. YOIO and HySparse are not. Gemma 4
   E2B and E4B (LIT-tmp6ag2m) ship plain cross-layer sharing in dense
   attention, also without ablation. No other report in the record ships
   the sparse-attention form.
@@ -50,6 +54,8 @@ summary: >-
   errors as an uncharacterized failure boundary.
 ---
 
+<!-- inactive-ok-file: SOTA-tmp0uzes — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-tmp7lskb — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-tmp0qhqj — Proposed, named as a practice this paper bears on -->
 <!-- inactive-ok-file: SOTA-tmpzl9pt — Proposed, the precision half of the same KV budget, filed from the same paper -->
 
@@ -121,8 +127,11 @@ stress-test.
   sharing between pairs of layers costs about 0.04 perplexity at a tuned
   learning rate, and groups of three or four were already worse than
   pairs at equal cache. That is [SOTA-tmp0qhqj](SOTA-tmp0qhqj.md), which this practice extends
-  to groups of six and twenty. No measurement in the record covers groups
-  that large without an indexer
+  to groups of six and twenty, and [SOTA-tmp0uzes](SOTA-tmp0uzes.md), whose selection reuse
+  it adds the shared cache to. The one measurement in the record of a
+  cache shared that widely is YOCO's ([LIT-tmplw6hm](../literature.d/LIT-tmplw6hm.md), [SOTA-tmp7lskb](SOTA-tmp7lskb.md)): one
+  projected cache for the upper half, with the lower half's attention
+  changed at the same time, so it does not isolate the sharing
 - **The local window stays per layer.** Every layer keeps its own 128-token
   sliding-window KV computed from its own hidden state. Sharing the global
   cache without that branch is a different design
@@ -130,7 +139,8 @@ stress-test.
   different pipeline stages. §3.1.2 describes shadow indexer replicas, extra
   pipeline payloads and micro-batch lifetime tracking to support it
 - **Combined in the paper with a Causal Encoder-Decoder.** The decoder's one
-  cache is projected from the encoder's final hidden state, after YOCO.
+  cache is projected from the encoder's final hidden state, after YOCO
+  ([LIT-tmplw6hm](../literature.d/LIT-tmplw6hm.md), [SOTA-tmp7lskb](SOTA-tmp7lskb.md)).
   This saves prefill compute rather than cache size, and is a separate
   choice that [LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md) does not separate either
 

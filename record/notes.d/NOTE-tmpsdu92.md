@@ -14,6 +14,14 @@ summary: >-
   Read in full at arXiv v4, appendix included.
 ---
 
+<!-- inactive-ok-file: LIT-848 — Deferred, named for the evaluation it supplies -->
+<!-- inactive-ok-file: SOTA-023 — Superseded, named as the predecessor the comparison is about -->
+<!-- inactive-ok-file: SOTA-024 — Superseded, named as the predecessor the comparison is about -->
+<!-- inactive-ok-file: SOTA-179 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-268 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-293 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: THEORY-025 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: THEORY-090 — Proposed, named as a practice this document bears on or sits beside -->
 # NOTE-tmpsdu92: Gemma: Open Models Based on Gemini Research and Technology
 
 Read in full from the arXiv v4 PDF (16 April 2024) as extracted text:
@@ -155,27 +163,27 @@ places on three of five benchmarks.
 
 ## Connections
 
-The report describes itself as built from Gemini (LIT-510): the
+The report describes itself as built from Gemini ([LIT-510](../literature.d/LIT-510.md)): the
 tokenizer, the evaluation methodology, the staged data mixture, the
 reward modelling and the safety approach are all attributed to it. The
-architectural list cites its sources: multi-query attention (LIT-024),
-RoPE (LIT-045), GLU variants (LIT-030) and RMSNorm (LIT-023). The
-memorization protocol is PaLM 2's (LIT-099) and is compared against PaLM
-(LIT-069) and PaLM 2. The side-by-side judge cites Zheng et al.
-(LIT-848), and the judge's constitutions cite Constitutional AI (LIT-082).
-RLHF follows InstructGPT (LIT-377). MMLU is LIT-390. Mistral 7B, LLaMA-2,
+architectural list cites its sources: multi-query attention ([LIT-024](../literature.d/LIT-024.md)),
+RoPE ([LIT-045](../literature.d/LIT-045.md)), GLU variants ([LIT-030](../literature.d/LIT-030.md)) and RMSNorm ([LIT-023](../literature.d/LIT-023.md)). The
+memorization protocol is PaLM 2's ([LIT-099](../literature.d/LIT-099.md)) and is compared against PaLM
+([LIT-069](../literature.d/LIT-069.md)) and PaLM 2. The side-by-side judge cites Zheng et al.
+([LIT-848](../literature.d/LIT-848.md)), and the judge's constitutions cite Constitutional AI ([LIT-082](../literature.d/LIT-082.md)).
+RLHF follows InstructGPT ([LIT-377](../literature.d/LIT-377.md)). MMLU is [LIT-390](../literature.d/LIT-390.md). Mistral 7B, LLaMA-2,
 SentencePiece and the memorization papers it relies on (Carlini et al.
 2022, Ippolito et al. 2022, Nasr et al. 2023) are not in the record.
 
 Later work in the record opens up this paper's models. Barbero et al.
-(LIT-210) analyse the RoPE frequencies of the trained Gemma 7B, and that
-analysis is where p-RoPE (SOTA-179) comes from. Park et al. (LIT-606)
-and the account built on it (THEORY-090) use Gemma-2B as their
+([LIT-210](../literature.d/LIT-210.md)) analyse the RoPE frequencies of the trained Gemma 7B, and that
+analysis is where p-RoPE ([SOTA-179](../practices.d/SOTA-179.md)) comes from. Park et al. ([LIT-606](../literature.d/LIT-606.md))
+and the account built on it ([THEORY-090](../theory.d/THEORY-090.md)) use Gemma-2B as their
 tied-embedding case, and this report is where the tying is stated.
-SigLIP 2 (LIT-745) uses the Gemma tokenizer for its text side. The family
+SigLIP 2 ([LIT-745](../literature.d/LIT-745.md)) uses the Gemma tokenizer for its text side. The family
 continues in Gemma 2 (arXiv 2408.00118) and Gemma 3 (arXiv 2503.19786),
-both being filed alongside, Gemma 3n (LIT-545) and Gemma 4
-(LIT-tmp6ag2m).
+both being filed alongside, Gemma 3n ([LIT-545](../literature.d/LIT-545.md)) and Gemma 4
+([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)).
 
 ## Recommendations
 
@@ -198,58 +206,58 @@ both being filed alongside, Gemma 3n (LIT-545) and Gemma 4
 
 ## Bearing on the record
 
-Classified by DP-005: what the paper tested against what it shipped.
+Classified by [DP-005](../../docs/design-principles.md#dp-5): what the paper tested against what it shipped.
 
-**SOTA-109, SOTA-023, SOTA-024 — counter-adoption, not evidence.** SOTA-109
+**[SOTA-109](../practices.d/SOTA-109.md), [SOTA-023](../practices.d/SOTA-023.md), [SOTA-024](../practices.d/SOTA-024.md) — counter-adoption, not evidence.** [SOTA-109](../practices.d/SOTA-109.md)
 says prefer GQA to MQA or MHA. Gemma 1, released nine months after GQA
-(LIT-100), uses neither GQA configuration: MQA at 2B and MHA at 7B. The
+([LIT-100](../literature.d/LIT-100.md)), uses neither GQA configuration: MQA at 2B and MHA at 7B. The
 reason given is "ablations that showed that multi-query attention works
 well at small scales", which are not shown, and whose only citation is
-the 2019 paper that introduced MQA (LIT-024). So the paper neither
-supports nor contradicts SOTA-109. It records that a frontier lab still
-shipped the two configurations SOTA-109 recommends against, and chose
-between them by scale. That scale split is the one idea here SOTA-109
+the 2019 paper that introduced MQA ([LIT-024](../literature.d/LIT-024.md)). So the paper neither
+supports nor contradicts [SOTA-109](../practices.d/SOTA-109.md). It records that a frontier lab still
+shipped the two configurations [SOTA-109](../practices.d/SOTA-109.md) recommends against, and chose
+between them by scale. That scale split is the one idea here [SOTA-109](../practices.d/SOTA-109.md)
 does not hold: a KV-head count that depends on model size. The record's
-only measurement near it is LIT-tmpzewrk, which at 1.2B puts MQA at
+only measurement near it is [LIT-tmpzewrk](../literature.d/LIT-tmpzewrk.md), which at 1.2B puts MQA at
 +1.06% perplexity against MHA and GQA-8 at +0.52%, single runs. That is
 consistent with "works well at small scales" and does not test the 7B
 half. The cost of the split, computed by the record and not in the
 paper: per token, the 7B's cache holds 28 × 2 × 4,096 = 229,376 values
 and the 2B's 18 × 2 × 256 = 9,216, about 25 times fewer. The superseded
-SOTA-023 and SOTA-024 gain an adopter and no evidence. Nothing here
-argues for reviving them. SOTA-109's long-context condition (LIT-801:
+[SOTA-023](../practices.d/SOTA-023.md) and [SOTA-024](../practices.d/SOTA-024.md) gain an adopter and no evidence. Nothing here
+argues for reviving them. [SOTA-109](../practices.d/SOTA-109.md)'s long-context condition ([LIT-801](../literature.d/LIT-801.md):
 fewer KV heads extend worse) is not tested, since Gemma 1 was not
 context-extended.
 
-**SOTA-063 (RoPE) — adoption.** "rotary positional embeddings in each
+**[SOTA-063](../practices.d/SOTA-063.md) (RoPE) — adoption.** "rotary positional embeddings in each
 layer", no comparison and no base frequency. The paper matters to the
-RoPE line for another reason: LIT-210, the record's evidence that RoPE's
+RoPE line for another reason: [LIT-210](../literature.d/LIT-210.md), the record's evidence that RoPE's
 decay justification fails, is an analysis of this paper's 7B. A reader
-of LIT-210 or SOTA-179 who wants the model's configuration will not find
+of [LIT-210](../literature.d/LIT-210.md) or [SOTA-179](../practices.d/SOTA-179.md) who wants the model's configuration will not find
 the RoPE base here.
 
-**SOTA-034 (SwiGLU) — adoption of a sibling.** Gemma uses "the approximated
+**[SOTA-034](../practices.d/SOTA-034.md) (SwiGLU) — adoption of a sibling.** Gemma uses "the approximated
 version of the GeGLU activation function", not SwiGLU. The record's
-evidence that the swap is neutral is LIT-711, where GeGLU scored 2.130 ±
+evidence that the swap is neutral is [LIT-711](../literature.d/LIT-711.md), where GeGLU scored 2.130 ±
 0.006 against SwiGLU's 2.127 ± 0.003. Gemma adds an adopter of the GLU
 family and no measurement. The feed-forward is unusually wide, 8 ×
 d_model per branch, which no practice in the record addresses and the
 paper does not justify.
 
-**SOTA-182 (RMSNorm) and SOTA-032 (pre-norm) — adoption.** "We normalize
+**[SOTA-182](../practices.d/SOTA-182.md) (RMSNorm) and [SOTA-032](../practices.d/SOTA-032.md) (pre-norm) — adoption.** "We normalize
 the input of each transformer sub-layer ... with RMSNorm ... to stabilize
 the training." That sentence makes both choices at once and gives them
-one reason. Stability is the placement claim, SOTA-032. RMSNorm's evidence
-(LIT-023, LIT-711) is about speed and loss against LayerNorm, not
-stability. It is the conflation SOTA-032's first version carried, written
+one reason. Stability is the placement claim, [SOTA-032](../practices.d/SOTA-032.md). RMSNorm's evidence
+([LIT-023](../literature.d/LIT-023.md), [LIT-711](../literature.d/LIT-711.md)) is about speed and loss against LayerNorm, not
+stability. It is the conflation [SOTA-032](../practices.d/SOTA-032.md)'s first version carried, written
 by a model report. Neither practice moves.
 
 **Tied embeddings — no practice to bear on.** The record has no practice
-for or against tying input and output embeddings. That is a DP-007 gap.
+for or against tying input and output embeddings. That is a [DP-007](../../docs/design-principles.md#dp-7) gap.
 Shipped models differ (Gemma ties, LLaMA-2 does not), and no document in
 the record argues either way. Gemma's reason is size. At 2B, untying
 would add 525M parameters to 2.51B, about 21%. The record's only
-measurement near it points the other way. LIT-711 lists untied embeddings
+measurement near it points the other way. [LIT-711](../literature.d/LIT-711.md) lists untied embeddings
 among the small changes that helped, in a 223M encoder-decoder. Gemma is
 not evidence for filing either direction.
 
@@ -260,52 +268,52 @@ large because Gemini's "is designed to work on large quantities of
 languages". The data is "primarily-English" and the models are not
 trained for multilingual performance. The vocabulary is kept "for
 compatibility", and at 2B it is a fifth of the model. On reporting,
-SOTA-293 says count embedding parameters in a small model's size. Table 2
+[SOTA-293](../practices.d/SOTA-293.md) says count embedding parameters in a small model's size. Table 2
 does give both counts, and the model names follow the non-embedding one.
-That is an instance of SOTA-293's concern and of its remedy in the same
-report. It does not meet SOTA-293's `promote_when`: Gemma states no
-convention and is not a tiny-model report. SOTA-007's open-vocabulary
+That is an instance of [SOTA-293](../practices.d/SOTA-293.md)'s concern and of its remedy in the same
+report. It does not meet [SOTA-293](../practices.d/SOTA-293.md)'s `promote_when`: Gemma states no
+convention and is not a tiny-model report. [SOTA-007](../practices.d/SOTA-007.md)'s open-vocabulary
 property is met here by byte fallback. The paper does not say whether
 the SentencePiece model is BPE or unigram.
 
-**SOTA-096 (20 tokens per parameter) — adoption of the divergence the
+**[SOTA-096](../practices.d/SOTA-096.md) (20 tokens per parameter) — adoption of the divergence the
 practice already describes.** About 1,200 tokens per all-in parameter at
-2B and 700 at 7B, with no stated reason. SOTA-096 already says frontier
+2B and 700 at 7B, with no stated reason. [SOTA-096](../practices.d/SOTA-096.md) already says frontier
 releases train far past 20:1 for inference cost. Gemma is one more and
 says nothing about why.
 
-**SOTA-197 (state your contamination exposure) — the first half only.**
+**[SOTA-197](../practices.d/SOTA-197.md) (state your contamination exposure) — the first half only.**
 Gemma filters evaluation sets and runs "targeted contamination analyses"
-and reports no result from them. That is the common practice SOTA-197's
+and reports no result from them. That is the common practice [SOTA-197](../practices.d/SOTA-197.md)'s
 consensus note describes, not the disclosure it asks for. The C3 margins
 on GSM8K and MATH are the claims a reported exposure would have
 supported.
 
-**SOTA-313 (the evaluation procedure is part of the comparison) —
-corroboration on a different axis.** SOTA-313 rests on LIT-510 flipping
+**[SOTA-313](../practices.d/SOTA-313.md) (the evaluation procedure is part of the comparison) —
+corroboration on a different axis.** [SOTA-313](../practices.d/SOTA-313.md) rests on [LIT-510](../literature.d/LIT-510.md) flipping
 an MMLU ordering by changing the inference-time decision procedure.
 Gemma's Tables 6 and 7 flip three of five orderings by changing the
 harness: the same two base models, Gemma's and Mistral's own setups in
-Table 6, HuggingFace's in Table 7. It is less clean than LIT-510's case,
+Table 6, HuggingFace's in Table 7. It is less clean than [LIT-510](../literature.d/LIT-510.md)'s case,
 because the harness differences (shots, prompts, scoring) are not stated
 and the Table 6 Mistral numbers come from Mistral's own report. It is a
 second instance from the same organization, a different benchmark set and
-a different mechanism, which is what SOTA-313's consensus note says is
-missing. This is the paper's underreported finding (DP-010). It sits in a
+a different mechanism, which is what [SOTA-313](../practices.d/SOTA-313.md)'s consensus note says is
+missing. This is the paper's underreported finding ([DP-010](../../docs/design-principles.md#dp-10)). It sits in a
 caption, and the abstract claims the ordering the caption qualifies.
 
-**SOTA-268 (do not transfer a mixing ratio across scales) — consistent,
+**[SOTA-268](../practices.d/SOTA-268.md) (do not transfer a mixing ratio across scales) — consistent,
 not evidence.** The mixture was "determined through a series of ablations
-on both the 2B and 7B models", which is what SOTA-268 implies, and no
+on both the 2B and 7B models", which is what [SOTA-268](../practices.d/SOTA-268.md) implies, and no
 ablation is shown.
 
-**What it does not move.** SOTA-183 recommends model-generated harmlessness
+**What it does not move.** [SOTA-183](../practices.d/SOTA-183.md) recommends model-generated harmlessness
 labels against written principles. Gemma uses constitutions in the
 *judge* that picks SFT mixtures. Its reward model is trained on human
 preferences, so it is not an adopter. The memorization section does not
-bear on THEORY-025's capacity estimate or on LIT-440, because it reports
+bear on [THEORY-025](../theory.d/THEORY-025.md)'s capacity estimate or on [LIT-440](../literature.d/LIT-440.md), because it reports
 no capacity or bits and no rate the text recovers. The judge-based
-selection of SFT data rests on LIT-848's method, with no check of the
+selection of SFT data rests on [LIT-848](../literature.d/LIT-848.md)'s method, with no check of the
 judge against humans reported.
 
 ## Limitations
@@ -340,5 +348,5 @@ judge against humans reported.
   Winogrande: shot count, prompt or scoring?
 - Does a 256k vocabulary pay for 21% of a 2B model trained on mostly
   English text, against a smaller vocabulary at the same all-in size?
-- Does tying cost quality at 2B, given LIT-711's encoder-decoder result
+- Does tying cost quality at 2B, given [LIT-711](../literature.d/LIT-711.md)'s encoder-decoder result
   for untying?

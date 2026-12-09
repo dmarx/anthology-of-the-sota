@@ -75,7 +75,7 @@ Hugging Face. The successor to DeepSeek-V4-Flash, from the V4 report
   indexer keys once, in a *Full* layer. *Reindex* layers rescore those keys
   with their own indexer query and pick a fresh top-512. *Reuse* layers take
   both the cache and the selection
-- **The Causal Encoder-Decoder** (§2.2): after YOCO, the decoder's global KV
+- **The Causal Encoder-Decoder** (§2.2): after YOCO ([LIT-tmplw6hm](LIT-tmplw6hm.md)), the decoder's global KV
   is projected from the encoder's last hidden state, so prefill runs only
   the encoder for global attention. That is why prefill activates 8B
   parameters and decode 16B, and why prefill compute roughly halves. Every
@@ -146,7 +146,7 @@ Hugging Face. The successor to DeepSeek-V4-Flash, from the V4 report
 ## Standing in the anthology
 
 **Filed as the next step of the V4 line, and as the first report in the
-record to compress the KV cache along the layer axis.** It extends [LIT-139](LIT-139.md)
+record to share the KV cache across layers in sparse attention.** It extends [LIT-139](LIT-139.md)
 in design throughout. It keeps V4's CSA indexer, shared-KV latent and
 sliding-window branch. It removes HCA and the overlapping compressor. It
 replaces the per-layer cache with sharing, and the paper's §1 calls V4 "an

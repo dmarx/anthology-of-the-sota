@@ -31,6 +31,8 @@ keywords:
 - 'memorization'
 implementations:
 - Gemma 3
+extends:
+- LIT-tmpycr7b
 summary: >-
   Gemma Team, Google DeepMind (2025), [ARXIV-2503.19786](https://arxiv.org/abs/2503.19786). Dense 1B, 4B, 12B
   and 27B models, distilled on 2T to 14T tokens, 128K context (1B 32K).
@@ -42,6 +44,8 @@ summary: >-
   to under 15% at 3:1 with 1,024 windows. That figure is for a 2B, not
   the shipped 5:1, and nothing compares the layout with global attention
   on a long-context task.
+extended_by:
+- LIT-tmp6ag2m
 ---
 
 # LIT-tmp8r12e: Gemma 3 Technical Report
@@ -62,7 +66,8 @@ then references, contributors and a six-page appendix of tables.
   256k in Table 1's caption
 - **The attention layout** (§1, §2): five local sliding-window layers per
   global layer, starting with a local one, and a window of 1,024 tokens.
-  Gemma 2 used 1:1 with a window of 4,096. Global layers use RoPE base
+  Gemma 2 ([LIT-tmpycr7b](LIT-tmpycr7b.md)), whose pretraining recipe this one says it
+  follows, used 1:1 with a window of 4,096. Global layers use RoPE base
   1M, local layers keep 10k
 - **Context extension** (§5.3): pretraining at 32K, then scaling the 4B,
   12B and 27B to 128K "at the end of pre-training" with positional

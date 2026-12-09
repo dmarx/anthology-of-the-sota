@@ -42,6 +42,7 @@ extended_by:
 - SOTA-tmp2gvcs
 ---
 
+<!-- inactive-ok-file: SOTA-tmp0uzes — Proposed, named as a practice this document bears on or sits beside -->
 # SOTA-138: Train sparse attention natively with a learned top-k indexer, warmed up under dense attention
 
 ## Source
@@ -100,7 +101,8 @@ for learning the pattern instead → NSA ([LIT-143](../literature.d/LIT-143.md),
 trained from scratch → DSA (this practice, December 2025): one learned
 indexer retrofitted by continued pretraining → CSA and HCA ([LIT-139](../literature.d/LIT-139.md), 2026):
 compress, then index, with a heavily compressed dense branch beside it →
-CSA2 ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md), 2026): the indexer's keys and cache shared across
+IndexCache ([LIT-tmp78mbj](../literature.d/LIT-tmp78mbj.md), March 2026): one indexer's top-k reused by the
+layers after it, each keeping its own cache ([SOTA-tmp0uzes](SOTA-tmp0uzes.md)) → CSA2 ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md), 2026): the indexer's keys and cache shared across
 groups of layers, some of which rescore them.
 
 ## Known implementations

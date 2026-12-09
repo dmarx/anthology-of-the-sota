@@ -92,7 +92,9 @@ trained Gemma 7B, and the perplexities from its own 2B training runs.
 
 Raising θ from 10,000 to 500,000 — introduced by Code Llama, adopted by Llama
 3 and copied everywhere since — is a blunt version of the same move: it
-pushes the fragile low-frequency channels toward being distance-agnostic. A
+pushes the fragile low-frequency channels toward being distance-agnostic. Gemma 3 ([LIT-tmp8r12e](../literature.d/LIT-tmp8r12e.md)) raises it only where long range is needed:
+to 1M on the global layers of a 5:1 sliding-window model, keeping 10k on
+the local ones, unablated. That is the base Gemma 4 then truncates. A
 widely copied hyperparameter turns out to have a mechanism, and a cleaner
 substitute. That is why the alternative is named here rather than treated as
 a rival: it is the same idea, done with less control.

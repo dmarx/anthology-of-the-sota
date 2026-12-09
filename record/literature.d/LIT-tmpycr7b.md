@@ -42,6 +42,8 @@ summary: >-
   deep scores 52.0 against wide's 50.8. Shrinking the window from 4096 to
   1024 at inference moves validation perplexity from 1.63 to 1.64, and no
   speed is measured.
+extended_by:
+- LIT-tmp8r12e
 ---
 
 # LIT-tmpycr7b: Gemma 2: Improving Open Language Models at a Practical Size
@@ -49,7 +51,7 @@ summary: >-
 Gemma Team, Google DeepMind (2024), [ARXIV-2408.00118](https://arxiv.org/abs/2408.00118), submitted 31 July
 2024; read at v3 (2 October 2024). Core contributors listed first are
 Riviere, Pathak, Sessa and Hardin. Weights released. The second generation
-of the Gemma family. It extends Gemma 1 (LIT-tmpdxc9g) directly: the
+of the Gemma family. It extends Gemma 1 ([LIT-tmpdxc9g](LIT-tmpdxc9g.md)) directly: the
 same tokenizer, data filtering, 8192-token context, RoPE, GeGLU, control
 tokens and RLHF algorithm, with the attention layout, soft-caps, double
 norm, depth and pretraining distillation as the changes (§2–§4). Gemma 3

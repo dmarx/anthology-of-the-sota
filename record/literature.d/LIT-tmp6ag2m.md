@@ -31,6 +31,7 @@ implementations:
 extends:
 - LIT-545
 - LIT-210
+- LIT-tmp8r12e
 summary: >-
   Gemma Team, Google DeepMind (2026), [ARXIV-2607.02770](https://arxiv.org/abs/2607.02770). Five open models: dense
   E2B and E4B (2.3B and 4.5B effective, 5B and 8B with per-layer
@@ -61,7 +62,8 @@ references, contributors and a two-page appendix of tables.
   ships with a drafter of 76M to 500M
 - **Attention layout and positions** (§2): local sliding-window to global
   layers at 5:1, 4:1 in E2B, "following" Gemma 3. The window size is not
-  given. Global layers use p-RoPE with p = 0.25 and base 1M; local layers
+  given; Gemma 3's ([LIT-tmp8r12e](LIT-tmp8r12e.md)), which this builds on, was 1,024, with the
+  same two RoPE bases. Global layers use p-RoPE with p = 0.25 and base 1M; local layers
   use RoPE with base 10k
 - **Two KV savings, on disjoint models** (§2): the global layers of 12B,
   26B-A4B and 31B reuse keys as values ("values = keys"), citing Kayyam et

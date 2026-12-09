@@ -176,7 +176,7 @@ expression of that bet.
 - **Full / Reindex / Reuse Mode** — whether a CSA2 layer computes its own
   main KV and selection, reuses the KV but reselects, or reuses both
 - **Causal Encoder-Decoder (CED)** — the decoder's global KV projected from
-  the encoder's final hidden state, after YOCO; local KV stays per layer
+  the encoder's final hidden state, after YOCO ([LIT-tmplw6hm](../literature.d/LIT-tmplw6hm.md)); local KV stays per layer
 - **SWA Bounded Replay** — approximate rebuild of the window cache from only
   the last n_win tokens, with attention truncated to the replay segment
 - **Hierarchical Sparse Indexer** — the decoder's first indexer picks blocks
@@ -189,10 +189,11 @@ The predecessor is DeepSeek-V4 ([LIT-139](../literature.d/LIT-139.md), [NOTE-361
 window branch, mHC and Muon recipe V4.1 carries over. DSA ([LIT-142](../literature.d/LIT-142.md)) and NSA
 ([LIT-143](../literature.d/LIT-143.md)) are the line its indexer comes from. MLA ([LIT-174](../literature.d/LIT-174.md)) is the
 entry-size axis the paper names first. mHC is [LIT-140](../literature.d/LIT-140.md), and Engram is
-[LIT-tmpco7id](../literature.d/LIT-tmpco7id.md). The layer-axis prior work the paper cites is mostly not in
-the record. Cross-Layer Attention is [LIT-tmprbw04](../literature.d/LIT-tmprbw04.md); YOCO (Sun et al.,
-2024), IndexCache (Bai et al., 2026), YOIO (Sun et al., 2026) and HySparse
-(Gao et al., 2026). Nor are DSpark (Cheng et al., 2026a, arXiv 2607.05147),
+[LIT-tmpco7id](../literature.d/LIT-tmpco7id.md). Of the layer-axis prior work the paper cites, Cross-Layer
+Attention is [LIT-tmprbw04](../literature.d/LIT-tmprbw04.md), YOCO is [LIT-tmplw6hm](../literature.d/LIT-tmplw6hm.md) and IndexCache is
+[LIT-tmp78mbj](../literature.d/LIT-tmp78mbj.md), whose reusing layers are V4.1's Reuse layers without the
+shared cache. YOIO (Sun et al., 2026) and HySparse (Gao et al., 2026) are
+not in the record. Nor are DSpark (Cheng et al., 2026a, arXiv 2607.05147),
 SinkGD (Scetbon et al., 2025) and HISA (Xu et al., 2026b), the source of
 the block-level indexer pruning.
 

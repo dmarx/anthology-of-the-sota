@@ -191,8 +191,9 @@ what loss) is not described.
 
 ## Connections
 
-The family's predecessors are Gemma, Gemma 2 and Gemma 3, none in the
-record, and the local:global ratio is Gemma 3's. Gemma 3n ([LIT-545](../literature.d/LIT-545.md)) is
+The family's predecessors are Gemma ([LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md)), Gemma 2
+([LIT-tmpycr7b](../literature.d/LIT-tmpycr7b.md)) and Gemma 3 ([LIT-tmp8r12e](../literature.d/LIT-tmp8r12e.md)). The local:global ratio, the
+1,024-token window and the two RoPE bases are Gemma 3's. Gemma 3n ([LIT-545](../literature.d/LIT-545.md)) is
 the source of the per-layer embeddings, which the report credits to it.
 p-RoPE is [LIT-210](../literature.d/LIT-210.md), three of whose authors are Gemma 4 contributors.
 

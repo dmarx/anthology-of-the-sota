@@ -152,9 +152,10 @@ must sit in one stage or the KV must be sent across stages (§2.3).
 
 CLA is MQA ([LIT-024](../literature.d/LIT-024.md)) applied across depth, and is tested against GQA
 ([LIT-100](../literature.d/LIT-100.md)) baselines. The paper's related work names DeepSeek-V2's MLA
-([LIT-174](../literature.d/LIT-174.md)) and YOCO (Sun et al., 2024, not in the record) as concurrent
-work; YOCO shares one cache across the whole upper half of the network,
-the far end of the axis CLA samples at 2, 3 and 4. Sliding-window
+([LIT-174](../literature.d/LIT-174.md)) and YOCO ([LIT-tmplw6hm](../literature.d/LIT-tmplw6hm.md)) as concurrent work. YOCO shares one cache
+across the whole upper half of the network, near the far end of the axis
+CLA samples at 2, 3 and 4, but its cache is a dedicated projection of the
+lower half's output, and its lower half holds no global cache. Sliding-window
 attention (Child et al., [LIT-225](../literature.d/LIT-225.md)) is cited as a sequence-axis
 alternative. Linformer ([LIT-529](../literature.d/LIT-529.md)) also shares key and value projection
 parameters across layers, but shares the compression weights, not the

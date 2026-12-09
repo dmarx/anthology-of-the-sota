@@ -15,6 +15,11 @@ summary: >-
   and 1.64. Read in full at arXiv v3, references and author list included.
 ---
 
+<!-- inactive-ok-file: SOTA-173 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-190 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-257 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-322 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-420 — Proposed, named as a practice this document bears on or sits beside -->
 # NOTE-tmpuhhb6: Gemma 2: Improving Open Language Models at a Practical Size
 
 Read in full from the arXiv v3 PDF (2 October 2024) as extracted text:
@@ -190,7 +195,7 @@ Llama 3 herd ([LIT-179](../literature.d/LIT-179.md)) is the main comparison. On-
 MiniLLM), WARP model merging, Bello et al.'s logit capping and Mistral 7B
 are cited and not in the record.
 
-The family continues. Gemma 1 (LIT-tmpdxc9g) is the predecessor whose
+The family continues. Gemma 1 ([LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md)) is the predecessor whose
 data filtering, tokenizer, control tokens and RLHF algorithm this report
 reuses, and Gemma 3 ([LIT-tmp8r12e](../literature.d/LIT-tmp8r12e.md)) is the successor. Gemma 4 ([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)) keeps the
 local–global layout, at 5:1, and the pre- and post-norm, and adds

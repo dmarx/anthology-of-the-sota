@@ -74,7 +74,7 @@ representation. It adds parameters without adding per-token FLOPs. Because
 the addresses depend only on the input ids, the table can be kept in host
 memory and prefetched. Qwen3.8-Flash-Next holds 51B parameters this way,
 next to a 125B-A6B backbone. Routed experts cannot be fetched this way, because
-their address is a router's output: EdgeMoE (LIT-tmpo985u) has to predict
+their address is a router's output: EdgeMoE ([LIT-tmpo985u](../literature.d/LIT-tmpo985u.md)) has to predict
 them from the earlier layers' routing, and notes that hash-routed experts,
 whose address is the token, can be prefetched exactly as this table is.
 

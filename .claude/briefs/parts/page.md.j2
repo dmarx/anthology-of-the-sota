@@ -1,0 +1,13 @@
+{#- .claude/briefs/parts/page.md.j2: one brief, rendered for its worker (ADR-tmpj1gpz)
+    The `brief` view renders this once per term of the `briefs` vocabulary,
+    into docs/briefs/<term>.md. It renders the brief's template,
+    .claude/briefs/<term>.md.j2, and refuses one that does not call
+    `standing(role)`: a brief without its standing instructions is a render
+    error, which the lint reports, never a page. Adopted from Nucleation. -#}
+{% set text %}{% include ".claude/briefs/" ~ term.value ~ ".md.j2" %}{% endset %}
+{% if "## Standing instructions" not in text %}
+{{ brief_does_not_call_standing_under_its_title }}
+{% endif %}
+<!-- The brief's own template: .claude/briefs/{{ term.value }}.md.j2. Edit that, or the standing instructions in .claude/briefs/parts/standing/. -->
+
+{{ text }}

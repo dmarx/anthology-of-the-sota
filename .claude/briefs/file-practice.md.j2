@@ -2,7 +2,7 @@
 {#- .claude/briefs/file-practice.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-practice.md (ADR-tmpj1gpz) -#}
 ---
 name: file-practice
-version: 2
+version: 3
 status: current
 purpose: >-
   File one practice (SOTA) from papers already in the record, at the status and consensus its evidence supports, with what would promote it and how it differs from its nearest neighbours.
@@ -35,6 +35,14 @@ used:
 - `{DATE}`: the filing date, for `date:`.
 - `{FOCUS}`: anything else the lead wants settled. Its premises are the
   lead's and can be wrong: check them against the papers.
+- `{BATCH}` (instead of the four above, when the lead files a sweep's
+  candidates): a list of instructions, each with its papers, the nearest
+  practices the sweep named, and the sweep's proposed status. File them
+  one at a time, in order, each by the steps below. The proposed status
+  is the sweeper's guess, not a finding. Instructions in one batch may
+  turn out to be one claim (file one document) or a refinement of a
+  practice another worker is filing at the same moment: grep
+  `record/practices.d` for `tmp` codes before filing each.
 
 ## The brief
 
@@ -95,7 +103,24 @@ because `luria link --fix` has already run on it. Write bare codes.
 **Do not write `inactive-ok` directives** and do not run the lint: the
 lead writes the directives from the lint's report after the batch.
 
+**In batch mode, apply your own converse and cross-reference
+sentences**, rather than report them: one sentence appended to the other
+document's body (a LIT's "Standing in the anthology" section, a
+practice's closing section), citing your practice's code and saying what
+it takes from or adds to that document. Apply a refinement the same way,
+as the sentence it proposes, with a `version` bump and a `history`
+entry if the practice keeps one. Other workers are editing the same
+files: read a file immediately before each edit, keep each edit to an
+append or a single sentence, and if an edit fails because the file
+changed, read it again and redo it. Never run `luria link --fix`,
+`index` or `repair`; the lead runs them once, after every worker.
+
 ## Your report
+
+In batch mode, one short block per instruction: code filed (or
+"not filed: same as / refinement of X", with the edit you applied),
+title, status and consensus, and any premise of the lead's or the
+sweep's you corrected. Then the files you edited, and the retro.
 
 - The path and code you created, or why you filed nothing (same claim,
   or a refinement), with the proposed text.
@@ -126,6 +151,10 @@ lead writes the directives from the lint's report after the batch.
   from `topics` in `luria.yaml`, liberally.
 
 ## Changes
+
+- v3 (2026-12-10): batch mode for a sweep's candidates; in batch mode
+  the worker applies its own converse, cross-reference and refinement
+  sentences, since the lead cannot apply several hundred.
 
 - v2 (2026-12-10): after eight v1 runs. Copy the example's shape, not its
   links; no `inactive-ok` directives and no lint; Superseded on filing;

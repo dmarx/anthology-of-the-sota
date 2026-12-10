@@ -38,7 +38,10 @@ summary: >-
   gives 7.32 token/s against 1.57 for DeepSpeed's GPU-cache, row-by-row
   policy. On OPT-175B, one batch per block instead of eight cuts 0.69 to
   0.27. The price is latency: hours per block.
+extended_by:
+- SOTA-tmppcojc
 ---
+<!-- inactive-ok-file: SOTA-tmppcojc — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-477: For latency-insensitive batch generation with a model larger than the GPU, offload the KV cache as well as the weights and reuse each loaded layer across a block of batches
 
@@ -116,6 +119,8 @@ search" rows are hand-changed policies, and the authors note manual tuning
 often beats the search. The instruction is the placement and the schedule.
 The cost-model habit it shares with [SOTA-228](SOTA-228.md) is that practice's, from
 Pope et al., not this one's.
+
+**Across machines.** [SOTA-tmppcojc](SOTA-tmppcojc.md) extends this practice to several offloading machines: split the layers across them by pipeline, which in this paper's Table 3 scaled decoding past 4× on four T4s but generation with prefill to only 3.2–3.4× at 32 output tokens.
 
 ## Known implementations
 

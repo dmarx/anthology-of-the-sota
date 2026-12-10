@@ -52,6 +52,7 @@ explained_by:
 extended_by:
 - SOTA-275
 ---
+<!-- inactive-ok-file: SOTA-tmp5ognk — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-144: Extend µP's transfer to depth with CompleteP so one sweep serves deeper models too
 
@@ -133,3 +134,8 @@ paper, momentum and weight decay on convolutional residual networks
 (Figures 4 and B.8) and a warmup-cosine schedule on ViTs (Figure 3d)
 transferred across depth along with the learning rate. That is under a
 1/√L multiplier rather than CompleteP's 1/L, over 20 epochs or fewer.
+
+The end-of-training condition in `promote_when` is now a practice of its
+own, [SOTA-tmp5ognk](SOTA-tmp5ognk.md), which rests on [LIT-tmpskozh](../literature.d/LIT-tmpskozh.md)'s Megatron depth sweep,
+where the best learning rate a third of the way through was not the one
+at the end.

@@ -36,7 +36,7 @@ summary: >-
   training — and the speedup rises with the data instead of flattening. Up to
   6.5x, about 1.4x over the previous version, on roughly 8x the data.
 ---
-<!-- inactive-ok-file: SOTA-tmpdco7u, SOTA-tmpifrk2, SOTA-tmpo8yhr — Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-tmpb295u, SOTA-tmpdco7u, SOTA-tmpifrk2, SOTA-tmpkjk9x, SOTA-tmpo8yhr, SOTA-tmpqcpjv — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-229: Scale the draft model's training data, once nothing constrains it to predict the target's features
 
@@ -127,7 +127,7 @@ together, so their separate contributions are not recoverable from this paper.
 **The settings are algorithm-local and stay in the reading.** Layer choices,
 fusion details and data volumes belong to [NOTE-163](../notes.d/NOTE-163.md) under [ADR-041](../decisions.d/ADR-041.md).
 
-Training a separate drafter on generated text is [SOTA-tmpifrk2](SOTA-tmpifrk2.md). Medusa's own instruction, heads on the frozen target, is [SOTA-tmpdco7u](SOTA-tmpdco7u.md), superseded by this one.
+Training a separate drafter on generated text is [SOTA-tmpifrk2](SOTA-tmpifrk2.md). Medusa's own instruction, heads on the frozen target, is [SOTA-tmpdco7u](SOTA-tmpdco7u.md), superseded by this one. EAGLE's feature-regression objective, the one removed here, is filed as [SOTA-tmpb295u](SOTA-tmpb295u.md) and superseded by this practice. Two parts of EAGLE's drafter that this practice keeps without saying so are filed on their own: the sampled-token input, ablated once at 1.9× → 2.8× ([SOTA-tmpqcpjv](SOTA-tmpqcpjv.md)), and the shared frozen embedding and output head, never ablated ([SOTA-tmpkjk9x](SOTA-tmpkjk9x.md)).
 
 ## Known implementations
 

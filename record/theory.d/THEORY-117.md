@@ -39,6 +39,7 @@ summary: >-
   and commas, whose values are small, and [THEORY-019](THEORY-019.md) is the sink account it
   belongs to. No experiment in either paper separates the two.
 ---
+<!-- inactive-ok-file: SOTA-tmp3qq5b — Proposed; cited as related work, its status noted where it bears -->
 
 # THEORY-117: A separator token condenses the content of the segment it closes, rather than only receiving attention a head has nowhere else to put
 
@@ -130,3 +131,5 @@ segments is forced to be condensed into the separators". It is at 160M only.
   decoders. A separator in a causal model sees only the segment before it,
   which is the condition the summary reading needs and an encoder does not
   provide — so the two papers may each be right about their own models.
+
+- **The reading tool for the value-norm arm exists as a practice.** [SOTA-tmp3qq5b](../practices.d/SOTA-tmp3qq5b.md) asks for attention patterns weighted by value norm, from the framework paper's resting positions and [LIT-414](../literature.d/LIT-414.md)'s small values at delimiters; applied to a decoder's separators, it is the value-norm measurement this document's `promote_when` asks for, and it says nothing about the keys' share of the softmax denominator.

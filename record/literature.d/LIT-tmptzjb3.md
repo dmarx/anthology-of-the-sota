@@ -138,3 +138,5 @@ second and larger one: a per-context draft shape over a fixed drafter. The
 ablation puts most of the gain on ranking by path value.
 
 [SOTA-tmpbhwv4](../practices.d/SOTA-tmpbhwv4.md) files this paper's dynamic tree as a practice, and carries the Table 3 ablation (+24% from ranking by path value, on one 7B target) as its controlled number rather than the budget-unmatched 16–39%. Its Table 1 run of Medusa's released heads, 1.76–2.07× against EAGLE's 2.78–2.95× on the same devices, is the outside comparison on which [SOTA-tmpdco7u](../practices.d/SOTA-tmpdco7u.md) is retired.
+
+Its headline over a static tree of unstated size is one of [SOTA-tmpcv828](../practices.d/SOTA-tmpcv828.md)'s reasons to report the tokens verified per cycle beside any speedup.

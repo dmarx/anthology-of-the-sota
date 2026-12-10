@@ -37,7 +37,7 @@ extended_by:
 - LIT-Shi-2023-158
 ---
 
-<!-- inactive-ok-file: SOTA-168 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-168, SOTA-tmpa8iuj, SOTA-tmpp1kra, SOTA-tmpu3f4z — Deferred/Proposed; cited as related work, its status noted where it bears -->
 # LIT-tmpq1m62: Shampoo: Preconditioned Stochastic Tensor Optimization
 
 Vineet Gupta, Tomer Koren and Yoram Singer (2018), Google Brain and
@@ -138,3 +138,5 @@ paper, whose exponent is -1/4 per side for matrices. Read in full:
 [NOTE-tmp640cm](../notes.d/NOTE-tmp640cm.md).
 
 Shampoo extends AdaGrad ([LIT-tmp5q4ao](LIT-tmp5q4ao.md)): its Lemma 8 shows the Kronecker product of the two root factors bounds full-matrix AdaGrad's statistic, which AdaGrad's own paper proved bounds for but never ran.
+
+Three of the heuristics §5 and §6 add without measuring are filed as practices: momentum, as a corroborating assertion beside K-FAC's ablation ([SOTA-tmpa8iuj](../practices.d/SOTA-tmpa8iuj.md)); recomputing the roots every 20–100 steps, contested by [LIT-157](LIT-157.md) and supported only by [LIT-158](LIT-158.md)'s later measurement ([SOTA-tmpu3f4z](../practices.d/SOTA-tmpu3f4z.md)); and the diagonal fallback above about 1,200 per dimension, held at `Deferred` ([SOTA-tmpp1kra](../practices.d/SOTA-tmpp1kra.md)).

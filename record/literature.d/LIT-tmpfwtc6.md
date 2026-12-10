@@ -132,3 +132,5 @@ was not checked by either paper.
 studied. The "spectral compression" its conclusion proposes is future
 work, and nothing here compresses a model. Read in full:
 [NOTE-tmp50ji0](../notes.d/NOTE-tmp50ji0.md).
+
+Its swap against beginning-of-sequence-only filtering is cited in [SOTA-tmp0ej5l](../practices.d/SOTA-tmp0ej5l.md) as the case for testing the sink position separately in any activation-level intervention, since a filter that is harmless averaged over positions can be destroying that one.

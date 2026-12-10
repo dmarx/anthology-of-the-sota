@@ -45,8 +45,21 @@ extended_by:
 - SOTA-tmpbhwv4
 - SOTA-tmpdco7u
 - SOTA-tmpifrk2
+- SOTA-tmp4f8ed
+- SOTA-tmp4ix89
+- SOTA-tmp7dqrx
+- SOTA-tmp888ch
+- SOTA-tmpb295u
+- SOTA-tmpbo4ly
+- SOTA-tmpcv828
+- SOTA-tmpg5n20
+- SOTA-tmph6mmk
+- SOTA-tmphbx8d
+- SOTA-tmpnz80k
+- SOTA-tmpqcpjv
+- SOTA-tmptxr94
 ---
-<!-- inactive-ok-file: SOTA-tmpbhwv4, SOTA-tmpdco7u, SOTA-tmpifrk2, SOTA-tmpo8yhr — Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-229, SOTA-tmp4f8ed, SOTA-tmp7dqrx, SOTA-tmp888ch, SOTA-tmpb295u, SOTA-tmpbhwv4, SOTA-tmpbo4ly, SOTA-tmpdco7u, SOTA-tmpg5n20, SOTA-tmph6mmk, SOTA-tmphbx8d, SOTA-tmpifrk2, SOTA-tmpnz80k, SOTA-tmpo8yhr, SOTA-tmpqcpjv, SOTA-tmprdsf8, SOTA-tmptxr94 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-227: Decode with a draft model and an accept-reject rule, which is exactly lossless
 
@@ -187,7 +200,7 @@ Medusa's 64-node tree at batch 1 ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md
 **Lossy relaxations exist, and are a different practice.** Interpolating the
 target toward the draft is the per-token optimum under a total-variation
 budget ([LIT-tmpu956o](../literature.d/LIT-tmpu956o.md), Theorem 1), and trades accuracy for speed by design.
-Nothing here recommends it.
+Nothing here recommends it. The two lossy practices are filed apart: [SOTA-tmpbo4ly](SOTA-tmpbo4ly.md) takes Theorem 1 as the rule to use if you relax at all, and [SOTA-tmp4f8ed](SOTA-tmp4f8ed.md) scopes relaxing to general-purpose diffusion drafters, swept jointly with their denoising steps.
 
 ## What builds on this
 
@@ -218,6 +231,8 @@ content; it gives both something to stand on.
 - **[SOTA-tmpbhwv4](SOTA-tmpbhwv4.md)** shapes the draft tree per context by the drafter's path confidence; EAGLE-2's own ablation puts the gain on that ranking rather than on the tree being dynamic.
 - **[SOTA-tmpifrk2](SOTA-tmpifrk2.md)** trains a separate drafter for `alpha`: distil it on the target's logits over generated text, the drafter's own samples being the cheap source.
 - **[SOTA-tmpdco7u](SOTA-tmpdco7u.md)** is Medusa's frozen-backbone heads as a practice, retired: EAGLE's group ran the released heads at 1.76–2.07× against EAGLE's 2.78–2.95× on the same devices ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md), Table 1).
+- **[SOTA-tmpqcpjv](SOTA-tmpqcpjv.md)** gives a feature-reading drafter the token sampled at the next position, EAGLE's one ablated idea; **[SOTA-tmpb295u](SOTA-tmpb295u.md)** is EAGLE's feature-regression objective, retired in favour of [SOTA-229](SOTA-229.md).
+- **[SOTA-tmp4ix89](SOTA-tmp4ix89.md)** verifies a tree of drafts rather than a chain at batch 1, and **[SOTA-tmprdsf8](SOTA-tmprdsf8.md)** shrinks the tree as load grows; **[SOTA-tmpcv828](SOTA-tmpcv828.md)** says how to report a speedup for anything built on this rule. **[SOTA-tmp7dqrx](SOTA-tmp7dqrx.md)**, **[SOTA-tmphbx8d](SOTA-tmphbx8d.md)** and **[SOTA-tmptxr94](SOTA-tmptxr94.md)** (all Deferred) cut a drafter's cost by reading the target's KV cache and by scoring token clusters, and train it after pretraining with no gradient into the backbone. For diffusion drafters, **[SOTA-tmpnz80k](SOTA-tmpnz80k.md)** warms an unaligned one up with an autoregressive drafter, **[SOTA-tmp888ch](SOTA-tmp888ch.md)** searches a causal path through its candidates at temperature 0, **[SOTA-tmpg5n20](SOTA-tmpg5n20.md)** aligns it on the expected accepted streak, and **[SOTA-tmph6mmk](SOTA-tmph6mmk.md)** lets the target choose among several of its drafts.
 
 ## Known implementations
 

@@ -49,9 +49,13 @@ summary: >-
   ([LIT-876](../literature.d/LIT-876.md)) found it cost 0.2 points at 125M and 0.6 at 350M while
   saving 16M and 29M parameters, and gained 0.2 once the saving bought two
   more layers. Single runs throughout.
+extended_by:
+- SOTA-tmp1sh4j
+- SOTA-tmpn11k8
+- SOTA-tmpy5dh5
 ---
 
-<!-- inactive-ok-file: SOTA-293 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-293, SOTA-tmp1sh4j, SOTA-tmpl3dhv, SOTA-tmpn11k8, SOTA-tmpy5dh5 — Proposed; cited as related work, its status noted where it bears -->
 # SOTA-469: Tie the output projection to the input embedding in a small language model
 
 ## Source
@@ -217,6 +221,10 @@ The two accounts are compatible, and no experiment separates them.
 It also does not say
 that large models should untie: the record has no measurement there in
 either direction.
+
+Three practices build on the tie and are filed separately, each at its own strength: [SOTA-tmpn11k8](SOTA-tmpn11k8.md) extends it to the encoder's input in a translation model with a joint vocabulary (no BLEU lost at about half the parameters, in two groups' runs), [SOTA-tmp1sh4j](SOTA-tmp1sh4j.md) adds Press and Wolf's penalized projection for a tied model trained without dropout, and [SOTA-tmpy5dh5](SOTA-tmpy5dh5.md) adds Inan et al.'s embedding-similarity soft target on top of the tie, whose gain shrank from 2.4 to 0.5 perplexity as the LSTM widened.
+
+For the encoder case this practice excludes, [SOTA-tmpl3dhv](SOTA-tmpl3dhv.md) files [LIT-870](../literature.d/LIT-870.md)'s opposite recommendation: untie, narrow only the input table, and spend the saving on depth.
 
 ## Known implementations
 

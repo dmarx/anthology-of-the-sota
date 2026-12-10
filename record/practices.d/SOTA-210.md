@@ -56,7 +56,7 @@ summary: >-
   A post-training result reported at pass@1 alone cannot distinguish a model
   that learned something from one that stopped trying anything else.
 ---
-<!-- inactive-ok-file: SOTA-tmpbng4l — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-tmp5617a, SOTA-tmpbng4l — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-210: Report pass@k as well as pass@1 after post-training: reinforcement learning raises one and lowers the other
 
@@ -175,6 +175,8 @@ is about the benchmark rather than the metric, and it is recorded in
 because this practice sends a reader to that benchmark for the estimator, and
 a reader arriving at `pass@k` should know what a "pass" was measured to be
 worth.
+
+How to find out before trusting a suite, by running it on known-correct solutions and hand-checking passes, is [SOTA-tmp5617a](SOTA-tmp5617a.md).
 
 ## What this does not say
 

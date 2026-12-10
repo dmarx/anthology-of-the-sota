@@ -38,7 +38,7 @@ summary: >-
   computed, not timed, and its one worked example sits near zero on the
   paper's own plot.
 ---
-<!-- inactive-ok-file: SOTA-125, SOTA-190 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-125, SOTA-190, SOTA-tmp5a1p6 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 <!-- inactive-ok-file: THEORY-023, SOTA-411, SOTA-403 — Proposed; named as documents this paper sits beside, not relied on -->
 
@@ -159,3 +159,5 @@ frozen model's tolerance for losing a few layers says nothing about
 whether those layers were worth training.
 
 Its GSM8K failing first under every rewiring, while the five-benchmark median holds, is evidence for [SOTA-tmpzi71g](../practices.d/SOTA-tmpzi71g.md) that the split is not specific to a similarity-chosen deep cut.
+
+Its parallel and looped-parallel variants are the only evidence for [SOTA-tmp5a1p6](../practices.d/SOTA-tmp5a1p6.md), filed `Deferred` because, matched on sequential depth rather than on layers affected, the advantage over skipping is small except when looping, and nothing is timed; its Middle Repeat result is recorded in [SOTA-403](../practices.d/SOTA-403.md) as the reason sharing must be trained in.

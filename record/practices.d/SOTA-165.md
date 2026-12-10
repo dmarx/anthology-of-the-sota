@@ -39,6 +39,7 @@ summary: >-
 explained_by:
 - THEORY-032
 ---
+<!-- inactive-ok-file: SOTA-tmpu3f4z — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-165: Precondition the gradient with matrices rather than entrywise scaling
 
@@ -98,7 +99,7 @@ shown to be survivable at scale: distributing each parameter's preconditioner
 blocks across ranks via DTensor, with an AllGather on the computed search
 directions, brings it to **at most a 10% per-step wall-clock penalty** against
 diagonal adaptive methods. A preconditioner replicated on every rank instead
-of sharded is a different and worse proposition.
+of sharded is a different and worse proposition. That budget was measured with the roots recomputed only every 50 steps, an amortization [SOTA-tmpu3f4z](SOTA-tmpu3f4z.md) files and [LIT-157](../literature.d/LIT-157.md) contests at language-model scale.
 
 ## Members
 

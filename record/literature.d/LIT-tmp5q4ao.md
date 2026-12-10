@@ -39,6 +39,7 @@ extended_by:
 - LIT-Kingma-2014-001
 - LIT-tmpq1m62
 ---
+<!-- inactive-ok-file: SOTA-tmp17tv3, SOTA-tmpbo2xe, SOTA-tmpxfh72 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmp5q4ao: Adaptive Subgradient Methods for Online Learning and Stochastic Optimization
 
@@ -132,3 +133,5 @@ at a time. Nothing here tests per-coordinate scaling on a neural network,
 at a minibatch, or against momentum SGD. The claims the record makes about
 adaptive optimizers on deep networks, from Adam's default to their
 generalization, have to rest on other papers.
+
+Three practices are filed from its experiments and analysis, all from linear models trained one example at a time: [SOTA-tmpxfh72](../practices.d/SOTA-tmpxfh72.md) takes the per-coordinate step from its comparisons with RDA and FOBOS on four tasks, [SOTA-tmp17tv3](../practices.d/SOTA-tmp17tv3.md) takes Table 1's finding that adaptive dual averaging with ℓ1 matched adaptive FOBOS's error with about a third of the non-zero weights, and [SOTA-tmpbo2xe](../practices.d/SOTA-tmpbo2xe.md) holds its unmeasured advice on δ for the mirror-descent form, where its dual-averaging bound asks for the opposite.

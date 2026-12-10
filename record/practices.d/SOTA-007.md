@@ -26,7 +26,7 @@ implementations:
 - llama2
 ---
 
-<!-- inactive-ok-file: SOTA-464, SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-464, SOTA-470, SOTA-tmpc3lqw, SOTA-tmpca8a7, SOTA-tmpiplu5, SOTA-tmplsq0e, SOTA-tmpxzxqo — Deferred/Proposed; cited as related work, its status noted where it bears -->
 <!-- inactive-ok-file: SOTA-418 — Proposed; named as the controlled challenge to this
      default, which is what its standing says about it -->
 
@@ -108,3 +108,7 @@ tokeniser is one of the few decisions that cannot be revised without
 further training at no cost: a frozen 7B model can be re-segmented per input
 with such a hypernetwork, and loses 3–6 points on English MMLU doing it ([LIT-tmpp6nq0](../literature.d/LIT-tmpp6nq0.md)).
 Its failure mode is a quiet tax rather than an error.
+
+When little or no training can follow a tokenizer change, the hypernetwork route has its own practice, [SOTA-tmpc3lqw](SOTA-tmpc3lqw.md), with what it costs and where a decoder still loses; the per-input re-segmentation is [SOTA-tmpxzxqo](SOTA-tmpxzxqo.md), deferred until someone times it.
+
+How a BPE vocabulary is used and built matters as well as its size. In [LIT-tmpgowld](../literature.d/LIT-tmpgowld.md)'s 350M runs, segmenting a BPE vocabulary by fewest tokens instead of its merges cost 2.5 points ([SOTA-tmpca8a7](SOTA-tmpca8a7.md)), letting tokens cross spaces did worst in the one family tested ([SOTA-tmpiplu5](SOTA-tmpiplu5.md)), and top-down methods did best when seeded with a BPE vocabulary, matching plain BPE rather than beating it ([SOTA-tmplsq0e](SOTA-tmplsq0e.md)).

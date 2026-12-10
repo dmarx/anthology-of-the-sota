@@ -57,6 +57,7 @@ summary: >-
   and check each node is needed (minimality). One model, one task, no seeds,
   and the gaps the search found are uninterpreted.
 ---
+<!-- inactive-ok-file: SOTA-tmp2eio0, SOTA-tmpfb42i, SOTA-tmpj7z8l, SOTA-tmpx9tka — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpgnxjk: Validate a circuit by faithfulness, by completeness searched adversarially over knockouts, and by minimality — not by showing that ablating it hurts
 
@@ -192,6 +193,13 @@ criteria say whether a circuit is adequate. [SOTA-310](SOTA-310.md) says that ad
 is satisfied by many circuits at once, by exhaustive enumeration in small
 MLPs, and asks you to report what you did to rule the others out. The two
 stack: run these, then report how many others would also have passed.
+
+**The backup heads are also an instruction of their own.** [SOTA-tmpfb42i](SOTA-tmpfb42i.md)
+takes the same §3.4 and Appendix J results as the rule for reading any one
+component's ablation: a head or MLP whose knockout alone costs little may
+still carry the behaviour once what stands in for it is knocked out too.
+
+Which ablation to state is [SOTA-tmpj7z8l](SOTA-tmpj7z8l.md) (a mean over a named distribution, not zero); how the circuit is found in the first place is [SOTA-tmpx9tka](SOTA-tmpx9tka.md) (path patching back from the output); and a test on inputs the circuit was not fitted to, a failure it predicts, is [SOTA-tmp2eio0](SOTA-tmp2eio0.md).
 
 ## Source
 

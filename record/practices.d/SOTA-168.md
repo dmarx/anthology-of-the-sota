@@ -39,6 +39,7 @@ summary: >-
 explained_by:
 - THEORY-024
 ---
+<!-- inactive-ok-file: SOTA-tmpu3f4z — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-168: Run Adam in Shampoo's eigenbasis (SOAP) instead of Shampoo itself
 
@@ -64,7 +65,7 @@ efficiency knob and the quality knob are the same knob, turned opposite ways.
 The original Shampoo paper ([LIT-tmpq1m62](../literature.d/LIT-tmpq1m62.md)) says the opposite, that
 recomputing roots every 20–100 steps had "almost no impact on accuracy",
 but that sentence is unmeasured and on models of about 10M parameters;
-[LIT-157](../literature.d/LIT-157.md)'s is a measurement.
+[LIT-157](../literature.d/LIT-157.md)'s is a measurement. The instruction itself is filed as [SOTA-tmpu3f4z](SOTA-tmpu3f4z.md), contested between this measurement and [LIT-158](../literature.d/LIT-158.md)'s flat ImageNet result.
 
 SOAP escapes it by continuing to update the second-moment running average in
 the current, slowly-rotating basis, which is what Adam does anyway. The stale

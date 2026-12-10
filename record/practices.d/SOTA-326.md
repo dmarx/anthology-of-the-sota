@@ -57,9 +57,13 @@ summary: >-
   host-memory prefetch overlaps layer 1.
 explained_by:
 - THEORY-136
+extended_by:
+- SOTA-tmp8bk59
+- SOTA-tmpifitm
+- SOTA-tmpjbl3q
 ---
 
-<!-- inactive-ok-file: SOTA-471 — Proposed, filed from Engram as the opposite of this practice's second instruction; cited as the contesting practice -->
+<!-- inactive-ok-file: SOTA-471, SOTA-tmp32kcl, SOTA-tmp7eciq, SOTA-tmp8bk59, SOTA-tmpifitm, SOTA-tmpjbl3q, SOTA-tmpk01um — Proposed, filed from Engram as the opposite of this practice's second instruction; cited as the contesting practice -->
 
 # SOTA-326: Add n-gram embedding memory as one table read early in the network, on top of the expert budget rather than in place of experts
 
@@ -174,7 +178,8 @@ run each.
   Sinkhorn-balanced momentum update to save optimizer memory, which it says
   "empirically outperform[s] Adam" with no number. The no-decay half of
   the split has now been kept by three models, and the Adam half dropped
-  by one
+  by one. The exemption from decay is filed as its own `Deferred` practice,
+  [SOTA-tmpjbl3q](SOTA-tmpjbl3q.md), and V4.1's replacement for Adam as [SOTA-tmp32kcl](SOTA-tmp32kcl.md)
 - **Parameter-efficiency tricks did not help.** Token normalization to
   compress the vocabulary, uneven allocation across n-gram orders and
   frequency-based partitioning were all tried with "no consistent
@@ -201,7 +206,7 @@ run each.
 small *token*-keyed table at *every* layer, and ships it on device for the
 same off-accelerator reason. The two-layer result here is about splitting
 an *n-gram* table's fixed budget. It does not test Gemma's design and does
-not argue against it.
+not argue against it. Gemma's design is now filed on its own, as [SOTA-tmp7eciq](SOTA-tmp7eciq.md), Deferred for want of any ablation.
 
 **It does not establish n-gram memory against the alternatives.** The
 report compares table placements and table sizes with each other and
@@ -213,6 +218,10 @@ baseline at 400B tokens. That matches tokens, not parameters, and is loss
 only. On OLMoE at 1.3B and 7B total, the same table on top lowers loss by
 0.08 and raises the downstream average by 1.4 and 0.7 points, single
 runs.
+
+**It does not cover byte models.** Hashed n-gram tables at the input of a patch-based byte model are filed as [SOTA-tmpk01um](SOTA-tmpk01um.md), where BLT's ablation found them worth 0.024 bits per byte at 1B and found that they let a one-layer encoder hand its depth to the decoder; nothing there bears on the trade against experts.
+
+How to read and key the table is now filed separately from where to put it: [SOTA-tmpifitm](SOTA-tmpifitm.md) recommends gating the read with the hidden state, and [SOTA-tmp8bk59](SOTA-tmp8bk59.md) normalizing token ids before forming keys, the latter contested by this practice's own source ([LIT-152](../literature.d/LIT-152.md)), both from Engram's single-run loss ablations.
 
 ## Known implementations
 

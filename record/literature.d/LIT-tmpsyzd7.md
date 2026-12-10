@@ -45,7 +45,7 @@ summary: >-
   mean-of-pieces baseline.
 ---
 
-<!-- inactive-ok-file: SOTA-247, SOTA-438 — Proposed; named as the practices this paper bears on, each with what it does and does not show -->
+<!-- inactive-ok-file: SOTA-247, SOTA-438, SOTA-tmp6y5ay, SOTA-tmpsnuv0 — Proposed; named as the practices this paper bears on, each with what it does and does not show -->
 
 # LIT-tmpsyzd7: WECHSEL: Effective initialization of subword embeddings for cross-lingual transfer of monolingual language models
 
@@ -155,3 +155,5 @@ behind BERT-base-Chinese. Matching CamemBERT took 6.55B tokens of further
 training.
 
 [SOTA-tmpbut5w](../practices.d/SOTA-tmpbut5w.md) takes its comparisons against TransInner as evidence that an informed initialization beats random rows (8–18 points at step 0) and that the gap decays to under a point by 65.5B tokens, and takes it as the record's first statement of that instruction.
+
+[SOTA-tmpsnuv0](../practices.d/SOTA-tmpsnuv0.md) takes its comparison with training from scratch at equal target tokens (FullRand), and its data-size sweep, as the evidence for starting a new-language model from another language's checkpoint. [SOTA-tmp6y5ay](../practices.d/SOTA-tmp6y5ay.md) takes its "64x less training effort", which leaves the English pretraining uncounted, as the worked case of an uncharged saving. [SOTA-tmpbut5w](../practices.d/SOTA-tmpbut5w.md) takes its §5.3 freezing comparison as a condition.

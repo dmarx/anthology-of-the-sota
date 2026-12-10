@@ -29,7 +29,7 @@ extended_by:
 ---
 
 
-<!-- inactive-ok-file: SOTA-248 — Proposed, filed in this same change,
+<!-- inactive-ok-file: SOTA-248, SOTA-tmp3qq5b — Proposed, filed in this same change,
      and named here as one of the two remedies the source paper tested. Its
      own status says why it is not asserted: the evidence is at 109M and the
      phenomenon intensifies with scale. -->
@@ -125,3 +125,5 @@ people have read. Its author reports no experiments and says so. The record
 holds tested siblings and nothing on that exact formulation, which is worth
 keeping visible: the popular version of an idea and the evidenced version are
 not always the same version.
+
+The reading side of this account is [SOTA-tmp3qq5b](../practices.d/SOTA-tmp3qq5b.md): because a sink's value vector is small, it asks that attention patterns be read weighted by value norm so the parked mass does not look like attention to content, and warns that the weighting hides the sink's part in the softmax denominator that this document is about.

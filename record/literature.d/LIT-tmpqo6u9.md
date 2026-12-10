@@ -48,6 +48,7 @@ summary: >-
 extended_by:
 - LIT-879
 ---
+<!-- inactive-ok-file: SOTA-tmp0xp88, SOTA-tmp3my0p, SOTA-tmpk01um — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpqo6u9: Byte Latent Transformer: Patches Scale Better Than Tokens
 
@@ -184,3 +185,5 @@ n-gram embeddings removed. There it trails BPE by 0.039 BPB at 1e19 FLOPs
 and 0.002 at 2e21. That matches what Table 8 says the tables are worth,
 0.024 BPB at 1B. The data and evaluation differ, so this is a
 consistency, not a measurement. Read in full: [NOTE-tmp03pd7](../notes.d/NOTE-tmp03pd7.md).
+
+**Three practices come from its ablations and its methods sections.** [SOTA-tmpk01um](../practices.d/SOTA-tmpk01um.md) takes the local-model recipe from Tables 7–9: hashed byte n-gram tables (0.850 to 0.826 bits per byte at 1B), which make a one-layer encoder and nine-layer decoder the best split (0.822 against 0.844 for 5 + 5), and cross-attention pooling (0.866 to 0.844). [SOTA-tmp0xp88](../practices.d/SOTA-tmp0xp88.md) files the newline reset and relative-entropy rule of §4.4 as Deferred, since only Figure 9's example stands behind it. [SOTA-tmp3my0p](../practices.d/SOTA-tmp3my0p.md) files byte-ifying from Table 5 (MMLU 63.7 against 25.2 from scratch and 66.3 for the donor), with the donor's uncounted pretraining and the paper's frozen-or-not inconsistency as conditions.

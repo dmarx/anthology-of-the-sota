@@ -65,7 +65,13 @@ as a share of depth.** Deeper models tolerate more layers removed, which
 rules out the reading that this is small-model slack. [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md) finds
 Llama2 7B, 13B and 70B losing accuracy on nearly one curve when plotted
 against the *fraction* of layers skipped (read from its Figure 12), so the
-tolerated share did not grow from 7B to 70B.
+tolerated share did not grow from 7B to 70B. Under a different selection
+rule it did: [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md) removed Llama-2 layers by how little each turns
+the hidden state, and at 25% removed its five-task average kept about 71%
+of its above-chance accuracy at 7B, 84% at 13B and 80% at 70B (its Table 8,
+which has transcription errors in the 70B rows; the record's arithmetic in
+[NOTE-tmpniwa2](../notes.d/NOTE-tmpniwa2.md)), so whether the tolerated share grows with size is open,
+and nothing compares the two rules at matched size.
 
 **What could have come out the other way.** A transformer trained end to end
 in a fixed order had every opportunity to be brittle to both interventions at

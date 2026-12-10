@@ -39,6 +39,7 @@ summary: >-
   nothing from more steps. No speedup number appears in the text. Every
   result is a plot.
 ---
+<!-- inactive-ok-file: SOTA-tmp4f8ed, SOTA-tmpbo4ly — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpu956o: Speculative Diffusion is a Tale of Two Tradeoffs
 
@@ -146,3 +147,5 @@ a well-trained drafter should be verified exactly. Appendix H's examples
 show what leniency costs at K = 1: at λ = 0.4 a correct derivation ends
 "\boxed{600}", and at λ = 0.6 it degenerates into "in in in". More steps at
 the same leniency repair both.
+
+Two practices are filed from it. [SOTA-tmp4f8ed](../practices.d/SOTA-tmp4f8ed.md) takes the joint frontiers (Figures 4, 5, 7–11, Appendix G.2) as the case for sweeping denoising steps and leniency together, scoped to general-purpose diffusion drafters by Appendix G.5. [SOTA-tmpbo4ly](../practices.d/SOTA-tmpbo4ly.md) takes Theorem 1 as the relaxation to use, with the paper's own "qualitatively similar" as the only empirical check.

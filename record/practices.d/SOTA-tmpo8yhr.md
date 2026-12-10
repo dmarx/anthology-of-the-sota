@@ -57,7 +57,7 @@ summary: >-
   EAGLE-3 trained on the same data by 1.2–1.6×. Single runs, two targets,
   and every comparison is from the method's authors.
 ---
-<!-- inactive-ok-file: SOTA-tmpdco7u — Superseded; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-tmp888ch, SOTA-tmpdco7u, SOTA-tmpg5n20, SOTA-tmph6mmk, SOTA-tmpkb1hi, SOTA-tmpkjk9x, SOTA-tmpnz80k — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpo8yhr: Draft the whole block in one pass with a small diffusion drafter conditioned on the target
 
@@ -68,7 +68,8 @@ replace the autoregressive drafter of [SOTA-227](SOTA-227.md) with a small block
 model:
 
 1. Give it the target's frozen embedding and output head, and a few
-   transformer layers of its own ([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md) uses five).
+   transformer layers of its own ([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md) uses five). Sharing the frozen
+   embedding and head is untested anywhere in the record ([SOTA-tmpkjk9x](SOTA-tmpkjk9x.md)).
 2. Condition every layer on hidden states taken from several of the target's
    layers, injected into its keys and values.
 3. At each step, append a block of mask tokens (10–16) after the last
@@ -209,7 +210,9 @@ on the target, verify exactly.
 off-the-shelf drafters above, which also need a shared tokenizer and are
 weaker comparisons. A self-speculative hybrid that replaces the served model
 (TiDAR, [LIT-tmps4rqw](../literature.d/LIT-tmps4rqw.md)) is a different trade: it is not lossless against the
-model you started with, and it is not covered here.
+model you started with, and it is not covered here. It is filed as [SOTA-tmpkb1hi](SOTA-tmpkb1hi.md), which states the quality it costs and that its speed is measured only at batch 1.
+
+Four narrower practices for diffusion drafters are filed separately: [SOTA-tmpnz80k](SOTA-tmpnz80k.md) (an autoregressive warm-up for an unaligned drafter), [SOTA-tmp888ch](SOTA-tmp888ch.md) (a causal path search at temperature 0 for an off-the-shelf one), [SOTA-tmpg5n20](SOTA-tmpg5n20.md) (aligning a one-pass drafter on the expected accepted streak) and [SOTA-tmph6mmk](SOTA-tmph6mmk.md) (letting the target choose among several sampled drafts).
 
 ## Source
 

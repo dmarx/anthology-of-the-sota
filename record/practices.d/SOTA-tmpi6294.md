@@ -51,7 +51,7 @@ summary: >-
   almost nothing on Gemma. The readable part is not the faithful part. One
   group, single runs.
 ---
-<!-- inactive-ok-file: SOTA-342, SOTA-461 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-342, SOTA-461, SOTA-tmp43za8 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpi6294: Prefer sparse-autoencoder features to neurons as circuit units when the units must be read, keep each SAE's error term as a node, and report faithfulness without the error nodes
 
@@ -175,6 +175,8 @@ step 3 makes visible.
 **This is not a case for SAE probes.** [SOTA-345](SOTA-345.md) holds that for probing, raw
 activations do as well. This practice is about circuit units, which that
 practice leaves open.
+
+The SHIFT edit this practice cites as evidence that features can be read is filed as an instruction in [SOTA-tmp43za8](SOTA-tmp43za8.md), where the concept-bottleneck probe that beat it on Gemma before retraining is the main condition.
 
 ## Source
 

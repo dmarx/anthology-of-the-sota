@@ -37,6 +37,7 @@ summary: >-
 compared_against:
 - LIT-tmpxdztf
 ---
+<!-- inactive-ok-file: SOTA-tmpnz80k — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpltvjx: Speculative Diffusion Decoding: Accelerating Language Generation through Diffusion
 
@@ -134,3 +135,5 @@ of 1.5B, 2.7B and 33B, and a sensitivity study (Figure 2) on one setting.
 What it shows is that a non-autoregressive drafter verified by the
 standard rule can beat a size-matched autoregressive drafter when
 generations are long and greedy.
+
+Its sequence initialization, 100 autoregressively drafted opening tokens, is filed as [SOTA-tmpnz80k](../practices.d/SOTA-tmpnz80k.md), Proposed on the two cells of Tables 2 and 4 that hold the draft length fixed.

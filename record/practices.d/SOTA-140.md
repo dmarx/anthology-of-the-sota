@@ -91,7 +91,7 @@ training starts, since the decay can be launched from any stable-stage
 checkpoint; scaling laws can be fitted from one run's checkpoints instead
 of a run per duration; continued pretraining is a matter of resuming the
 stable stage; and high-quality or SFT-style data can be concentrated in
-the decay ([LIT-144](../literature.d/LIT-144.md)), which is where [LIT-119](../literature.d/LIT-119.md)'s recipes put theirs.
+the decay ([LIT-144](../literature.d/LIT-144.md)), which is where [LIT-119](../literature.d/LIT-119.md)'s recipes put theirs. That data move is filed as its own practice, [SOTA-tmpvkt8r](SOTA-tmpvkt8r.md), with MiniCPM's and OLMo 2's comparisons as its evidence. <!-- inactive-ok: SOTA-tmpvkt8r — Proposed; cited as a newer alternative, its status noted where it bears -->
 
 Conditions: the peak learning rate must be tuned for the constant stage —
 a value tuned for cosine is too high to hold. [LIT-146](../literature.d/LIT-146.md) ([SOTA-142](SOTA-142.md)) is one

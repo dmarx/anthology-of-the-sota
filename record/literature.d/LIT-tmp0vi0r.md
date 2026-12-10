@@ -42,6 +42,7 @@ summary: >-
   has lower FineWeb-Edu perplexity than either MTP variant at every scale,
   and beats standard MTP's zero-shot average at the three smaller scales.
 ---
+<!-- inactive-ok-file: SOTA-tmp04wgh — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmp0vi0r: Multi-Token Prediction Done Right
 
@@ -159,3 +160,8 @@ DeepSeek-V4.1-Flash ([LIT-877](LIT-877.md)) dropped MTP for a separately trained
 drafter, and asks whether post-trained drafters such as EAGLE-3 ([LIT-185](LIT-185.md))
 work as well on a model never trained to predict ahead. It runs no such
 comparison.
+
+**Its instruction is filed as [SOTA-tmp04wgh](../practices.d/SOTA-tmp04wgh.md)**, which takes from it the
+gradient identity, the stop-gradient recovery, the four-scale comparison
+against standard MTP and the cost and quality comparison against explicit
+KL distillation, at `Proposed` because every arm is one run.

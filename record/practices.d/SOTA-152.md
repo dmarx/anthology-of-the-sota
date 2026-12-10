@@ -31,6 +31,7 @@ summary: >-
   comprehension, +16.8% context following, +9.2% program synthesis, and up to
   58.3% less closed-domain hallucination.
 ---
+<!-- inactive-ok-file: SOTA-tmp0m3cv — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-152: Pack training documents by best fit instead of concatenating and splitting
 
@@ -82,3 +83,5 @@ implementation detail with an obviously correct answer, and is never measured
 again. A practice that says "this one was measured, and the default lost" is
 worth more here than in a corner of the field where people run ablations by
 habit.
+
+A sample longer than the window is the case packing cannot fix; for reasoning traces, [SOTA-tmp0m3cv](SOTA-tmp0m3cv.md) records ZAYA1-8B's answer to it ([LIT-867](../literature.d/LIT-867.md)): cut the tail of the reasoning and keep the answer, untested against dropping or end-truncation.

@@ -42,7 +42,7 @@ summary: >-
   to 50.0 (Gemma), and to 89.0 and 92.9 after retraining the probe head.
   One dataset, single runs, no error bars.
 ---
-<!-- inactive-ok-file: SOTA-342, SOTA-461, SOTA-tmpgnxjk, SOTA-tmpi6294 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-342, SOTA-461, SOTA-tmp43za8, SOTA-tmpgnxjk, SOTA-tmpi6294, SOTA-tmpj7z8l, SOTA-tmpx9tka — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpbjetx: Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models
 
@@ -158,3 +158,5 @@ mechanism without alternatives counted, the case [SOTA-310](../practices.d/SOTA-
 reading note says how each is affected.
 
 [SOTA-tmpi6294](../practices.d/SOTA-tmpi6294.md) takes from it the choice of SAE features over neurons as circuit units, and from Figure 3's error-free curves the instruction to report faithfulness without the error nodes, because without them the feature circuits are no more faithful than neuron circuits. [SOTA-tmpgnxjk](../practices.d/SOTA-tmpgnxjk.md) cites its faithfulness and complement-ablation completeness as IOI's criteria carried to feature circuits, and its completeness as the single knockout set K = C, with no search and no minimality test.
+
+[SOTA-tmpj7z8l](../practices.d/SOTA-tmpj7z8l.md) cites its faithfulness ablation as a second group mean-ablating, over the task's own inputs rather than IOI's task-free distribution, which is why that practice asks for the distribution to be named. [SOTA-tmpx9tka](../practices.d/SOTA-tmpx9tka.md) takes its edge weights (Appendix A.1) as path patching linearised, and its Appendix H check, attribution patching underestimating the layer-0 MLP and early residual stream on 30 inputs, as the reason to test the approximation against exact patching. [SOTA-tmp43za8](../practices.d/SOTA-tmp43za8.md) files SHIFT (§4, Table 2) as an instruction of its own, with the concept-bottleneck probe that beat it on Gemma before retraining as its main condition.

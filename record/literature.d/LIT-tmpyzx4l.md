@@ -45,7 +45,7 @@ summary: >-
   uses as many network calls as AR, 1,024 for 1,024 tokens, and no sampling
   time is reported.
 ---
-<!-- inactive-ok-file: SOTA-157, SOTA-254, SOTA-232 — Proposed; named where this paper bears on them, and it is a source of none -->
+<!-- inactive-ok-file: SOTA-157, SOTA-232, SOTA-254, SOTA-tmplzudb, SOTA-tmps3yz8, SOTA-tmptfl57 — Proposed; named where this paper bears on them, and it is a source of none -->
 
 # LIT-tmpyzx4l: Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models
 
@@ -157,3 +157,5 @@ unique data or starts from an AR checkpoint. TiDAR ([LIT-tmps4rqw](LIT-tmps4rqw.
 its hybrid by modifying this architecture and runs it as a same-recipe
 baseline. DFlash ([LIT-tmpeien5](LIT-tmpeien5.md)) names it as the precedent for its
 one-step block drafter.
+
+Three practices are filed from it, one per recommendation of its note: [SOTA-tmplzudb](../practices.d/SOTA-tmplzudb.md) takes the block factorization, the likelihood trend at 110M (Tables 3–4) and the length result (Table 6), without a speed claim; [SOTA-tmptfl57](../practices.d/SOTA-tmptfl57.md) takes the clipped, variance-chosen mask rates (Tables 2 and 8); and [SOTA-tmps3yz8](../practices.d/SOTA-tmps3yz8.md) takes the one-pass training layout and its 20–25% (§6.3, Suppl. B.6–B.7).

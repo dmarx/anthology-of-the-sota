@@ -36,7 +36,7 @@ summary: >-
 compared_against:
 - LIT-tmpoinog
 ---
-<!-- inactive-ok-file: SOTA-247, SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-247, SOTA-469, SOTA-tmpc3lqw — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmph0tqc: Zero-Shot Tokenizer Transfer
 
@@ -146,3 +146,5 @@ over target tokenizers for a model already trained.
 FOCUS ([LIT-tmpoinog](LIT-tmpoinog.md)) is one of its baselines: with no further training it scores 55.6 against the hypernetwork's 73.0 on Mistral-7B's English average, and 68.6 against 71.2 on XLM-R XNLI.
 
 [SOTA-tmpbut5w](../practices.d/SOTA-tmpbut5w.md) takes from it the record's only comparison of FVT with FOCUS (zero-shot, 68.4 against 68.6), and the 7B decoder result that a heuristic start plus 800M tokens stays 8 points behind the original tokenizer.
+
+[SOTA-tmpc3lqw](../practices.d/SOTA-tmpc3lqw.md) is drawn from it: its zero-shot comparisons against FOCUS, FVT and OFA on XLM-R and Mistral-7B are that practice's primary evidence, and its losses on MMLU, code and translated MMLU are the conditions it carries.

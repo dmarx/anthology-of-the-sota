@@ -29,7 +29,7 @@ summary: >-
 compared_against:
 - SOTA-tmpbng4l
 ---
-<!-- inactive-ok-file: SOTA-tmpbng4l — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-tmp1cffj, SOTA-tmpbng4l — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-280: Sample several reasoning paths and take the majority answer rather than decoding one greedily
 
@@ -102,3 +102,5 @@ that pairing is not what either paper measured, and the record should not
 imply it was.
 
 Where a checker can judge each answer, [SOTA-tmpbng4l](SOTA-tmpbng4l.md) replaces the vote with the checker: on the same 10,000-sample pools [LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md) found the vote flat from about 100 samples while coverage kept rising.
+
+Markovian RSA ([SOTA-tmp1cffj](SOTA-tmp1cffj.md)) spends 440K–740K generated tokens per problem on aggregating candidates across rounds instead of voting over them, and was never compared with this practice at matched tokens; that comparison is its promotion condition.

@@ -40,7 +40,7 @@ summary: >-
   should learn its chunk boundaries across **two** stages. One learned stage
   only ties BPE and whitespace chunking. Expect about 2× slower training.
 ---
-<!-- inactive-ok-file: SOTA-468 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-468, SOTA-tmp0xp88, SOTA-tmpiplu5, SOTA-tmpk01um — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-418: To drop the tokenizer without losing to BPE, use a two-stage hierarchy with learned chunk boundaries and SSM encoder and decoder layers, not an isotropic byte model
 
@@ -86,7 +86,10 @@ is Chinese in the source.
   model at 8B, FLOP-matched, with one stage of entropy-based patching,
   Transformer local layers and hashed byte n-gram embeddings. The
   two-stage instruction is H-Net's finding against its own one-stage arm,
-  not against every one-stage design.
+  not against every one-stage design. BLT's own local-model recipe, hashed
+  byte n-gram tables feeding a one-layer encoder with the depth in the
+  decoder, is filed as [SOTA-tmpk01um](SOTA-tmpk01um.md), and its entropy patcher's inference
+  fix as [SOTA-tmp0xp88](SOTA-tmp0xp88.md).
 - **Up to 1.3B-equivalent FLOPs, one seed per configuration.** The source says
   it "remains to validate H-Net at larger model sizes".
 - **About 2× slower training in wall-clock** at matched FLOPs, and more
@@ -106,6 +109,8 @@ is Chinese in the source.
   head start survives 100B tokens has not been measured ([SOTA-468](SOTA-468.md)). Put the
   weight on the downstream average, 58.2 against 55.5, which the head start
   does not touch
+
+H-Net's second stage forming multi-word units is the record's strongest dissent from [SOTA-tmpiplu5](SOTA-tmpiplu5.md)'s default of keeping subword tokens inside word boundaries.
 
 ## Known implementations
 

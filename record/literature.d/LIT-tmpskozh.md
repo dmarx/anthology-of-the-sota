@@ -36,7 +36,7 @@ summary: >-
   multiplier and learning rate transfers robustly. Its Megatron sweep
   (8–128 layers, about 4B tokens) transfers only at the end of training.
 ---
-<!-- inactive-ok-file: SOTA-144, SOTA-275 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-144, SOTA-275, SOTA-tmp5ognk, SOTA-tmpchid7 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpskozh: Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks
 
@@ -148,3 +148,13 @@ networks, and on no experiment that varies width and depth together. The
 Transformer result the abstract calls "fundamental limitations" includes a
 1/√L rule that transferred at the end of a 4B-token run. The labels of the
 comparison arms also disagree with one another (see the reading note).
+
+**Its Megatron sweep is the source of [SOTA-tmp5ognk](../practices.d/SOTA-tmp5ognk.md)**, which takes from
+Figures 15 and 16 that a depth-transfer optimum read a third of the way
+through a run was not the one at its end, and files the instruction to
+judge transfer at the end of training as contested by [LIT-tmpre8ky](LIT-tmpre8ky.md).
+
+**Its §8.3 is the source of [SOTA-tmpchid7](../practices.d/SOTA-tmpchid7.md)**, filed `Deferred`: the absolute
+value in place of ReLU in one-layer residual blocks, on the strength of
+Figure 3's lower training loss on CIFAR-10 at every depth from 4 to 1,024
+blocks.

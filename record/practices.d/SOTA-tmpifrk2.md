@@ -53,8 +53,12 @@ summary: >-
   target's generations or beat them, at no target-generation cost. No
   divergence ranked first consistently. 77M drafter, 3B target, batch 1,
   single runs.
+compared_against:
+- SOTA-tmpg5n20
+extended_by:
+- SOTA-tmpwh6bc
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-229, SOTA-tmpg5n20, SOTA-tmpo8yhr, SOTA-tmpwh6bc — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpifrk2: Distil a separate drafter on the target's logits over generated text, not a fixed dataset; the drafter's own samples are the cheap source
 
@@ -179,6 +183,10 @@ supervision.
 **The target moves, and the drafter has to follow.** A drafter distilled
 against one checkpoint is aligned to that checkpoint; nothing here measures
 how fast the gain decays when the target is post-trained again.
+
+Distilling the target itself into a smaller model and serving that with a drafter distilled onto it is [SOTA-tmpwh6bc](SOTA-tmpwh6bc.md), which is lossy against the original target and owes most of its gain to the replacement.
+
+SpecDiff-2's whole-window objective, which beat this practice's per-token distillation on a one-pass diffusion drafter in its Figure 12, is filed as [SOTA-tmpg5n20](SOTA-tmpg5n20.md).
 
 ## Source
 

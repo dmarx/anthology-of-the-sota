@@ -33,7 +33,7 @@ summary: >-
   2.76× adds DistilBERT-style halving of the depth, and no row isolates
   the two.
 ---
-<!-- inactive-ok-file: SOTA-247, SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-247, SOTA-469, SOTA-tmpcx10f — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpnfi8d: Fast Vocabulary Transfer for Language Model Compression
 
@@ -132,3 +132,5 @@ that layer. Nothing here bears on [SOTA-469](../practices.d/SOTA-469.md), or on 
 unembedding.
 
 Its mean-against-random comparison is the primary source of [SOTA-tmpbut5w](../practices.d/SOTA-tmpbut5w.md), which makes the mean of a token's pieces the default initialization when a model will be trained after its tokenizer is changed.
+
+[SOTA-tmpcx10f](../practices.d/SOTA-tmpcx10f.md) files its compression recipe as a practice: its Table 2 F1 at four vocabulary sizes, with the speedups of Table 5 treated as unmeasured.

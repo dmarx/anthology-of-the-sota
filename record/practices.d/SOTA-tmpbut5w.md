@@ -15,7 +15,17 @@ consensus_note: >-
   uses these heuristics as the baseline to beat, which is adoption
   (DP-005).
 title: "When you change a model's tokenizer and will keep training it, initialize each new token's embedding from the old model's embeddings, not at random"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-10'
+  note: >-
+    Added the freezing condition from LIT-tmpsyzd7's §5.3 (do not freeze the
+    copied layers after an informed initialization), filed as a refinement
+    rather than a practice of its own, and pointed to the practices filed
+    beside this one on replacing against extending a vocabulary, on
+    transfer to a new language, on domain compression and on the
+    hypernetwork route.
 tags:
 - representation-and-encoding
 - adaptation-and-tuning
@@ -53,9 +63,12 @@ summary: >-
   before training on RoBERTa, a lead that shrinks to about a point after
   12.8–65.5B tokens. No paper shows the similarity weighting beating the
   plain mean. All at 278M or below, one pretraining run per arm.
+extended_by:
+- SOTA-tmpcx10f
+- SOTA-tmpsnuv0
 ---
 
-<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-469 — Proposed; named as the practices this one is distinguished from, with what the evidence does and does not show about each -->
+<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-469, SOTA-tmp3my0p, SOTA-tmpc3lqw, SOTA-tmpcx10f, SOTA-tmpsnuv0, SOTA-tmpuar2p — Proposed; named as the practices this one is distinguished from, with what the evidence does and does not show about each -->
 
 # SOTA-tmpbut5w: When you change a model's tokenizer and will keep training it, initialize each new token's embedding from the old model's embeddings, not at random
 
@@ -187,6 +200,16 @@ repeated. The large early gaps are far outside any plausible seed noise;
 the sub-point gaps after long training, including FOCUS's lead over
 WECHSEL, are not.
 
+**Do not freeze the copied layers at the start.** [LIT-tmpsyzd7](../literature.d/LIT-tmpsyzd7.md) trained a
+German GPT-2 for 75k steps with and without its inner weights frozen for the
+first 10% of steps, one run per arm (§5.3, Figure 4, read from the plot and
+approximate). With random embeddings, freezing helped: about 49 against 54
+perplexity at the end. With its informed initialization, freezing hurt early,
+about 61 against 52 at 12.5k steps, and the two arms met by 75k, about 39
+against 38.5. So with an informed start, train everything from the first step;
+a frozen warm-up is a remedy for random rows. One language, one pair per
+condition, figure only.
+
 ## What this does not say
 
 It does not say the tokenizer swap is worth making. That depends on the
@@ -197,6 +220,17 @@ for a model trained from scratch, which is a different decision. And it
 does not make [SOTA-007](SOTA-007.md)'s tokenizer a free choice after the fact: the
 revision costs further training, and on a large decoder the record has no
 heuristic that recovers the original in under a billion tokens.
+
+It also does not cover discarding the token interface altogether. Reusing a token model's trunk inside a byte-level model, with a new byte encoder and decoder and no vocabulary rows to carry over, is [SOTA-tmp3my0p](SOTA-tmp3my0p.md), whose one run kept much of Llama 3.1's MMLU and code scores and stayed below the donor on every task.
+
+Practices filed beside this one take it further. Whether to replace a
+multilingual vocabulary or extend it, the decision the condition above
+touches, is [SOTA-tmpuar2p](SOTA-tmpuar2p.md). Starting a new-language model from a pretrained one
+in another language, which depends on this initialization for a decoder, is
+[SOTA-tmpsnuv0](SOTA-tmpsnuv0.md). Shrinking a domain encoder with a smaller fitted tokenizer,
+which uses the mean of pieces as its transfer step, is [SOTA-tmpcx10f](SOTA-tmpcx10f.md). And when
+nothing, or little, will be trained afterwards, [SOTA-tmpc3lqw](SOTA-tmpc3lqw.md)'s hypernetwork is
+the measured alternative to these heuristics.
 
 ## Source
 

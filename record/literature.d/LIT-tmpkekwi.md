@@ -29,6 +29,7 @@ summary: >-
   cell, no subword-tokenizer baseline, and training length and evaluation
   split are not reported. The title's "LLM" is a 6-layer model.
 ---
+<!-- inactive-ok-file: SOTA-tmpr6pz9 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpkekwi: Scaling LLM Pre-training with Vocabulary Curriculum
 
@@ -117,3 +118,5 @@ of an English Wikipedia dump. "Log-linear scaling gains relative to vocabulary s
 then falls. The "optimal computation allocation pattern" is Table 2's
 per-token averages, read without a control. The paper's own §4.4 defers
 larger models to future work.
+
+**Practice filed from it on 2026-12-10.** [SOTA-tmpr6pz9](../practices.d/SOTA-tmpr6pz9.md) files the vocabulary curriculum as a Proposed practice on Table 1 alone, with the iteration-only matching, the single 10M model and the missing BPE baseline carried as its conditions.

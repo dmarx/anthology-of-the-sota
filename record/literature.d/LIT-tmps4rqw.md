@@ -42,7 +42,7 @@ summary: >-
   output. At 8B it trails Qwen3 8B on the generative average, 65.31 against
   68.09. Single runs, data undisclosed, no measurement above batch 1.
 ---
-<!-- inactive-ok-file: SOTA-157 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-157, SOTA-tmpkb1hi, SOTA-tmplzudb — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmps4rqw: TiDAR: Think in Diffusion, Talk in Autoregression
 
@@ -147,3 +147,7 @@ on [SOTA-157](../practices.d/SOTA-157.md) as a conversion result, not a from-scr
 TiDAR is initialized from. Every speedup is a ratio against them in the
 same PyTorch stack, and every quality comparison sets the converted model
 beside its own unconverted base. Read in full: [NOTE-tmp0hfr4](../notes.d/NOTE-tmp0hfr4.md).
+
+[SOTA-tmpkb1hi](../practices.d/SOTA-tmpkb1hi.md) files R1, the conversion itself, from its batch-1 speedups (Figure 4), its quality against the base and the same-recipe arms (Table 2, §4.4.1) and the full-mask ablation (Table 5), and states that the served model and its output distribution change. [SOTA-tmplzudb](../practices.d/SOTA-tmplzudb.md) takes its same-recipe Block Diffusion arm at 1.5B (38.41 against the Qwen2.5 base's 41.64, Table 2) as a second group's evidence that block diffusion falls short of autoregression.
+
+Its §4.3 conversion of tokens per forward pass into tokens per second, at a rate it says differs by design between decoders, is one of [SOTA-tmpcv828](../practices.d/SOTA-tmpcv828.md)'s reasons to report speed in wall-clock units.

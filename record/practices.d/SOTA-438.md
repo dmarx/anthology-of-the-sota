@@ -50,7 +50,7 @@ summary: >-
   already exists, not training a small model in order to clone it.
 ---
 
-<!-- inactive-ok-file: SOTA-209 — Proposed; named as the neighbouring practice on another axis, not cited as support -->
+<!-- inactive-ok-file: SOTA-209, SOTA-tmp6y5ay, SOTA-tmpsnuv0 — Proposed; named as the neighbouring practice on another axis, not cited as support -->
 
 # SOTA-438: To pretrain a wider language model when a smaller pretrained one of the same depth exists, initialize it by function-preserving symmetric width expansion rather than at random
 
@@ -154,6 +154,9 @@ construction. Neither depends on the other. The two
 differ in evidence. [SOTA-209](SOTA-209.md)'s source compared at matched total compute,
 and its `promote_when` asks for exactly that. This practice's source did
 not, and its `promote_when` asks for the same thing for the same reason.
+
+The charge this practice's conditions lay against its source, that the source's pretraining is free, is stated as a general reporting rule in [SOTA-tmp6y5ay](SOTA-tmp6y5ay.md), and the same reuse along the axis of language, keeping the shape and changing the tokenizer, is [SOTA-tmpsnuv0](SOTA-tmpsnuv0.md).
+
 
 ## Known implementations
 

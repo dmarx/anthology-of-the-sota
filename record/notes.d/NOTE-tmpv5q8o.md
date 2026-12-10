@@ -252,7 +252,7 @@ not in the record.
 
 ## Bearing on the record
 
-**Practices: none sourced, none contradicted.** This is a method paper on
+**Practices: none sourced when read, none contradicted.** (Since 2026-12-10 it sources five practices at Deferred and Proposed; see [LIT-tmp5kwmu](../literature.d/LIT-tmp5kwmu.md).) This is a method paper on
 toy models with no controlled comparison, so it cannot source a practice.
 No practice in the record is about how to read attention heads. [SOTA-310](../practices.d/SOTA-310.md)
 (report a mechanistic explanation as one of many) is the nearest. This

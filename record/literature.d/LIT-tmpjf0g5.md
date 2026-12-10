@@ -38,7 +38,7 @@ summary: >-
   one GPT-4-judged MT-Bench score for quality, temperature and acceptance
   rule of the headline numbers unstated, batch above 1 only simulated.
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-tmpbhwv4, SOTA-tmpdco7u, SOTA-tmpo8yhr — Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-229, SOTA-tmpbhwv4, SOTA-tmpdco7u, SOTA-tmpf5nsz, SOTA-tmpo8yhr, SOTA-tmprdsf8, SOTA-tmptxr94 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # LIT-tmpjf0g5: Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads
 
@@ -146,4 +146,6 @@ also the earlier and cheaper route to [SOTA-162](../practices.d/SOTA-162.md)'s "
 draft model", reached without multi-token pretraining. The detail is in
 [NOTE-tmp0b84m](../notes.d/NOTE-tmp0b84m.md).
 
-Its frozen-backbone instruction is filed as [SOTA-tmpdco7u](../practices.d/SOTA-tmpdco7u.md), at Superseded, with Medusa-2 and typical acceptance kept out of it. [SOTA-tmpbhwv4](../practices.d/SOTA-tmpbhwv4.md) reads its pruned tree as the static form of EAGLE-2's criterion: the same product of per-node accuracies, averaged over a calibration set rather than computed for each context.
+Its frozen-backbone instruction is filed as [SOTA-tmpdco7u](../practices.d/SOTA-tmpdco7u.md), at Superseded, with Medusa-2 and typical acceptance kept out of it. [SOTA-tmpbhwv4](../practices.d/SOTA-tmpbhwv4.md) reads its pruned tree as the static form of EAGLE-2's criterion: the same product of per-node accuracies, averaged over a calibration set rather than computed for each context. [SOTA-tmpf5nsz](../practices.d/SOTA-tmpf5nsz.md) files Medusa-2's joint-training recipe from §2.2.2, §2.3.2 and Appendix B, on the 2.18× → 2.83× of Figure 3a and the one-run quality loss without it in Table 2, and states that the served model becomes a fine-tune.
+
+Its Table 3 ladder and Figure 4 are evidence for [SOTA-tmp4ix89](../practices.d/SOTA-tmp4ix89.md) (a tree over a chain at batch 1) and [SOTA-tmprdsf8](../practices.d/SOTA-tmprdsf8.md) (tokens per second falling as the tree grows), and Medusa-2's joint fine-tuning is the opposite of [SOTA-tmptxr94](../practices.d/SOTA-tmptxr94.md)'s stop-gradient drafter.

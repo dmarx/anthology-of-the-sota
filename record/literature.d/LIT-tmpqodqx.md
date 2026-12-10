@@ -40,7 +40,7 @@ summary: >-
   the extra loss, not why it helps under plain cross-entropy.
 ---
 
-<!-- inactive-ok-file: THEORY-105 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-tmpy5dh5, THEORY-105 — Proposed; cited as related work, its status noted where it bears -->
 # LIT-tmpqodqx: Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling
 
 Inan, Khosravi (Stanford) and Socher (Salesforce Research), ICLR 2017,
@@ -150,3 +150,5 @@ untied one of equal size: the tied model is always smaller, by 2M to
 non-embedding parameters separately. Its two vocabularies come with two
 corpora, so the larger tie gain on WikiText-2 is not a measurement of
 vocabulary size.
+
+**Its augmented loss is filed as [SOTA-tmpy5dh5](../practices.d/SOTA-tmpy5dh5.md)**, Proposed and unreplicated: the practice takes Table 1's two-by-two, where the term lowered tied test perplexity by 0.5 to 2.4, shrinking with width, and carries as conditions the baseline's missing γ search, footnote 4's second training session and the absent label-smoothing arm.

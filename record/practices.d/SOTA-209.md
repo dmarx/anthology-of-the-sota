@@ -28,6 +28,7 @@ summary: >-
 extends:
 - SOTA-150
 ---
+<!-- inactive-ok-file: SOTA-tmp6y5ay — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-209: Initialize a mixture-of-experts model from a dense checkpoint rather than training it from scratch
 
@@ -80,3 +81,5 @@ than a reason to train densely first — a different and much narrower claim.
 The paper itself offers no account of why the dense initialization helps, and
 says so. The explanation is filed separately, which is the arrangement that
 lets this practice be provisional while the finding under it is not.
+
+Its source's habit of stating the saving against the dense checkpoint's sunk cost is what [SOTA-tmp6y5ay](SOTA-tmp6y5ay.md) asks of every warm-started method.

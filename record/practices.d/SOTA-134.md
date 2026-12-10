@@ -45,6 +45,7 @@ summary: >-
 explained_by:
 - THEORY-019
 ---
+<!-- inactive-ok-file: SOTA-tmpcc84y — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-134: Gate each attention head's output with a sigmoid after the scaled dot-product
 
@@ -148,7 +149,13 @@ retrain with a sink token. [LIT-tmpfwtc6](../literature.d/LIT-tmpfwtc6.md) shows
 activation level: in LLaMA-2 13B an early MLP (layer 3) writes into the
 bottom 5% of the unembedding's spectrum, the beginning-of-sequence state
 carries that band, and filtering it from that state alone raises NLL while
-filtering every other position does not (its Figures 7 and 11).
+filtering every other position does not (its Figures 7 and 11). That corollary
+is now its own practice, [SOTA-tmp0ej5l](SOTA-tmp0ej5l.md), which collects the eviction and
+activation-level evidence and finds the cost of evicting the sink ranging
+from a tenth of the perplexity in Llama-3-8B to three orders of magnitude
+in Llama-2.
+
+**A claimed cheaper substitute, without numbers.** ZAYA1-8B replaces this gate with a learned per-channel scale and shift on the residual stream and each branch output, and says it gave "similar benefits"; that is filed as [SOTA-tmpcc84y](SOTA-tmpcc84y.md), `Deferred`, and this practice, which has the published ablation, stays the recommendation.
 
 ## Known implementations
 

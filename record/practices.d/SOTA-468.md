@@ -12,7 +12,15 @@ promote_when: >-
   it persists would settle it; a further derivation for untrained models
   would not.
 title: 'Do not read a bits-per-byte difference across tokenizers as a difference in model quality'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-10'
+  note: >-
+    Adds a protocol condition from LIT-879's Appendix E: evaluate every
+    tokenizer on the same bytes of context, not the same number of
+    tokens. It is an argument there, not a measurement, and the paragraph
+    says so. The practice's claim and status are unchanged.
 tags:
 - analysis-and-evaluation
 - representation-and-encoding
@@ -38,9 +46,11 @@ summary: >-
   So bits per byte is not tokenizer-agnostic, and minimising it is not a way
   to pick a vocabulary size. Report each tokenizer's untrained baseline
   beside it, and decide on downstream scores.
+extended_by:
+- SOTA-tmpeurgp
 ---
 
-<!-- inactive-ok-file: SOTA-418, SOTA-464, SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-418, SOTA-464, SOTA-470, SOTA-tmpbz20n, SOTA-tmpeurgp — Proposed; cited as related work, its status noted where it bears -->
 # SOTA-468: Do not read a bits-per-byte difference across tokenizers as a difference in model quality
 
 ## Source
@@ -70,6 +80,16 @@ Across Tao et al.'s vocabulary sizes, with non-vocabulary parameters held
 fixed, per-token loss rose as downstream accuracy rose, because a larger
 vocabulary makes each token harder to predict while the model gets better
 ([LIT-875](../literature.d/LIT-875.md), Appendix A.10, Figure 13). Never compare vocabularies on it.
+
+Match the evaluation context in bytes, not in tokens. With a fixed
+context of N tokens, a tokenizer that packs more bytes into each token
+scores each example over more bytes, and later bytes in a context are
+easier to predict than early ones, so the higher-compression tokenizer
+gets a lower bits per byte for a reason that is not the model. [LIT-879](../literature.d/LIT-879.md)
+evaluates every compression rate at the same 8,192 bytes, and argues
+(Appendix E) that Tao et al.'s token-matched evaluation "could explain"
+their preference for larger vocabularies; nobody has rescored one set
+of models both ways to measure the size of the effect.
 
 Comparisons inside one tokenizer are unaffected, because the head start
 cancels.
@@ -112,6 +132,8 @@ character only across model sizes, not within one ([SOTA-464](SOTA-464.md)).
   initialisation; nobody has measured what remains after training. Until
   someone does, a cross-tokenizer bits-per-byte margin is a claim about
   the model plus an unknown tokenizer offset.
+
+For multiple-choice benchmarks, [SOTA-tmpeurgp](SOTA-tmpeurgp.md) extends this practice with a smooth score that stays on the downstream side of the comparison, the log loss renormalized over the options; [SOTA-tmpbz20n](SOTA-tmpbz20n.md) rules out token count and Rényi efficiency for the same job this practice rules out bits per byte for.
 
 ## Known implementations
 

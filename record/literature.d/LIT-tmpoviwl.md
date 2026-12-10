@@ -35,7 +35,7 @@ summary: >-
   Knocking out all three main name-mover heads costs only 5%, because other
   heads take over.
 ---
-<!-- inactive-ok-file: SOTA-342, SOTA-343, SOTA-378, SOTA-tmpgnxjk — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-342, SOTA-343, SOTA-378, SOTA-tmp2eio0, SOTA-tmpfb42i, SOTA-tmpgnxjk, SOTA-tmpj7z8l, SOTA-tmpjh40z, SOTA-tmpx9tka — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpoviwl: Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small
 
@@ -151,3 +151,7 @@ the output heads do not all attend to the names.
 Read in full: [NOTE-tmp1qclh](../notes.d/NOTE-tmp1qclh.md).
 
 [SOTA-tmpgnxjk](../practices.d/SOTA-tmpgnxjk.md) takes its three criteria from §4, and its case for searching for the worst knockout set from the circuit that passed random and class knockouts and failed a greedy search by 87% of the behaviour.
+
+[SOTA-tmpj7z8l](../practices.d/SOTA-tmpj7z8l.md) takes from §2.1 its case against zero ablation and its choice of a per-template mean over sentences with the task's information removed, an argument with no comparison behind it. [SOTA-tmpx9tka](../practices.d/SOTA-tmpx9tka.md) takes path patching from §3.1 and Appendix B as the way to trace a circuit back from the logits, and from §3.4 and Appendix A the limit that path patching hides heads which only act once others are removed. [SOTA-tmp2eio0](../practices.d/SOTA-tmp2eio0.md) takes §4.4's adversarial inputs, 23.4% S-over-IO against 0.4% for the control, as its one instance of testing a circuit by a failure it predicts.
+
+[SOTA-tmpfb42i](../practices.d/SOTA-tmpfb42i.md) takes from §3.4 and Appendices F, J and K the instruction not to read a small single-knockout effect as unimportance: three name movers cost 5% together because backup heads took over, and MLPs that each mattered little alone turned the logit difference to −1.1 together. [SOTA-tmpjh40z](../practices.d/SOTA-tmpjh40z.md) takes from §3.3 and Appendices D and H the case of induction heads that pass the signature tests on repeated random tokens and carry a position signal in IOI, the reason it asks for a head's role to be established in each task separately.

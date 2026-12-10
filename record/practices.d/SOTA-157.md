@@ -68,7 +68,7 @@ summary: >-
 extended_by:
 - SOTA-254
 ---
-<!-- inactive-ok-file: SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-tmplzudb, SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-157: Train the language model as a masked diffusion model rather than autoregressively
 <!-- inactive-ok-file: SOTA-254 — Proposed, and filed in this same contribution as the conditional form of this practice -->
@@ -160,7 +160,7 @@ and the split has not been checked by anyone:
   autoregressive target ([SOTA-tmpo8yhr](SOTA-tmpo8yhr.md)), which says nothing for training the
   served model this way, and a hybrid that keeps a causal half, TiDAR
   ([LIT-tmps4rqw](../literature.d/LIT-tmps4rqw.md)), trains with a masked-diffusion loss and still keeps an
-  exact KV cache and checks its own drafts.
+  exact KV cache and checks its own drafts. A diffusion model made autoregressive over blocks keeps the cache and generates to any length as well, and is filed as [SOTA-tmplzudb](SOTA-tmplzudb.md), which records that at 110M it improves toward autoregression without reaching it.
 
 That sort is one reader's first pass and the boundary runs through the
 attention material, where a practice can be about the cache or about the

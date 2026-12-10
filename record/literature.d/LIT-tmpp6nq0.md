@@ -36,7 +36,7 @@ summary: >-
   before any merging, from the hypernetwork's embeddings alone. One seed
   throughout; the speed-up is a FLOP count, not a timing.
 ---
-<!-- inactive-ok-file: SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-470, SOTA-tmpc3lqw, SOTA-tmpxzxqo — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpp6nq0: Retrofitting Large Language Models with Dynamic Tokenization
 
@@ -125,3 +125,5 @@ trains nothing at a new compression and never reports bytes per token.
 For English the headroom it finds is small anyway: word-level merging
 shortens English MMLU prompts by 15% (682 to 578 tokens) and XNLI English
 by 14.7%.
+
+[SOTA-tmpxzxqo](../practices.d/SOTA-tmpxzxqo.md) files its method as a practice, deferred because the speed is a FLOP count, and takes its input-only against input-and-output embedding arms on Mistral-7B for the frozen-decoder clause. [SOTA-tmpc3lqw](../practices.d/SOTA-tmpc3lqw.md) takes its word-level comparison of hypernetwork embeddings with FVT (UNER 74.6 against 56.3) as a second set of tokenizers for the hypernetwork route.

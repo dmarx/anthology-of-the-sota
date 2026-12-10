@@ -45,7 +45,7 @@ summary: >-
   compute this beats square fixed-resolution ViT pretraining, and matches
   the best ViT with 4x less compute. Most of the gain is throughput.
 ---
-<!-- inactive-ok-file: SOTA-251, SOTA-152 — Proposed neighbours this practice is set against; named to place it, not to rest on them -->
+<!-- inactive-ok-file: SOTA-152, SOTA-251, SOTA-tmp9lmz9, SOTA-tmpk3sps — Proposed neighbours this practice is set against; named to place it, not to rest on them -->
 
 
 # SOTA-398: Pretrain a vision transformer on packed, aspect-preserved images at sampled resolutions, not on fixed square crops
@@ -118,3 +118,5 @@ comparison of the two.
 [SOTA-152](SOTA-152.md) recommends best-fit document packing for language models. This
 practice applies the same idea to images, with per-example masks that
 [SOTA-152](SOTA-152.md)'s setting does not need in the same form.
+
+Two practices take the encoder and inference sides of the same problem in vision-language models: [SOTA-tmp9lmz9](SOTA-tmp9lmz9.md) raises the encoder's input resolution at a fixed image-token count when the model must read text, and [SOTA-tmpk3sps](SOTA-tmpk3sps.md) crops non-square images at inference when the encoder is fixed at one square resolution, the workaround this practice would make unnecessary.

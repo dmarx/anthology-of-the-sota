@@ -2,7 +2,7 @@
 {#- .claude/briefs/file-practice.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-practice.md (ADR-tmpj1gpz) -#}
 ---
 name: file-practice
-version: 3
+version: 4
 status: current
 purpose: >-
   File one practice (SOTA) from papers already in the record, at the status and consensus its evidence supports, with what would promote it and how it differs from its nearest neighbours.
@@ -16,6 +16,17 @@ used:
     of eight first copied the worked example's rendered links and had to
     strip them; several wrote inactive-ok directives from status fields
     against the lint-only rule, and one ran the lint. v2 fixes all three.
+- date: '2026-12-10'
+  pr: https://github.com/dmarx/anthology-of-the-sota/pull/412
+  outcome: >-
+    v3, sixteen batch workers over the sweep's 132 candidate rows. Every
+    worker corrected sweep premises against the papers, often by
+    rendering a figure no note had read; several found evidence already
+    in the record that the sweep missed. Rows were merged, folded in as
+    refinements, or declined when their evidence was a paper outside the
+    record. Gaps v4 closes: consensus and adoption, claimed-but-not-shown
+    status, where cross-references go, rendered links in appends, and
+    scaffolding a batch before cross-referencing it.
 ---
 
 # Brief: file one practice from papers already in the record
@@ -82,7 +93,15 @@ because `luria link --fix` has already run on it. Write bare codes.
    - **`consensus`** is the field's: `unreplicated` (one group),
      `emerging` (several independent groups), `contested` (credible
      groups disagree), and so on; see the `consensus` vocabulary in
-     `luria.yaml`. Adoption by a lab or a library is not evidence (DP-005).
+     `luria.yaml`. Consensus measures how far the field has converged,
+     so independent adoption counts toward it; it does not count toward
+     `status`, and it is never a `source` on its own (DP-005). `contested`
+     needs a published disagreement, not the lead's doubt.
+   - **Claimed but not shown** (the authors assert a measured result and
+     print no number): `Proposed` if they say what was compared, `Deferred`
+     if nothing beyond the design is stated. An instruction with no
+     result, only adoption, is `Deferred` (DP-007); its `source` names the
+     adopting papers, each with a comment saying it is adoption.
    - **`Superseded`** is right when the evidence shows the instruction
      dominated by a practice already filed; name it in `superseded_by` and
      say in `status_note` what is not retired. `promote_when` is not
@@ -103,6 +122,18 @@ because `luria link --fix` has already run on it. Write bare codes.
 **Do not write `inactive-ok` directives** and do not run the lint: the
 lead writes the directives from the lint's report after the batch.
 
+**Everything you read in `record/` is rendered.** Notes, practices and
+the worked example all show `[CODE](path)` links because `luria link
+--fix` has run on them. Whatever you write, new file or appended
+sentence, uses bare codes. Before reporting, `grep -n "]("` your own
+lines.
+
+**Evidence outside the record.** If the instruction's evidence or origin
+is a paper the record does not hold, do not file it from a secondary
+mention: report it as "not filed: needs <arXiv id> filed first". Where
+the evidence is in the record and only the origin is not, file it,
+leave `introduced_by` empty, and say in a comment which paper it is.
+
 **In batch mode, apply your own converse and cross-reference
 sentences**, rather than report them: one sentence appended to the other
 document's body (a LIT's "Standing in the anthology" section, a
@@ -114,6 +145,16 @@ files: read a file immediately before each edit, keep each edit to an
 append or a single sentence, and if an edit fails because the file
 changed, read it again and redo it. Never run `luria link --fix`,
 `index` or `repair`; the lead runs them once, after every worker.
+In a practice, a cross-reference goes at the end of the last prose
+section, before `## Source` and `## Known implementations`; in a note,
+at the end of "Standing in the anthology". One paragraph per document
+when one source feeds several of your practices. A refinement of a
+practice filed in this same batch, still at version 1 and uncommitted,
+takes no version bump; a refinement of a theory takes one like a
+practice. Scaffold every document of the batch first with `luria new
+sota`, noting each printed code, before writing cross-references
+between them; grep `record/practices.d` for `tmp` titles immediately
+before each `luria new` and once more before you report.
 
 ## Your report
 
@@ -152,6 +193,10 @@ sweep's you corrected. Then the files you edited, and the retro.
 
 ## Changes
 
+- v4 (2026-12-10): after the sixteen v3 runs. Consensus counts
+  adoption, status does not; claimed-but-not-shown and adoption-only
+  statuses; everything in `record/` is rendered; evidence outside the
+  record; where cross-references go; scaffold the batch first.
 - v3 (2026-12-10): batch mode for a sweep's candidates; in batch mode
   the worker applies its own converse, cross-reference and refinement
   sentences, since the lead cannot apply several hundred.

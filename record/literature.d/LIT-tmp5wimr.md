@@ -36,6 +36,7 @@ summary: >-
 extended_by:
 - LIT-Dangel-2025-768
 ---
+<!-- inactive-ok-file: SOTA-tmp2ijan, SOTA-tmp9ivel, SOTA-tmp9twpv, SOTA-tmpa8iuj, SOTA-tmpu3f4z — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmp5wimr: Optimizing Neural Networks with Kronecker-factored Approximate Curvature
 
@@ -150,3 +151,5 @@ statements are true, and the second is about test oracles, not about
 networks anyone trains.
 
 Read in full: [NOTE-tmp0a775](../notes.d/NOTE-tmp0a775.md).
+
+Five practices take an instruction from it: [SOTA-tmp2ijan](../practices.d/SOTA-tmp2ijan.md) the rescaling under the exact Fisher that Figure 7 shows at one iterate, [SOTA-tmpa8iuj](../practices.d/SOTA-tmpa8iuj.md) the momentum without which K-FAC was not faster than Nesterov SGD, and three held at `Deferred` or contested because the paper asserts them without a figure — the factored damping ([SOTA-tmp9twpv](../practices.d/SOTA-tmp9twpv.md)), the sampled rather than empirical Fisher ([SOTA-tmp9ivel](../practices.d/SOTA-tmp9ivel.md)), and recomputing the inverses every 20 iterations ([SOTA-tmpu3f4z](../practices.d/SOTA-tmpu3f4z.md)).

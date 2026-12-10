@@ -44,8 +44,12 @@ summary: >-
   replacement. No training-time overhead for its parallel heads, the benefit grows with model size
   and survives multi-epoch training, and the extra heads are a draft model
   you already trained.
+compared_against:
+- SOTA-tmp04wgh
+extended_by:
+- SOTA-tmp04wgh
 ---
-<!-- inactive-ok-file: SOTA-tmpdco7u — Superseded; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-tmp04wgh, SOTA-tmpdco7u, SOTA-tmptxr94 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-162: Train with auxiliary multi-token-prediction heads alongside next-token prediction
 
@@ -117,6 +121,8 @@ at learning-rate decay, and never mentions speculative decoding. Which
 of the other adopters' own texts state the inference use has not been
 re-checked here.
 
+DeepSeek-V4.1-Flash's separation of the two, a drafter trained after pretraining on the frozen backbone and kept in step through post-training without gradient into it, is filed as [SOTA-tmptxr94](SOTA-tmptxr94.md), Deferred for want of any comparison.
+
 ## Conditions
 
 **Below about 1B dense parameters, do not expect it to help.** Standard
@@ -125,7 +131,9 @@ next-token training at every size from 167M to 1.2B, and a lower zero-shot
 average below 1.2B, level there ([LIT-tmp0vi0r](../literature.d/LIT-tmp0vi0r.md), Table 3, one run each), at
 26% more matmul FLOPs per token. A lighter weight was swept only at 332M and
 on training loss (its Figure 5). That fits [LIT-163](../literature.d/LIT-163.md)'s finding that the
-benefit grows with size; it does not locate where it starts.
+benefit grows with size; it does not locate where it starts. If you do train
+MTP heads that share the output head, [SOTA-tmp04wgh](SOTA-tmp04wgh.md) is [LIT-tmp0vi0r](../literature.d/LIT-tmp0vi0r.md)'s
+instruction for which part of their gradient to keep, at `Proposed`.
 
 ## Filed late, and the reason is the same as the deduplication one
 

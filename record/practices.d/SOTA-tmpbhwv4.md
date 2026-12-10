@@ -41,6 +41,7 @@ introduced_by:
 - LIT-tmptzjb3
 extends:
 - SOTA-227
+- SOTA-tmp4ix89
 implementations: []
 summary: >-
   A static draft tree spends its verify budget on the same positions in
@@ -52,7 +53,7 @@ summary: >-
   tree grown on local confidence is no faster than the static one. One
   group, batch 1, exact only at temperature 0 as far as the record shows.
 ---
-<!-- inactive-ok-file: SOTA-tmpo8yhr, SOTA-229 — Proposed; cited as related practices, not for their claims -->
+<!-- inactive-ok-file: SOTA-229, SOTA-tmpo8yhr, SOTA-tmprdsf8 — Proposed; cited as related practices, not for their claims -->
 
 # SOTA-tmpbhwv4: Shape a draft tree per context by the drafter's path confidence, not by a fixed template
 
@@ -180,6 +181,8 @@ verifies a chain and is a different trade; comparisons between the two
 compare a tree against a chain as well as two drafters. Whether EAGLE-3's
 reported 1.4× over EAGLE-2 ([SOTA-229](SOTA-229.md)) was measured on the same dynamic
 tree is not settled in the record.
+
+The tree this practice shapes is filed on its own as [SOTA-tmp4ix89](SOTA-tmp4ix89.md) (a tree rather than a chain at batch 1, the last paragraph of Why), and this practice extends it: it keeps the tree and changes only how its shape is chosen, and how far to shrink the verify budget under load is [SOTA-tmprdsf8](SOTA-tmprdsf8.md).
 
 ## Source
 

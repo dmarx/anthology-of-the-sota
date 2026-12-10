@@ -39,6 +39,7 @@ summary: >-
   75.5 for the original vocabulary with the same training. WECHSEL leads on
   WikiANN, and the original vocabulary leads on German XNLI. Encoder only.
 ---
+<!-- inactive-ok-file: SOTA-tmpuar2p, SOTA-tmpvmvtn — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpoinog: FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models
 
@@ -140,3 +141,5 @@ sparsemax-weighted combination. Symbolic Overlap is the nearest test: with
 almost nothing copied, loss is still 8.1–10.7 against random's 22–25.
 
 [SOTA-tmpbut5w](../practices.d/SOTA-tmpbut5w.md) takes its Table 4 and Table 2 comparisons against shuffled-random rows as evidence for initializing from old rows, and treats its similarity weighting as an alternative to the plain mean, since no paper compares the two after training.
+
+[SOTA-tmpuar2p](../practices.d/SOTA-tmpuar2p.md) takes its extension arms, below keeping the original vocabulary on every average, as the evidence for not extending a multilingual vocabulary, and [SOTA-tmpvmvtn](../practices.d/SOTA-tmpvmvtn.md) takes its Appendix A count of about 10k single-character tokens per vocabulary as an observation about character coverage.

@@ -35,7 +35,7 @@ summary: >-
   abstract's "+55%" appears in no table. The +15% credited to multi-draft
   selection is about +6% over the best single-draft temperature in Figure 5.
 ---
-<!-- inactive-ok-file: SOTA-tmpifrk2 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-tmpg5n20, SOTA-tmph6mmk, SOTA-tmpifrk2 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmp3f6sn: SpecDiff-2: Scaling Diffusion Drafter Alignment For Faster Speculative Decoding
 
@@ -173,3 +173,5 @@ overhead "negligible". That is plausible at batch 1 on a memory-bound
 Its alignment baseline is DistillSpec ([LIT-tmpjaeqc](LIT-tmpjaeqc.md)), whose distillation it reports beating, and its EAGLE arm is EAGLE ([LIT-tmpxdztf](LIT-tmpxdztf.md)): on Qwen2.5-72B at temperature 0, EAGLE averages 2.24× against SpecDiff-2's 4.29×, with drafters of unmatched size.
 
 Its DistillSpec baseline (Figure 12, +48% τ at Qwen2.5-14B) is [SOTA-tmpifrk2](../practices.d/SOTA-tmpifrk2.md)'s one result from a second group and a larger drafter; its streak objective beating that baseline is that practice's condition for one-pass drafters.
+
+Its streak-distillation is filed as [SOTA-tmpg5n20](../practices.d/SOTA-tmpg5n20.md) and its self-selection as [SOTA-tmph6mmk](../practices.d/SOTA-tmph6mmk.md), both Proposed on single runs read from plots, and its alignment prompts overlapping its benchmarks are one of [SOTA-tmpcv828](../practices.d/SOTA-tmpcv828.md)'s reporting items.

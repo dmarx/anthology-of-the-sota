@@ -40,6 +40,7 @@ summary: >-
   fixes, none of them the same fix. "We ran GRPO" does not say which of these
   you ran.
 ---
+<!-- inactive-ok-file: SOTA-tmps4ydg — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-146: Correct the GRPO objective before running it — the published form has three independently identified defects
 
@@ -85,3 +86,5 @@ The `promote_when:` above asks for a comparison rather than a fourth paper.
 [LIT-180](../literature.d/LIT-180.md) is the one most likely to force the issue: it argues the
 standard objective is unstable specifically on mixture-of-experts models, and
 every frontier model this record holds is one.
+
+ZAYA1-8B ([LIT-867](../literature.d/LIT-867.md)) answers the MoE instability by removing the routing mismatch instead, replaying the rollout engine's expert choices in the trainer ([SOTA-tmps4ydg](SOTA-tmps4ydg.md)); the two answers have not been compared.

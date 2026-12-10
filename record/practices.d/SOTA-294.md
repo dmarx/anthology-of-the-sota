@@ -36,6 +36,7 @@ summary: >-
   controlled comparison in a paper that is mostly about something else, and
   the effect is larger than the architecture change measured beside it.
 ---
+<!-- inactive-ok-file: SOTA-tmpcx10f — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-294: Fit the tokenizer to the corpus when the corpus is deliberately narrow
 
@@ -117,6 +118,9 @@ generations. A smaller vocabulary changes what perplexity even means, so a
 judged comparison is arguably the right call — and it is still a judge.
 
 **One corpus, one architecture family, one language.**
+
+Fitting a smaller tokenizer to a narrow domain for a model already trained, and transferring its embeddings, is [SOTA-tmpcx10f](SOTA-tmpcx10f.md); it agrees with this practice in direction and is evidence for neither.
+
 
 ## Known implementations
 

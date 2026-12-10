@@ -2,7 +2,7 @@
 number: 135
 status: Active
 title: 'Give linear-attention layers a gated delta rule: a decay gate for erasure plus a delta update for targeted writes'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-06'
@@ -15,6 +15,12 @@ history:
     Gated DeltaNet-2 (LIT-802) joins the "where it is incomplete"
     section as a channel-wise split of β that stacks with KDA's channel-wise
     decay. The recommendation is unchanged.
+- version: 3
+  date: '2026-12-10'
+  note: >-
+    "Where it is incomplete" gains the pass-key cost of the gate from
+    LIT-137's own Table 2 (ungated DeltaNet ahead at 2K–8K), and points to
+    SOTA-tmpbi3m6 and SOTA-tmp2hhe0. The recommendation is unchanged.
 tags:
 - attention-techniques
 date: '2026-09-05'
@@ -34,6 +40,7 @@ summary: >-
 extended_by:
 - SOTA-177
 ---
+<!-- inactive-ok-file: SOTA-tmp2hhe0, SOTA-tmpbi3m6 — Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-135: Give linear-attention layers a gated delta rule: a decay gate for erasure plus a delta update for targeted writes
 
@@ -122,6 +129,12 @@ itself, which is a restricted form of the decoupled erase. At 1.3B / 100B
 tokens and matched state it averages 53.11 against 52.28 for KDA and 52.07
 for this practice's Gated DeltaNet. Most of the gain comes from the erase
 gate. That says the two remedies stack, in one run at one scale.
+
+The gate is not free. In [LIT-137](../literature.d/LIT-137.md)'s own single-needle tests the ungated
+DeltaNet kept a lone pass-key better at 2K–8K tokens (96.8–99.0 against
+88.4–91.8, its Table 2), the retention cost that Schlag et al.'s case for
+the plain rule, filed for the contrast as [SOTA-tmpbi3m6](SOTA-tmpbi3m6.md), predicted. The
+normalisation this recurrence inherits is filed as [SOTA-tmp2hhe0](SOTA-tmp2hhe0.md).
 
 ## Known implementations
 

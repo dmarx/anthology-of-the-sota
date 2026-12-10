@@ -119,3 +119,5 @@ drafters whose draft path is small, and says so. It is evidence for a
 `tiny-models` condition, that at this scale an optimized serving stack can
 make speculative decoding a slowdown, more than for the title's lesson.
 Read in full: [NOTE-tmpm40rm](../notes.d/NOTE-tmpm40rm.md).
+
+Its Table 3, both speculative methods below optimized greedy decoding and the one with the longer accepted prefix the slower, is evidence for [SOTA-tmpcv828](../practices.d/SOTA-tmpcv828.md)'s rule to report in tokens per second against an optimized plain decoder.

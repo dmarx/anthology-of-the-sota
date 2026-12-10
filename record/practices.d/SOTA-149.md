@@ -39,7 +39,7 @@ explained_by:
 - THEORY-005
 ---
 
-<!-- inactive-ok-file: SOTA-148 — Proposed, named as the third member of the
+<!-- inactive-ok-file: SOTA-148, SOTA-tmp9np00, SOTA-tmps4rkt — Proposed, named as the third member of the
      family this document is about -->
 
 # SOTA-149: Build the sparse layers from many small experts plus an always-on shared one, not a few large ones
@@ -81,3 +81,5 @@ Three practices' worth of MoE material, which is what
 They are separable claims: you can accept sparsity and reject fine
 segmentation, or adopt fine segmentation and still balance with an auxiliary
 loss. The record files them apart so that a reader can.
+
+ZAYA1-8B's opposite design, top-1 of 16 with no shared expert, is filed as its own `Deferred` practice, [SOTA-tmp9np00](SOTA-tmp9np00.md): an MLP router credited with making the shared expert unnecessary, with no number behind the credit, so it does not contest this one. Its expert-overlap diagnostic, [SOTA-tmps4rkt](SOTA-tmps4rkt.md), is the record's weights-only check for the duplication this practice's shared expert is meant to prevent, and has not been used to test it.

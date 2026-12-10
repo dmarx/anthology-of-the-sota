@@ -22,7 +22,7 @@ promote_when: >-
   2019 measurement without answering whether the asymmetry survives the
   architecture the field actually uses.
 title: 'Share the attention parameters across layers if you need to cut parameters; do not share the feed-forward ones'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-09-25'
@@ -44,6 +44,13 @@ history:
     the gain did not reproduce. Also notes that LIT-708 gives the
     mechanism paragraph deletion evidence. Recommendation, status and
     consensus are unchanged.
+- version: 4
+  date: '2026-12-10'
+  note: >-
+    Adds a condition: the sharing has to be trained in. LIT-tmp5deos put
+    one trained layer's weights in other layers' places in a frozen model
+    and it collapsed. That does not test the attention/FFN split.
+    Recommendation, status and consensus are unchanged.
 tags:
 - model-architecture
 - training-optimization
@@ -73,7 +80,7 @@ summary: >-
 
 # SOTA-403: Share the attention parameters across layers if you need to cut parameters; do not share the feed-forward ones
 
-<!-- inactive-ok-file: THEORY-103 — Proposed, and cited to say that its premise would supply a
+<!-- inactive-ok-file: SOTA-tmpbk7fc, THEORY-103 — Proposed, and cited to say that its premise would supply a
      mechanism for this asymmetry and that no document claims it yet. Open is exactly what is being
      asserted about it. -->
 
@@ -159,6 +166,18 @@ attention depth. What is lost is almost entirely prediction on tokens the
 context cannot help with, which the authors call parametric recall. That fits
 the storage premise above. It deletes the FFN rather than sharing it, so it
 does not measure what sharing the FFN costs.
+
+**The sharing has to be trained in.** A trained model cannot be made to
+share by substitution without retraining: [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md) replaced a block of frozen Llama2-7B's
+middle layers with copies of the centre layer, attention and feed-forward
+together, and the chance-normalized median of five benchmarks fell to
+about 0.60 with 3 layers replaced and about 0.10 with 5, the worst of six
+rewirings, and worst on BERT-Large as well (its Figures 5 and 11, read off
+the plots, single runs). Mistral-7B, the paper says, follows Llama2-7B. It shares whole
+layers, so it says nothing about which half to share, and nothing against
+sharing from initialization.
+
+**Whole-block sharing at equal parameters is a separate practice.** [SOTA-tmpbk7fc](SOTA-tmpbk7fc.md) runs each block twice in a row, doubling depth at equal parameters, which MobileLLM found worth about a point at 125M and 350M with compute doubled; it shares attention and feed-forward together, so it does not test this practice's split.
 
 ## Known implementations
 

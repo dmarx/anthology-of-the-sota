@@ -42,6 +42,7 @@ summary: >-
   "explain in-context learning" is not measured here. A later correction
   found that the published composition figure was produced by a bug.
 ---
+<!-- inactive-ok-file: SOTA-tmp2zsfd, SOTA-tmp3qq5b, SOTA-tmp6ptqm, SOTA-tmpjh40z, SOTA-tmpn11ia — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmp5kwmu: A Mathematical Framework for Transformer Circuits
 
@@ -147,7 +148,7 @@ parameters, and the paper calls its lack of traction on them "a major
 weakness of our work". There
 is no baseline and no seed variance. One two-layer model is reverse
 engineered. Under [DP-006](../../docs/design-principles.md#dp-6) that is enough to file the paper and not enough to
-source a practice. It sources none.
+source a practice. When filed it sourced none.
 
 **What the introduction says and the body does not show** ([DP-010](../../docs/design-principles.md#dp-10)). The
 introduction says induction heads "can explain in-context learning in these
@@ -167,3 +168,5 @@ explanation of the kind that practice is about. It is checked by an
 eigenvalue statistic that the authors say is not "a dispositive proof" and
 by attention patterns on two inputs, and no rival account is tested. Read in full:
 [NOTE-tmpv5q8o](../notes.d/NOTE-tmpv5q8o.md).
+
+Since 2026-12-10 it sources five practices after all, each at the low status its toy evidence supports ([DP-006](../../docs/design-principles.md#dp-6)), so the "sourced none" above describes its filing: [SOTA-tmp3qq5b](../practices.d/SOTA-tmp3qq5b.md) takes its value-weighted attention patterns and the resting positions that motivate them, [SOTA-tmpjh40z](../practices.d/SOTA-tmpjh40z.md) its procedure of testing an induction head off distribution and in the weights after a pattern suggested it, [SOTA-tmp6ptqm](../practices.d/SOTA-tmp6ptqm.md) its random-matrix baselines for composition scores and OV eigenvalues, [SOTA-tmpn11ia](../practices.d/SOTA-tmpn11ia.md) its correction, in which a trace identity applied to a Frobenius norm made the composition figure cleaner than the model, and [SOTA-tmp2zsfd](../practices.d/SOTA-tmp2zsfd.md) its frozen-pattern ablation of virtual-head path orders.

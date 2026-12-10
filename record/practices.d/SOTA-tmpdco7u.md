@@ -7,7 +7,8 @@ status_note: >-
   (EAGLE and its successors) ran 1.4–1.6× faster than Medusa's heads on the
   same devices at temperature 0, for a training bill of the same order, and
   is exact under sampling. The tree verification this practice introduced
-  is carried forward by every successor and is not what is retired.
+  is carried forward by every successor and is not what is retired. The
+  input that makes the difference is filed on its own as SOTA-tmpqcpjv.
 consensus: contested
 consensus_note: >-
   Two groups ran Medusa's heads: their authors (LIT-tmpjf0g5) and EAGLE's
@@ -61,8 +62,10 @@ summary: >-
   13B after five GPU-hours of training; EAGLE's group measured the released
   heads at 1.76–2.07× against 2.78–2.95× for EAGLE on the same devices.
   Superseded by drafters that also read the sampled token.
+extended_by:
+- SOTA-tmpf5nsz
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-tmpo8yhr — Proposed; SOTA-229 is named as the successor and SOTA-tmpo8yhr as related work -->
+<!-- inactive-ok-file: SOTA-229, SOTA-tmpf5nsz, SOTA-tmpo8yhr, SOTA-tmpqcpjv — Proposed; SOTA-229 is named as the successor and SOTA-tmpo8yhr as related work -->
 
 # SOTA-tmpdco7u: Draft with decoding heads trained on the frozen target's last hidden state, and verify a pruned tree of their guesses exactly
 
@@ -123,7 +126,7 @@ every possibility. EAGLE ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md)) makes
 Medusa's draft accuracy at about 0.6 against its own 0.8, and in its own
 ablation feeding the drafter the sampled token takes Vicuna-7B from 1.9× to
 2.8×. Its Medusa speedups are copied from Medusa's report, not run, so on
-their own they compare nothing.
+their own they compare nothing. That input is filed as [SOTA-tmpqcpjv](SOTA-tmpqcpjv.md), whose cleanest comparison, the same inputs with the token unshifted, is about 2.1× against 2.75×.
 
 **Measured on the same devices, it is faster.** EAGLE-2 ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)) runs
 Medusa's officially released heads at default settings beside EAGLE and
@@ -167,7 +170,7 @@ across four 7B–33B chat models ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md
 model is then a fine-tune. Its quality was checked by one GPT-4-judged
 MT-Bench average per model (−0.14 to +0.05), and without the paper's recipe
 the joint training dropped Vicuna-7B from 6.17 to 5.925 (Table 2, one run).
-The instruction here keeps the target frozen.
+The instruction here keeps the target frozen. Medusa-2's recipe is filed as [SOTA-tmpf5nsz](SOTA-tmpf5nsz.md), a Proposed practice of its own, for when the served model may change.
 
 **Batch 1 only.** Every measurement is at batch 1. Above it [LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md)
 offers a simulation (Appendix G), built on a logarithmic fit of one plot

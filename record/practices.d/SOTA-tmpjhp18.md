@@ -62,7 +62,7 @@ summary: >-
   the first layer removed ([SOTA-tmpzi71g](SOTA-tmpzi71g.md)). Single runs, and nothing compares
   the result with a smaller model trained or distilled to that size.
 ---
-<!-- inactive-ok-file: SOTA-190, SOTA-322, SOTA-403, SOTA-411 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-190, SOTA-322, SOTA-403, SOTA-411, SOTA-tmp5a1p6, SOTA-tmpfb42i — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpjhp18: To cut depth from a trained LLM used for short-answer tasks, remove one contiguous block from the deep half, keep the first and last layers, and heal with a short low-rank fine-tune
 
@@ -150,14 +150,24 @@ on Llama2-7B goes from 19.40 to 0.67 at the ratio where MMLU barely moves
 summarize or do arithmetic is not served by this practice, and the record
 holds no repair that restores it: [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md)'s heaviest heal, a
 replacement MLP trained on 50B tokens, brings XSum from 0.67 to 4.89 of
-19.40 (Table 6, one run, data unnamed).
+19.40 (Table 6, one run, data unnamed). It has no arm that retrains
+without the MLP or heals the same cut with adapters, so what the
+replacement MLP itself contributes is unmeasured, and the record files no
+practice for it.
 
 **The saving is barely measured.** [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md) times nothing. The one
 timing is [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md)'s: 23 of 32 layers left in a 4-bit GPTQ Llama2-7B
 gives 5147 against 4331 tokens per second, 1.19×, for 28% of layers removed
 (Table 4), with batch size, sequence length and hardware unreported. Memory
 is never measured. Expect the speedup to be smaller than the share of
-layers removed.
+layers removed. If you also quantize, evaluate the combined model rather than adding the
+two costs: in [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md)'s Table 5, 4-bit GPTQ cost Llama2-7B 0.5 MMLU points
+and the layer removal 1.4, and the two together 3.0 (quantize, then remove)
+or 4.2 (remove, then quantize), while in its Table 4, on a different 4-bit
+checkpoint, the same removal left MMLU at 43.35 against 43.17. That table
+moves by about 1.5 points between adjacent layer counts, so the
+interaction is one model, one benchmark and within the noise of single
+runs: a reason to measure, not a law.
 
 **No comparison with the alternative that matters.** Nobody here compares
 a pruned and healed model with a model trained or distilled to the same
@@ -187,12 +197,21 @@ post-training.
 skipped a central block of frozen Llama2-7B with no heal and lost about 40%
 of a chance-normalized median score at 5 of 32 layers. That differs from
 this practice in both the block and the heal, and it is why the location
-and the heal are part of the instruction, not details of it.
+and the heal are part of the instruction, not details of it. For a frozen model that
+may not be retrained, running the central block in parallel and looping
+it degrades more slowly than skipping it, and is filed as [SOTA-tmp5a1p6](SOTA-tmp5a1p6.md) at
+`Deferred`; nobody has compared it with the deep-block deletion here.
 
 **It says nothing about training.** A finished model surviving the loss of
 deep layers does not show they were wasted in training. [SOTA-190](SOTA-190.md), [SOTA-322](SOTA-322.md),
 [SOTA-403](SOTA-403.md) and [SOTA-411](SOTA-411.md) are about how to spend parameters before or during
 training and are not moved.
+
+**Removable is not unused.** [SOTA-tmpfb42i](SOTA-tmpfb42i.md) holds the evidence, at head and
+MLP level in GPT-2 small, that a component can carry a behaviour and still
+cost little to remove because others take over; cutting a block under this
+practice says the model survives without it, not that the block did
+nothing.
 
 ## Source
 

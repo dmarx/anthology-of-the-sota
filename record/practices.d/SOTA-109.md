@@ -39,6 +39,7 @@ summary: >-
 compared_against:
 - SOTA-147
 - SOTA-478
+- SOTA-tmppqpsv
 ---
 
 # SOTA-109: Prefer GQA to MQA or MHA
@@ -75,6 +76,9 @@ problem — compress the cache into a latent instead of sharing heads. It is not
 a successor: GQA stays the default for a model that is not paying MLA's
 implementation cost, which is most of them. The two are `compared_against`,
 and the record recommends both, for different situations.
+
+<!-- inactive-ok: SOTA-tmppqpsv — Proposed; cited as a newer alternative, its status noted where it bears -->
+A third answer, attending inside a compressed latent with key-value heads grouped as here, is [SOTA-tmppqpsv](SOTA-tmppqpsv.md). In its source's 1B comparison at a quarter of MHA's cache ([LIT-878](../literature.d/LIT-878.md), Table III) it beat GQA by 0.011 loss, one run per arm.
 
 ## Condition: long-context extension
 

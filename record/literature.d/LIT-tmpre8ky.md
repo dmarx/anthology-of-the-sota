@@ -38,6 +38,7 @@ summary: >-
   its own appendix the inner layers of a multi-layer branch stop learning
   features in that limit. No language model is trained.
 ---
+<!-- inactive-ok-file: SOTA-tmp5ognk — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpre8ky: Depthwise Hyperparameter Transfer in Residual Networks: Dynamics and Scaling Limit
 
@@ -134,3 +135,9 @@ across the branch and their weights behave "as if ... static" in the limit
 blocks, are that case. The abstract's "feature learning joint infinite-width
 and infinite-depth limit" holds in full only for one transformation per
 branch. Read in full: [NOTE-tmp9kqru](../notes.d/NOTE-tmp9kqru.md).
+
+**Its Appendix B.2 contests [SOTA-tmp5ognk](../practices.d/SOTA-tmp5ognk.md).** The record's practice is to
+judge a transferred learning rate at the end of training, on [LIT-tmpskozh](LIT-tmpskozh.md)'s
+Megatron sweep, where the optimum moved late; this paper's Figure B.3 is the
+contrary reading, an optimum fixed after a few epochs on a CIFAR-10 CNN and
+a Tiny ImageNet ViT.

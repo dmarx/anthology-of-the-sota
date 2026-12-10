@@ -33,9 +33,11 @@ summary: >-
   **6.0** points to one model and **3.1** to the other, so running the same
   procedure on both is not enough — the ordering is a property of the
   procedure you chose to report.
+extended_by:
+- SOTA-tmpwldmw
 ---
 
-<!-- inactive-ok-file: SOTA-309 — Proposed, and named only as one item in
+<!-- inactive-ok-file: SOTA-309, SOTA-tmpwldmw — Proposed, and named only as one item in
      the tally of five measurement-sensitivity practices this document
      declines to join. Citing a practice in order to say the count does NOT
      extend to it is not citing it as settled. -->
@@ -140,6 +142,11 @@ row and publishes the full sweep. The failure is not concealment but which row
 reached the abstract, which is [DP-010](../../docs/design-principles.md#dp-10) and not the shape the others
 share. Five of those and this one is a count, not a principle —
 [DP-009](../../docs/design-principles.md#dp-9).
+
+**Checkpoint treatment is the training-side analogue.** [SOTA-tmpwldmw](SOTA-tmpwldmw.md)
+carries this rule to scoring one model as a checkpoint average and its
+baselines as released, using [LIT-684](../literature.d/LIT-684.md)'s measurement of how far an average
+moves a score.
 
 ## Known implementations
 

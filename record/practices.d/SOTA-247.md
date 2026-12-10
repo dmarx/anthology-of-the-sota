@@ -44,6 +44,7 @@ summary: >-
 explained_by:
 - THEORY-021
 ---
+<!-- inactive-ok-file: SOTA-tmpc3lqw — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-247: Add a multi-token word to a frozen model's vocabulary from the model's own detokenized representation of it
 
@@ -123,6 +124,9 @@ missing serving measurement, not about doubt over the mechanism, which
 independent lines of evidence.
 
 When the model will be trained after its vocabulary changes, the mean of the pieces is a sound start and the recommended default ([SOTA-tmpbut5w](SOTA-tmpbut5w.md)).
+
+Replacing a trained model's whole vocabulary with predicted embeddings, the rival route to the same question of what embedding a frozen network can use, is [SOTA-tmpc3lqw](SOTA-tmpc3lqw.md); no paper compares the two.
+
 
 ## Known implementations
 

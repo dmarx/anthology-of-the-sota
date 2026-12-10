@@ -55,6 +55,7 @@ summary: >-
   and Monte-Carlo identities still hold and the empirical-Fisher one does not.
   The second is the one the paper says catches scaling bugs.
 ---
+<!-- inactive-ok-file: SOTA-tmp9ivel, SOTA-tmpn11ia — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-439: Test a Kronecker-factored curvature implementation against the cases where KFAC is exact before trusting it
 
@@ -146,6 +147,15 @@ this is `Proposed`.
   labels grows, so that row of the test is a tolerance check over many
   samples, not an equality, and a loose tolerance there can hide a small
   scaling error the GGN row would have caught.
+- **The same check for interpretability statistics.** [SOTA-tmpn11ia](SOTA-tmpn11ia.md) asks
+  that a shortcut identity in the code computing a statistic be checked
+  against the direct computation, from the case where a trace identity
+  applied to a Frobenius norm made a published composition figure cleaner
+  than the model.
+- **Which flavour to test is a separate choice.** [SOTA-tmp9ivel](SOTA-tmp9ivel.md) asks for
+  the sampled Fisher over the empirical one, and the deep-linear case is
+  where the difference shows: the sampled flavour converges to the GGN and
+  the empirical one does not reproduce its own target.
 
 ## Known implementations
 

@@ -81,5 +81,9 @@ separate set of hyperparameters, and the RL stage is the sensitive one.
   from scratch on the reasoning or SFT mixture and keep only the RL stage.
   [LIT-119](../literature.d/LIT-119.md) shows it beating this recipe at 90M and 0.6B; the same source
   says it should not hold at 100B.
+- **Reasoning data in every phase**: ZAYA1-8B ([LIT-867](../literature.d/LIT-867.md)) mixes long-CoT
+  traces into pretraining and makes them 86.1% of its 32K midtraining mix,
+  after arXiv 2510.03264 (not in the record); it has no arm without them, so
+  this is a variation by adoption, not evidence.
 - **Collapse all three**: [LIT-119](../literature.d/LIT-119.md) lists merging the RL phase into
   pretraining as future work. Nothing in the record does it yet.

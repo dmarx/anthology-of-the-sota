@@ -123,7 +123,7 @@ and not shown.
 
 | id | claim | strength | support |
 |---|---|---|---|
-| C1 | The MLP router with EDA improves MoE quality and balancing over a linear router, and is a better use of marginal parameters than experts or attention | weak | §II-A2: "parameter-matched ablations show". No sizes, tokens or losses. Figure 4 is one entropy curve at 1.8B |
+| C1 | The MLP router with EDA improves MoE quality and balancing over a linear router, and is a better use of marginal parameters than experts or attention | weak | §II-A2: "parameter-matched ablations show". No sizes, tokens or losses. Figure 4 plots load entropy for a linear and an MLP+EDA router over the first 1,000 steps at 1.8B; it shows faster balancing, not quality |
 | C2 | With this router, top-1 beats higher top-k at matched FLOPs | weak | §II-A2: one sentence, "FLOP-matched experiments also favored top-1". No numbers |
 | C3 | With this router, a shared expert is unnecessary | unsupported | §II-A2: "make a residual expert unnecessary". No arm with a shared expert is described |
 | C4 | 16 experts at expansion factor 2 "improved performance at fixed parameter count" | weak | §II-A2: stated, with no alternative configuration named |

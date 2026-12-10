@@ -33,7 +33,7 @@ summary: >-
   effect is an average carried by a tail: the median document's loss
   excess is −0.13 to 0.02 nats.
 ---
-<!-- inactive-ok-file: SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-469, SOTA-tmpphisn — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpqo55l: The Smallest Singular Directions of the Unembedding Matter Disproportionately for Next-Token Prediction
 
@@ -142,3 +142,5 @@ by the Qwen3 report's model table, and the paper neither says so nor
 separates it, so [SOTA-469](../practices.d/SOTA-469.md) gains no evidence either way. It does not
 quantize the head, so [SOTA-317](../practices.d/SOTA-317.md)'s open question of reduced precision
 against deletion is untouched.
+
+Its equal-length comparison of logit distance against prediction change, and the per-document distribution that shows the average carried by a tenth of documents, are the whole evidence for [SOTA-tmpphisn](../practices.d/SOTA-tmpphisn.md), which tells readers to judge interventions on the final state by the prediction change, document by document; the untested implications for interpretation and editing are that practice's `promote_when`.

@@ -35,6 +35,7 @@ summary: >-
   target and are the authors' published numbers. The appendix's per-task
   ablation does not average to the main ablation table.
 ---
+<!-- inactive-ok-file: SOTA-tmp888ch — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpjs8q8: DiffuSpec: Unlocking Diffusion Language Models for Speculative Decoding
 
@@ -117,3 +118,5 @@ unreported. Hyperparameters were chosen from sensitivity sweeps on the same
 benchmark (§5.3).
 
 Its EAGLE row ([LIT-tmpxdztf](LIT-tmpxdztf.md)) is copied from published Vicuna-33B numbers, 2.76×, which the paper itself calls not directly comparable with its Qwen2.5-32B runs.
+
+Its causal-consistency path search is filed as [SOTA-tmp888ch](../practices.d/SOTA-tmp888ch.md), Proposed and scoped to greedy decoding, on Table 2's ablation and the per-task Table 4 that disagrees with it in size but not in sign.

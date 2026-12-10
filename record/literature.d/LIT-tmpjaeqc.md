@@ -40,7 +40,7 @@ summary: >-
   best gain. The divergence that ranks first changes with task and
   temperature. Single runs.
 ---
-<!-- inactive-ok-file: SOTA-tmpifrk2 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-tmpifrk2, SOTA-tmpwh6bc — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpjaeqc: DistillSpec: Improving Speculative Decoding via Knowledge Distillation
 
@@ -146,4 +146,6 @@ instruction models, drafters that read the target's features, tree
 verification, and parallel drafters. The undistilled baseline is a drafter
 fine-tuned on the task's ground truth, not an off-the-shelf small model.
 
-Its recipe grids are the evidence for [SOTA-tmpifrk2](../practices.d/SOTA-tmpifrk2.md): with the divergence held fixed, drafter-generated data beat the fixed dataset in all 16 cells, and the divergence ranking did not follow the decoding mode.
+Its recipe grids are the evidence for [SOTA-tmpifrk2](../practices.d/SOTA-tmpifrk2.md): with the divergence held fixed, drafter-generated data beat the fixed dataset in all 16 cells, and the divergence ranking did not follow the decoding mode. Its model-garden study (§5.3, Figure 6, Figures C.29–C.30) is the evidence for [SOTA-tmpwh6bc](../practices.d/SOTA-tmpwh6bc.md), which serves a distilled smaller target with a distilled drafter and records that most of the 6–10× is the replacement and that under sampling on GSM8K it lost quality that exact speculation on the large model kept.
+
+Its abstract's "10–45%", percentage points of speedup that are 4–24% as a ratio, is [SOTA-tmpcv828](../practices.d/SOTA-tmpcv828.md)'s case for quoting gains as ratios of speedups.

@@ -46,6 +46,7 @@ extended_by:
 - LIT-Peng-2025-173
 - LIT-Yang-2024-195
 ---
+<!-- inactive-ok-file: SOTA-tmp2hhe0, SOTA-tmpbi3m6, SOTA-tmphph47, SOTA-tmphpn4b — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # LIT-tmpazhvc: Linear Transformers Are Secretly Fast Weight Programmers
 
@@ -165,3 +166,23 @@ rule beating the ungated one at 1.3B. It is, however, the source of the
 sentence the record repeats, that the delta rule overwrites one association
 "without disturbing the others". That holds for keys orthogonal to the
 current one, which is the case Appendix B assumes.
+
+**Its normalisation choices are filed as [SOTA-tmp2hhe0](../practices.d/SOTA-tmp2hhe0.md)**, which takes from
+§4.2 and §6.3 that the keys must be normalised (the language models
+diverged otherwise) and from Tables 3 and 4 that the output denominator
+can go, and replaces its sum normalisation with [LIT-195](LIT-195.md)'s L2 form.
+
+**Its unbounded-context run is the source of [SOTA-tmphph47](../practices.d/SOTA-tmphph47.md)**, filed
+`Deferred`: carry a recurrent state across training segments when it will
+be carried at inference. The paper states the principle and follows it in
+Table 4, but its one run changes training and evaluation together.
+
+**Its capacity experiment and DPFP map are filed as [SOTA-tmphpn4b](../practices.d/SOTA-tmphpn4b.md)**,
+`Deferred` and scoped to exact retrieval, because Figure 2's failures at
+each map's feature dimension are not matched by any perplexity gain in
+Table 5.
+
+**Its Appendix B is filed as [SOTA-tmpbi3m6](../practices.d/SOTA-tmpbi3m6.md), `Superseded` by [SOTA-135](../practices.d/SOTA-135.md)**:
+the plain delta rule preferred to a decay gate, an argument from two
+orthonormal keys that [LIT-137](LIT-137.md) later outweighed at 1.3B, though its pass-key
+results bear out the retention cost the appendix describes.

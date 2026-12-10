@@ -39,7 +39,7 @@ summary: >-
   the margin is 1.2–1.4× at concurrency 1 and EAGLE-3's acceptance length
   is the higher on two of three tasks. Every number is a single run.
 ---
-<!-- inactive-ok-file: SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-157, SOTA-229, SOTA-tmp7dqrx, SOTA-tmpkjk9x, SOTA-tmpo8yhr, SOTA-tmprdsf8, SOTA-tmptxr94 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpeien5: DFlash: Block Diffusion for Flash Speculative Decoding
 
@@ -160,3 +160,7 @@ against 7.1 and 1.5× against 3.0×).
 The MTP configuration is not described. For [SOTA-157](../practices.d/SOTA-157.md) it is not
 evidence: it argues that diffusion models suit drafting because they
 underperform as generators, and it tests no standalone generation.
+
+[SOTA-tmpkjk9x](../practices.d/SOTA-tmpkjk9x.md) cites its shared, frozen embedding and LM head (§4.1) as the second independent adoption of that design and quotes the reason it gives, which it does not test.
+
+Beyond [SOTA-tmpo8yhr](../practices.d/SOTA-tmpo8yhr.md), five practices draw on this paper: Table 5's two tree sizes across concurrency are the one measurement behind [SOTA-tmprdsf8](../practices.d/SOTA-tmprdsf8.md) and part of [SOTA-tmpcv828](../practices.d/SOTA-tmpcv828.md)'s case for reporting load and matched training data; Table 1's two EAGLE-3 trees at batch 1 support [SOTA-tmp4ix89](../practices.d/SOTA-tmp4ix89.md); Table 9 is the nearest evidence for [SOTA-tmp7dqrx](../practices.d/SOTA-tmp7dqrx.md); and Table 11's native MTP heads are the one comparison in [SOTA-tmptxr94](../practices.d/SOTA-tmptxr94.md).

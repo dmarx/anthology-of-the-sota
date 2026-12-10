@@ -44,7 +44,7 @@ summary: >-
 extended_by:
 - LIT-Li-2025-185
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-tmpbhwv4, SOTA-tmpdco7u — Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-229, SOTA-tmpb295u, SOTA-tmpbhwv4, SOTA-tmpdco7u, SOTA-tmpkjk9x, SOTA-tmpqcpjv, SOTA-tmprdsf8 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # LIT-tmpxdztf: EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty
 
@@ -173,3 +173,7 @@ against its own 7B drafter. EAGLE's own 70B MT-bench figure, 3.01×, is in
 the range those reproductions find, on different hardware and benchmarks.
 
 [SOTA-tmpbhwv4](../practices.d/SOTA-tmpbhwv4.md) takes from it the static-tree baseline and the gain of a tree over a chain (Table 5, τ up 0.62–0.75), which a per-context tree then builds on. Its argument that Medusa's heads cannot see the sampled token, with draft accuracy about 0.6 against 0.8, is one of the two grounds on which [SOTA-tmpdco7u](../practices.d/SOTA-tmpdco7u.md) is contested.
+
+Three practices are filed from its drafter. [SOTA-tmpqcpjv](../practices.d/SOTA-tmpqcpjv.md) takes the input ablation (Figures 4 and 8), the sampled token beside the feature. [SOTA-tmpb295u](../practices.d/SOTA-tmpb295u.md) files its feature-regression objective (§3.2) at Superseded, with the flat 1-α to 4-α of Tables 2, 3 and 8 as what the objective bought. [SOTA-tmpkjk9x](../practices.d/SOTA-tmpkjk9x.md) takes its frozen, shared embedding and LM head and the trainable-parameter counts (§3.1, §4), filed Deferred because the paper never ablates the choice.
+
+Its Table 5 is the main evidence for [SOTA-tmp4ix89](../practices.d/SOTA-tmp4ix89.md) (a tree over a chain at batch 1), its Appendix A and its choice of a chain at batch 7 are the first statement of [SOTA-tmprdsf8](../practices.d/SOTA-tmprdsf8.md), and its Table 4, 4.1× over Hugging Face decoding against 1.8× over gpt-fast for the same decoder, opens [SOTA-tmpcv828](../practices.d/SOTA-tmpcv828.md)'s case for an optimized baseline.

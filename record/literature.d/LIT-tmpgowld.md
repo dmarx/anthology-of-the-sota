@@ -40,6 +40,7 @@ summary: >-
   cut tokens about 1% and lost 2.5 points on BPE's vocabulary and 5.4 on
   Unigram's. Vocabulary size over a 1.5× range changed little.
 ---
+<!-- inactive-ok-file: SOTA-tmpbz20n, SOTA-tmpca8a7, SOTA-tmpiplu5, SOTA-tmplsq0e — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpgowld: Tokenization Is More Than Compression
 
@@ -170,3 +171,5 @@ the 6GB MiniPile, which the paper does not state, its tokenizers span about
 being its worst agrees in direction with over-compression losing. That arm
 is also the only one whose tokens span word boundaries, so it does not
 isolate compression.
+
+**Practices filed from it on 2026-12-10.** Four instructions now rest on this paper alone: segment with the vocabulary's own method ([SOTA-tmpca8a7](../practices.d/SOTA-tmpca8a7.md), from Appendix E.1), do not rank tokenizers by token count or Rényi efficiency ([SOTA-tmpbz20n](../practices.d/SOTA-tmpbz20n.md), from §5.3 and E.1), keep word-boundary pre-tokenization ([SOTA-tmpiplu5](../practices.d/SOTA-tmpiplu5.md), from §6.1, with its one-family hedge), and seed a top-down vocabulary with BPE ([SOTA-tmplsq0e](../practices.d/SOTA-tmplsq0e.md), from §6.3 and Table 14).

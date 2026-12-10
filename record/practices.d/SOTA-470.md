@@ -35,9 +35,11 @@ summary: >-
   compression 4 beat 1, 2, 6 and 8 at all eight budgets. SuperBPE, at 6.16
   bytes per token, was worse than ordinary 128k BPE at 4.57 at every budget.
   Longer tokens save sequence length but cost the model compute per byte.
+extended_by:
+- SOTA-tmpaj96n
 ---
 
-<!-- inactive-ok-file: SOTA-464, SOTA-468 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-464, SOTA-468, SOTA-tmpaj96n, SOTA-tmpbz20n — Proposed; cited as related work, its status noted where it bears -->
 # SOTA-470: Do not push English tokenizer compression much past four bytes per token
 
 ## Source
@@ -122,6 +124,8 @@ embedding rows and disable merges, so their embedding cost is BPE's.
   the plot. This is bits per byte only, from single runs, with [SOTA-468](SOTA-468.md)'s
   tokenizer head start running against the byte model, and patches are not
   a tokenizer's compression.
+
+For other languages, [SOTA-tmpaj96n](SOTA-tmpaj96n.md) extends this practice with the same paper's per-language sweeps: the optimum rises with byte parity, to 8.09 bytes per token on Hindi at 1e20, so four is an English number. For choosing between tokenizers that differ in construction rather than compression, see [SOTA-tmpbz20n](SOTA-tmpbz20n.md).
 
 ## Known implementations
 

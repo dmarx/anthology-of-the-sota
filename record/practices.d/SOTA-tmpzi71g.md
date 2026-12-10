@@ -39,9 +39,9 @@ implementations: []
 summary: >-
   Removing layers from a trained LLM damages it unevenly, and the benchmarks
   pruning papers lead with are the ones that hide it. In ShortGPT
-  (LIT-tmp2wjgl), Llama2-7B with 9 of 32 layers removed keeps MMLU (45.39 to
+  ([LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md)), Llama2-7B with 9 of 32 layers removed keeps MMLU (45.39 to
   43.96) while XSum goes from 19.40 to 0.67 and perplexity on a quantized
-  copy from 8.03 to 40.78. In Gromov et al. (LIT-tmpd6yvy), healed
+  copy from 8.03 to 40.78. In Gromov et al. ([LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md)), healed
   Llama-2-70B keeps MMLU to about 40% removed while GSM8K falls from about
   52% to about 10% by 20%. Three groups, three ways of cutting, single runs.
 ---
@@ -51,7 +51,7 @@ summary: >-
 ## What to do
 
 Whenever layers are removed, skipped or rewired in a trained model, by
-SOTA-tmpjhp18's recipe or any other, evaluate the result on:
+[SOTA-tmpjhp18](SOTA-tmpjhp18.md)'s recipe or any other, evaluate the result on:
 
 1. **Held-out loss or perplexity**, against the unpruned model on the same
    text.
@@ -68,7 +68,7 @@ the pruned model's quality.
 ## Why
 
 **On the same checkpoint, recall holds and generation does not.**
-LIT-tmp2wjgl removed nine layers from Llama2-7B and reported 13
+[LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md) removed nine layers from Llama2-7B and reported 13
 benchmarks for the result (its Table 2). MMLU went from 45.39 to 43.96 and
 BoolQ rose, 71.62 to 74.71. XSum, the one summarization task, went from
 19.40 to 0.67, and Baichuan2-7B's from 20.82 to 0.04. The paper's
@@ -78,7 +78,7 @@ same split appears in its Table 4, on a 4-bit Llama2-7B: with 23 of 32
 layers left, PG19 perplexity is 40.78 against 8.03, and MMLU is 43.35
 against 43.17.
 
-**Healing does not close the gap.** LIT-tmpd6yvy pruned and healed
+**Healing does not close the gap.** [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md) pruned and healed
 Llama-2-70B and evaluated it beyond multiple-choice QA (§5, Figure 6).
 GSM8K and HellaSwag "exhibit immediate degradation in performance with any
 amount of pruning". Read off the plot, GSM8K pass@1 is about 52% unpruned,
@@ -87,7 +87,7 @@ about 30% at 10% of layers removed, about 10% at 20% and near zero past
 from the first layer removed, healed or not (§4.2). That paper does not
 state whether its §5 models were healed.
 
-**A different cut fails the same way.** LIT-tmp5deos skipped, reordered or
+**A different cut fails the same way.** [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md) skipped, reordered or
 parallelized a central block of frozen Llama2-7B and summarized each
 variant by a median of five chance-normalized benchmarks. With 3 layers
 skipped the median is about 0.87 and GSM8K about 0.11 (its Figure 4, read
@@ -95,18 +95,18 @@ off the plot), and GSM8K falls fastest under every variant. The median
 hides it.
 
 **The split is not multiple-choice against generation.** HellaSwag and
-PIQA are multiple-choice, and they fall too. In LIT-tmp2wjgl's Table 2,
+PIQA are multiple-choice, and they fall too. In [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md)'s Table 2,
 HellaSwag goes from 71.26 to 53.02 and PIQA from 77.91 to 66.43, keeping
 about 60% of their above-chance accuracy, where MMLU keeps 93% (the
-record's arithmetic, NOTE-tmpniwa2). In LIT-tmpd6yvy, CoT-MMLU, which makes
+record's arithmetic, [NOTE-tmpniwa2](../notes.d/NOTE-tmpniwa2.md)). In [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md), CoT-MMLU, which makes
 the model generate a chain of thought, stays flat as MMLU does. What holds
 is recall of facts the benchmark asks about. That is why the instruction
 names the benchmarks to distrust rather than the format.
 
-**Averages make it worse.** LIT-tmp2wjgl's "about 90% of performance" is a
+**Averages make it worse.** [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md)'s "about 90% of performance" is a
 ratio of 13-benchmark averages that includes CMNLI and WSC, both at chance
 in the dense model and so unable to fall. Leaving those two out gives
-83.7% for Llama2-7B (the record's arithmetic, NOTE-tmpniwa2), and the
+83.7% for Llama2-7B (the record's arithmetic, [NOTE-tmpniwa2](../notes.d/NOTE-tmpniwa2.md)), and the
 average still carries XSum's collapse as a fraction of a point.
 
 ## Conditions
@@ -118,15 +118,15 @@ summarization score falling to zero and an arithmetic score falling by
 four fifths while MMLU moves by under two points, is what makes single runs
 enough to file this `Active`.
 
-**Larger models degrade less, not differently.** At 13B, LIT-tmp2wjgl's
+**Larger models degrade less, not differently.** At 13B, [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md)'s
 XSum goes from 23.45 to 17.59, and its Limitations section says the
 decline was not as large there. The direction holds; the magnitude
 shrinks.
 
-**This says what to measure, not why.** LIT-tmpd6yvy reads the split as
+**This says what to measure, not why.** [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md) reads the split as
 deep layers mattering for reasoning more than for knowledge (§5), and
-LIT-tmp2wjgl as errors accumulating over generated tokens (§5). Neither is
-tested. LIT-tmpd6yvy's flat CoT-MMLU, which generates many tokens, cuts
+[LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md) as errors accumulating over generated tokens (§5). Neither is
+tested. [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md)'s flat CoT-MMLU, which generates many tokens, cuts
 against the second reading on one model.
 
 **It is about removing depth from a trained model.** No paper here
@@ -136,10 +136,10 @@ to check.
 
 ## Source
 
-Men, Xu, Zhang et al. (2024), LIT-tmp2wjgl, read as NOTE-tmpniwa2.
-Gromov, Tirumala, Shapourian, Glorioso and Roberts (2024), LIT-tmpd6yvy,
-read as NOTE-tmpo8jjs. Sun, Pickett, Nain and Jones (2024), LIT-tmp5deos,
-read as NOTE-tmp5n74f.
+Men, Xu, Zhang et al. (2024), [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md), read as [NOTE-tmpniwa2](../notes.d/NOTE-tmpniwa2.md).
+Gromov, Tirumala, Shapourian, Glorioso and Roberts (2024), [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md),
+read as [NOTE-tmpo8jjs](../notes.d/NOTE-tmpo8jjs.md). Sun, Pickett, Nain and Jones (2024), [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md),
+read as [NOTE-tmp5n74f](../notes.d/NOTE-tmp5n74f.md).
 
 ## Known implementations
 

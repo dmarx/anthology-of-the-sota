@@ -52,14 +52,14 @@ introduced_by:
 - LIT-tmpd6yvy
 implementations: []
 summary: >-
-  Gromov et al. (2024), LIT-tmpd6yvy: drop the contiguous block of layers
+  Gromov et al. (2024), [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md): drop the contiguous block of layers
   whose input and output are closest in angular distance, then heal with
   QLoRA on 164M–328M tokens of C4. On seven base models from 2.7B to 70B,
   MMLU and BoolQ hold until 20–55% of layers are gone, depending on family,
-  then fall to chance. ShortGPT (LIT-tmp2wjgl), unhealed, removes the same
+  then fall to chance. ShortGPT ([LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md)), unhealed, removes the same
   deep block from Llama2 and Baichuan2 at 7B and 13B. What holds is
   short-answer recall: held-out loss, generation and arithmetic degrade from
-  the first layer removed (SOTA-tmpzi71g). Single runs, and nothing compares
+  the first layer removed ([SOTA-tmpzi71g](SOTA-tmpzi71g.md)). Single runs, and nothing compares
   the result with a smaller model trained or distilled to that size.
 ---
 
@@ -78,21 +78,21 @@ it already has):
    token's hidden state entering layer ℓ and entering layer ℓ + n, averaged
    over samples. Remove the n consecutive layers starting at the ℓ that
    minimizes it, wiring the input of ℓ straight to the old ℓ + n
-   (LIT-tmpd6yvy, §3.2). It will land in the deep half.
+   ([LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md), §3.2). It will land in the deep half.
 3. **Keep the first few layers and the last one.** Do not let a rule
    that removes layers from the end take the final layer.
 4. **Heal.** Fine-tune the pruned model briefly with low-rank adapters on
-   general text: LIT-tmpd6yvy uses QLoRA with adapters on the feed-forward
+   general text: [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md) uses QLoRA with adapters on the feed-forward
    modules, 5,000 steps at batch 16 on C4. If you heal, the simplest choice
    of block, the n layers just before the final layer, does about as well
    as the measured one.
-5. **Then evaluate it as SOTA-tmpzi71g says**, on held-out loss and on a
+5. **Then evaluate it as [SOTA-tmpzi71g](SOTA-tmpzi71g.md) says**, on held-out loss and on a
    generative multi-step task. The gains this practice promises are on
    recall, and the losses it hides are elsewhere.
 
 ## Why
 
-**A deep block can go while recall holds.** LIT-tmpd6yvy removed the
+**A deep block can go while recall holds.** [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md) removed the
 most-similar contiguous block from seven base models (Llama-2 7B, 13B and
 70B, Qwen 7B and 14B, Mistral-7B, Phi-2) and healed each. MMLU and BoolQ
 stay near the unpruned model and then drop to chance "at a pruning fraction
@@ -102,24 +102,24 @@ Phi-2, and 20% for models from the Qwen family" (§4.1). Read off its Figure
 about 40% of its 80 layers removed.
 
 **Where to cut is agreed by two groups that did not compare notes.**
-LIT-tmpd6yvy's distances are smallest among the deeper layers in all seven
+[LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md)'s distances are smallest among the deeper layers in all seven
 models, and every block that includes the final layer is at or near the
-maximum (its Figure 4). LIT-tmp2wjgl scored each layer of Llama2 and
+maximum (its Figure 4). [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md) scored each layer of Llama2 and
 Baichuan2 by one minus the cosine of its input and output, removed the
 lowest-scoring quarter with no repair, and the layers it chose were nearly
 contiguous and deep: 21–29 of Llama2-7B's 32, 26–35 of Llama2-13B's 40
 (its Table 9). Removing those nine layers from Llama2-7B took MMLU from
 45.39 to 43.96 (Table 2). Both papers find the ends fragile.
-LIT-tmp2wjgl's perplexity on PG19 goes from 7.60 to 13.37 when only the
+[LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md)'s perplexity on PG19 goes from 7.60 to 13.37 when only the
 last layer is removed, and most of that is the last layer's feed-forward
 block (12.35 without it; Table 1). Removing from the front sends MMLU to
 chance within the first few layers (Figure 5, read off the plot).
-LIT-tmpd6yvy's shallow-block arm reaches chance by about 5% removed and a
+[LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md)'s shallow-block arm reaches chance by about 5% removed and a
 random choice of layers by about 25%, where the similarity-chosen block
 holds to about 40% (Appendix C.4, one Llama-2-7B, one run, read off the
 plot).
 
-**The heal repairs the seam.** Unhealed, LIT-tmpd6yvy's held-out C4 loss
+**The heal repairs the seam.** Unhealed, [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md)'s held-out C4 loss
 reaches the level of uniform guessing at about the fraction where QA
 collapses. Healed, it rises "slowly and linearly" instead (§4.2): for
 Llama-2-70B about 1.8 nats unpruned and about 2.4 at 40% removed, read off
@@ -131,7 +131,7 @@ loss at every fraction (§4.4). So the measurement matters most when you
 will not heal. The heal is cheap. It runs on one 40GB A100.
 
 **Against other pruning methods it is about even, and thinly measured.**
-LIT-tmp2wjgl is the only paper here that compares against width pruning.
+[LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md) is the only paper here that compares against width pruning.
 Its headline table beats LaCo, SliceGPT and LLM-Pruner at about 25% of
 parameters (Llama2-7B average 41.24 against 38.41 for LaCo, dense 47.78),
 but the baseline rows are copied from LaCo's paper and LLM-Pruner runs
@@ -142,17 +142,17 @@ Table 8, which has transcription errors).
 ## Conditions
 
 **Only for short-answer use.** In both papers what survives is knowledge
-recall. LIT-tmpd6yvy's GSM8K on Llama-2-70B falls from about 52% to about
-10% by 20% removed (Figure 6, read off the plot), and LIT-tmp2wjgl's XSum
+recall. [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md)'s GSM8K on Llama-2-70B falls from about 52% to about
+10% by 20% removed (Figure 6, read off the plot), and [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md)'s XSum
 on Llama2-7B goes from 19.40 to 0.67 at the ratio where MMLU barely moves
-(Table 2). SOTA-tmpzi71g holds that evidence. A model that will generate,
+(Table 2). [SOTA-tmpzi71g](SOTA-tmpzi71g.md) holds that evidence. A model that will generate,
 summarize or do arithmetic is not served by this practice, and the record
-holds no repair that restores it: LIT-tmp2wjgl's heaviest heal, a
+holds no repair that restores it: [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md)'s heaviest heal, a
 replacement MLP trained on 50B tokens, brings XSum from 0.67 to 4.89 of
 19.40 (Table 6, one run, data unnamed).
 
-**The saving is barely measured.** LIT-tmpd6yvy times nothing. The one
-timing is LIT-tmp2wjgl's: 23 of 32 layers left in a 4-bit GPTQ Llama2-7B
+**The saving is barely measured.** [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md) times nothing. The one
+timing is [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md)'s: 23 of 32 layers left in a 4-bit GPTQ Llama2-7B
 gives 5147 against 4331 tokens per second, 1.19×, for 28% of layers removed
 (Table 4), with batch size, sequence length and hardware unreported. Memory
 is never measured. Expect the speedup to be smaller than the share of
@@ -165,12 +165,12 @@ beats the alternatives. That is what `promote_when` asks for.
 
 **The ceiling is the family's.** At 32 layers the collapse fraction runs
 from 20% (Qwen-7B) to about 50% (Llama-2-7B), so depth does not set it.
-LIT-tmpd6yvy suggests "islands" of high similarity among Qwen's shallow
+[LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md) suggests "islands" of high similarity among Qwen's shallow
 layers as the reason (§4.3) and does not test it. The Llama-2 models at 32,
 40 and 80 layers collapse at about the same fraction.
 
 **Heal at low rank, on general text, and do not trust a heal judged on
-MMLU alone.** LIT-tmpd6yvy healed at rank 64 except where that harmed the
+MMLU alone.** [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md) healed at rank 64 except where that harmed the
 model compared with no healing, and then chose rank 2, 4 or 8 by MMLU, the
 reported benchmark (Appendix C.3). Its healed Llama-2-7B sits below the
 unhealed one on MMLU over much of the range (Figure 2, read off the plot).
@@ -182,22 +182,22 @@ base is not stated.
 none instruction-tuned. No paper here shows what pruning does to a model's
 post-training.
 
-**A frozen central cut is a different, worse intervention.** LIT-tmp5deos
+**A frozen central cut is a different, worse intervention.** [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md)
 skipped a central block of frozen Llama2-7B with no heal and lost about 40%
 of a chance-normalized median score at 5 of 32 layers. That differs from
 this practice in both the block and the heal, and it is why the location
 and the heal are part of the instruction, not details of it.
 
 **It says nothing about training.** A finished model surviving the loss of
-deep layers does not show they were wasted in training. SOTA-190, SOTA-322,
-SOTA-403 and SOTA-411 are about how to spend parameters before or during
+deep layers does not show they were wasted in training. [SOTA-190](SOTA-190.md), [SOTA-322](SOTA-322.md),
+[SOTA-403](SOTA-403.md) and [SOTA-411](SOTA-411.md) are about how to spend parameters before or during
 training and are not moved.
 
 ## Source
 
-Gromov, Tirumala, Shapourian, Glorioso and Roberts (2024), LIT-tmpd6yvy,
-read as NOTE-tmpo8jjs. Men, Xu, Zhang et al. (2024), LIT-tmp2wjgl, read as
-NOTE-tmpniwa2.
+Gromov, Tirumala, Shapourian, Glorioso and Roberts (2024), [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md),
+read as [NOTE-tmpo8jjs](../notes.d/NOTE-tmpo8jjs.md). Men, Xu, Zhang et al. (2024), [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md), read as
+[NOTE-tmpniwa2](../notes.d/NOTE-tmpniwa2.md).
 
 ## Known implementations
 

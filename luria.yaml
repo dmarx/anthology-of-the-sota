@@ -521,6 +521,9 @@ vocabularies:
       file-practice:
         label: File one practice from papers already in the record
         blurb: filing one practice at the status and consensus its evidence supports, distinguished from its nearest neighbours
+      register-origin:
+        label: Register an origin paper as a Deferred note
+        blurb: seeding a Deferred note from a cited paper's abstract and wiring it into the introduced_by or contested_by it completes
       practice-sweep:
         label: Sweep filed papers for instructions with no practice
         blurb: listing every instruction a set of filed papers gives that the record holds no practice for, graded for filing

@@ -1,0 +1,89 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/register-origin.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/register-origin.md (ADR-tmpj1gpz) -#}
+---
+name: register-origin
+version: 1
+status: current
+purpose: >-
+  Register a paper the record cites but does not hold as a Deferred note seeded from its abstract, and wire it into the relation it completes: an empty or misplaced `introduced_by`, a dissent behind `contested_by`, or a named origin.
+used: []
+---
+
+# Brief: register an origin paper as a Deferred note, and wire it in
+
+{{ standing("writer") }}
+
+## Parameters
+
+- `{PAPERS}`: one entry per paper: its arXiv id, and the documents that
+  name it as missing, with the relation it should fill in each (for
+  example "`introduced_by` of SOTA-x", "`contested_by` of SOTA-y", or
+  "cited in the body of SOTA-z only").
+- `{META}`: a JSON file with each paper's title, authors, publication
+  date and abstract, fetched from arXiv by the lead.
+
+## The brief
+
+A Deferred note is a registration, not a reading. It says what the paper
+claims about itself and why the record holds it. It is not evidence:
+**never add a Deferred note to a practice's `source:`**, and never let its
+abstract change a practice's status or consensus. The worked example of
+the shape is LIT-694: `status: Deferred`, a `status_note` saying it was
+seeded from the abstract, `arxiv:`, `published:`, `first_author:`, a
+summary, key takeaways from the abstract, an italic line saying what
+follows is the work's account of itself, and a "Standing in the record"
+section. **Copy its shape, not its links**: everything you read in
+`record/` is rendered, and what you write uses bare codes.
+
+For each paper:
+
+1. **Check it is not already filed**: grep `record/literature.d` for its
+   arXiv id and its title. If it is, use that code and skip to step 3.
+2. **`luria new lit --title "..."`**, then fill it in from `{META}`:
+   authors, venue if the abstract page names one, tags from the closed
+   `topics` vocabulary (the paper's subject, liberally), a two- or
+   three-sentence summary in your own words, and key takeaways that are
+   the abstract's claims marked as claims. Read the abstract page if
+   `{META}` is unclear; read further only to settle what the relation
+   needs (for example, that the paper does state the instruction it is
+   named as the origin of).
+3. **"Standing in the record"** says why it was registered: which
+   practice names it, and as what. One sentence per relation, citing the
+   practice's code.
+4. **Wire the relation** in each named practice:
+   - `introduced_by`: set it to the new code, and delete the frontmatter
+     comment that said the origin was missing. Then add, in visible body
+     prose, a sentence that cites the code and says what that paper
+     first stated (ADR-063). If the practice already had another
+     `introduced_by` (the earliest statement the record held), replace
+     it only if the new paper states the same instruction; otherwise
+     leave it and cite the new paper in the body as the older,
+     narrower form.
+   - `contested_by`: add the code, and cite it in the body where the
+     dissent is described, replacing "not in the record".
+   - body only: replace the "not in the record" phrase with the code.
+   Practices filed this month are at version 1 and uncommitted; wiring
+   is not a refinement and takes no version bump.
+
+Do not write `inactive-ok` directives, do not run the lint, `link`,
+`index` or `repair`; other workers edit the same files, so read a file
+immediately before each edit and keep each edit small.
+
+## Your report
+
+- Each code created (or found), with its title and tags.
+- Each practice wired: the relation, and the sentence added.
+- Any paper that turned out not to state what the practice names it
+  for, and what you did instead.
+- **For the retro**, as the standing instructions say.
+
+## Known failure modes
+
+- Treating an abstract's claim as evidence. The note says what the paper
+  claims; only a reading (`file-paper`) can make it a source.
+- Copying rendered links from neighbouring prose.
+
+## Changes
+
+- v1 (2026-12-10): written to register the origin papers that the batch
+  filing of 2026-12-10 found missing (ADR-tmpj1gpz).

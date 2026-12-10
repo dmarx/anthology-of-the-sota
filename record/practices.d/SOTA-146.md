@@ -23,6 +23,7 @@ title: 'Correct the GRPO objective before running it — the published form has 
 version: 1
 tags:
 - adaptation-and-tuning
+- reinforcement-learning
 date: '2026-09-07'
 source:
 - LIT-167

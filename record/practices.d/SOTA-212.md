@@ -19,6 +19,7 @@ title: 'Post-train by scoring many random weight perturbations in one parallel p
 version: 1
 tags:
 - adaptation-and-tuning
+- reinforcement-learning
 date: '2026-09-15'
 # The paper ran the comparison itself against PPO, GRPO and ES at matched
 # training FLOPs. One source: no replication exists, which is what

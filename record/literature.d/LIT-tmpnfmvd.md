@@ -4,10 +4,12 @@ status_note: seeded from the abstract on 2026-12-10, with §5 and Appendix A.2 c
 title: 'Neural Combinatorial Optimization with Reinforcement Learning'
 version: 1
 tags:
+- combinatorial-optimization
 - graphs-and-networks
 - training-optimization
 - attention-techniques
 - model-architecture
+- reinforcement-learning
 date: '2026-12-10'
 published: '2016-11-29'
 arxiv: '1611.09940'

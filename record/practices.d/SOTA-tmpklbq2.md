@@ -21,6 +21,7 @@ tags:
 - adaptation-and-tuning
 - systems-optimization
 - distributed-optimization
+- reinforcement-learning
 date: '2026-12-10'
 source:
 # LIT-877 (§5.2.1) describes the three granularities it tried and why it

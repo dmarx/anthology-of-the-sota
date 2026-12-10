@@ -8,6 +8,7 @@ version: 1
 tags:
 - deployment-and-society
 - analysis-and-evaluation
+- recommender-systems
 date: '2026-09-21'
 source:
 - LIT-482

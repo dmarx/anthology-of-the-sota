@@ -6,6 +6,7 @@ version: 1
 tags:
 - inference-optimization
 - adaptation-and-tuning
+- reinforcement-learning
 date: '2026-12-10'
 published: '2025-09-30'
 arxiv: '2509.26626'

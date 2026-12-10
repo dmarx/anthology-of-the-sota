@@ -4,6 +4,7 @@ status_note: seeded from the abstract on 2026-12-10, with §3 checked for how th
 title: 'Deep Learning Recommendation Model for Personalization and Recommendation Systems'
 version: 1
 tags:
+- recommender-systems
 - model-architecture
 - distributed-optimization
 - representation-and-encoding

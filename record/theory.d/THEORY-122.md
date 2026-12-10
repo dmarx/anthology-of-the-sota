@@ -21,6 +21,7 @@ tags:
 - adaptation-and-tuning
 - generative-modeling
 - flows-and-transport
+- reinforcement-learning
 date: '2026-10-03'
 source:
 - LIT-779

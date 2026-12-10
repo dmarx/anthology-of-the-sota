@@ -1,5 +1,5 @@
 ---
-status: Deferred
+status: Proposed
 promote_when: >-
   A post-training run with and without the attribution, hedging and refusal
   subsets, otherwise identical, reporting a factuality metric and the
@@ -10,23 +10,33 @@ promote_when: >-
   such data, or a whole-model factuality score with no arm lacking it.
 consensus: unassessed
 consensus_note: >-
-  Asserted, word for word, in four Google reports: Gemma (LIT-871), Gemma 2
-  (LIT-883), Gemma 3 (LIT-868) and Gemma 4 (LIT-864), each "following
-  Gemini". None gives a number, a dataset size or a comparison. One lab
-  stating one result four times is one claim, not four (DP-005). The
+  Measured once, by Gemini (LIT-510, Table 14), and asserted, word for word,
+  in four later Google reports: Gemma (LIT-871), Gemma 2 (LIT-883), Gemma 3
+  (LIT-868) and Gemma 4 (LIT-864), each "following Gemini". The Gemma
+  reports give no number, dataset size or comparison. One lab stating one
+  result five times is one claim, not five (DP-005). The
   literature on abstention and hallucination in post-training is not in the
   record, so where the field stands has not been assessed.
 title: 'Include examples of in-context attribution, hedging and refusal in post-training data to reduce hallucination'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-10'
+  note: >-
+    Deferred to Proposed. Gemini's Table 14 (LIT-510, recorded in NOTE-255)
+    is a with-and-without comparison, and LIT-510 is now a source rather
+    than only the origin. The comparison is bundled and first-party, with
+    nothing on the other abilities, so `promote_when` stands unchanged.
 tags:
 - adaptation-and-tuning
 - data-pipeline
 date: '2026-12-10'
 source:
-# Neither source measures anything. Both state that the subsets improve
-# factuality metrics without degrading others: LIT-871 first, LIT-864 most
-# recently. LIT-883 and LIT-868 carry the same sentence and are named in
-# the body rather than counted again.
+# LIT-510 is the only measurement: Table 14, factuality tuning against an
+# arm without it. LIT-871 and LIT-864 state the result without measuring
+# it, LIT-871 first and LIT-864 most recently. LIT-883 and LIT-868 carry
+# the same sentence and are named in the body rather than counted again.
+- LIT-510
 - LIT-871
 - LIT-864
 introduced_by:
@@ -34,11 +44,11 @@ introduced_by:
 implementations:
 - Gemma 1, 2, 3 and 4 instruction-tuned models
 summary: >-
-  Every Gemma report ([LIT-871](../literature.d/LIT-871.md) through [LIT-864](../literature.d/LIT-864.md)) says that adding post-training
-  subsets that "encourage better in-context attribution, hedging, and
-  refusals to minimize hallucinations" improves factuality metrics without
-  degrading others. Not one gives a number. Filed so the claim has a home
-  and a statement of what would test it.
+  Gemini ([LIT-510](../literature.d/LIT-510.md), Table 14) measured it once. Against an arm without
+  factuality tuning, the inaccurate rate fell from 7.9% to 3.4%,
+  attribution rose from 40.2% to 59.7% and accurate hedging from 0% to
+  69.3%, with SFT and RLHF bundled. Every Gemma report since ([LIT-871](../literature.d/LIT-871.md)
+  through [LIT-864](../literature.d/LIT-864.md)) repeats the claim, with no number.
 ---
 
 # SOTA-tmp18ceg: Include examples of in-context attribution, hedging and refusal in post-training data to reduce hallucination
@@ -57,7 +67,7 @@ abilities.
 
 ## Why
 
-The claim is stated, not shown. Gemma ([LIT-871](../literature.d/LIT-871.md), "Instruction Tuning"):
+Shown once, then stated four times. Gemma ([LIT-871](../literature.d/LIT-871.md), "Instruction Tuning"):
 "Following Gemini, we find that including subsets of data that encourage
 better in-context attribution, hedging, and refusals to minimize
 hallucinations improves performance on factuality metrics, without
@@ -66,7 +76,7 @@ degrading model performance on other metrics." Gemma 2 ([LIT-883](../literature.
 4 ([LIT-864](../literature.d/LIT-864.md), §3) repeats it again. None of the four names the factuality
 metrics, the size of the subsets, how they were built, or the arm without
 them. It is the same lab reporting, across four generations, a result it
-has never published.
+published once, in the Gemini report below.
 
 The Gemini the reports follow is [LIT-510](../literature.d/LIT-510.md) (§6.4.3 of its first version),
 which first stated the practice: it tuned for attribution to a given
@@ -78,17 +88,21 @@ adaptation, the inaccurate rate on its factuality set fell from 7.9% to
 3.4%, attribution (AIS) rose from 40.2% to 59.7%, and accurate hedging
 from 0% to 69.3%. That is SFT and RLHF together, on Google's own
 challenge sets, with no measure of the other abilities the Gemma
-sentence says do not degrade.
+sentence says do not degrade. On the two sets that report intervals, the arms'
+intervals do not overlap. It is the practice's evidence.
 
 The mechanism the sentence implies is plausible, and that is all it is: a
 model that has seen responses which stop short of an unsupported claim has
-an alternative to inventing one. Nothing in the record measures it.
+an alternative to inventing one. Nothing in the record isolates it.
 
 ## Conditions
 
-**No evidence beyond the assertion**, which is why it is Deferred rather
-than Proposed. The reports are filed for other reasons, and this sentence
-is one line of each.
+**One first-party comparison, bundled.** Gemini's Table 14 is the only
+measurement. It is from the lab that recommends the practice, on that
+lab's own challenge sets, and it tunes the three behaviours together
+through SFT and RLHF. It is why this practice is `Proposed`. Without a
+second lab, an unbundled ablation or the other abilities measured, it
+cannot be `Active`.
 
 **Refusal has a cost that "without degrading other metrics" does not
 measure.** A model trained to refuse more will refuse some questions it
@@ -106,6 +120,7 @@ any does, is unknown.
 
 ## Source
 
+Gemini Team (2023), [LIT-510](../literature.d/LIT-510.md) — Gemini 1.0, §6.4.3, Table 14.
 Gemma Team (2024), [LIT-871](../literature.d/LIT-871.md) — Gemma, "Instruction Tuning".
 Gemma Team (2026), [LIT-864](../literature.d/LIT-864.md) — Gemma 4, §3.
 The same sentence: Gemma 2, [LIT-883](../literature.d/LIT-883.md), §4; Gemma 3, [LIT-868](../literature.d/LIT-868.md), §3.

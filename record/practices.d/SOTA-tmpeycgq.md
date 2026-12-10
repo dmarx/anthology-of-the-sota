@@ -19,6 +19,7 @@ tags:
 - adaptation-and-tuning
 - model-stability
 - analysis-and-evaluation
+- reinforcement-learning
 date: '2026-12-10'
 source:
 # LIT-867 (ZAYA1-8B), §IV-F (a, c): the gate's construction, its

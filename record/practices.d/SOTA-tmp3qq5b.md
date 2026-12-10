@@ -16,7 +16,8 @@ consensus_note: >-
   (LIT-tmp5kwmu in toy attention-only models, LIT-414 in BERT-base and
   ViT). Kobayashi et al. (LIT-tmptqal7) proposed norm-weighting first,
   in 2020, and the framework paper says it reached the idea
-  independently; the earlier paper is registered, not read in full. IOI (LIT-tmpoviwl) shows
+  independently; the earlier paper is skimmed (§2–4.3, NOTE-tmphl3jn),
+  not read in full, and its Table 2 correlation is the premise's only count. IOI (LIT-tmpoviwl) shows
   value-weighted patterns in its figures without comment. That is uptake
   of a reading tool, not a comparison of it with raw attention, which
   nobody in the record has run (DP-005). Read as of 2026-12.
@@ -49,7 +50,7 @@ summary: >-
   softmax mass went. Two groups saw the premise, in figures and without
   counts; nobody has compared the two readings against a causal test.
 ---
-<!-- inactive-ok-file: LIT-tmptqal7, THEORY-117 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmptqal7, NOTE-tmphl3jn, THEORY-117 — Deferred/Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmp3qq5b: Read an attention pattern weighted by the norm of each source position's value vector, so positions a head parks on do not look like attention to their content
 
@@ -75,7 +76,11 @@ attention weight is only one of the two factors in what a head outputs.
 In BERT they found the large weights on [SEP] go with small ‖f(x)‖, and
 α and ‖f(x)‖ negatively correlated on [CLS], [SEP], periods and commas
 (§4.2), so the tokens weight-based studies had called most attended
-contribute little.
+contribute little. Their Table 2 puts numbers on it: the Spearman
+correlation between α and ‖f(x)‖ is −0.69 on [SEP], −0.34 on [CLS], −0.25
+on commas and periods, and −0.06 on other tokens ([NOTE-tmphl3jn](../notes.d/NOTE-tmphl3jn.md)). That
+correlation is a count of the premise, not the causal test `promote_when`
+asks for.
 
 **Heads rest on default positions, and the values there are small.** The
 framework paper ([LIT-tmp5kwmu](../literature.d/LIT-tmp5kwmu.md), in the two-layer section, beside its

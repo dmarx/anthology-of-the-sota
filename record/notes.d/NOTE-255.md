@@ -5,8 +5,16 @@ formerly:
 - NOTE-tmp13fue
 paper: LIT-510
 title: 'Gemini 1.0: complete disclosure, and an abstract that picks the flattering row'
-version: 1
+version: 2
 date: '2026-09-21'
+history:
+- version: 2
+  date: '2026-12-10'
+  note: >-
+    §4 and §6.4.3 read while registering origins: Key results gain Table 14
+    (factuality tuning against an arm without it), and Limitations no
+    longer say nothing is isolated or that no interval appears anywhere.
+    Table 14 now sources SOTA-tmp18ceg.
 summary: >-
   Read from the [#180](https://github.com/dmarx/anthology-of-the-sota/issues/180) worklist for the model and filed for the appendices. The
   headline — first model to exceed human-expert MMLU — holds under one
@@ -16,7 +24,8 @@ summary: >-
   instance of `DP-010`.
 ---
 
-<!-- inactive-ok-file: SOTA-309, SOTA-tmp18ceg, SOTA-tmpvkt8r — Proposed, and named only as one item in
+<!-- inactive-ok-file: SOTA-tmp18ceg, SOTA-tmpvkt8r — Proposed; named in Bearing on the record as the practice Table 14 sources and the one §4 is an older form of -->
+<!-- inactive-ok-file: SOTA-309 — Proposed, and named only as one item in
      the tally of five measurement-sensitivity practices this document
      declines to join. Citing a practice in order to say the count does NOT
      extend to it is not citing it as settled. -->
@@ -124,11 +133,14 @@ on smaller models". No weights, stages or ablation results are given.
 
 ## Limitations
 
-**Nothing about the models is isolated.** No architecture ablation, no data
-mixture, no scaling detail, no training compute. The report is not trying to
-be that document and nothing in this record should cite it as one.
+**Almost nothing about the models is isolated.** No architecture ablation,
+no data mixture, no scaling detail, no training compute. The report is not
+trying to be that document and nothing in this record should cite it as one.
+The one exception is Table 14 (§6.4.3, in Key results), which compares
+factuality tuning against an arm without it. It bundles three behaviours
+and SFT with RLHF, and it is measured on the report's own sets.
 
-**The comparisons are one run each.** No seeds, no intervals, anywhere. After
+**The comparisons are one run each.** No seeds anywhere, and intervals only in Table 14. After
 [SOTA-307](../practices.d/SOTA-307.md), a 2.7-point single-run margin on one benchmark is worth
 exactly as much as that practice says it is.
 
@@ -166,9 +178,10 @@ Counted, not generalized: [DP-009](../../docs/design-principles.md#dp-9).
 attribution, hedging and refusal examples in post-training data) holds this
 paper as `introduced_by`, the Gemini the Gemma reports say they follow.
 Table 14 is more than that practice's sources give: a with-and-without
-comparison, where the Gemma reports have only a sentence. It is evidence
-that practice does not yet count, bundled (three behaviours, SFT with RLHF)
-and with no measure of the "no degradation elsewhere" half. [SOTA-tmpvkt8r](../practices.d/SOTA-tmpvkt8r.md)
+comparison, where the Gemma reports have only a sentence, and it is now
+that practice's measured source. It is bundled (three behaviours, SFT with
+RLHF) and has no measure of the "no degradation elsewhere" half, which is
+why the practice is `Proposed` and not `Active`. [SOTA-tmpvkt8r](../practices.d/SOTA-tmpvkt8r.md)
 (raise the share of high-quality data in the final decay) cites §4 as the
 older, narrower form: domain-relevant data late in training, not
 higher-quality data in the learning-rate decay, and no result.

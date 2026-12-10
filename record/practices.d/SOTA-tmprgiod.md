@@ -23,6 +23,7 @@ tags:
 - distributed-optimization
 - systems-optimization
 - representation-and-encoding
+- recommender-systems
 date: '2026-12-10'
 source:
 # LIT-872 (Over-Tokenized Transformer): §3.3 states the FSDP comparison,

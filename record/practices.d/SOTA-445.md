@@ -26,6 +26,7 @@ version: 1
 tags:
 - adaptation-and-tuning
 - generative-modeling
+- reinforcement-learning
 date: '2026-10-03'
 source:
 - LIT-774

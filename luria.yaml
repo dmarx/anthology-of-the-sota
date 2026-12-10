@@ -24,7 +24,7 @@
 # practice drawn from it still hold. Two schemes, two status fields, and the
 # relationship between them is a citation the lint can follow. See ADR-002.
 vocabularies:
-  # The twenty-nine topics: the primary axis of both the practice registry and the
+  # The thirty-two topics: the primary axis of both the practice registry and the
   # reading list, in the order the indexes show them.
   #
   # The first seven are transcribed from the 2024 naming-conventions document;
@@ -64,6 +64,10 @@ vocabularies:
   #   ADR-068 representation-learning -- about seventy documents on
   #            learning representations from an objective sat under a topic
   #            about input encoding
+  #   ADR-tmpn26ws reinforcement-learning, recommender-systems,
+  #            combinatorial-optimization -- origin papers registered for
+  #            the practice sweep had subjects no topic named, and RL had
+  #            been carried by `adaptation-and-tuning` alone
   #
   # Every one of those words was already in the LIT scheme, which has carried
   # them since ADR-003; the practice registry caught up one decision at a time.
@@ -85,9 +89,9 @@ vocabularies:
     # What the axis IS, which until luria 0.25.0 could only be said in a
     # comment no view could reach (LU-#279).
     blurb: >-
-      The twenty-nine kinds of claim this anthology files against — the
+      The thirty-two kinds of claim this anthology files against — the
       primary axis of both the practice registry and the reading list, and the
-      same twenty-nine for each (ADR-026). The filing rule is the point: take a domain
+      same thirty-two for each (ADR-026). The filing rule is the point: take a domain
       topic when the claim is ABOUT the domain; a claim merely discovered in
       one still takes its kind. The axis organizes the record, it does not
       bound it: content the list cannot place is evidence the list is short
@@ -262,6 +266,15 @@ vocabularies:
       few-step-generation:
         label: Few-step generation
         blurb: getting a sample in one or a few network evaluations — progressive, distribution-matching and adversarial distillation, consistency, flow-map, shortcut and mean-flow models, and fast ODE solvers. A subtopic, worn beside `generative-modeling` or `inference-optimization`
+      reinforcement-learning:
+        label: Reinforcement learning
+        blurb: learning from a reward rather than a target — policy-gradient and value methods, group and learned baselines, reward models and their over-optimization, RL from human or verifiable feedback, rollout infrastructure, and the preference-optimization and evolution-strategies methods offered in its place
+      recommender-systems:
+        label: Recommender systems
+        blurb: models that choose what a person is shown — ranking and recommendation over sparse categorical features, the embedding tables they need and how those are sharded, and what a deployed feed does to the people using it
+      combinatorial-optimization:
+        label: Combinatorial optimization
+        blurb: learned solvers and heuristics for discrete search problems — routing, scheduling, assignment and graph problems — and how they compare with the classical solvers they replace
   # The old schema had three of these (`experimental`, `standard`,
   # `deprecated`) and used one: all 119 recommendations were `standard`,
   # because the two branches that could set the others read a field no
@@ -366,7 +379,7 @@ vocabularies:
 
       Skimmed:
         label: Skimmed
-        blurb: abstract, figures and selected sections; honest, useful, and explicitly not enough to source a practice from
+        blurb: abstract, figures and selected sections, each named in the note; enough to source a practice on what those sections show, and nothing beyond them (ADR-tmpnobjd)
 
       Unread:
         label: Unread
@@ -1173,8 +1186,9 @@ schemes:
     # `active = "Read"` and not "Active": this scheme's statuses say how deeply
     # the paper was read, so the in-force value is the one that means someone
     # finished it. A `Skimmed` note is a real document and deliberately not in
-    # force — a practice sourced to a paper whose only reading is a skim is a
-    # finding, and this is what makes the lint able to say so.
+    # force: citing one is acknowledged at the site, which is where the citing
+    # document says which of its sections it rests on. A practice may source
+    # a skimmed paper for what the skim read (ADR-tmpnobjd, amending ADR-025).
     active: Read
     render: index
     allocate: merge

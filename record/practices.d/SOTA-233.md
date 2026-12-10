@@ -7,6 +7,7 @@ title: "Train self-correction with multi-turn online RL on the model's own trace
 version: 1
 tags:
 - adaptation-and-tuning
+- reinforcement-learning
 consensus: unreplicated
 consensus_note: >-
   One group, two models, one family. What raises it above a single positive

@@ -2,7 +2,7 @@
 {#- .claude/briefs/file-practice.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-practice.md (ADR-tmpj1gpz) -#}
 ---
 name: file-practice
-version: 4
+version: 5
 status: current
 purpose: >-
   File one practice (SOTA) from papers already in the record, at the status and consensus its evidence supports, with what would promote it and how it differs from its nearest neighbours.
@@ -72,6 +72,10 @@ because `luria link --fix` has already run on it. Write bare codes.
    number of runs.
    A number that exists only in a figure: render the figure from the PDF
    if the claim rests on it, and mark each reading approximate.
+   A source whose only reading is a `Skimmed` note, or your own reading
+   of a few sections, is a valid source for what those sections show
+   (ADR-tmpnobjd). Name them in the body. Put what you did not read in
+   Conditions when it could bear on the claim.
 2. **Decide whether it is a new practice.** Read every practice in
    `{NEAREST}`, and grep `record/practices.d` for others. If the
    instruction is the same claim as an existing practice, do not file:
@@ -193,6 +197,8 @@ sweep's you corrected. Then the files you edited, and the retro.
 
 ## Changes
 
+- v5 (2026-12-10): a source read only in part names the sections it
+  rests on (ADR-tmpnobjd).
 - v4 (2026-12-10): after the sixteen v3 runs. Consensus counts
   adoption, status does not; claimed-but-not-shown and adoption-only
   statuses; everything in `record/` is rendered; evidence outside the

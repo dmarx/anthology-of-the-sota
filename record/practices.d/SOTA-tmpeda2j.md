@@ -19,6 +19,7 @@ version: 1
 tags:
 - adaptation-and-tuning
 - model-stability
+- reinforcement-learning
 date: '2026-12-10'
 source:
 # LIT-867 (ZAYA1-8B), §IV-F: the derivation (Eqs. 17–20) that a signed

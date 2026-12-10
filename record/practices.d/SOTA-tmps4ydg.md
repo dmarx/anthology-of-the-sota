@@ -24,6 +24,7 @@ tags:
 - model-stability
 - model-architecture
 - systems-optimization
+- reinforcement-learning
 date: '2026-12-10'
 source:
 # LIT-867 (ZAYA1-8B) is the only evidence in the record: Figure 6's

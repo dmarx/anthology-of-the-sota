@@ -15,9 +15,11 @@ consensus_note: >-
   One lab ships it (Gemma 4, LIT-864) and reports no acceptance rate,
   draft length or speedup for it. GliDe (LIT-tmpji3pi) gave a draft model
   cross-attention to the target's cached keys and values beside its own
-  self-attention cache, and reports walltime speedups on Vicuna; it is
-  registered from its abstract, not read, so its evidence has not been
-  weighed here. Not judged against the field until it is.
+  self-attention cache, and reports walltime speedups on Vicuna. It is
+  skimmed (§1 and §3, NOTE-tmpxjdkj) and its experiments are not read:
+  its text mentions a controlled experiment on the KV cache that may be
+  what `promote_when` asks for, and that is the first thing a full
+  reading should check. Not judged against the field until it is.
 title: "Let the drafter cross-attend to the target's KV cache instead of prefilling a cache of its own"
 version: 1
 tags:
@@ -54,7 +56,7 @@ summary: >-
   draft length or speedup anywhere. Deferred: a shipped design with no
   measurement.
 ---
-<!-- inactive-ok-file: LIT-tmpji3pi, SOTA-229 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmpji3pi, NOTE-tmpxjdkj, SOTA-229 — Deferred/Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmp7dqrx: Let the drafter cross-attend to the target's KV cache instead of prefilling a cache of its own
 

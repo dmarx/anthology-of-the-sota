@@ -17,6 +17,7 @@ history:
     is unchanged.
 tags:
 - adaptation-and-tuning
+- reinforcement-learning
 date: '2026-09-05'
 source:
 # Olmo 3 is the open statement of the recipe, LIT-172 is where the RLVR stage

@@ -6,6 +6,7 @@ version: 1
 tags:
 - adaptation-and-tuning
 - tiny-models
+- reinforcement-learning
 date: '2026-09-05'
 source:
 # The tiny-scale evidence (one epoch, not two) and the algorithm itself,

@@ -2,7 +2,7 @@
 {#- .claude/briefs/record-reading.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/record-reading.md (ADR-tmpj1gpz) -#}
 ---
 name: record-reading
-version: 2
+version: 3
 status: current
 purpose: >-
   Record, as a NOTE, the reading a worker did of a paper in the course of other work (checking a premise, settling an origin, finding a number), so that the reading is kept and not repeated.
@@ -55,8 +55,8 @@ For each paper:
    - **`status`** says how deeply you read, honestly: `Read` only if you
      read the paper through; `Skimmed` for the abstract, figures and
      selected sections, which is the usual case here. A `Skimmed` note
-     is a real document and deliberately not enough to source a
-     practice from.
+     can source a practice on what its sections show (ADR-tmpnobjd), so
+     the list of what you read is what makes it usable.
    - **Say exactly what you read**, near the top: which sections,
      tables, figures (rendered or not), and which you did not.
    - Fill the sections you can from what you read: Key results with
@@ -82,9 +82,9 @@ For each paper:
    note is `Read`; update its `status_note` to say a skim is now on
    record.
 
-Do not change any practice's `source`, `status` or `consensus`: a
-`Skimmed` note cannot source a practice. If what you read is evidence
-that would change one, say so in your report. Do not write `inactive-ok`
+Do not change any practice's `source`, `status` or `consensus`: that
+is a filing decision, not a reading. If what you read is evidence that
+would change one, say so in your report. Do not write `inactive-ok`
 directives or run the lint, `link`, `index` or `repair`; others are
 editing the tree. Bare codes only: `grep -n "]("` your own lines.
 
@@ -105,3 +105,5 @@ editing the tree. Bare codes only: `grep -n "]("` your own lines.
   grep; extending a note bumps it, and where appends go; Claims is for
   `Read` notes only; the `Active` LIT case; a one-table reading still
   earns a note.
+- v3 (2026-12-10): a `Skimmed` note can source a practice on what it
+  read (ADR-tmpnobjd); the prohibition is gone.

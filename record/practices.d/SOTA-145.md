@@ -41,6 +41,7 @@ history:
     and consensus are unchanged.
 tags:
 - adaptation-and-tuning
+- reinforcement-learning
 date: '2026-09-07'
 source:
 # The practice's case is that four works which run or rework GRPO all keep

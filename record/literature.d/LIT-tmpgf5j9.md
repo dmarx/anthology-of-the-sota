@@ -7,6 +7,7 @@ tags:
 - adaptation-and-tuning
 - inference-optimization
 - agents-and-environments
+- reinforcement-learning
 date: '2026-12-10'
 published: '2025-10-08'
 arxiv: '2510.06557'

@@ -13,8 +13,8 @@ promote_when: >-
 consensus: unreplicated
 consensus_note: >-
   One table from one lab (LIT-868, Table 8), one checkpoint per size, one
-  evaluation each. The method is LLaVA-1.5-HD's (LIT-tmp8ky9c), registered
-  from its abstract and not read. Wide use of tiling in open vision-language models is adoption,
+  evaluation each. The method is LLaVA-1.5-HD's (LIT-tmp8ky9c), skimmed
+  for §3.4 and Appendix A.1 (NOTE-tmp2zl7j) and not read in full. Wide use of tiling in open vision-language models is adoption,
   not evidence (DP-005), and the same lab's next generation dropped it for
   a variable-resolution encoder with a token budget (LIT-864), which is
   not evidence against it either.
@@ -49,7 +49,7 @@ summary: >-
   under 2 points of TextVQA. Single evaluations; the token cost is not
   reported.
 ---
-<!-- inactive-ok-file: LIT-tmp8ky9c, SOTA-398, SOTA-tmp9lmz9 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmp8ky9c, NOTE-tmp2zl7j, SOTA-398, SOTA-tmp9lmz9 — Deferred/Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpk3sps: When a fixed-resolution vision encoder must read text in non-square or high-resolution images, cut each image into equal crops at inference and encode every crop
 
@@ -86,6 +86,10 @@ so that a CLIP encoder limited to 336 pixels could take larger images
 without interpolating its positional embeddings. It also appended a
 downsampled view of the whole image and trained with the grid. Pan & Scan
 is the same cut, without the global view, applied at inference only.
+LLaVA-1.5's own ablation of that view, at 7B with one run and trained
+with the grid, found it helped: GQA 62.9 to 63.8, MME 1425.8 to 1497.5,
+MM-Vet 31.9 to 35.1 (§3.4, [NOTE-tmp2zl7j](../notes.d/NOTE-tmp2zl7j.md)). Whether Pan & Scan would gain
+from a whole-image view as well is untested.
 
 **The toggle is clean, and the gain is where text is.** [LIT-868](../literature.d/LIT-868.md)'s Table 8
 evaluates the same checkpoint with and without Pan & Scan, 4-shot on the

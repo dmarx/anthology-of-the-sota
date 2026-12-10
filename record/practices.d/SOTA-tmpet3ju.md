@@ -20,6 +20,7 @@ tags:
 - adaptation-and-tuning
 - training-optimization
 - model-stability
+- reinforcement-learning
 date: '2026-12-10'
 source:
 # LIT-868 (Gemma 3, §3) is adoption: its RL phase is "based on improved

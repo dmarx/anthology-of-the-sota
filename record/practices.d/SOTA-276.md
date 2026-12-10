@@ -72,6 +72,16 @@ has to be compensated.
 The practical consequence is that adopting depth scaling is a one-line change
 for most of the optimizers the record recommends, rather than a re-derivation.
 
+"Change nothing else" is a property of the exponent as well as of the
+optimizer. Tensor Programs VI ([LIT-tmpskozh](../literature.d/LIT-tmpskozh.md), Claim 7.2) shows that, for
+updates that are Θ(1) entrywise as Adam's are, a branch multiplier L^(−α)
+with learning rate L^(−γ) is stable and nontrivial only when α + γ = 1,
+stated as a claim with heuristic proofs, made rigorous in a linear setting.
+So a 1/L multiplier (α = 1) needs no learning-rate factor (γ = 0), while a
+1/√L multiplier needs a 1/√L rate. For SGD, [LIT-tmpre8ky](../literature.d/LIT-tmpre8ky.md)'s Appendix M gives
+the learning rate as proportional to L^(2α−1), a closed form of the SGD
+exception above from another group.
+
 The simplification is [LIT-462](../literature.d/LIT-462.md)'s Takeaway 2, and this recommendation starts
 there: having derived its width-depth condition per optimizer for nine of
 them, the paper observes that for every one except SGD the result is

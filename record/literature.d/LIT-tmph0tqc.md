@@ -144,3 +144,5 @@ choosing a vocabulary size to train with. Its one vocabulary-size sweep is
 over target tokenizers for a model already trained.
 
 FOCUS ([LIT-tmpoinog](LIT-tmpoinog.md)) is one of its baselines: with no further training it scores 55.6 against the hypernetwork's 73.0 on Mistral-7B's English average, and 68.6 against 71.2 on XLM-R XNLI.
+
+[SOTA-tmpbut5w](../practices.d/SOTA-tmpbut5w.md) takes from it the record's only comparison of FVT with FOCUS (zero-shot, 68.4 against 68.6), and the 7B decoder result that a heuristic start plus 800M tokens stays 8 points behind the original tokenizer.

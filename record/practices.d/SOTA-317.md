@@ -24,7 +24,15 @@ consensus_note: >-
   unembedding of ten pretrained models up to 8B without retraining, and
   dropping directions by singular value cost 0.11–1.24 nats more than
   random truncation of equal rank. That does not cover the fine-tuning-order
-  claim or reduced precision. The
+  claim or reduced precision. A third group reached the same instruction
+  with a different instrument: LIT-tmpfwtc6 projected LLaMA-2 13B's
+  residual stream onto bands of the unembedding spectrum, and a filter that
+  suppressed 25% of the singular vectors while keeping the head and the
+  bottom 5% band moved NLL only from 2.47 to 2.74 after layer 12, where
+  filters that drop the bottom band fail, because that band carries the
+  attention sink on the beginning-of-sequence state. That is activation
+  projection, not weight pruning, and covers neither the fine-tuning-order
+  claim nor reduced precision. The
   neighbouring measurement in LIT-516 is independent evidence that
   matrices differ, not evidence about this particular claim.
 title: 'Do not rank singular directions by magnitude when deciding what to discard; check the small end, and check it after fine-tuning'
@@ -143,6 +151,14 @@ says is that the quantity being optimized was chosen for tractability, and the
 model's behaviour is ordered differently. [SOTA-318](SOTA-318.md) chooses *how
 much* rank per matrix from the magnitude spectrum and is the right companion;
 neither replaces the other.
+
+**What to rank by instead, for the output head.** [LIT-tmpqo55l](../literature.d/LIT-tmpqo55l.md) truncated the
+unembedding of ten models without retraining. At 20% of the rank, ranking
+directions by their expected Fisher term on calibration text raised the loss
+0.07–0.28 nats less than random truncation, in all ten models (at 5% of the
+rank, not established in three), and whitened truncation, which keeps
+the directions the hidden states occupy, did better still in eight or nine
+of ten depending on the share (§5.1, Appendix E.4). That is one matrix and no retraining.
 
 ## Known implementations
 

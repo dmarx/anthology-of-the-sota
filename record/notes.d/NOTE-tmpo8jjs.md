@@ -13,7 +13,7 @@ summary: >-
   One healing run per point, values read from plots, no speed or memory
   measured. Read in full at arXiv v2, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-190, SOTA-322, SOTA-403, SOTA-411, THEORY-082 — Proposed/Rejected; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-190, SOTA-322, SOTA-403, SOTA-411, SOTA-tmpjhp18, THEORY-082 — Proposed/Rejected; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpo8jjs: The Unreasonable Ineffectiveness of the Deeper Layers
 
@@ -296,8 +296,7 @@ FFN modules only, contrary to [SOTA-231](../practices.d/SOTA-231.md), without me
 finding that lower rank helps (C11) is in a different regime from [LIT-378](../literature.d/LIT-378.md)'s
 rank sweep, which [SOTA-231](../practices.d/SOTA-231.md) relies on: pretraining-scale learning rate,
 off-distribution data, healing rather than instruction tuning. It does not
-contradict it. No practice in the record is about layer pruning, and none
-should be sourced from this paper alone. See R1's strength.
+contradict it. R1 is filed as [SOTA-tmpjhp18](../practices.d/SOTA-tmpjhp18.md), sourced from this paper and [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md) together rather than from this one alone, at `Proposed`; its GSM8K and loss results are evidence for [SOTA-tmpzi71g](../practices.d/SOTA-tmpzi71g.md).
 
 ## Limitations
 

@@ -35,7 +35,7 @@ summary: >-
   Knocking out all three main name-mover heads costs only 5%, because other
   heads take over.
 ---
-<!-- inactive-ok-file: SOTA-342, SOTA-343, SOTA-378 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-342, SOTA-343, SOTA-378, SOTA-tmpgnxjk — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpoviwl: Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small
 
@@ -149,3 +149,5 @@ necessary. GPT-2 medium is given one preliminary paragraph, which finds
 the output heads do not all attend to the names.
 
 Read in full: [NOTE-tmp1qclh](../notes.d/NOTE-tmp1qclh.md).
+
+[SOTA-tmpgnxjk](../practices.d/SOTA-tmpgnxjk.md) takes its three criteria from §4, and its case for searching for the worst knockout set from the circuit that passed random and class knockouts and failed a greedy search by 87% of the behaviour.

@@ -153,3 +153,5 @@ decoder starts at perplexity in the thousands. An encoder fine-tuned with
 no continued pretraining is within 3 points of CamemBERT in French and 11
 behind BERT-base-Chinese. Matching CamemBERT took 6.55B tokens of further
 training.
+
+[SOTA-tmpbut5w](../practices.d/SOTA-tmpbut5w.md) takes its comparisons against TransInner as evidence that an informed initialization beats random rows (8–18 points at step 0) and that the gap decays to under a point by 65.5B tokens, and takes it as the record's first statement of that instruction.

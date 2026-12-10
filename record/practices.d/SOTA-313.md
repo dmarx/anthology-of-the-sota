@@ -127,6 +127,12 @@ whose ordering depends on it.
 how large the effect is for best-of-`n`, verifier reranking, or tool use,
 though the mechanism gives no reason to expect it smaller.
 
+**Prompt format is a third axis.** Gemma 2 ([LIT-883](../literature.d/LIT-883.md), Table 11) reports the
+standard deviation of MMLU over 12 combinations of formatting and evaluation:
+0.7 to 2.1 points for Gemma models and 6.9 for Mistral 7B. One table from one
+lab, with no single-format orderings shown, but a spread of that size is
+larger than many margins reported between models of similar size.
+
 **The disclosure was complete.** Unlike every other measurement-sensitivity
 practice in this record — [SOTA-305](SOTA-305.md), [SOTA-307](SOTA-307.md), [SOTA-308](SOTA-308.md),
 [SOTA-309](SOTA-309.md), [SOTA-312](SOTA-312.md) — the source here states the protocol on every

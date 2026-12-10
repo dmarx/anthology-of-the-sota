@@ -45,6 +45,7 @@ summary: >-
   Llama-2-70B keeps MMLU to about 40% removed while GSM8K falls from about
   52% to about 10% by 20%. Three groups, three ways of cutting, single runs.
 ---
+<!-- inactive-ok-file: SOTA-tmpjhp18 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpzi71g: Judge a depth-pruned model on held-out loss, generation and multi-step reasoning, not on knowledge multiple-choice benchmarks alone
 

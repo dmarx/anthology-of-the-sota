@@ -44,7 +44,7 @@ summary: >-
 extended_by:
 - LIT-Li-2025-185
 ---
-<!-- inactive-ok-file: SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-229, SOTA-tmpbhwv4, SOTA-tmpdco7u — Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # LIT-tmpxdztf: EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty
 
@@ -171,3 +171,5 @@ target. SpecDiff-2 ([LIT-tmp3f6sn](LIT-tmp3f6sn.md)) runs EAGLE from its impleme
 A100s at 2.24× and 2.86× (Qwen2.5-72B and LLaMA-2-70B, temperature 0),
 against its own 7B drafter. EAGLE's own 70B MT-bench figure, 3.01×, is in
 the range those reproductions find, on different hardware and benchmarks.
+
+[SOTA-tmpbhwv4](../practices.d/SOTA-tmpbhwv4.md) takes from it the static-tree baseline and the gain of a tree over a chain (Table 5, τ up 0.62–0.75), which a per-context tree then builds on. Its argument that Medusa's heads cannot see the sampled token, with draft accuracy about 0.6 against 0.8, is one of the two grounds on which [SOTA-tmpdco7u](../practices.d/SOTA-tmpdco7u.md) is contested.

@@ -53,7 +53,7 @@ Gao et al. (2024), [LIT-571](../literature.d/LIT-571.md), §4.1 and footnote 11.
   fraction of the subject model's pretraining compute that reaches the same
   loss (10% for its best GPT-4 SAE). A smaller model from the same family,
   or a mean-ablation baseline, serves the same purpose where no
-  compute-loss curve is available
+  compute-loss curve is available. A mean-ablation baseline is a choice of distribution, so name it: [LIT-tmpoviwl](../literature.d/LIT-tmpoviwl.md) takes the mean per template over sentences with three unrelated names, not over the task's own sentences, because the task mean still carries the information being ablated (§2.1).
 
 The critique and the replacement are both Gao et al.'s, [LIT-571](../literature.d/LIT-571.md), which
 proposed the compute-equivalent framing. Their 16M-latent SAE on GPT-4

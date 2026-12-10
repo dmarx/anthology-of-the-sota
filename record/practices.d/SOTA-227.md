@@ -42,8 +42,11 @@ summary: >-
 extended_by:
 - SOTA-229
 - SOTA-tmpo8yhr
+- SOTA-tmpbhwv4
+- SOTA-tmpdco7u
+- SOTA-tmpifrk2
 ---
-<!-- inactive-ok-file: SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-tmpbhwv4, SOTA-tmpdco7u, SOTA-tmpifrk2, SOTA-tmpo8yhr — Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-227: Decode with a draft model and an accept-reject rule, which is exactly lossless
 
@@ -139,6 +142,16 @@ and a block drafter that accepted 2.9 tokens per cycle ran at 34 tokens/s
 against 431 for plain greedy decoding. Measure the per-pass cost in the
 engine you serve with.
 
+At sub-billion targets the margin may not exist at all. On Qwen3-0.6B in
+SGLang, FastMTP with CUDA graphs on also ran slower than greedy decoding,
+188 tokens/s against 431 (0.44×; the block drafter above is 0.079×), and
+the authors say optimized greedy decoding beat both speculative methods at
+that scale ([LIT-tmpp518a](../literature.d/LIT-tmpp518a.md), Table 3, one model, three serving runs each).
+[LIT-tmp0vi0r](../literature.d/LIT-tmp0vi0r.md) reports the opposite sign at the same size: self-speculative
+decoding with MTP heads ran 1.70–1.96× faster than autoregressive decoding
+from 167M to 1.2B (its Table 2), on a serving stack it does not describe.
+Measure before assuming either sign at this scale.
+
 **Draft and target must share a tokenizer and vocabulary.** The rule compares
 per-token probabilities from both models at the same positions.
 
@@ -202,6 +215,10 @@ That ordering is [DP-007](../../docs/design-principles.md#dp-7)'s second failure
 before the thing it refines. Filing this does not change either document's
 content; it gives both something to stand on.
 
+- **[SOTA-tmpbhwv4](SOTA-tmpbhwv4.md)** shapes the draft tree per context by the drafter's path confidence; EAGLE-2's own ablation puts the gain on that ranking rather than on the tree being dynamic.
+- **[SOTA-tmpifrk2](SOTA-tmpifrk2.md)** trains a separate drafter for `alpha`: distil it on the target's logits over generated text, the drafter's own samples being the cheap source.
+- **[SOTA-tmpdco7u](SOTA-tmpdco7u.md)** is Medusa's frozen-backbone heads as a practice, retired: EAGLE's group ran the released heads at 1.76–2.07× against EAGLE's 2.78–2.95× on the same devices ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md), Table 1).
+
 ## Known implementations
 
 None recorded as such. Three model reports in this record name speculative
@@ -218,3 +235,9 @@ same distance that produced it. **Settled by reading the full report**
 mentions a draft model, an acceptance rate or speculative decoding. It is not
 an adopter of this practice on its own evidence, is not counted above, and
 [LIT-185](../literature.d/LIT-185.md) now says so.
+
+DeepSeek-V4.1-Flash ([LIT-877](../literature.d/LIT-877.md)) does adopt it, with DSpark: a three-block
+drafter trained after pretraining on a frozen backbone, which drafts five
+positions in one pass and chooses the verification length per request from
+predicted acceptance and the engine's throughput curve (§2.4.3). DSpark is
+not in the record and the report gives no acceptance figure.

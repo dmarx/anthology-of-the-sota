@@ -144,7 +144,11 @@ improves it, which is why it is the practice and they are the explanation.
 The practical corollary: a model **without** this gate needs its sinks
 protected. Anything that evicts early tokens — window attention, a rolling
 KV cache, aggressive cache trimming — has to keep the first few entries or
-retrain with a sink token.
+retrain with a sink token. [LIT-tmpfwtc6](../literature.d/LIT-tmpfwtc6.md) shows the same dependence at the
+activation level: in LLaMA-2 13B an early MLP (layer 3) writes into the
+bottom 5% of the unembedding's spectrum, the beginning-of-sequence state
+carries that band, and filtering it from that state alone raises NLL while
+filtering every other position does not (its Figures 7 and 11).
 
 ## Known implementations
 

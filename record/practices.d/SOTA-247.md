@@ -89,8 +89,7 @@ against mean-embedding initialization:
 | Wiki40B Arabic | **0.402 vs 0.117** | 0.535 → 0.532 |
 
 Two things at once, and both are needed: the frozen model **uses** the new
-entries, and it does not get worse on the old ones. Mean-embedding
-initialization fails both — it struggles to use the new tokens and degrades
+entries, and it does not get worse on the old ones. On the frozen model, mean-embedding initialization fails both — it struggles to use the new tokens and degrades
 overall performance, badly on Arabic (0.211).
 
 Both the method and these measurements are [LIT-412](../literature.d/LIT-412.md)'s. Kaplan et al. first
@@ -122,6 +121,8 @@ are not like-for-like.
 missing serving measurement, not about doubt over the mechanism, which
 [THEORY-021](../theory.d/THEORY-021.md) holds `Active` on three
 independent lines of evidence.
+
+When the model will be trained after its vocabulary changes, the mean of the pieces is a sound start and the recommended default ([SOTA-tmpbut5w](SOTA-tmpbut5w.md)).
 
 ## Known implementations
 

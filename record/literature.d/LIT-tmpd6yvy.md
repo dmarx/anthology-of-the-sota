@@ -33,7 +33,7 @@ summary: >-
   fall from the first layer removed. One healing run per point, every value
   read from a plot, and no latency or memory measured.
 ---
-<!-- inactive-ok-file: SOTA-190, SOTA-322 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-190, SOTA-322, SOTA-tmpjhp18 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpd6yvy: The Unreasonable Ineffectiveness of the Deeper Layers
 
@@ -163,3 +163,5 @@ training. So [SOTA-190](../practices.d/SOTA-190.md) (spend parameters on depth f
 hypothesis is that deeper models "can afford to lose more layers in an
 absolute sense". The healing uses QLoRA with FFN-only adapters and ranks
 chosen by MMLU accuracy. It tests neither [SOTA-230](../practices.d/SOTA-230.md) nor [SOTA-231](../practices.d/SOTA-231.md).
+
+Its R1 is filed as [SOTA-tmpjhp18](../practices.d/SOTA-tmpjhp18.md), at `Proposed` and limited to short-answer use, with this paper as primary source and first statement; its §5 GSM8K and §4.2 loss results are evidence for [SOTA-tmpzi71g](../practices.d/SOTA-tmpzi71g.md).

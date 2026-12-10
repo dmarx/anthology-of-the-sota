@@ -42,7 +42,7 @@ summary: >-
   to 50.0 (Gemma), and to 89.0 and 92.9 after retraining the probe head.
   One dataset, single runs, no error bars.
 ---
-<!-- inactive-ok-file: SOTA-342, SOTA-461 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-342, SOTA-461, SOTA-tmpgnxjk, SOTA-tmpi6294 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpbjetx: Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models
 
@@ -156,3 +156,5 @@ illustrate why. Its narratives rest on single latents from one SAE per
 site, the case [SOTA-461](../practices.d/SOTA-461.md) was written for. Its circuits are presented as the
 mechanism without alternatives counted, the case [SOTA-310](../practices.d/SOTA-310.md) addresses. The
 reading note says how each is affected.
+
+[SOTA-tmpi6294](../practices.d/SOTA-tmpi6294.md) takes from it the choice of SAE features over neurons as circuit units, and from Figure 3's error-free curves the instruction to report faithfulness without the error nodes, because without them the feature circuits are no more faithful than neuron circuits. [SOTA-tmpgnxjk](../practices.d/SOTA-tmpgnxjk.md) cites its faithfulness and complement-ablation completeness as IOI's criteria carried to feature circuits, and its completeness as the single knockout set K = C, with no search and no minimality test.

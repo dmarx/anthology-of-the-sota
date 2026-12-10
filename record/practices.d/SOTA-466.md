@@ -25,12 +25,20 @@ source:
 - LIT-868
 introduced_by:
 - LIT-883
+contested_by:
+# LIT-876's Appendix G is the one controlled arm from outside the Gemma
+# team, in this practice's regime (125M and 350M students at about 2,000
+# and 700 tokens per parameter, a 7B teacher), and it is null on benchmarks
+# at about three times the wall-clock. Label plus KD loss, one run per arm.
+- LIT-876
 consensus: unreplicated
 consensus_note: >-
   One lab. Gemma 2 (LIT-883) and Gemma 3 (LIT-868) ship it, and
   Gemma 2 credits Gemini 1.5 with using it too. The controlled evidence is
   two small single-run comparisons in Gemma 2 and one teacher-size curve
-  in Gemma 3. SOTA-257 distils an ensemble and SOTA-420 a classifier;
+  in Gemma 3. The one controlled arm from outside the team, MobileLLM's
+  (LIT-876), is null at 125M and 350M. SOTA-257 distils an ensemble and
+  SOTA-420 a classifier;
   neither covers pretraining a language model on a teacher's
   distributions.
 summary: >-
@@ -104,6 +112,17 @@ it is one run per teacher.
 - **The "equal tokens" claim in Gemma 2's conclusion is not this
   comparison.** It compares Gemma 1 2B at 3T with Gemma 2 2B at 2T, with
   new architecture and data. Only Tables 6 and 7 hold the rest fixed
+- **An outside controlled arm found nothing.** MobileLLM ([LIT-876](../literature.d/LIT-876.md), Appendix
+  G, Table 16) added a cross-entropy loss on LLaMA-2 7B's distributions to
+  125M and 350M pretraining at 0.25T tokens, about 2,000 and 700 tokens per
+  parameter, which is the far-past-optimal regime this practice names. The
+  eight-task zero-shot average went from 43.9 to 43.8 and from 49.1 to
+  48.8, at 3.2 and 2.6 times the wall-clock (29 to 93 hours, 42 to 109).
+  It is one run per arm, a label-plus-distillation loss rather than
+  Gemma's pure distribution target, and a teacher from another family; its
+  students overlap the 200M and 400M of Gemma 2's Table 7, which reported
+  perplexity rather than benchmarks. Nothing in either paper says which
+  difference decides it
 
 ## What this does not say
 

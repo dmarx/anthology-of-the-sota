@@ -41,7 +41,7 @@ summary: >-
   Llama-3-8B-Instruct the selected answer ends near 41% while coverage
   reaches 98.44%. One pool of samples per configuration.
 ---
-<!-- inactive-ok-file: SOTA-284 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-284, SOTA-tmpbng4l — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmp3tk47: Large Language Monkeys: Scaling Inference Compute with Repeated Sampling
 
@@ -160,3 +160,5 @@ distribution. Here it is the empirical rate at which a benchmark's
 problems get any correct sample. [SOTA-284](../practices.d/SOTA-284.md) rests on the first. What this
 paper adds to it is a second instance of that practice's condition that
 a learned scorer, not an exact verifier, stops best-of-N from scaling.
+
+[SOTA-tmpbng4l](../practices.d/SOTA-tmpbng4l.md) takes from it the coverage curves to 10,000 samples, the Lean result where coverage is success, and the §4.1 comparison that confines the practice to tasks with a deployable checker: on MATH, 98.44% coverage against 41.41% selected.

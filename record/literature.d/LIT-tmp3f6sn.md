@@ -35,6 +35,7 @@ summary: >-
   abstract's "+55%" appears in no table. The +15% credited to multi-draft
   selection is about +6% over the best single-draft temperature in Figure 5.
 ---
+<!-- inactive-ok-file: SOTA-tmpifrk2 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmp3f6sn: SpecDiff-2: Scaling Diffusion Drafter Alignment For Faster Speculative Decoding
 
@@ -170,3 +171,5 @@ overhead "negligible". That is plausible at batch 1 on a memory-bound
 70B model, and it is not measured anywhere else.
 
 Its alignment baseline is DistillSpec ([LIT-tmpjaeqc](LIT-tmpjaeqc.md)), whose distillation it reports beating, and its EAGLE arm is EAGLE ([LIT-tmpxdztf](LIT-tmpxdztf.md)): on Qwen2.5-72B at temperature 0, EAGLE averages 2.24× against SpecDiff-2's 4.29×, with drafters of unmatched size.
+
+Its DistillSpec baseline (Figure 12, +48% τ at Qwen2.5-14B) is [SOTA-tmpifrk2](../practices.d/SOTA-tmpifrk2.md)'s one result from a second group and a larger drafter; its streak objective beating that baseline is that practice's condition for one-pass drafters.

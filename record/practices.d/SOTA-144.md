@@ -116,3 +116,20 @@ asks for.
 covered it. The record counts this as corroboration of the route and not as
 the literal test, and says so here rather than quietly treating the field as
 discharged.
+
+## Conditions
+
+**Normalization can hide the problem this practice solves.** Pre-LN ViTs
+transferred their learning rate across depths 12 to 60 under plain µP, with
+no depth multiplier, over 20 epochs of Tiny ImageNet ([LIT-tmpre8ky](../literature.d/LIT-tmpre8ky.md), Figure
+3c). What a 1/√L branch multiplier added there was continued improvement
+with depth, where the Pre-LN models saturated. So transfer at moderate depth
+under normalization is not evidence that depth scaling is unneeded; [LIT-462](../literature.d/LIT-462.md)
+reports the same confound, standard parameterization transferring at
+moderate depth until LayerNorm was removed (its Figure 1(d)).
+
+**More than the learning rate transfers, on short vision runs.** In the same
+paper, momentum and weight decay on convolutional residual networks
+(Figures 4 and B.8) and a warmup-cosine schedule on ViTs (Figure 3d)
+transferred across depth along with the learning rate. That is under a
+1/√L multiplier rather than CompleteP's 1/L, over 20 epochs or fewer.

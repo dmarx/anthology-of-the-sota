@@ -21,7 +21,7 @@ summary: >-
   grows with depth, so it is not a small-model artifact.
 ---
 
-<!-- inactive-ok-file: THEORY-023 — Proposed, and named here precisely
+<!-- inactive-ok-file: SOTA-tmpjhp18, THEORY-023 — Proposed, and named here precisely
      to say the framework is weaker than this measurement. That is the
      reason the two are separate documents. -->
 
@@ -109,8 +109,7 @@ another paper, and summarisation collapses to near zero at that ratio.
 but GSM8K falls from the first layer removed, held-out loss rises
 throughout, and nothing is timed. Both find the last layer fragile, and
 both put the most removable block in the deep half rather than the middle.
-The record holds no layer-pruning practice, and this document is not an
-argument for adding one: what survives deletion is short-answer recall.
+This document is not an argument for a pruning practice, and none rests on it. The record files the instruction those two papers support as [SOTA-tmpjhp18](../practices.d/SOTA-tmpjhp18.md), at `Proposed` and limited to short-answer use, because what survives deletion is short-answer recall; the evaluation that shows it is [SOTA-tmpzi71g](../practices.d/SOTA-tmpzi71g.md).
 
 **Aggregate, not per-token.** The paper's own limitation: the pattern
 describes aggregate trends, and individual tokens may take different paths

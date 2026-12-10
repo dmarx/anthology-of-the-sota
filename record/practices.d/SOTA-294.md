@@ -91,6 +91,8 @@ That is also the boundary. Nothing here says anything about a model trained
 on a broad corpus, where the general-purpose tokenizer is fitted to the right
 distribution and [SOTA-007](SOTA-007.md) is the incumbent for good reasons.
 
+Adapting an already trained model to a new tokenizer, rather than training from scratch, is [SOTA-tmpbut5w](SOTA-tmpbut5w.md).
+
 ## Conditions
 
 **The swap is clean and the conclusion drawn from it is one step wider than

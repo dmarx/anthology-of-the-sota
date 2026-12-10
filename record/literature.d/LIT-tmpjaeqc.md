@@ -40,6 +40,7 @@ summary: >-
   best gain. The divergence that ranks first changes with task and
   temperature. Single runs.
 ---
+<!-- inactive-ok-file: SOTA-tmpifrk2 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpjaeqc: DistillSpec: Improving Speculative Decoding via Knowledge Distillation
 
@@ -144,3 +145,5 @@ work cites it for a claim about non-greedy sampling.
 instruction models, drafters that read the target's features, tree
 verification, and parallel drafters. The undistilled baseline is a drafter
 fine-tuned on the task's ground truth, not an off-the-shelf small model.
+
+Its recipe grids are the evidence for [SOTA-tmpifrk2](../practices.d/SOTA-tmpifrk2.md): with the divergence held fixed, drafter-generated data beat the fixed dataset in all 16 cells, and the divergence ranking did not follow the decoding mode.

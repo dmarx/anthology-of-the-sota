@@ -65,6 +65,12 @@ on bits per byte:
    minimising Tao et al.'s unigram-normalised loss, which reintroduces the
    per-token denominator.
 
+Raw per-token loss is worse still, and it errs in the other direction.
+Across Tao et al.'s vocabulary sizes, with non-vocabulary parameters held
+fixed, per-token loss rose as downstream accuracy rose, because a larger
+vocabulary makes each token harder to predict while the model gets better
+([LIT-875](../literature.d/LIT-875.md), Appendix A.10, Figure 13). Never compare vocabularies on it.
+
 Comparisons inside one tokenizer are unaffected, because the head start
 cancels.
 

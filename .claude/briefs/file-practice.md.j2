@@ -2,11 +2,20 @@
 {#- .claude/briefs/file-practice.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-practice.md (ADR-tmpj1gpz) -#}
 ---
 name: file-practice
-version: 1
+version: 2
 status: current
 purpose: >-
   File one practice (SOTA) from papers already in the record, at the status and consensus its evidence supports, with what would promote it and how it differs from its nearest neighbours.
-used: []
+used:
+- date: '2026-12-10'
+  pr: https://github.com/dmarx/anthology-of-the-sota/pull/412
+  outcome: >-
+    v1, eight workers, nine practices filed (pruning split into a practice
+    and an evaluation warning). Every worker corrected a premise in the
+    lead's parameters against the paper, five of them in the title. Seven
+    of eight first copied the worked example's rendered links and had to
+    strip them; several wrote inactive-ok directives from status fields
+    against the lint-only rule, and one ran the lint. v2 fixes all three.
 ---
 
 # Brief: file one practice from papers already in the record
@@ -34,18 +43,27 @@ The worked example is SOTA-tmpo8yhr. Copy its frontmatter shape (status,
 `promote_when`, consensus, `consensus_note`, title, version, tags, date,
 `source` with a comment saying what each source contributes,
 `introduced_by`, relations, `implementations`, summary) and its sections
-(What to do, Why, Conditions, Source, Known implementations).
+(What to do, Why, Conditions, Source, Known implementations). **Copy its
+shape, not its link spelling**: its body shows `[CODE](path)` links only
+because `luria link --fix` has already run on it. Write bare codes.
 
 1. **Read the evidence first**: every LIT and NOTE in `{SOURCES}`, and the
    paper text wherever the note does not give the number you need. Every
    number you write comes from the paper, with its baseline, scale and
    number of runs.
+   A number that exists only in a figure: render the figure from the PDF
+   if the claim rests on it, and mark each reading approximate.
 2. **Decide whether it is a new practice.** Read every practice in
    `{NEAREST}`, and grep `record/practices.d` for others. If the
    instruction is the same claim as an existing practice, do not file:
    report it as evidence for that one, with the sentence to add. If it is
-   a condition or refinement of one, do not file: report the edit. A
-   shared topic is not the same claim. Otherwise file it.
+   a condition or refinement of one (it narrows or scopes that practice's
+   own claim and has no instruction of its own), do not file: report the
+   edit. An instruction with its own evidence and its own status is filed,
+   with `extends` if it builds on the other. A shared topic is not the
+   same claim. If the evidence supports two claims of very different
+   strength, file two documents rather than let the weaker set the status
+   of the stronger. Otherwise file it.
 3. **`luria new sota --title "..."`**, and fill it in.
    - **The title is an imperative**: what to do, and when if it matters.
    - **`status`** is the record's belief. Filing is not endorsement
@@ -57,6 +75,10 @@ The worked example is SOTA-tmpo8yhr. Copy its frontmatter shape (status,
      `emerging` (several independent groups), `contested` (credible
      groups disagree), and so on; see the `consensus` vocabulary in
      `luria.yaml`. Adoption by a lab or a library is not evidence (DP-005).
+   - **`Superseded`** is right when the evidence shows the instruction
+     dominated by a practice already filed; name it in `superseded_by` and
+     say in `status_note` what is not retired. `promote_when` is not
+     required there.
    - **`promote_when`** names the result that would earn a stronger
      status, and what would not count. It is required on `Proposed`.
    - **Tags** come from the closed `topics` vocabulary; the first is the
@@ -69,6 +91,9 @@ The worked example is SOTA-tmpo8yhr. Copy its frontmatter shape (status,
      `## Source` list does not count, and nor does a code in backticks.
 4. **Conditions** carry the limits: the scale tested, what was not
    measured, where it failed, which result is a single run.
+
+**Do not write `inactive-ok` directives** and do not run the lint: the
+lead writes the directives from the lint's report after the batch.
 
 ## Your report
 
@@ -89,9 +114,22 @@ The worked example is SOTA-tmpo8yhr. Copy its frontmatter shape (status,
 
 ## Known failure modes
 
-None yet: v1.
+- v1: copying the worked example's rendered links (seven of eight
+  workers); writing `inactive-ok` directives from status fields; running
+  the lint to check them. All three are now stated rules.
+- v1: the lead's `{INSTRUCTION}` and `{FOCUS}` carried a false premise in
+  most runs (an untested comparison, a misremembered number, a reason the
+  paper does not give). The worker's check against the paper is the step
+  that catches it; it is not optional.
+- `luria new sota`'s scaffold still says "exactly one of the thirteen"
+  topics and defaults to `training-optimization`. Ignore it: tags come
+  from `topics` in `luria.yaml`, liberally.
 
 ## Changes
 
+- v2 (2026-12-10): after eight v1 runs. Copy the example's shape, not its
+  links; no `inactive-ok` directives and no lint; Superseded on filing;
+  what a refinement is; splitting one instruction into two documents; plot
+  readings marked approximate.
 - v1 (2026-12-10): written for filing the practices that the
   `file-paper` v1 runs of 2026-12-09 left unfiled (ADR-tmpj1gpz).

@@ -104,6 +104,14 @@ smallness, not to abolish the other count.
 is two papers in this record using opposite conventions, and one citation.
 That is enough to recommend the fix and not enough to say how often it bites.
 
+**The concern is not confined to tiny models.** Gemma 1 ([LIT-871](../literature.d/LIT-871.md), Table 2)
+gives both counts for its 2B model, 0.52B embedding and 1.98B non-embedding,
+so the embedding is a fifth of the 2.51B total and the name follows the
+smaller figure. Gemma 4 ([LIT-864](../literature.d/LIT-864.md), Table 1 and §2) calls E2B "effective 2.3B"
+out of 5B total, the rest being per-layer embedding tables, and §4.2's "10x
+less parameters" than Gemma 3 27B uses the effective count. Both reports
+disclose the second count; both headline the one without embeddings.
+
 The all-in count alone can also hide what moved. Chung et al.
 ([LIT-870](../literature.d/LIT-870.md)) compare 178M against 177M all-in, but the larger model
 moved 77M parameters out of a lookup table into eleven more layers, about

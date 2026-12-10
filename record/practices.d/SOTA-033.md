@@ -31,6 +31,14 @@ Both help, they are complementary rather than alternatives, and the second is
 the surprise — a few thousand unlabelled task examples are worth a further
 pretraining stage even when the domain corpus has already been used.
 
+The same move works along a third axis, language. [LIT-tmpoinog](../literature.d/LIT-tmpoinog.md) continued
+XLM-R base's masked-language pretraining on 12.8B tokens of one target
+language with its original vocabulary, and against the off-the-shelf model
+XNLI averaged 75.5 against 74.2 and NER on four languages 88.3 against
+87.1 (its Tables 2 and 3). The largest gains were in the lower-resource
+languages (Kiswahili XNLI +3.3, isiXhosa NER +2.8), and German QA came out
+0.8 lower; one pretraining run per arm.
+
 ## Where this sits now
 
 The practice predates instruction tuning and post-training with verifiable

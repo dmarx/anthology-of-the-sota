@@ -36,7 +36,7 @@ summary: >-
   training — and the speedup rises with the data instead of flattening. Up to
   6.5x, about 1.4x over the previous version, on roughly 8x the data.
 ---
-<!-- inactive-ok-file: SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-tmpdco7u, SOTA-tmpifrk2, SOTA-tmpo8yhr — Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-229: Scale the draft model's training data, once nothing constrains it to predict the target's features
 
@@ -49,7 +49,12 @@ stops it paying:
 - **Predict tokens directly.** Do not train the draft to reproduce the
   target's hidden features and derive tokens from them.
 - **Fuse features from several depths** of the target rather than reusing the
-  top layer alone.
+  top layer alone, and inject them into every draft layer's keys and values
+  rather than mixing them into the input once. With size and data fixed,
+  that raised a five-layer autoregressive drafter from τ 4.2 to 4.8 and
+  2.1× to 2.4× on GSM8K, and did the same on HumanEval and MT-Bench
+  ([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md), Table 9, one target, single runs). In a block drafter,
+  five target layers beat three (Table 7, τ 5.38 → 5.64 on MATH-500).
 - **Simulate the multi-step draft during training** — feed the draft's own
   step-one output into step two — which [LIT-185](../literature.d/LIT-185.md) calls *training-time test* and
   which is not optional once the feature loss is gone.
@@ -121,6 +126,8 @@ together, so their separate contributions are not recoverable from this paper.
 
 **The settings are algorithm-local and stay in the reading.** Layer choices,
 fusion details and data volumes belong to [NOTE-163](../notes.d/NOTE-163.md) under [ADR-041](../decisions.d/ADR-041.md).
+
+Training a separate drafter on generated text is [SOTA-tmpifrk2](SOTA-tmpifrk2.md). Medusa's own instruction, heads on the frozen target, is [SOTA-tmpdco7u](SOTA-tmpdco7u.md), superseded by this one.
 
 ## Known implementations
 

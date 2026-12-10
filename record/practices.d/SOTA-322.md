@@ -38,7 +38,7 @@ summary: >-
   at **29–53% fewer parameters** — TNT-B goes 65.4M → 30.9M at identical
   Top-1.
 ---
-<!-- inactive-ok-file: SOTA-190 — Proposed, and the practice this one pulls
+<!-- inactive-ok-file: SOTA-190, SOTA-tmpjhp18 — Proposed, and the practice this one pulls
      against. The consensus_note and the Why-Proposed section both say the
      two point opposite ways with no experiment between them, which requires
      it to be unsettled. -->
@@ -125,6 +125,8 @@ guidance on the interaction.
 
 **The language evidence is 119M and below.** Crammed BERT and a GPT-2 on
 TinyStories. Everything at scale here is vision.
+
+**Not a licence to cut a trained model.** The layers dropped here are dropped before training. Removing layers from a finished model is [SOTA-tmpjhp18](SOTA-tmpjhp18.md), whose evidence is that recall survives and loss, generation and arithmetic do not ([SOTA-tmpzi71g](SOTA-tmpzi71g.md)).
 
 ## Known implementations
 

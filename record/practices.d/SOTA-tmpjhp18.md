@@ -62,6 +62,7 @@ summary: >-
   the first layer removed ([SOTA-tmpzi71g](SOTA-tmpzi71g.md)). Single runs, and nothing compares
   the result with a smaller model trained or distilled to that size.
 ---
+<!-- inactive-ok-file: SOTA-190, SOTA-322, SOTA-403, SOTA-411 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpjhp18: To cut depth from a trained LLM used for short-answer tasks, remove one contiguous block from the deep half, keep the first and last layers, and heal with a short low-rank fine-tune
 

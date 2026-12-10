@@ -157,3 +157,5 @@ model trained at one depth does not gain from extra iterations. [SOTA-190](../pr
 and [SOTA-125](../practices.d/SOTA-125.md) are about how to spend parameters before training, and a
 frozen model's tolerance for losing a few layers says nothing about
 whether those layers were worth training.
+
+Its GSM8K failing first under every rewiring, while the five-benchmark median holds, is evidence for [SOTA-tmpzi71g](../practices.d/SOTA-tmpzi71g.md) that the split is not specific to a similarity-chosen deep cut.

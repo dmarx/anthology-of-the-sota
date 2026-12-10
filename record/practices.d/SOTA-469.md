@@ -68,7 +68,9 @@ summary: >-
 lookup reads row *i* of a V × d matrix for token *i*, and the output
 projection multiplies the final hidden state by the same matrix,
 transposed, to produce the logits. The untied model has two such
-matrices. Tying removes one of them.
+matrices. Tying removes one of them. Inan et al. drop the output bias along
+with the separate matrix, setting W = Lᵀ and b = 0 ([LIT-tmpqodqx](../literature.d/LIT-tmpqodqx.md), §4). No
+paper in the record measures the bias on its own.
 
 **The reason is the parameter budget, and it is large only when the model
 is small.** A V × d matrix does not grow with depth, so its share of the
@@ -178,6 +180,19 @@ paper reports on early loss is 0.002–0.007.
   more on WikiText-2 than on PTB, including at PTB's training-set size,
   which is consistent with the case growing with V, as the parameter
   argument implies, but confounded with the corpus.
+- **Retune regularization when you tie.** In Press and Wolf's dropout
+  pairs, training perplexity rose in every pair while test perplexity fell
+  ([LIT-882](../literature.d/LIT-882.md), Table 5: the large LSTM went from 37.8 to 48.5 train and from
+  78.4 to 74.3 test). So the tie competes with dropout and weight decay
+  rather than stacking freely, and settings tuned for the untied model are
+  not tuned for the tied one. The exception is the unregularized small
+  model, where the tie alone lowered training perplexity too (38.0 to 36.4,
+  Table 6).
+- **Not in a shallow embedding model.** In word2vec skip-gram the two
+  matrices score co-occurrence directly, with no layers between them, and
+  tying lowered every word-similarity score there ([LIT-882](../literature.d/LIT-882.md), Table 2:
+  Simlex-999 0.30 for the input embedding against 0.17 tied, one model on
+  text8). The tie needs layers between the input and output roles.
 
 ## What this does not say
 

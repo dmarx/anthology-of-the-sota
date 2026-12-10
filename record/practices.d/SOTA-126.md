@@ -49,6 +49,14 @@ Stated for tiny models because that is where it was measured; the authors
 report that a short DPO stage has helped at every scale they have trained
 (0.5B–34B), but not the epoch-boundary cliff.
 
+The cliff has not been seen outside that sweep. OpenELM ([LIT-865](../literature.d/LIT-865.md), Appendix
+B, Table 10) grid-searched preference tuning over 3, 5, 8 and 10 epochs at
+270M to 3B, with no one-epoch arm, and chose 5 to 10; the average rose over
+the base model at every size on all three of its suites (Table 5). It
+selected on the same suites it reports and used a hinge loss rather than
+DPO's at three of four sizes. That is weak counter-evidence at larger tiny
+sizes, not a contest: nothing in it compares one epoch with several.
+
 ## What DPO is
 
 Introduced in [LIT-169](../literature.d/LIT-169.md): reparameterise the reward so the optimal policy

@@ -21,6 +21,11 @@ source:
 # LIT-690 is an independent reproduction of the exponent (a ≈ 0.5), not
 # of the ratio "20", which it measures as 11–22 depending on data (ADR-030).
 - LIT-690
+# LIT-879 is a third reproduction of the equal-proportion exponent (0.475
+# latent, 0.501 subword) and shows the invariant ratio is in bytes, about
+# 60 per non-embedding parameter. It does not reproduce the ratio 20,
+# which it moves to about 13 tokens at 4.57 bytes per token.
+- LIT-879
 introduced_by:
 - LIT-068
 summary: >-

@@ -130,3 +130,5 @@ reported.
 the paper says nothing about the output side. The downstream tasks discard
 that layer. Nothing here bears on [SOTA-469](../practices.d/SOTA-469.md), or on how to initialize an
 unembedding.
+
+Its mean-against-random comparison is the primary source of [SOTA-tmpbut5w](../practices.d/SOTA-tmpbut5w.md), which makes the mean of a token's pieces the default initialization when a model will be trained after its tokenizer is changed.

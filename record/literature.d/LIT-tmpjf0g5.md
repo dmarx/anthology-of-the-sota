@@ -38,7 +38,7 @@ summary: >-
   one GPT-4-judged MT-Bench score for quality, temperature and acceptance
   rule of the headline numbers unstated, batch above 1 only simulated.
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-229, SOTA-tmpbhwv4, SOTA-tmpdco7u, SOTA-tmpo8yhr — Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # LIT-tmpjf0g5: Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads
 
@@ -145,3 +145,5 @@ heads read nothing else and still accept enough for 2.18–2.33×. It is
 also the earlier and cheaper route to [SOTA-162](../practices.d/SOTA-162.md)'s "the extra heads are a
 draft model", reached without multi-token pretraining. The detail is in
 [NOTE-tmp0b84m](../notes.d/NOTE-tmp0b84m.md).
+
+Its frozen-backbone instruction is filed as [SOTA-tmpdco7u](../practices.d/SOTA-tmpdco7u.md), at Superseded, with Medusa-2 and typical acceptance kept out of it. [SOTA-tmpbhwv4](../practices.d/SOTA-tmpbhwv4.md) reads its pruned tree as the static form of EAGLE-2's criterion: the same product of per-node accuracies, averaged over a calibration set rather than computed for each context.

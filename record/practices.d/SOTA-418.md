@@ -40,6 +40,7 @@ summary: >-
   should learn its chunk boundaries across **two** stages. One learned stage
   only ties BPE and whitespace chunking. Expect about 2× slower training.
 ---
+<!-- inactive-ok-file: SOTA-468 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-418: To drop the tokenizer without losing to BPE, use a two-stage hierarchy with learned chunk boundaries and SSM encoder and decoder layers, not an isotropic byte model
 
@@ -96,6 +97,15 @@ is Chinese in the source.
 - **Stability measures are part of the recipe**: norms at sub-network ends and
   per-stage learning-rate multipliers. Without the smoothing module the
   compression ratio "fluctuate[s] severely".
+- **The bits-per-byte margin is not tokenizer-neutral.** A model uniform
+  over bytes scores exactly 8 bits per byte. One uniform over an English BPE
+  vocabulary fitted to FineWeb-Edu scores between 3.24 and 3.93, depending
+  on the vocabulary size ([LIT-881](../literature.d/LIT-881.md), Table 2). GPT-2's tokenizer, H-Net's
+  baseline, is not in that table, but a BPE arm starts some four bits
+  ahead of a byte arm before either learns anything, and how much of that
+  head start survives 100B tokens has not been measured ([SOTA-468](SOTA-468.md)). Put the
+  weight on the downstream average, 58.2 against 55.5, which the head start
+  does not touch
 
 ## Known implementations
 

@@ -57,6 +57,7 @@ summary: >-
   EAGLE-3 trained on the same data by 1.2–1.6×. Single runs, two targets,
   and every comparison is from the method's authors.
 ---
+<!-- inactive-ok-file: SOTA-tmpdco7u — Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpo8yhr: Draft the whole block in one pass with a small diffusion drafter conditioned on the target
 
@@ -77,7 +78,22 @@ model:
    from.
 
 Train it on the target's own regenerated responses, with blocks opened at
-sampled anchor positions inside each sequence.
+sampled anchor positions inside each sequence and every position after the
+anchor masked, not a random fraction of them. Sampled anchors beat standard
+block masking, τ 4.94 → 5.64 on MATH-500 ([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md), Table 13, one run),
+and in a self-speculative hybrid, masking the whole block beat random
+masking by about three points of average score at draft lengths 4 and 8
+([LIT-tmps4rqw](../literature.d/LIT-tmps4rqw.md), Table 5, one pair). DFlash also weights each block
+position's cross-entropy by exp(−(k−1)/γ), favouring the early positions
+that decide the accepted prefix; its evidence is one pair of training curves
+([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md), Figure 5).
+
+The drafter shares the target's output head, so supervising it with the
+target's logits rather than its sampled tokens costs little. For
+autoregressive drafters, one-hot training on target outputs reached about
+48–79% of the logit-distillation gain in block efficiency on two of four
+tasks ([LIT-tmpjaeqc](../literature.d/LIT-tmpjaeqc.md), Figure 2, read off the plot). No paper tests this for
+a block drafter.
 
 ## Why
 
@@ -86,7 +102,7 @@ walltime formula charges `gamma*c` for drafting because the drafter runs
 `gamma` times. A one-pass drafter runs once per block, so the term becomes
 `c`, and drafting 16 tokens costs about what drafting one does. That is the
 whole mechanism, and the controlled comparison shows it directly. It is not
-specific to diffusion: Medusa's heads ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md)) also draft a block
+specific to diffusion: Medusa's heads ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md), [SOTA-tmpdco7u](SOTA-tmpdco7u.md)) also draft a block
 without a serial pass per token, and no paper here compares a diffusion
 drafter with such heads.
 [LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)'s Table 9 trains four 5-layer drafters for Qwen3-4B on the same
@@ -144,11 +160,33 @@ reports temperature-1 results but never states its acceptance rule or how
 the block is sampled, and runs no quality check. Read "lossless" in this
 literature as greedy-verified unless a paper says otherwise.
 
+SpecDiff's authors expected an off-the-shelf diffusion drafter to lose
+under sampling, because its over-confident marginals put `q(x) > p(x)` more
+often ([LIT-tmpltvjx](../literature.d/LIT-tmpltvjx.md), §8 and Appendix E), and that is an argument, not a
+measurement. Drafters trained or aligned to the target did not lose much:
+DFlash averaged 4.0–4.2× at temperature 1 against 4.9× at 0 ([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md),
+Table 1), and SpecDiff-2 4.27–4.39× at temperature 1 ([LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md), Table
+2). The concern binds an unaligned drafter.
+
+**One denoising step, for a drafter trained to draft.** More steps buy
+acceptance and lose speed. DiffuSpec's Dream-7B drafter went from 6.99 to
+7.33 accepted tokens per round at ten steps and fell from 3.08× to 0.93×,
+slower than plain decoding ([LIT-tmpjs8q8](../literature.d/LIT-tmpjs8q8.md), Figure 7a). A drafter distilled
+for one step, Uno, gained nothing on its frontier from two or four
+([LIT-tmpu956o](../literature.d/LIT-tmpu956o.md), Appendix G.5), and SpecDiff-2's speedup with an unaligned
+drafter fell as steps rose ([LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md), Appendix A.2). SpecDiff, with an
+untrained drafter, put its best step count at five or fewer ([LIT-tmpltvjx](../literature.d/LIT-tmpltvjx.md)).
+Single runs each.
+
 **Batch size halves the gain, and does not reverse it.** [LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)'s
 Qwen3-8B on MATH-500 in SGLang goes from 5.1× at concurrency 1 to 2.8× at
 32. The comparison with EAGLE-3 at matched data (above) is the only one
 across load. No diffusion-drafter paper reports a batch size for its
-headline table.
+headline table. A drafter trained at block 16 runs at block 8 with little
+loss (τ 5.09 against 5.21 for one trained at 8), and the reverse fails
+(5.02 against 6.33) ([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md), Table 8, MATH-500, single runs). So
+train at the largest block you might serve and shrink it under load. No
+paper here tests a load-dependent block schedule.
 
 **Integration can eat all of it.** [LIT-tmpp518a](../literature.d/LIT-tmpp518a.md) built a block-diffusion
 drafter on a parameter-efficient adapter of the target itself and measured

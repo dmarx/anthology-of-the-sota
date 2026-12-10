@@ -138,3 +138,5 @@ the rest at random or with a plain mean. So the gap to random in Table 4
 does not separate copying 8k–19k pretrained embeddings from the
 sparsemax-weighted combination. Symbolic Overlap is the nearest test: with
 almost nothing copied, loss is still 8.1–10.7 against random's 22–25.
+
+[SOTA-tmpbut5w](../practices.d/SOTA-tmpbut5w.md) takes its Table 4 and Table 2 comparisons against shuffled-random rows as evidence for initializing from old rows, and treats its similarity weighting as an alternative to the plain mean, since no paper compares the two after training.

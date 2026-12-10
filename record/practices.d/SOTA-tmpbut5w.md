@@ -46,8 +46,8 @@ summary: >-
   When a trained model gets a new vocabulary and will then be trained
   further, give every token the old vocabulary also has its old row, and
   every new token a combination of old rows: the mean of the embeddings of
-  the pieces the old tokenizer splits it into (LIT-tmpnfi8d), or a
-  similarity-weighted mean of related old tokens (LIT-tmpsyzd7, LIT-tmpoinog).
+  the pieces the old tokenizer splits it into ([LIT-tmpnfi8d](../literature.d/LIT-tmpnfi8d.md)), or a
+  similarity-weighted mean of related old tokens ([LIT-tmpsyzd7](../literature.d/LIT-tmpsyzd7.md), [LIT-tmpoinog](../literature.d/LIT-tmpoinog.md)).
   Against random new rows at equal training it led in every comparison, by
   0.5–12 F1 after one in-domain epoch on BERT-base and by 8–18 points
   before training on RoBERTa, a lead that shrinks to about a point after
@@ -79,12 +79,12 @@ further, whether to fit a domain, a language, or a smaller vocabulary:
 The mean of the pieces is the default because it needs nothing outside the
 model and no comparison favours anything more elaborate once training
 follows. It is not a claim that the mean is the best initialization; with no
-training at all, it is not (SOTA-247, and the hypernetwork below).
+training at all, it is not ([SOTA-247](SOTA-247.md), and the hypernetwork below).
 
 ## Why
 
 **The mean of the pieces beats random rows wherever it was tested.**
-LIT-tmpnfi8d fitted in-domain tokenizers at 100%, 75%, 50% and 25% of
+[LIT-tmpnfi8d](../literature.d/LIT-tmpnfi8d.md) fitted in-domain tokenizers at 100%, 75%, 50% and 25% of
 BERT-base cased's 28,996 tokens on three English tasks, gave each new token
 the mean of its old pieces' embeddings (FVT) or a random row with shared
 tokens copied (PVT), and then ran one epoch of in-domain MLM and fine-tuning
@@ -93,11 +93,11 @@ T100 without distillation 90.77 against 82.57 F1 on ADE, 80.60 against
 80.07 on LEDGAR and 87.87 against 84.53 on CoNLL03, and by up to 12.1 points
 with distillation (ADE, T50). Against the original tokenizer it cost 0.03,
 0.33 and 1.56 points at T100. The further training here is short, roughly
-0.2–8M tokens per epoch by NOTE-tmprjj66's arithmetic, which is why the gap
+0.2–8M tokens per epoch by [NOTE-tmprjj66](../notes.d/NOTE-tmprjj66.md)'s arithmetic, which is why the gap
 to random is so large.
 
 **A similarity-weighted mean beats random rows too, and the gap decays
-with training without closing.** LIT-tmpsyzd7 gave RoBERTa-base and GPT-2
+with training without closing.** [LIT-tmpsyzd7](../literature.d/LIT-tmpsyzd7.md) gave RoBERTa-base and GPT-2
 small a 50k target-language tokenizer, copied the inner weights, and set
 each new embedding to a softmax-weighted mean of the ten most similar
 English token embeddings in aligned fastText space. Its baseline,
@@ -108,7 +108,7 @@ German, 68.01 against 58.01 in Chinese, 67.33 against 59.56 in Swahili.
 After 250k steps (65.5B tokens) the lead is 0.61, 0.74, 0.95 and 0.65. GPT-2
 perplexity at 250k steps (Table 3) is 19.71 against 20.13, 26.80 against
 27.76, 51.97 against 56.17 and 10.14 against 10.28. One pretraining run per
-arm. LIT-tmpoinog (FOCUS) copied the tokens XLM-R base already had, 8k–19k
+arm. [LIT-tmpoinog](../literature.d/LIT-tmpoinog.md) (FOCUS) copied the tokens XLM-R base already had, 8k–19k
 of a 50k vocabulary, and set the rest to a sparsemax-weighted mean of those
 shared tokens' embeddings. Before any training its MLM loss was 4.0–8.2
 against 21.9–25.5 for random (Table 4). After 12.8B tokens of further MLM
@@ -119,7 +119,7 @@ baseline than its name. Again one pretraining run per arm, and five
 fine-tuning seeds.
 
 **Nothing measured says the similarity weighting beats the plain mean.**
-The only paper that runs both is LIT-tmph0tqc, and only with no further
+The only paper that runs both is [LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md), and only with no further
 training. On XLM-R with 50k language-specific tokenizers, XNLI over 13
 languages (Table 1): FVT 68.4, FOCUS 68.6, against 63.3 for copying shared
 tokens and drawing the rest at random, and 72.6 for the original
@@ -135,15 +135,15 @@ old embedding space. A convex combination of old rows lands inside that
 space, and a random row does not. FOCUS's Symbolic Overlap ablation is the
 nearest thing to a test: anchored only on shared digits, punctuation and
 whitespace, loss before training is still 8.1–10.7 against random's 22–25
-(LIT-tmpoinog, Table 4). No paper here isolates the mechanism further.
+([LIT-tmpoinog](../literature.d/LIT-tmpoinog.md), Table 4). No paper here isolates the mechanism further.
 
 ## Conditions
 
 **The model has to be trained afterwards.** With no training a heuristic
-initialization is a poor final embedding on a decoder. LIT-tmph0tqc moved
+initialization is a poor final embedding on a decoder. [LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md) moved
 Mistral-7B to GPT-2's tokenizer with FOCUS and its five-task English average
 fell from 76.9 to 55.6, with 0.0 pass@1 on Python after a move to
-StarCoder's tokenizer. For a frozen model see SOTA-247, whose finding
+StarCoder's tokenizer. For a frozen model see [SOTA-247](SOTA-247.md), whose finding
 that mean-of-pieces initialization degrades a frozen Llama2-7B is about a
 different setting from this one and does not contradict it.
 
@@ -173,7 +173,7 @@ of training grows or shrinks with model size is not measured.
 output layer to the input embedding, so initializing one sets the other,
 and none of the three source papers discusses it. For an untied model, how
 to initialize the new output rows is not covered here, and nothing here
-bears on whether to tie (SOTA-469).
+bears on whether to tie ([SOTA-469](SOTA-469.md)).
 
 **Replace, do not extend, if you are choosing.** FOCUS also tried adding
 30k language-specific tokens to XLM-R's 250k, and with either
@@ -190,20 +190,20 @@ WECHSEL, are not.
 ## What this does not say
 
 It does not say the tokenizer swap is worth making. That depends on the
-sequence-length saving, which LIT-tmpnfi8d measures (ADE inputs 32% shorter)
+sequence-length saving, which [LIT-tmpnfi8d](../literature.d/LIT-tmpnfi8d.md) measures (ADE inputs 32% shorter)
 and whose speedups none of these papers times in a described way. It does
-not choose a vocabulary to train with; SOTA-294 fits one to a narrow corpus
+not choose a vocabulary to train with; [SOTA-294](SOTA-294.md) fits one to a narrow corpus
 for a model trained from scratch, which is a different decision. And it
-does not make SOTA-007's tokenizer a free choice after the fact: the
+does not make [SOTA-007](SOTA-007.md)'s tokenizer a free choice after the fact: the
 revision costs further training, and on a large decoder the record has no
 heuristic that recovers the original in under a billion tokens.
 
 ## Source
 
-Gee et al. (2024), LIT-tmpnfi8d, read as NOTE-tmprjj66.
-Minixhofer et al. (2021), LIT-tmpsyzd7, read as NOTE-tmpaudvv.
-Dobler and de Melo (2023), LIT-tmpoinog, read as NOTE-tmp39oie.
-Minixhofer et al. (2024), LIT-tmph0tqc, read as NOTE-tmpjemuv.
+Gee et al. (2024), [LIT-tmpnfi8d](../literature.d/LIT-tmpnfi8d.md), read as [NOTE-tmprjj66](../notes.d/NOTE-tmprjj66.md).
+Minixhofer et al. (2021), [LIT-tmpsyzd7](../literature.d/LIT-tmpsyzd7.md), read as [NOTE-tmpaudvv](../notes.d/NOTE-tmpaudvv.md).
+Dobler and de Melo (2023), [LIT-tmpoinog](../literature.d/LIT-tmpoinog.md), read as [NOTE-tmp39oie](../notes.d/NOTE-tmp39oie.md).
+Minixhofer et al. (2024), [LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md), read as [NOTE-tmpjemuv](../notes.d/NOTE-tmpjemuv.md).
 
 ## Known implementations
 

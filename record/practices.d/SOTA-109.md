@@ -110,3 +110,15 @@ Gemma 2 ([LIT-883](../literature.d/LIT-883.md)) measured GQA, two query heads pe
 MHA at 9B: 50.8 against 50.3 on four unnamed benchmarks, one run each, at
 8K context. It then shipped GQA with 1:1 sliding-window layers, the
 combination [LIT-801](../literature.d/LIT-801.md) found costliest on extension, and never extended.
+
+**At small scale GQA is also a parameter saving.** In MobileLLM ([LIT-876](../literature.d/LIT-876.md),
+Table 13), four KV heads for sixteen query heads matched full multi-head
+attention at 125M (44.7 against 44.6) and lost 0.2 at 350M (49.4 against
+49.6), on 8- and 15-layer models with one run each, while cutting 10 and 37
+million parameters. Spending those parameters on width gained 0.4 and 0.7
+points (Table 10), though the head count, KV-head count and width changed
+together in those rows.
+
+Whether the best KV-head count depends on scale is untested in the record.
+[LIT-884](../literature.d/LIT-884.md) puts MQA 1.06% above multi-head perplexity at 1.2B (Table 9), which
+fits Gemma 1's claim for small models and says nothing about 7B.

@@ -80,6 +80,16 @@ their address is a router's output: EdgeMoE ([LIT-874](../literature.d/LIT-874.m
 them from the earlier layers' routing, and notes that hash-routed experts,
 whose address is the token, can be prefetched exactly as this table is.
 
+What the offload costs has been measured twice, and at inference only. A
+100B-parameter Engram table in host DRAM, read at block 2 of dense 4B and
+8B models and prefetched while block 1 runs, cost 1.9% and 2.8% of
+throughput serving 512 sequences on an H800 ([LIT-869](../literature.d/LIT-869.md), Table 4).
+Over-Encoding's table offloaded to CPU cost a dense 1B model 7% of decode
+speed at batch 1 and 1% at batch 64 on one A100 ([LIT-872](../literature.d/LIT-872.md), Table 7). Neither
+measures an offloaded table in training. There [LIT-872](../literature.d/LIT-872.md) reports a 25%
+slowdown under plain FSDP, against 4.6% and 8.3% in its Table 6 with the
+table row-sharded across data-parallel ranks and read by all-to-all.
+
 The report's ablations support three instructions, and they are the whole
 practice. All three originate in [LIT-152](../literature.d/LIT-152.md)'s §2.3, where the Qwen team ablated
 table placement (Table 7), the trade against experts at a fixed total (Table
@@ -139,6 +149,11 @@ base vocabulary (1.553 → 1.526). MMLU is flat from 50× on, GSM8K *falls*
 from 65.09 to 62.96, and C-Eval rises from 71.75 to 74.94. Past a modest
 size, a bigger table buys mainly knowledge-heavy and Chinese-language
 benchmarks. Choose its size on the benchmarks you care about, not on loss.
+Engram shows the same parting at 27B. Adding 12.8B more table at the same
+active parameters (Engram-40B) lowered validation loss from 1.622 to 1.610
+and scored below Engram-27B on HumanEval (38.4 against 40.8), MBPP, C3 and
+MATH ([LIT-869](../literature.d/LIT-869.md), Table 1). The authors attribute this to under-training. One
+run each.
 
 ## Conditions
 
@@ -167,6 +182,18 @@ benchmarks. Choose its size on the benchmarks you care about, not on loss.
   compression. Engram ([LIT-869](../literature.d/LIT-869.md), §6.2) found removing it among the
   three largest regressions in loss, on its 3B ablation model. The two
   results disagree, and neither reports seeds
+- **How the table is built was ablated in loss only, at small scale.** Keep
+  the ordinary token embedding beside the n-gram table: in [LIT-872](../literature.d/LIT-872.md) a
+  2-gram table without it did worse than no table at all (2.785 against
+  2.714 at 50B tokens, Table 3). Two- and three-grams are enough: Engram
+  ([LIT-869](../literature.d/LIT-869.md), §6.2) found adding 4-grams at the same budget slightly worse,
+  and BLT's byte-level tables favoured 3- to 5-grams over 6- to 8-grams at
+  equal size ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md), Table 8). Splitting a table into narrower
+  slices projected back to model width lowered loss by under 0.01 ([LIT-872](../literature.d/LIT-872.md),
+  Table 3: 2.678 → 2.670 at four slices), and sizing it at an exact multiple
+  of the base vocabulary, which forces collisions, cost 0.024 against a
+  table of about the same size that is not (Table 4: 2.702 against 2.678).
+  Every one of these is a single run
 
 ## What this does not say
 

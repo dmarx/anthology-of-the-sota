@@ -96,8 +96,7 @@ old pieces and lets further training do the rest: on BERT-base, with one
 epoch of in-domain masked-language modelling, a domain tokeniser cost
 0.03–1.56 F1 at full vocabulary size and beat random new rows by up to 12
 points ([LIT-tmpnfi8d](../literature.d/LIT-tmpnfi8d.md), three runs). Similarity-weighted initialisations
-([LIT-tmpsyzd7](../literature.d/LIT-tmpsyzd7.md), [LIT-tmpoinog](../literature.d/LIT-tmpoinog.md)) start better and lead by under a point after
-billions of tokens of continued training. With no further training at all,
+([LIT-tmpsyzd7](../literature.d/LIT-tmpsyzd7.md), [LIT-tmpoinog](../literature.d/LIT-tmpoinog.md)) start further ahead of random rows and still lead them by about a point after billions of tokens of continued training; no paper compares them with the plain mean once training follows ([SOTA-tmpbut5w](SOTA-tmpbut5w.md)). With no further training at all,
 the best published route trains a model-specific hypernetwork to predict
 embeddings for the new tokeniser:
 [LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md) moved Mistral-7B to a code tokeniser that way, and with 800M

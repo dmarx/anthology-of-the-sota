@@ -37,7 +37,7 @@ summary: >-
   to 0.67. The one timing is 1.19× throughput for 9 layers removed
   from a GPTQ model; "~25% less computation" is a parameter count.
 ---
-<!-- inactive-ok-file: SOTA-190, THEORY-096 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-190, SOTA-tmpjhp18, THEORY-096 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmp2wjgl: ShortGPT: Layers in Large Language Models are More Redundant Than You Expect
 
@@ -171,3 +171,5 @@ to scale depth first. Figure 2's pre-norm against post-norm similarity
 does not bear on [SOTA-032](../practices.d/SOTA-032.md). Its post-norm run diverged, and the paper
 reads the higher pre-norm similarity as a source of redundancy, not as a
 reason to change the placement.
+
+Its deep-block selection, last-layer result and single timing are evidence for [SOTA-tmpjhp18](../practices.d/SOTA-tmpjhp18.md); its Table 2 XSum and Table 4 perplexity against flat MMLU are the primary evidence for [SOTA-tmpzi71g](../practices.d/SOTA-tmpzi71g.md), which takes its Limitations sentence as the first statement.

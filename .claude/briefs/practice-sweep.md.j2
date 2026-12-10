@@ -2,11 +2,22 @@
 {#- .claude/briefs/practice-sweep.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/practice-sweep.md (ADR-tmpj1gpz) -#}
 ---
 name: practice-sweep
-version: 1
+version: 2
 status: current
 purpose: >-
   Read a set of filed papers and list every instruction they give that the record holds no practice for, graded so the lead can file each at an honest status.
-used: []
+used:
+- date: '2026-12-10'
+  pr: https://github.com/dmarx/anthology-of-the-sota/pull/412
+  outcome: >-
+    v1, six readers over 59 papers: 303 instructions, of which 134
+    new, 52 refinements and the rest already held. The lead's {PAPERS}
+    rows left the NOTE column blank for 24 papers that have notes (the
+    grep missed quoted `paper:` values). Workers invented dispositions the
+    brief lacked: carried by an in-flight practice, a contrary controlled
+    result, file as Superseded. Grouping across papers is what found the
+    two trunk practices (hierarchical byte models, hashed n-gram inputs)
+    and the reporting rule nine notes each wrote down separately.
 ---
 
 # Brief: sweep filed papers for instructions with no practice
@@ -15,8 +26,10 @@ used: []
 
 ## Parameters
 
-- `{PAPERS}`: the LIT codes to sweep, each with its Read NOTE if there is
-  one, and the path of the paper's extracted text where the lead has it.
+- `{PAPERS}`: the LIT codes to sweep, and the path of each paper's
+  extracted text where the lead has it. Find each paper's NOTE yourself:
+  grep `record/notes.d` for the code, quoted or not
+  (`paper: 'LIT-871'` is common), or follow the LIT's "Read in full" link.
 - `{SKIP}`: instructions the lead already plans to file. Do not repeat
   them.
 - `{OUT}`: the file to write your table to.
@@ -45,7 +58,21 @@ For each paper:
    - **refinement**: a condition, limit or scope on an existing practice.
      Then it is an edit to that one. Give the sentence.
    - **new**: a different claim. Sharing a topic does not make it the same.
-4. **Grade the evidence** of each new one: ablated or not, controlled or
+   - **in flight**: carried by a practice another worker is filing now
+     (`{SKIP}`). Read its file if it exists; give any refinement of it.
+   - **contrary**: a controlled result against an existing practice's
+     claim. Give the practice, the result, and whether it reverses the
+     claim or bounds it; propose `contested_by` or a Condition.
+   A new instruction the evidence shows dominated by a filed practice is
+   proposed `Superseded`, naming it. An instruction a note proposes but the
+   paper does not make is listed only if the paper's results support it;
+   say which.
+4. **Read the papers side by side before grouping.** An instruction
+   several papers each support weakly can be one practice with real
+   evidence; one the record holds only as specific branches may want its
+   trunk (DP-007). Where two papers contradict each other, keep two rows
+   and mark both contested.
+5. **Grade the evidence** of each new one: ablated or not, controlled or
    not, scale, runs, how many independent groups (other papers in the
    record count). Propose a `status` and `consensus`.
 
@@ -61,9 +88,17 @@ Your reply gives the path and the count of rows by disposition.
 
 ## Known failure modes
 
-None yet: v1.
+- v1: the lead's `{PAPERS}` rows carried blank NOTE cells for papers that
+  have notes; v2 has the worker find them.
+- v1 lacked dispositions for in-flight practices, contrary results and
+  Superseded; workers invented them, differently.
+- Grades mostly rest on notes' numbers and plot readings; a sweep is a
+  triage, and the filer re-checks against the paper.
 
 ## Changes
 
+- v2 (2026-12-10): after six v1 runs. Notes found by the worker; the
+  in-flight and contrary dispositions; Superseded; read side by side and
+  group, keeping contradictions apart.
 - v1 (2026-12-10): written for the sweep of the 2026-12-09 batches
   (ADR-tmpj1gpz).

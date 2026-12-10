@@ -51,6 +51,7 @@ summary: >-
   almost nothing on Gemma. The readable part is not the faithful part. One
   group, single runs.
 ---
+<!-- inactive-ok-file: SOTA-342, SOTA-461 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpi6294: Prefer sparse-autoencoder features to neurons as circuit units when the units must be read, keep each SAE's error term as a node, and report faithfulness without the error nodes
 

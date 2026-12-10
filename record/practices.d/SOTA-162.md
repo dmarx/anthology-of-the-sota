@@ -45,6 +45,7 @@ summary: >-
   and survives multi-epoch training, and the extra heads are a draft model
   you already trained.
 ---
+<!-- inactive-ok-file: SOTA-tmpdco7u — Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-162: Train with auxiliary multi-token-prediction heads alongside next-token prediction
 
@@ -88,10 +89,17 @@ prediction run up to **3× faster** at decode, because the extra heads are a
 draft model for speculative decoding you did not have to train separately.
 That argument is weaker than it sounds: heads of the same shape can be added
 to a frozen model after the fact in about five GPU-hours for about 2.2× at
-batch 1 (Medusa, [LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md)), and a head that does not see the token
+batch 1 (Medusa, [LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md); filed as [SOTA-tmpdco7u](SOTA-tmpdco7u.md) and superseded, since EAGLE's group measured those heads at 1.76–2.07× on the same devices as its own 2.78–2.95×, [LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)), and a head that does not see the token
 sampled at the previous position drafts worse than one that does (EAGLE,
 [LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md): 1.9× against 2.8× on Vicuna 7B). Whether pretrained heads
-draft better than post-hoc ones is untested.
+draft better than post-hoc ones has one measurement, and it says a free
+drafter is not a fast one by default. On three Qwen3.5 models in SGLang at
+concurrency 8, the native MTP heads accepted about as many tokens as a
+separately trained block drafter (τ 5.2–7.1 against 5.4–7.9) at about half
+its speedup (1.2–1.7× against 1.7–3.5×) ([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md), Table 11, from the
+drafter's authors; the MTP configuration is not described). At 0.6B, a
+FastMTP head ran at 0.44× of optimized greedy decoding ([LIT-tmpp518a](../literature.d/LIT-tmpp518a.md),
+Table 3).
 That mechanism is [SOTA-227](SOTA-227.md), filed under [#87](https://github.com/dmarx/anthology-of-the-sota/issues/87); when this practice was
 written the record held no document for it, so the sentence above rested on
 nothing a reader could follow.
@@ -108,6 +116,16 @@ keeps MTP only as an auxiliary loss, with its weight annealed from 0.3 to 0.1
 at learning-rate decay, and never mentions speculative decoding. Which
 of the other adopters' own texts state the inference use has not been
 re-checked here.
+
+## Conditions
+
+**Below about 1B dense parameters, do not expect it to help.** Standard
+sequential MTP (K = 3, λ = 1.0) gave worse in-domain perplexity than
+next-token training at every size from 167M to 1.2B, and a lower zero-shot
+average below 1.2B, level there ([LIT-tmp0vi0r](../literature.d/LIT-tmp0vi0r.md), Table 3, one run each), at
+26% more matmul FLOPs per token. A lighter weight was swept only at 332M and
+on training loss (its Figure 5). That fits [LIT-163](../literature.d/LIT-163.md)'s finding that the
+benefit grows with size; it does not locate where it starts.
 
 ## Filed late, and the reason is the same as the deduplication one
 

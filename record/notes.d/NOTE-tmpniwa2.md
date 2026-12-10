@@ -13,7 +13,7 @@ summary: >-
   protocol, loses at 7B and at 70B, 20%. One timing: 1.19× throughput for 9
   of 32 layers. Single runs. Read in full at arXiv v3, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-190, SOTA-403, SOTA-411, THEORY-096 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-190, SOTA-403, SOTA-411, SOTA-tmpjhp18, THEORY-096 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpniwa2: ShortGPT: Layers in Large Language Models are More Redundant Than You Expect
 
@@ -301,9 +301,7 @@ layers can be removed afterwards says nothing about whether training
 them was worth it, about sharing weights from initialization, or about
 iterating a core.
 
-No practice in the record covers layer removal. R1 is a candidate at
-`Proposed`, with the conditions above, if the coordinating session files
-one.
+R1 is filed as [SOTA-tmpjhp18](../practices.d/SOTA-tmpjhp18.md), at `Proposed` and limited to short-answer use, with this paper and [LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md) as sources; the evaluation warning is [SOTA-tmpzi71g](../practices.d/SOTA-tmpzi71g.md).
 
 ## Limitations
 

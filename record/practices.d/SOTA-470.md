@@ -113,7 +113,15 @@ embedding rows and disable merges, so their embedding cost is BPE's.
   latent grid shares one byte-level vocabulary and is less exposed.
 - **Training cost, not inference.** At matched inference cost a 3.3B model
   at compression 4 beat a 6.7B model at 8 on HellaSwag, 70.6 against 68.6,
-  but the paper's claim is about training compute.
+  but the paper's claim is about training compute. BLT ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md),
+  Figure 1 and Table 2) finds that the inference-matched answer can flip
+  with more data. In the 2.1e9 inference-FLOPs-per-byte class, BPE leads up
+  to about 1T training bytes, 2.5 times its compute-optimal 400B. Past that,
+  byte models with entropy patches of average size 6 and 8 and a larger
+  latent model end below it in bits per byte, by a margin readable only off
+  the plot. This is bits per byte only, from single runs, with [SOTA-468](SOTA-468.md)'s
+  tokenizer head start running against the byte model, and patches are not
+  a tokenizer's compression.
 
 ## Known implementations
 

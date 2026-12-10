@@ -140,6 +140,13 @@ this practice makes — that you do not need an auxiliary loss to balance
 experts — survives. The stronger reading, that an auxiliary loss has no
 remaining job at all, does not.
 
+**DeepSeek-V4.1-Flash ([LIT-877](../literature.d/LIT-877.md)) keeps one bias per modality.** It holds the
+update speed at 0.001 and the sequence-wise loss at 0.0001, and in a
+multimodal MoE it keeps separate expert biases for text and image tokens,
+each updated from its own modality's load, on the argument that balancing the
+aggregate can hide imbalance within one modality. That is asserted, with no
+comparison against a single shared bias.
+
 ## Why `Proposed`, and why `emerging` now
 
 The head-to-head evidence is still one lab's: [LIT-171](../literature.d/LIT-171.md)'s authors are

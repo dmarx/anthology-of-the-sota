@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: seeded from the abstract on 2026-12-10, with its parameter guidelines checked for the recommended threshold; not read
+status_note: seeded from the abstract on 2026-12-10, with its parameter guidelines checked for the recommended threshold; not read through, and the skim is on record as NOTE-tmp9qoaa
 title: 'Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs'
 version: 1
 tags:
@@ -21,7 +21,7 @@ implementations:
 summary: >-
   Nguyen et al. (2024), [ARXIV-2407.01082](https://arxiv.org/abs/2407.01082). Min-p sampling truncates the next-token distribution at a threshold that scales with the top token's probability, so it keeps more candidates when the model is unsure and fewer when it is confident. The abstract claims it improves both quality and diversity over top-p on GPQA, GSM8K and AlpacaEval Creative Writing, for Mistral and Llama 3 models from 1B to 123B, most at high temperatures, and that human raters prefer it.
 ---
-<!-- inactive-ok-file: SOTA-tmpgq7al — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: NOTE-tmp9qoaa, SOTA-tmpgq7al — Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # LIT-tmp3qro7: Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs
 
@@ -57,3 +57,6 @@ Registered because [SOTA-tmpgq7al](../practices.d/SOTA-tmpgq7al.md) (sample RL r
 evidence and origin are ZAYA1-8B's ([LIT-867](LIT-867.md)), whose use for RL rollouts is
 its own, so this paper is cited in the practice's body only. `Deferred`
 because nobody has read it here, not on merit.
+
+The sections read while registering it are recorded as [NOTE-tmp9qoaa](../notes.d/NOTE-tmp9qoaa.md), `Skimmed`;
+that is a skim and not a reading a practice can be sourced from.

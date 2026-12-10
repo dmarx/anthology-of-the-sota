@@ -5,7 +5,15 @@ formerly:
 - NOTE-tmp2lyfv
 paper: LIT-870
 title: 'Rethinking Embedding Coupling in Pre-trained Language Models'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-10'
+  note: >-
+    Tables 2–6, 12 and 13 and Appendix A.5 re-checked in the extracted text
+    while filing practices. Two readings added: the layer arms' output width,
+    inferred from their parameter counts, and the within-paper evidence
+    against narrowing both embedding sides. Nothing earlier changed.
 date: '2026-12-09'
 summary: >-
   In an mBERT-shaped encoder (12 layers, d = 768, 120k vocabulary, 26B
@@ -17,7 +25,7 @@ summary: >-
   Encoder-only throughout. Read in full at arXiv v1, appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-326, SOTA-403, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-326, SOTA-403, SOTA-tmp7mw2r, SOTA-tmp80srp, SOTA-tmpl3dhv, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-428: Rethinking Embedding Coupling in Pre-trained Language Models
 
 Read in full from the arXiv v1 PDF (24 October 2020, "Preprint. Under
@@ -118,6 +126,19 @@ That account is supported by correlations only.
   77.5/85.5, 78.4/86.2. The coupled BERT-Base reproduction scores 79.8 and
   78.4/86.2 at 110M. 15 layers dropped to 12 give 80.1 and 78.7/86.3 at
   114M pre-training parameters. 24 dropped to 12 give 79.0 and 77.8/85.5
+
+- **The layer arms sit on the 128-wide output** (added 2026-12-10,
+  inferred, not stated): Table 13's 15-layer and 24-layer arms have 114M
+  and 178M pre-training parameters, which match the E_out = 128 model
+  (93M) plus three and twelve layers. Table 5's 23-layer arm (193M)
+  likewise matches the E_out = 128 model (115M) plus eleven. Read that way,
+  the 15-layer arm gains 75.9 → 80.1 MNLI over its own base, and the
+  multilingual 23-layer arm 56.6 → 58.0 average
+- **Narrowing both sides, within the paper** (added 2026-12-10): with both
+  embedding widths at 128 the multilingual average is 56.6 (Table 4)
+  against 60.2 with only the input at 128 (Table 3); coupled E = 128 takes
+  XNLI from 70.7 to 68.1 (Table 12) against 70.4 for the input side alone.
+  Only ALBERT's English 0.8 in Table 12 comes from another paper
 
 ## Claims
 
@@ -241,6 +262,10 @@ layers, and gains at equal parameter count. The two are consistent: a table
 parameter is cheap and a layer parameter is not, which is why a
 parameter-matched comparison between them flatters the side with more
 layers.
+
+Filed on 2026-12-10, each `Proposed` and unreplicated: R1 with R3 folded
+in as [SOTA-tmpl3dhv](../practices.d/SOTA-tmpl3dhv.md), R2 as [SOTA-tmp80srp](../practices.d/SOTA-tmp80srp.md), and the 15-to-12 layer arm as
+[SOTA-tmp7mw2r](../practices.d/SOTA-tmp7mw2r.md), which the paper tested as R2's rival.
 
 ## Limitations
 

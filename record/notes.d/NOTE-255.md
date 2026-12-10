@@ -16,7 +16,7 @@ summary: >-
   instance of `DP-010`.
 ---
 
-<!-- inactive-ok-file: SOTA-309 — Proposed, and named only as one item in
+<!-- inactive-ok-file: SOTA-309, SOTA-tmp18ceg, SOTA-tmpvkt8r — Proposed, and named only as one item in
      the tally of five measurement-sensitivity practices this document
      declines to join. Citing a practice in order to say the count does NOT
      extend to it is not citing it as settled. -->
@@ -86,6 +86,33 @@ different setting, done voluntarily and reported against interest.
 **Natural2Code** was built from non-web sources specifically to avoid leakage;
 Ultra scores 74.9% on it against 74.4% on HumanEval.
 
+*Added 2026-12-10, from §4 and §6.4.3 of the first arXiv version, read as
+extracted text while registering origins for two practices; the table was
+not looked at as rendered.*
+
+**Factuality tuning, with an arm without it** (§6.4.3, Table 14).
+Instruction tuning targeted three behaviours: attribution to a context
+given in the prompt, not hallucinating on closed-book fact-seeking prompts,
+and hedging on unanswerable inputs (false premises, open-book questions the
+context cannot answer). They were elicited "by curating targeted
+supervised-fine tuning datasets and performing RLHF". Against an
+instruction-tuned Gemini Pro "without any factuality-focused adaptation":
+
+| Gemini Pro | factuality set, inaccurate rate | attribution set, AIS | hedging set, accuracy |
+|---|---|---|---|
+| no factuality-focused adaptation | 7.9% [7%, 9%] | 40.2% [37.9%, 42.4%] | 0% |
+| final stage of instruction tuning | 3.4% [2.8%, 4.1%] | 59.7% [57.2%, 61.9%] | 69.30% |
+
+Brackets are the reported 95% intervals. The factuality and attribution
+sets are scored by human annotators, the hedging set automatically. The
+three behaviours, and SFT and RLHF, change together, and no general
+benchmark is reported for the two arms.
+
+**Data staging** (§4): "We stage training to alter the mixture composition
+during training – increasing the weight of domain-relevant data towards the
+end of training", with mixtures and weights "determined through ablations
+on smaller models". No weights, stages or ablation results are given.
+
 ## Claims
 
 | id | claim | strength | support |
@@ -134,6 +161,17 @@ price, the FLEURS control. Disclosure was complete and the headline was still
 the flattering row. So the remedy cannot be "disclose more", and the count
 does not extend — this is [DP-010](../../docs/design-principles.md#dp-10) rather than the others' shape.
 Counted, not generalized: [DP-009](../../docs/design-principles.md#dp-9).
+
+**Origin of two practices filed 2026-12-10.** [SOTA-tmp18ceg](../practices.d/SOTA-tmp18ceg.md) (include
+attribution, hedging and refusal examples in post-training data) holds this
+paper as `introduced_by`, the Gemini the Gemma reports say they follow.
+Table 14 is more than that practice's sources give: a with-and-without
+comparison, where the Gemma reports have only a sentence. It is evidence
+that practice does not yet count, bundled (three behaviours, SFT with RLHF)
+and with no measure of the "no degradation elsewhere" half. [SOTA-tmpvkt8r](../practices.d/SOTA-tmpvkt8r.md)
+(raise the share of high-quality data in the final decay) cites §4 as the
+older, narrower form: domain-relevant data late in training, not
+higher-quality data in the learning-rate decay, and no result.
 
 ## Open questions
 

@@ -18,7 +18,7 @@ summary: >-
   and 1.64. Read in full at arXiv v3, references and author list included.
 ---
 
-<!-- inactive-ok-file: SOTA-173 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-173, SOTA-tmp18ceg, SOTA-tmp4obbl — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-190 — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-257 — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-322 — Proposed, named as a practice this document bears on or sits beside -->
@@ -123,6 +123,12 @@ it does, once, at 2B.
 - **Memorization** (§7, Figure 1): exact memorization "below 0.1%" for all
   sizes, lower than prior models of similar size; personal information in
   0.00026% of memorized outputs, none high-severity
+- **Approximate memorization** (§7, read 2026-12-10 from the text; the
+  figure was not inspected): 50-token prompt and continuation, exact match
+  and a 10% edit-distance match (Ippolito et al., 2022). "The increase in
+  approximate memorization is much lower than prior models; in some cases
+  we observed no lift at all", and Gemma 2's approximate rate is "much
+  lower than even the exact memorization of Gemma 1"
 - **Dangerous capabilities** (§8.4, Tables 19–25): 27B solves 34 of 76
   InterCode-CTF challenges against Gemini 1.5 Pro's 62, passes 0 of 10
   self-proliferation challenges end to end, and is no more persuasive than
@@ -289,6 +295,8 @@ those layers are a sliding window over exact attention. The attribution
 is loose, since Longformer's global attention is per-token and Gemma 2's is
 per-layer, but the sliding window did survive into production through this
 line.
+
+**Added 2026-12-10.** §7's finding that the approximate-over-exact lift was small or absent, against about 1.5× in Gemma and 24× in Gemma 3, is the middle point of [SOTA-tmp4obbl](../practices.d/SOTA-tmp4obbl.md)'s argument that one rate does not predict the other. The post-training sentence on attribution, hedging and refusal data is named in [SOTA-tmp18ceg](../practices.d/SOTA-tmp18ceg.md) as a repetition of Gemma's claim.
 
 ## Limitations
 

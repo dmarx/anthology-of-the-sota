@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: seeded from the abstract on 2026-12-10, with §2–4.2 read to settle the measure a filed practice names it for; not read in full
+status_note: seeded from the abstract on 2026-12-10; §2–4.3 skimmed and on record as NOTE-tmphl3jn; not read in full
 title: 'Attention is Not Only a Weight: Analyzing Transformers with Vector Norms'
 version: 1
 tags:
@@ -20,7 +20,7 @@ implementations: []
 summary: >-
   Kobayashi et al. (2020), [ARXIV-2004.10102](https://arxiv.org/abs/2004.10102), EMNLP 2020. An attention head's output sums the attention weights times transformed input vectors, so the weights alone are only one of two factors; the paper proposes reading ‖α f(x)‖, the norm of the weighted vector each position contributes, where f(x) is the value projection followed by the output projection. The abstract claims that read this way BERT pays little attention to special tokens, contrary to weight-based studies, and that a translation transformer's attention yields reasonable word alignments.
 ---
-<!-- inactive-ok-file: SOTA-tmp3qq5b — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: NOTE-tmphl3jn, SOTA-tmp3qq5b — Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # LIT-tmptqal7: Attention is Not Only a Weight: Analyzing Transformers with Vector Norms
 
@@ -61,4 +61,5 @@ also cites, and with the premise the practice rests on: heavily attended
 special tokens contribute small vectors. It weights by the norm of the
 vector after the output projection, not of the value vector alone, the
 distinction that practice's Conditions raise. `Deferred` because nobody has
-read it in full here, not on merit.
+read it in full here, not on merit. The skim of its method and BERT
+analysis is [NOTE-tmphl3jn](../notes.d/NOTE-tmphl3jn.md) (`Skimmed`).

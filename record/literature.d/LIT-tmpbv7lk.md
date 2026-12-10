@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: seeded from the abstract on 2026-12-10, with §3 checked for how the embedding tables are parallelized; not read
+status_note: seeded from the abstract on 2026-12-10, with §3 checked for how the embedding tables are parallelized; not read through, and the skim is on record as NOTE-tmpr2i5s
 title: 'Deep Learning Recommendation Model for Personalization and Recommendation Systems'
 version: 1
 tags:
@@ -23,7 +23,7 @@ implementations:
 summary: >-
   Naumov et al. (2019), [ARXIV-1906.00091](https://arxiv.org/abs/1906.00091). A recommendation model that embeds categorical features through large lookup tables, processes dense features with an MLP, and combines them through explicit pairwise interactions. Its parallel training puts the embedding tables under model parallelism and the MLPs under data parallelism, exchanging looked-up vectors with a personalized all-to-all; the abstract offers it as a benchmark for system co-design.
 ---
-<!-- inactive-ok-file: SOTA-tmprgiod — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: NOTE-tmpr2i5s, SOTA-tmprgiod — Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpbv7lk: Deep Learning Recommendation Model for Personalization and Recommendation Systems
 
@@ -62,3 +62,6 @@ tables are distributed whole, one per device, and read by all-to-all, but
 no single table is split by rows. So it is cited in that practice's body
 and the practice's origin stays empty. `Deferred` because nobody has read
 it here, not on merit.
+
+The sections read while registering it are recorded as [NOTE-tmpr2i5s](../notes.d/NOTE-tmpr2i5s.md), `Skimmed`;
+that is a skim and not a reading a practice can be sourced from.

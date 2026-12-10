@@ -17,7 +17,7 @@ summary: >-
   attention. Read in full at arXiv v1, appendix included, figures inspected.
 ---
 
-<!-- inactive-ok-file: SOTA-176 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-176, SOTA-tmp4obbl, SOTA-tmp66uim — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-179 — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-420 — Proposed, named as a practice this document bears on or sits beside -->
 # NOTE-442: Gemma 3 Technical Report
@@ -88,6 +88,14 @@ own RoPE base of 1M, stretched by interpolation from 32K to 128K.
   weights takes 1B 2.0 → 2.9 GB, 4B 8.0 → 12.7, 12B 24.0 → 38.9, 27B
   54.0 → 72.7. The increment is the same in every weight-format column, and
   the caption says "quantized in 8 bits"
+- **Quantized checkpoints** (§2.3, Table 3; added 2026-12-10 from a
+  reading of §2.3 and §6 only): each model is fine-tuned "for a small number
+  of steps, typically 5,000" with quantization-aware training, using the
+  non-quantized checkpoint's probabilities as targets and data adapted to
+  the pre- and post-training distributions, in per-channel int4, per-block
+  int4 (blocks of 32) and switched fp8. Weights only, bf16 / int4 /
+  int4-blocks / SFP8: 1B 2.0 / 0.5 / 0.7 / 1.0 GB, 27B 54.0 / 14.1 / 15.3 /
+  27.4 GB. No quantized model is evaluated for quality
 - **Long context** (Table 15): RULER 32K / 128K for PT 4B, 12B, 27B: 67.1
   / 51.7, 90.6 / 80.7, 85.9 / 72.9. IT: 61.4 / 46.8, 80.3 / 57.1, 91.1 /
   66.0. MRCR 128K: PT 40.6, 56.9, 60.0; IT 44.6, 49.8, 59.3. The 12B PT is
@@ -111,6 +119,11 @@ own RoPE base of 1M, stretched by interpolation from 32K to 128K.
 - **Memorization** (§6, Figure 9): total memorization below every earlier
   Gemma and Gemini model plotted (log scale). 1B memorizes less than the
   others. Approximate memorization is about 24× exact on average
+- **Memorization protocol** (§6, added 2026-12-10): following Gemma 2, a
+  large uniform subsample of training data across corpora, 50-token prefix
+  and 50-token suffix; "approximately memorized" if within 10% edit
+  distance. The 24× is "a relative increase in approximate memorization
+  compared to exact memorization of roughly 24x on average"
 
 ## Claims
 
@@ -233,6 +246,8 @@ long-context extension, and Gemma 3 has it.
 model by distillation. [SOTA-420](../practices.d/SOTA-420.md) is about classifiers. Figure 8 is one run
 against the folk claim that a smaller teacher is better, and §5.4 gives
 no citation for that claim.
+
+**Added 2026-12-10.** §2.3's recipe is the source of [SOTA-tmp66uim](../practices.d/SOTA-tmp66uim.md) (a short QAT fine-tune against the unquantized model's probabilities), filed Deferred because Table 3 measures memory only. §6's audit is one of three Gemma generations behind [SOTA-tmp4obbl](../practices.d/SOTA-tmp4obbl.md) (report approximate as well as exact memorization).
 
 ## Limitations
 

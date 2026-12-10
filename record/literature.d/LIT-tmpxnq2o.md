@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: seeded from the abstract on 2026-12-10, with §2 and §4 checked for the reporting recommendation; not read
+status_note: seeded from the abstract on 2026-12-10, with §2 and §4 checked for the reporting recommendation; not read through, and the skim is on record as NOTE-tmpvmk1i
 title: 'The Efficiency Misnomer'
 version: 1
 tags:
@@ -23,7 +23,7 @@ implementations: []
 summary: >-
   Dehghani et al. (2021), [ARXIV-2110.12894](https://arxiv.org/abs/2110.12894). Parameter count, FLOPs and speed are each used as the measure of a model's efficiency, and papers often report only one of them on the assumption that they agree. The paper argues that they can contradict each other, that reporting one gives a partial picture, and recommends reporting all available cost indicators and confining efficiency claims to the setup that was measured.
 ---
-<!-- inactive-ok-file: SOTA-tmp9sqkn — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: NOTE-tmpvmk1i, SOTA-tmp9sqkn — Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpxnq2o: The Efficiency Misnomer
 
@@ -64,3 +64,6 @@ claim to the setup, without requiring a timing, a batch size, the padding or
 the one-time costs. So it is cited in that practice's body and the
 practice's origin stays empty. `Deferred` because nobody has read it here,
 not on merit.
+
+The sections read while registering it are recorded as [NOTE-tmpvmk1i](../notes.d/NOTE-tmpvmk1i.md), `Skimmed`;
+that is a skim and not a reading a practice can be sourced from.

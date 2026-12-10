@@ -132,6 +132,17 @@ same thing. The paper calls that redundancy and measures it.
   optimum in raw learning rate is depth-invariant mid-run and goes like
   `1/√L` at the end. The 1/√L rule "transfers the maximum viable learning
   rate better in either case" (Figure 16 caption)
+- **Figures 3, 15 and 16, rendered** (added 2026-12-10, pages 18 and 28
+  rendered from the PDF while filing practices; values read approximately
+  off the plots). Figure 3: minimum training log-loss for absolute value
+  and ReLU is level at 2 blocks, and the absolute value is lower from 4 to
+  1,024 blocks by roughly 0.3 to 0.6 (about −4.0 against −3.5 at 1,024).
+  Figure 15: min log-loss at the slice labelled 32768:65536 runs from about
+  2.288 at 8 layers to 2.307 at 128, and at the final slice from about 2.12
+  to 1.99. Read as sequence counts (3,900 steps of 256), the first slice is
+  steps 128–256, inside the 500-step warmup, and Figure 16's mid-run slice
+  (327680:360448) is steps 1,280–1,408, about a third of the run. Figure
+  16's left panel is plotted against raw η, its right against η√L
 
 ## Claims
 

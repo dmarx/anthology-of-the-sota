@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: seeded from the abstract on 2026-12-10, with §3.4 and Appendix A.1 (LLaVA-1.5-HD, added in v2) checked for the image grid; not read
+status_note: seeded from the abstract on 2026-12-10, with §3.4 and Appendix A.1 (LLaVA-1.5-HD, added in v2) checked for the image grid; not read through, and the skim is on record as NOTE-tmp2zl7j
 title: 'Improved Baselines with Visual Instruction Tuning'
 version: 1
 tags:
@@ -24,7 +24,7 @@ implementations:
 summary: >-
   Liu et al. (2023), [ARXIV-2310.03744](https://arxiv.org/abs/2310.03744). LLaVA-1.5: with a CLIP-ViT-L-336px encoder, an MLP connector and academic VQA data with short-answer formatting prompts, the simple LLaVA design sets state-of-the-art results across 11 benchmarks from 1.2M public examples and about a day on one 8-A100 node. Its v2 adds LLaVA-1.5-HD, which splits a high-resolution image into encoder-sized crops, encodes each separately and adds a downsampled view of the whole image.
 ---
-<!-- inactive-ok-file: SOTA-tmpk3sps — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: NOTE-tmp2zl7j, SOTA-tmpk3sps — Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # LIT-tmp8ky9c: Improved Baselines with Visual Instruction Tuning
 
@@ -67,3 +67,6 @@ trained in. Gemma 3 ([LIT-868](LIT-868.md)) says it took inspiration for Pan & S
 the original Visual Instruction Tuning paper (NeurIPS), not this one, and
 that paper describes no cropping or grid; this paper is filed because it
 states the instruction, not because Gemma 3 cites it. `Deferred` because nobody has read it here, not on merit.
+
+The sections read while registering it are recorded as [NOTE-tmp2zl7j](../notes.d/NOTE-tmp2zl7j.md), `Skimmed`;
+that is a skim and not a reading a practice can be sourced from.

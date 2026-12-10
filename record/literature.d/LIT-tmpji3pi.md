@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: seeded from the abstract on 2026-12-10, with §3 checked for the drafter's architecture; not read
+status_note: seeded from the abstract on 2026-12-10, with §3 checked for the drafter's architecture; not read through, and the skim is on record as NOTE-tmpxjdkj
 title: 'GliDe with a CaPE: A Low-Hassle Method to Accelerate Speculative Decoding'
 version: 1
 tags:
@@ -21,7 +21,7 @@ implementations: []
 summary: >-
   Du et al. (2024), [ARXIV-2402.02082](https://arxiv.org/abs/2402.02082). Two changes to plain speculative decoding with a frozen target. GliDe adds to each layer of a small draft model a cross-attention sub-layer that reads the target's cached keys and values; CaPE uses the drafter's confidence to add extra candidate tokens for verification. The abstract claims walltime speedups on Vicuna of up to 2.17× with GliDe and 2.61× with CaPE added.
 ---
-<!-- inactive-ok-file: SOTA-tmp7dqrx, SOTA-tmpbhwv4 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: NOTE-tmpxjdkj, SOTA-tmp7dqrx, SOTA-tmpbhwv4 — Deferred/Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpji3pi: GliDe with a CaPE: A Low-Hassle Method to Accelerate Speculative Decoding
 
@@ -62,3 +62,6 @@ that practice recommends, and the practice's origin stays empty.
 [SOTA-tmpbhwv4](../practices.d/SOTA-tmpbhwv4.md) also names GliDe with CaPE among the partly dynamic draft
 trees that came before EAGLE-2. `Deferred` because nobody has read it here,
 not on merit.
+
+The sections read while registering it are recorded as [NOTE-tmpxjdkj](../notes.d/NOTE-tmpxjdkj.md), `Skimmed`;
+that is a skim and not a reading a practice can be sourced from.

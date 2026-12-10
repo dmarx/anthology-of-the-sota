@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: seeded from the abstract on 2026-12-10, with §3.3 and Appendix C read to settle the criterion a filed practice names it for; not read in full
+status_note: seeded from the abstract on 2026-12-10; §3.3 and Appendix C skimmed and on record as NOTE-tmphrv4c; not read in full
 title: 'Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy'
 version: 1
 tags:
@@ -21,7 +21,7 @@ implementations: []
 summary: >-
   Ippolito et al. (2022), [ARXIV-2210.17546](https://arxiv.org/abs/2210.17546). Defining memorization as an exact match with training text is too narrow: the authors build a decoding-time filter that blocks all verbatim memorization and show training data still leaks, through lightly modified "style-transfer" prompts and sometimes through the original prompts. They measure approximate memorization alongside exact (BLEU above 0.75 against the true continuation, with edit similarity as a second measure) and report many more approximate than exact matches.
 ---
-<!-- inactive-ok-file: SOTA-tmp4obbl — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: NOTE-tmphrv4c, SOTA-tmp4obbl — Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # LIT-tmprrmtu: Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy
 
@@ -60,4 +60,5 @@ same generations and argued the exact rate understates memorization. The
 Gemma reports that are that practice's evidence cite it for the
 approximate criterion, but use 10% edit distance where this paper used a
 BLEU threshold. `Deferred` because nobody has read it in full here, not on
-merit.
+merit. The skim of its memorization criterion is [NOTE-tmphrv4c](../notes.d/NOTE-tmphrv4c.md)
+(`Skimmed`).

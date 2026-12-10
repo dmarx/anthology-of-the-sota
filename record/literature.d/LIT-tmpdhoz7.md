@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: seeded from the abstract on 2026-12-10, with §IV-A read to settle what two filed practices name it for; not read in full
+status_note: seeded from the abstract on 2026-12-10; §IV-A skimmed and on record as NOTE-tmpty9sw; not read in full
 title: 'Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design'
 version: 1
 tags:
@@ -25,7 +25,7 @@ implementations:
 summary: >-
   Anthony et al. (2025), [ARXIV-2511.17127](https://arxiv.org/abs/2511.17127). Zyphra's report of MoE pretraining entirely on AMD MI300X GPUs with Pollara networking: collective and kernel microbenchmarks, MI300X-aware sizing rules for attention and MLP blocks, the training stack, and a preview of ZAYA1-base (760M active, 8.3B total). Its architecture section introduces the ZAYA1 router (an MLP over a down-projected state mixed with the previous layer's) and residual scaling, both credited with gains that it does not quantify.
 ---
-<!-- inactive-ok-file: SOTA-tmp9np00, SOTA-tmpcc84y — Deferred; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: NOTE-tmpty9sw, SOTA-tmp9np00, SOTA-tmpcc84y — Deferred/Skimmed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpdhoz7: Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design
 
@@ -76,4 +76,5 @@ branch) cites it in its body as the earlier form: here the second scale
 and shift sit on the layer's input before RMSNorm, not on its output, so
 it is not the same instruction, and that practice's `introduced_by` stays
 [LIT-867](LIT-867.md). `Deferred` because nobody has read it in full here, not on merit;
-the architecture claims it makes are unquantified in the parts read.
+the architecture claims it makes are unquantified in the parts read. The
+skim of its architecture section is [NOTE-tmpty9sw](../notes.d/NOTE-tmpty9sw.md) (`Skimmed`).

@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: seeded from the abstract on 2026-12-10, with §5 and Appendix A.2 checked for the logit clipping; not read
+status_note: seeded from the abstract on 2026-12-10, with §5 and Appendix A.2 checked for the logit clipping; not read through, and the skim is on record as NOTE-tmp1v7jo
 title: 'Neural Combinatorial Optimization with Reinforcement Learning'
 version: 1
 tags:
@@ -22,7 +22,7 @@ implementations: []
 summary: >-
   Bello et al. (2016), [ARXIV-1611.09940](https://arxiv.org/abs/1611.09940). A recurrent pointer network, given city coordinates, outputs a distribution over tours and is trained by policy gradient with negative tour length as the reward, either across training graphs or on each test graph alone. The abstract claims close to optimal tours on 2D Euclidean graphs of up to 100 nodes and optimal KnapSack solutions up to 200 items. Its appendix bounds the pointer's logits with C·tanh to aid exploration.
 ---
-<!-- inactive-ok-file: SOTA-tmpjplen — Deferred; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: NOTE-tmp1v7jo, SOTA-tmpjplen — Deferred/Skimmed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpnfmvd: Neural Combinatorial Optimization with Reinforcement Learning
 
@@ -60,3 +60,6 @@ pointer network's output logits, for exploration under RL, where the
 practice caps every attention layer's logits and the language model's
 output logits, so the practice's origin stays [LIT-883](LIT-883.md). `Deferred` because
 nobody has read it here, not on merit.
+
+The sections read while registering it are recorded as [NOTE-tmp1v7jo](../notes.d/NOTE-tmp1v7jo.md), `Skimmed`;
+that is a skim and not a reading a practice can be sourced from.

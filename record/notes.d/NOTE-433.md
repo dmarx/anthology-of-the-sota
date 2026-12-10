@@ -5,7 +5,14 @@ formerly:
 - NOTE-tmp5isgj
 paper: 'LIT-872'
 title: 'Over-Tokenized Transformer: Vocabulary is Generally Worth Scaling'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-10'
+  note: >-
+    Figure 2 rendered from the v2 PDF and read, and §3.3's FSDP comparison
+    checked against Table 6. Added as readings; nothing earlier changed
+    except the Limitations line on uninspected figures.
 date: '2026-12-09'
 summary: >-
   Hashed 2- and 3-gram embeddings summed into the input of an unchanged
@@ -16,7 +23,7 @@ summary: >-
   rests on a synthetic grammar. Read in full at arXiv v2, appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-293 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-293, SOTA-tmphcpwb, SOTA-tmprgiod — Proposed; cited as related work, its status noted where it bears -->
 <!-- inactive-ok-file: SOTA-326, SOTA-471, THEORY-136 — Proposed. The n-gram memory practices and the theory this reading is set against; nothing here depends on their being adopted -->
 
 # NOTE-433: Over-Tokenized Transformer: Vocabulary is Generally Worth Scaling
@@ -78,6 +85,23 @@ of model size.
   3-gram *output* helps the 85M model and hurts the 2.4M one. Hierarchical
   1-, 2-, 3-gram input beats a single 3-gram table at equal parameters
   (Figure 7a). No numbers are given in the text, only curves
+- **Figure 2, read from the rendered page** (added 2026-12-10, plot
+  readings, approximate): left panel, at 2.4M the 3-gram tokenizer ends
+  near 0.67 against 0.71 for 1-gram; at 85M both reach about 1.0, 3-gram
+  sooner. Right panel, the lower dashed curves (labelled in the legend
+  only as 85M; the caption identifies them as the smaller model): 1-gram
+  near 0.71, 3-gram input near 0.86, 3-gram output near 0.54; at 85M all
+  three reach about 1.0, the 3-gram arms sooner. The "3-gram output" arm
+  is a 27-way head predicting the next three characters, only the first
+  kept at inference, so it is closer to multi-token prediction than to a
+  larger natural-language vocabulary
+- **FSDP comparison** (§3.3, checked 2026-12-10): "training an
+  over-encoded model with m = 10⁷ on FSDP reduces throughput by less than
+  5%" with row sharding; "without this optimization, FSDP experiences a
+  25% slowdown and easily runs out of memory" above m = 5×10⁶. The 25%
+  has no model, cluster or table behind it. Table 6's −4.6% and −8.3%
+  compare the sharded table with no table, not with FSDP. The paper calls
+  the scheme tensor parallelism for the embedding layer
 - **Dense** (§4.1, Figure 1): OLMo2 set-up at 151M, 400M and 1B dense
   parameters, 400B tokens (1T for 1B, with Figure 1 read at 400B). OE-1.2M
   and OE-12.8M lower loss at every size. OE-12.8M at 400M is level in
@@ -286,6 +310,11 @@ token-keyed tables at every layer. OE is n-gram-keyed and read once at the
 input. They share only the off-accelerator storage argument, which this
 paper makes in §3.3 and measures with CPU offload in Table 7.
 
+R4 and R5 are filed as practices on 2026-12-10, each `Proposed` and
+unreplicated: [SOTA-tmphcpwb](../practices.d/SOTA-tmphcpwb.md) (do not carry input-side gains to the output
+vocabulary of a small model) and [SOTA-tmprgiod](../practices.d/SOTA-tmprgiod.md) (row-shard the table and
+read it by all-to-all rather than through FSDP).
+
 ## Limitations
 
 - Single runs throughout. The differences between ablation variants are
@@ -303,12 +332,15 @@ paper makes in §3.3 and measures with CPU offload in Table 7.
 - Optimizer settings for the tables are not given. Engram and Qwen both
   train their tables with Adam and no weight decay, unlike the rest of the
   model, so the setting is not obviously neutral
+- The only optimizer setting the paper states is for its synthetic-grammar
+  experiment (Appendix B.2): AdamW, β = (0.9, 0.98), weight decay 0.1 (the
+  text was searched, not read through, on 2026-12-10)
 - Figure 1 reads the 1B models at 400B tokens of a 1T run. The 1B OE
   table size is not printed
 - Tables 3 and 4 are at 50B tokens, where Figure 9 shows larger tables have
   not yet settled
 - The in-house results cannot be reproduced and give no baseline variance
-- Of this note: figures were not inspected. Figure 1's exact losses,
+- Of this note: Figure 2 was rendered and read on 2026-12-10 (above, approximate); the other figures were not inspected. Figure 1's exact losses,
   Figure 5's points and Figures 9–14's curves are recorded only as the
   text describes them
 

@@ -27,6 +27,14 @@ it disagrees with `luria --help` or with the record, this file is wrong.
 - `docs/` is where a reader **browses**. Everything in it is generated — see
   [docs/README.md](docs/README.md). Never edit an assembled page; edit the
   `README.stub` beside the sources and run `luria index`.
+- `.claude/briefs/` holds the briefs delegated workers are given (paper
+  filers, checkers), as versioned templates rendered with the standing
+  instructions of each kind of worker ([ADR-tmpj1gpz](record/decisions.d/ADR-tmpj1gpz.md)). Render one with
+  `python3 src/scripts/briefs/render_brief.py <name> <path>` and point the
+  worker at the file with its parameters; never paraphrase a brief into
+  the invoking message. Fix a brief in the pull request of the run that
+  showed its flaw, and record each run in its `used:` list. See
+  `.claude/briefs/README.md`.
 - `data/` is the pre-migration YAML, frozen. Nothing reads it at build time;
   it is the import's provenance, and keeps
   `src/scripts/migration/to_record.py` re-runnable. See

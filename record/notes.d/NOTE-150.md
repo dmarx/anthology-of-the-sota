@@ -119,8 +119,7 @@ atomically at its end.
   Descent ([LIT-279](../literature.d/LIT-279.md)) — Adopts Hogwild!'s lock-free shared-memory update
   philosophy and extends it to the intra-worker level by applying it layer-
   wise during backpropagation.
-- Asynchronous Stochastic Gradient Descent with Delay Compensation (LIT-
-  tmpv8zim) — Contrasts with DC-ASGD's gradient-compensation approach; PD-
+- Asynchronous Stochastic Gradient Descent with Delay Compensation ([LIT-354](../literature.d/LIT-354.md)) — Contrasts with DC-ASGD's gradient-compensation approach; PD-
   ASGD argues that layer-wise updates reduce staleness enough to make
   compensation unnecessary.
 

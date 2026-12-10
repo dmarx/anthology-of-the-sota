@@ -119,8 +119,7 @@ to achieve 1/k convergence.
 
 **Related.**
 
-- Asynchronous Stochastic Gradient Descent with Delay Compensation (LIT-
-  tmpv8zim) — Builds on Hogwild!-style ASGD and proposes Taylor-expansion
+- Asynchronous Stochastic Gradient Descent with Delay Compensation ([LIT-354](../literature.d/LIT-354.md)) — Builds on Hogwild!-style ASGD and proposes Taylor-expansion
   delay compensation to further reduce the error from stale gradients.
 - Asynchronous stochastic gradient descent with decoupled backpropagation
   and layer-wise updates ([LIT-374](../literature.d/LIT-374.md)) — Cites Hogwild! as foundational

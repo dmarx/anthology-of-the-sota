@@ -126,8 +126,7 @@ equation; scale σ = Δt/P = a n^{-2α} to control fluctuation order.
   NNs (PNAS 2018) — Parallel and complementary mean-field analysis; this
   paper additionally establishes CLT and self-healing scaling, and treats
   low-temperature regime.
-- Sirignano, Spiliopoulos — Mean Field Analysis of Neural Networks (LIT-
-  tmp7pep0) — Contemporaneous mean-field treatment of two-layer NN training.
+- Sirignano, Spiliopoulos — Mean Field Analysis of Neural Networks ([LIT-267](../literature.d/LIT-267.md)) — Contemporaneous mean-field treatment of two-layer NN training.
 - Chizat, Bach — Global convergence of GD for over-parameterized models via
   optimal transport (NeurIPS 2018) — Uses Wasserstein gradient flow
   framework for NN training, same conceptual framework.

@@ -112,8 +112,7 @@ time, justifying the mean-field closure.
 - Consensus Based Sampling ([LIT-262](../literature.d/LIT-262.md)) — CBS is an applied-math
   descendant that exploits the McKean-Vlasov mean-field limit for sampling;
   Sznitman's theory is the mathematical foundation for the N→∞ justification
-- Mean Field Analysis of Neural Networks (Mei, Montanari, Nguyen) (LIT-
-  tmp8li9l) — Applies Sznitman's propagation of chaos framework to prove
+- Mean Field Analysis of Neural Networks (Mei, Montanari, Nguyen) ([LIT-271](../literature.d/LIT-271.md)) — Applies Sznitman's propagation of chaos framework to prove
   that SGD on two-layer neural networks converges to a McKean-Vlasov PDE in
   the infinite-width limit
 - Global convergence of neuron birth-death dynamics (Rotskoff, Vanden-

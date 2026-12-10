@@ -118,8 +118,7 @@ as special cases.
 
 **Builds on.**
 
-- Can Decentralized Algorithms Outperform Centralized Algorithms? (LIT-
-  tmphrzo0) — Subsumes D-PSGD as A(1, W, 0) and provides a unified proof;
+- Can Decentralized Algorithms Outperform Centralized Algorithms? ([LIT-302](../literature.d/LIT-302.md)) — Subsumes D-PSGD as A(1, W, 0) and provides a unified proof;
   recovers the same convergence bound as Lian et al. 2017.
 - Deep learning with Elastic Averaging SGD ([LIT-370](../literature.d/LIT-370.md)) — Subsumes EASGD
   as A(1, W_alpha, 1) and provides the first convergence analysis for EASGD

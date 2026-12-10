@@ -130,8 +130,7 @@ once per H inner steps. Each worker maintains its own separate AdamW state
 
 **Related.**
 
-- Smoothing DiLoCo with Primal Averaging for Faster Training of LLMs (LIT-
-  tmpa847l) — GPA reinterprets single-worker DiLoCo through the lens of
+- Smoothing DiLoCo with Primal Averaging for Faster Training of LLMs ([LIT-276](../literature.d/LIT-276.md)) — GPA reinterprets single-worker DiLoCo through the lens of
   primal averaging and proposes a smoother, more memory-efficient
   alternative.
 

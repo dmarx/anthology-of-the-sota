@@ -133,8 +133,7 @@ is a global minimizer.
 
 - Neural networks as interacting particle systems (Rotskoff-Vanden-Eijnden)
   ([LIT-365](../literature.d/LIT-365.md)) — Concurrent mean-field analysis of two-layer NNs.
-- Mean field analysis of neural networks (Sirignano-Spiliopoulos) (LIT-
-  tmp7pep0) — Concurrent mean-field analysis with different focus on SGD
+- Mean field analysis of neural networks (Sirignano-Spiliopoulos) ([LIT-267](../literature.d/LIT-267.md)) — Concurrent mean-field analysis with different focus on SGD
   convergence to PDE limit.
 
 ## Recommendations

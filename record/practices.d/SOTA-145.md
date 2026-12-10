@@ -41,6 +41,7 @@ history:
     and consensus are unchanged.
 tags:
 - adaptation-and-tuning
+- reinforcement-learning
 date: '2026-09-07'
 source:
 # The practice's case is that four works which run or rework GRPO all keep
@@ -66,7 +67,10 @@ corrected_by:
 compared_against:
 - SOTA-154
 - SOTA-212
+extended_by:
+- SOTA-tmpklbq2
 ---
+<!-- inactive-ok-file: SOTA-tmpklbq2 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-145: Estimate the RL baseline from a group of samples for the same prompt instead of training a critic
 
@@ -155,6 +159,11 @@ above, which is about what works that *run or rework GRPO* keep; it is
 evidence about whether to be in that family at all, at 8B and below and on
 two tasks. The practice stands, and the assumption underneath it is now a
 named rival with a promotion condition rather than an assumption.
+
+It does not say how to schedule groups when rollouts run asynchronously.
+Because a group is the unit the baseline needs, a prompt is dispatched
+whole, and [SOTA-tmpklbq2](SOTA-tmpklbq2.md) extends this practice with when to dispatch the
+next one: each time a group's worth of samples has completed.
 
 <!-- inactive-ok-block: SOTA-212 — Proposed, named as the rival compared directly against this practice -->
 The second rival ran its comparison against this practice directly. RandOpt

@@ -55,9 +55,12 @@ explained_by:
 - THEORY-024
 - THEORY-033
 - THEORY-099
+extended_by:
+- SOTA-tmp32kcl
+- SOTA-tmpwisjz
 ---
 
-<!-- inactive-ok-file: THEORY-099 — Proposed, filed in this same
+<!-- inactive-ok-file: SOTA-tmp32kcl, SOTA-tmpwisjz, THEORY-099 — Proposed, filed in this same
      contribution as the account under this practice's newly recorded scope
      finding. The practice declares explained_by on it, so the citation is the
      relation; the recommendation stands without the account, and the section
@@ -164,6 +167,12 @@ a reason to run a hybrid — it is an answer to what you are buying.
 It does bear on cost. If a deployment cannot afford Muon everywhere, the
 ablation says where to spend it first; that is a claim from one group at small
 scale with a 0.7B check, and is not yet a practice.
+
+Two later practices change this recipe at its edges, each on a model
+report's word rather than a number: [SOTA-tmpwisjz](SOTA-tmpwisjz.md) orthogonalizes the
+attention projections one head at a time, and [SOTA-tmp32kcl](SOTA-tmp32kcl.md) replaces the
+AdamW exception for the embedding, output head and n-gram tables with a
+Sinkhorn-balanced momentum update that keeps one buffer instead of two.
 
 ## Known implementations
 

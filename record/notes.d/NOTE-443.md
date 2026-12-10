@@ -150,6 +150,37 @@ expression of that bet.
   the strongest observed configurations of each, as the paper says
 - **Sandbox density** (§5.1.3): sub-NUMA partitioning raises live containers
   per node from about 1,000 to more than 2,500
+- **Added 2026-12-10 from a second reading** of §2.3.2, §2.5 with
+  Algorithm 1, §3.2, §4.2.2, §5.2 and §6, done while filing practices from
+  this paper. The other sections were not re-read.
+  - **Sinkhorn-balanced update** (Algorithm 1): Nesterov momentum. Rows
+    whose norm is at most τ = 10⁻³ of the mean row norm are zeroed. Then
+    rows and columns are ℓ2-normalized in turn, K = 11 times (odd, so the
+    last step is a row step), and the result is scaled by √n for unit row
+    RMS. The learning rate is scaled by γ = 0.18 and the momentum is
+    Muon's (0.95). No weight decay. The paper's stated reason is optimizer
+    memory for the Engram tables. It leaves comparison with Adafactor and
+    Adam-mini "as a future direction"
+  - **Head-wise Muon scope is inconsistent**: §2.5 says Query weights are
+    split by head, and the configuration paragraph says "Query and Key
+    weights"
+  - **Bounded replay** (§3.2.1–3.2.2): an exact decoder rebuild needs the
+    last L/2 × n_win prompt tokens. Decoder replay is said to nearly halve
+    total prefill. Because the replayed state is approximate, suffix KV
+    depends on the cache-hit position
+  - **Rollout dispatch** (§5.2.1–5.2.2): batch-level top-up "caused severe
+    oscillations in training metrics", and prompt-level dispatch "stalled
+    easily on long-tail samples". Sample-level dispatch sends the next
+    prompt once a GRPO group's worth of samples has completed. Length bias
+    is handled by per-dataset concurrency caps and by discarding early
+    short returns. Staleness is handled by a bound on the off-policy ratio
+    and a loss mask on stale tokens. No numbers for any of it
+  - **Hierarchical Sparse Indexer** (§2.3.2): the first Full layer
+    max-pools its token scores per block of 8 positions and keeps 2,048
+    blocks. Later Reindex layers score only that pool. It was introduced in
+    post-training and applied identically in training and inference.
+    Unlike HISA, which scores pooled block representations within a layer,
+    the pool here is built from a shallower layer's scores
 
 ## Claims
 
@@ -199,6 +230,10 @@ shared cache. YOIO (Sun et al., 2026) and HySparse (Gao et al., 2026) are
 not in the record. Nor are DSpark (Cheng et al., 2026a, arXiv 2607.05147),
 SinkGD (Scetbon et al., 2025) and HISA (Xu et al., 2026b), the source of
 the block-level indexer pruning.
+Asynchronous rollouts (§5.2) are credited to GLM-5 and Kimi K2.5 (arXiv
+2602.02276), neither in the record. Head-wise Muon is credited to GLM-5
+and Kimi K3. Kimi K3 is in the record as [LIT-131](../literature.d/LIT-131.md), whose §2.5 "Per-Head
+Muon" this note's R5 did not connect.
 
 ## Recommendations
 

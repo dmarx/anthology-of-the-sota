@@ -32,6 +32,7 @@ summary: >-
   Their 16M-latent GPT-4 SAE scores 98.2% on it, and equals a GPT-4 trained
   on 10% of the compute.
 ---
+<!-- inactive-ok-file: SOTA-tmpj7z8l, SOTA-tmpphisn — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-342: Report a sparse autoencoder's fidelity as downstream loss in compute-equivalent terms, not as fraction of loss recovered against zero ablation
 
@@ -53,7 +54,7 @@ Gao et al. (2024), [LIT-571](../literature.d/LIT-571.md), §4.1 and footnote 11.
   fraction of the subject model's pretraining compute that reaches the same
   loss (10% for its best GPT-4 SAE). A smaller model from the same family,
   or a mean-ablation baseline, serves the same purpose where no
-  compute-loss curve is available
+  compute-loss curve is available. A mean-ablation baseline is a choice of distribution, so name it: [LIT-tmpoviwl](../literature.d/LIT-tmpoviwl.md) takes the mean per template over sentences with three unrelated names, not over the task's own sentences, because the task mean still carries the information being ablated (§2.1).
 
 The critique and the replacement are both Gao et al.'s, [LIT-571](../literature.d/LIT-571.md), which
 proposed the compute-equivalent framing. Their 16M-latent SAE on GPT-4
@@ -69,3 +70,10 @@ gap (Figure 5a), which is the case for measuring downstream at all.
   model, which outside labs rarely have
 - **Fidelity is not usefulness.** A faithful SAE can still fail to help on
   a task ([LIT-568](../literature.d/LIT-568.md))
+- **The same rule holds for any change at the final state.** [SOTA-tmpphisn](SOTA-tmpphisn.md)
+  makes the same move beyond SAEs: [LIT-tmpqo55l](../literature.d/LIT-tmpqo55l.md) found changes along the
+  unembedding's smallest singular directions move the logits 0.1–0.3× as
+  far as random changes of equal length and the prediction several times
+  as much, so a distance can rank a damaging change below harmless ones
+
+- **Scoring circuits is the same question one level down.** [SOTA-tmpj7z8l](SOTA-tmpj7z8l.md) asks that a circuit's knockouts replace components with their mean over a named distribution rather than with zero, for the reason given here: zero is not a neutral value for a dense component.

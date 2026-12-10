@@ -43,6 +43,7 @@ history:
     recommendation is unchanged.
 tags:
 - adaptation-and-tuning
+- reinforcement-learning
 date: '2026-09-05'
 source:
 # The body says Olmo 3 "remains the source because it is the open,

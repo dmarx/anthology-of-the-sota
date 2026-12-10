@@ -33,9 +33,11 @@ summary: >-
   **6.0** points to one model and **3.1** to the other, so running the same
   procedure on both is not enough — the ordering is a property of the
   procedure you chose to report.
+extended_by:
+- SOTA-tmpwldmw
 ---
 
-<!-- inactive-ok-file: SOTA-309 — Proposed, and named only as one item in
+<!-- inactive-ok-file: SOTA-309, SOTA-tmpwldmw — Proposed, and named only as one item in
      the tally of five measurement-sensitivity practices this document
      declines to join. Citing a practice in order to say the count does NOT
      extend to it is not citing it as settled. -->
@@ -127,6 +129,12 @@ whose ordering depends on it.
 how large the effect is for best-of-`n`, verifier reranking, or tool use,
 though the mechanism gives no reason to expect it smaller.
 
+**Prompt format is a third axis.** Gemma 2 ([LIT-883](../literature.d/LIT-883.md), Table 11) reports the
+standard deviation of MMLU over 12 combinations of formatting and evaluation:
+0.7 to 2.1 points for Gemma models and 6.9 for Mistral 7B. One table from one
+lab, with no single-format orderings shown, but a spread of that size is
+larger than many margins reported between models of similar size.
+
 **The disclosure was complete.** Unlike every other measurement-sensitivity
 practice in this record — [SOTA-305](SOTA-305.md), [SOTA-307](SOTA-307.md), [SOTA-308](SOTA-308.md),
 [SOTA-309](SOTA-309.md), [SOTA-312](SOTA-312.md) — the source here states the protocol on every
@@ -134,6 +142,11 @@ row and publishes the full sweep. The failure is not concealment but which row
 reached the abstract, which is [DP-010](../../docs/design-principles.md#dp-10) and not the shape the others
 share. Five of those and this one is a count, not a principle —
 [DP-009](../../docs/design-principles.md#dp-9).
+
+**Checkpoint treatment is the training-side analogue.** [SOTA-tmpwldmw](SOTA-tmpwldmw.md)
+carries this rule to scoring one model as a checkpoint average and its
+baselines as released, using [LIT-684](../literature.d/LIT-684.md)'s measurement of how far an average
+moves a score.
 
 ## Known implementations
 

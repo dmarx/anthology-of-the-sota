@@ -51,6 +51,7 @@ summary: >-
   not accuracy, and the cost advantage is argued from complexity, not
   measured against a baseline.
 ---
+<!-- inactive-ok-file: SOTA-tmpvu8ii — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-436: Route a very large or non-grid input through cross-attention into a small learned latent array, so that depth no longer scales with input size
 
@@ -163,6 +164,8 @@ lands at ResNet-50's level rather than above it. It is consistent with
 that scale, not profitable. What the Perceiver adds is a reason to remove the
 prior that [SOTA-358](SOTA-358.md) does not consider: an input with no grid, or several
 inputs with different grids, where there is no prior to keep.
+
+[SOTA-tmpvu8ii](SOTA-tmpvu8ii.md) is the opposite answer for images and audio: no encoder and no latent, every raw patch in the backbone's sequence, so the image-token budget sets the cost and, in its one model, the document-reading quality.
 
 ## Known implementations
 

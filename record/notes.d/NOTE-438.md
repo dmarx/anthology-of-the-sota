@@ -18,7 +18,7 @@ summary: >-
   at arXiv v1, appendices included.
 ---
 
-<!-- inactive-ok-file: SOTA-146 — Proposed, named as a practice this paper bears on -->
+<!-- inactive-ok-file: SOTA-146, SOTA-tmp9np00 — Proposed, named as a practice this paper bears on -->
 <!-- inactive-ok-file: SOTA-148 — Proposed, named as a practice this paper bears on -->
 <!-- inactive-ok-file: SOTA-152 — Proposed, named as a practice this paper bears on -->
 # NOTE-438: ZAYA1-8B Technical Report
@@ -78,7 +78,14 @@ and not shown.
 ## Key results
 
 - **Architecture** (§II): no measured result in the report. The 1.8B
-  router-entropy plot (Figure 4) has no number in its caption or text
+  router-entropy plot (Figure 4) has no number in its caption or text.
+  Rendered (page 5, added 2026-12-10 while filing [SOTA-tmp9np00](../practices.d/SOTA-tmp9np00.md)), it holds
+  two curves over the first 1,000 steps, Linear and MLP + EDA, with shaded
+  bands the caption does not explain. Read off the plot, approximate: the
+  linear router falls to a normalized load entropy of about 0.1 within 50
+  steps, recovers to about 0.95 by step 400 and reaches the 0.99 threshold
+  near step 1,000; the MLP router dips to about 0.65 and crosses 0.99 by
+  about step 300. Both end balanced. It measures balancing speed, not loss
 - **Expert overlap** (Appendix D, Table XV): mean within-layer overlap of
   the top-128 singular subspaces of expert weights. Random baseline
   d/D = 0.0625. First projection: ZAYA1-8B 0.0904 ± 0.0244 (1.45×),
@@ -123,7 +130,7 @@ and not shown.
 
 | id | claim | strength | support |
 |---|---|---|---|
-| C1 | The MLP router with EDA improves MoE quality and balancing over a linear router, and is a better use of marginal parameters than experts or attention | weak | §II-A2: "parameter-matched ablations show". No sizes, tokens or losses. Figure 4 is one entropy curve at 1.8B |
+| C1 | The MLP router with EDA improves MoE quality and balancing over a linear router, and is a better use of marginal parameters than experts or attention | weak | §II-A2: "parameter-matched ablations show". No sizes, tokens or losses. Figure 4 plots load entropy for a linear and an MLP+EDA router over the first 1,000 steps at 1.8B; it shows faster balancing, not quality |
 | C2 | With this router, top-1 beats higher top-k at matched FLOPs | weak | §II-A2: one sentence, "FLOP-matched experiments also favored top-1". No numbers |
 | C3 | With this router, a shared expert is unnecessary | unsupported | §II-A2: "make a residual expert unnecessary". No arm with a shared expert is described |
 | C4 | 16 experts at expansion factor 2 "improved performance at fixed parameter count" | weak | §II-A2: stated, with no alternative configuration named |
@@ -344,8 +351,8 @@ record: Ma et al. for R1, the min-p paper for R3.
   work) and none against majority voting
 - The RL recipe changes many things at once relative to standard GRPO,
   and Table IX measures them together
-- Of this note: the figures were not inspected, so Figure 4's router
-  entropy, Figure 6's scatter plots, Figure 9's token curves, Figure 11's
+- Of this note: the figures were not inspected (except Figure 4, rendered
+  later and recorded under Key results), so Figure 6's scatter plots, Figure 9's token curves, Figure 11's
   Qwen comparison and Figure 13's per-quartile overlaps are recorded only
   as the text describes them
 

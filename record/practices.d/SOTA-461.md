@@ -36,6 +36,7 @@ summary: >-
   dictionary with the Hungarian algorithm and report whether that latent is
   shared.
 ---
+<!-- inactive-ok-file: SOTA-tmpi6294 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-461: Before resting a claim on a particular sparse-autoencoder latent, train a second seed and check that the latent recurs
 
@@ -92,3 +93,5 @@ explanations as good as those of shared latents.
 - **This is unvalidated downstream.** Nobody has yet shown that a finding
   on an orphan latent fails to replicate more often. That test is what
   `promote_when` asks for
+
+Circuits over SAE features ([SOTA-tmpi6294](SOTA-tmpi6294.md)) are the commonest place a claim rests on named latents. [LIT-tmpbjetx](../literature.d/LIT-tmpbjetx.md)'s circuits use one SAE per site.

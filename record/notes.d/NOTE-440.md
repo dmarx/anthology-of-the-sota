@@ -190,7 +190,7 @@ that principle costs P3. Myth #1 is a counterexample to the compensation
 Delétang et al. expected between fewer symbols and a larger alphabet.
 Paloma had already said byte normalization only partly corrects for
 vocabulary. The paper quotes eight sources calling BPB tokenizer-agnostic,
-among them the Pile ([LIT-426](../literature.d/LIT-426.md)), BLT ([ARXIV-2412.09871](https://arxiv.org/abs/2412.09871)), SuperBPE
+among them the Pile ([LIT-426](../literature.d/LIT-426.md)), BLT ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md)), SuperBPE
 ([ARXIV-2503.13423](https://arxiv.org/abs/2503.13423)) and Limisiewicz et al. ([ARXIV-2605.01188](https://arxiv.org/abs/2605.01188)). It lists the
 H-Net paper ([LIT-679](../literature.d/LIT-679.md)) among the byte-level models compared with subword
 baselines in bits per byte. The decomposition of Eq. 6 continues the

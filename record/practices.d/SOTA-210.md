@@ -37,6 +37,7 @@ history:
 tags:
 - analysis-and-evaluation
 - adaptation-and-tuning
+- reinforcement-learning
 date: '2026-09-15'
 source:
 # Two independent groups, and the order matters: LIT-230 is the
@@ -56,6 +57,7 @@ summary: >-
   A post-training result reported at pass@1 alone cannot distinguish a model
   that learned something from one that stopped trying anything else.
 ---
+<!-- inactive-ok-file: SOTA-tmp5617a, SOTA-tmpbng4l — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-210: Report pass@k as well as pass@1 after post-training: reinforcement learning raises one and lowers the other
 
@@ -151,9 +153,18 @@ every one of those has a selection step. **Coverage you cannot select from is
 not coverage you can spend**, so `pass@k` overstates what post-training took
 away as well as what it left.
 
+[LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md) measures the size of the gap where selection is real: on MATH
+with Llama-3-8B, coverage at 10,000 samples is 98.44% and the best of
+majority voting and an off-the-shelf reward model reaches 41.41%, flat from
+about 100 samples. Its own SWE-bench headline is the unbounded metric —
+pass@250 under the benchmark's grading tests (56%) against a system that
+submitted one patch per issue (43%).
+
 Where the deployment has a submission or verification budget, report `n@k` at
 that budget beside `pass@k`. The gap between them is the part of the problem
 that is yours rather than the model's.
+
+Where the selector is an exact checker the deployment has, the bound is attained, and [SOTA-tmpbng4l](SOTA-tmpbng4l.md) is the practice of spending compute there.
 
 ## A note on the benchmark this metric came with
 
@@ -165,6 +176,8 @@ is about the benchmark rather than the metric, and it is recorded in
 because this practice sends a reader to that benchmark for the estimator, and
 a reader arriving at `pass@k` should know what a "pass" was measured to be
 worth.
+
+How to find out before trusting a suite, by running it on known-correct solutions and hand-checking passes, is [SOTA-tmp5617a](SOTA-tmp5617a.md).
 
 ## What this does not say
 

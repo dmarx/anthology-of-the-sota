@@ -139,6 +139,13 @@ batch size and sequence length together between phases and re-warms the
 optimizer at the transition. That re-warmup is tuned, and decreasing the batch
 between phases is reported as an instability risk.
 
+**A curvature preconditioner shows the same shape from the other side.**
+K-FAC ([LIT-tmp5wimr](../literature.d/LIT-tmp5wimr.md), Figure 9) measured per-iteration progress against batch
+size, 2,000 to 6,000, on one MNIST deep autoencoder: K-FAC with momentum
+gained superlinearly with batch size, where the Nesterov SGD baseline barely
+moved. The paper pairs it with an exponentially growing batch for that
+reason. Training error only, read off curves.
+
 ## Known implementations
 
 None recorded. The BERT and ResNet-50 runs above are [LIT-265](../literature.d/LIT-265.md)'s own experiments

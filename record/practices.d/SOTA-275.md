@@ -33,7 +33,10 @@ summary: >-
   Zheng et al. (2026), [LIT-462](../literature.d/LIT-462.md) — Depth-muP's `α = Θ(1/√L)` is
   the rule for a one-transformation residual branch. Attention and FFN
   branches hold more than one, so Transformers need CompleteP's
-  `α = Θ(1/L)`, and the looser rule measurably fails to transfer on them.
+  `α = Θ(1/L)`, and the looser rule measurably fails to transfer on them in
+  LIT-462's GPT-2-style sweeps. It is not a general Transformer failure:
+  Depth-µP's own Megatron sweep (LIT-tmpskozh) transferred the end-of-run
+  optimum, and on ViTs to depth 60 it transferred (LIT-tmpre8ky).
 explained_by:
 - THEORY-037
 ---
@@ -98,9 +101,21 @@ derivation.
   absorbing some of what the parameterization is for.
 - **Only one side of the prediction is tested.** The claim is that branch
   depth is the index. What is shown is `k ≥ 2` beating `k = 1` on
-  Transformers. Nobody has shown `k = 1` beating `k ≥ 2` on a
-  one-transformation architecture, which is what would make this a rule
-  rather than a preference for the tighter option.
+  Transformers. The other side has one measurement, from Depth-µP's own
+  authors: on one-layer residual MLPs on CIFAR-10 (width 256, Adam, five
+  seeds, training loss), [LIT-tmpskozh](../literature.d/LIT-tmpskozh.md)'s 1/√L rule holds the optimal learning
+  rate, and a 1/L multiplier without learning-rate scaling shifts it with
+  depth and trains worse. That is `k = 1` beating `k ≥ 2` on a
+  one-transformation architecture, at small scale and by the rule's
+  proponents. On review it was judged not to change this document's
+  standing, and `promote_when` stands as written.
+- **The `k = 1` rule is also a learning-rate rule.** Under Adam, Depth-µP
+  scales the hidden learning rate by 1/√L as well as the branch
+  ([LIT-tmpskozh](../literature.d/LIT-tmpskozh.md), Table 1); the multiplier alone shifts the optimum.
+- **The Transformer failure is one setup's.** [LIT-tmpskozh](../literature.d/LIT-tmpskozh.md)'s Megatron sweep
+  (8–128 layers, about 4B tokens) found the 1/√L rule transferring the
+  end-of-run optimum but not the mid-run one, and its authors call it
+  brittle. [LIT-tmpre8ky](../literature.d/LIT-tmpre8ky.md) ran it on ViTs to depth 60 and it transferred.
 - **Branch depth must be well defined.** An architecture with parallel
   attention and FFN, or with different branch depths at different blocks, is
   not covered.

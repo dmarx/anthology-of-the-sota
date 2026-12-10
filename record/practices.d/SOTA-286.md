@@ -79,8 +79,8 @@ trained network at random within the KL ball.
 
 Sample directions from the anchor, binary-search the radius at which KL
 crosses the cutoff, and aggregate into a log-volume estimate by importance
-sampling. Precondition with **Adam's second moment**, or K-FAC, or HesScale —
-all three work and work similarly, and the second moment is already sitting in
+sampling. Precondition with **Adam's second moment**, or the Hessian diagonal
+(HesScale to approximate it) — all three work and work similarly, and the second moment is already sitting in
 your optimizer state.
 
 Do **not** reach for the full Hessian of the KL. The Fisher matrix is the

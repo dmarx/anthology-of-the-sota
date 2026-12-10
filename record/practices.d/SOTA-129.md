@@ -17,6 +17,7 @@ history:
     is unchanged.
 tags:
 - adaptation-and-tuning
+- reinforcement-learning
 date: '2026-09-05'
 source:
 # Olmo 3 is the open statement of the recipe, LIT-172 is where the RLVR stage
@@ -38,6 +39,7 @@ summary: >-
 compared_against:
 - SOTA-130
 ---
+<!-- inactive-ok-file: LIT-tmpezmjw, SOTA-tmpga53t — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-129: Build a reasoning model in three stages: pretrain on general data, SFT on reasoning traces, then RL with verifiable rewards
 
@@ -81,5 +83,9 @@ separate set of hyperparameters, and the RL stage is the sensitive one.
   from scratch on the reasoning or SFT mixture and keep only the RL stage.
   [LIT-119](../literature.d/LIT-119.md) shows it beating this recipe at 90M and 0.6B; the same source
   says it should not hold at 100B.
+- **Reasoning data in every phase** ([SOTA-tmpga53t](SOTA-tmpga53t.md)): long chain-of-thought
+  traces mixed into pretraining and made most of midtraining, as ZAYA1-8B
+  ([LIT-867](../literature.d/LIT-867.md)) does after Front-Loading Reasoning ([LIT-tmpezmjw](../literature.d/LIT-tmpezmjw.md)), filed
+  `Deferred` because nothing compares it with this recipe.
 - **Collapse all three**: [LIT-119](../literature.d/LIT-119.md) lists merging the RL phase into
   pretraining as future work. Nothing in the record does it yet.

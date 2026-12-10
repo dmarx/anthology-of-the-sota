@@ -21,6 +21,7 @@ introduced_by:
 summary: >-
   Kingma et al. (2014), [LIT-001](../literature.d/LIT-001.md) — [ARXIV-1412.6980](https://arxiv.org/abs/1412.6980).
 ---
+<!-- inactive-ok-file: SOTA-tmpbo2xe — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-002: Common hyperparameters: β₁=0.9, β₂=0.999, ε=1e-8
 
@@ -71,3 +72,5 @@ These are defaults from [LIT-001](../literature.d/LIT-001.md)'s experiments on p
 what the record otherwise concerns itself with. They have held remarkably
 well, which is a fact worth stating, and it is not the same as their having
 been re-derived at scale.
+
+AdaGrad's δ, the same kind of floor in an optimizer whose accumulator never forgets, comes with the opposite advice — small or zero — and is filed, unmeasured, as [SOTA-tmpbo2xe](SOTA-tmpbo2xe.md).

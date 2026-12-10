@@ -59,6 +59,7 @@ history:
     The recommendation and the consensus axis are unchanged.
 tags:
 - adaptation-and-tuning
+- reinforcement-learning
 date: '2026-09-07'
 source:
 # LIT-211 ran the comparison itself against both PPO and GRPO, which is what

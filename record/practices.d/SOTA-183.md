@@ -7,6 +7,7 @@ title: 'Generate the harmlessness preference labels with the model itself, again
 version: 1
 tags:
 - data-pipeline
+- reinforcement-learning
 consensus: emerging
 date: '2026-09-08'
 source:

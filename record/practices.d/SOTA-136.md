@@ -116,6 +116,14 @@ stands unmet by the one report that looked most likely to meet it — which is
 a thing to say out loud, because a reader who knows V4 ships mHC at 1.6T
 will otherwise assume the question was settled by shipping.
 
+DeepSeek-V4.1-Flash ([LIT-877](../literature.d/LIT-877.md)) ships mHC again, at 552B backbone parameters
+with four streams and 20 Sinkhorn-Knopp iterations, in a Single-Pass variant
+that applies the previous block's input-mixing coefficients so the residual
+can be read once (§2.4.1). The halving of activation memory traffic is
+counted, (4n + 4)d against (2n + 2)d; the quality cost is "negligible
+performance degradation", stated without a number; and it too measures no
+stream statistic.
+
 ## Construct the constraint, do not approximate it
 
 Yang (2026), [LIT-513](../literature.d/LIT-513.md) — read as [NOTE-258](../notes.d/NOTE-258.md) — shows the

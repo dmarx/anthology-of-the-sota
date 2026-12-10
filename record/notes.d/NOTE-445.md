@@ -16,7 +16,7 @@ summary: >-
   inspected.
 ---
 
-<!-- inactive-ok-file: SOTA-477, SOTA-340 — Proposed. The first is filed from this reading; the second is named as the practice this paper adds an offloading condition to -->
+<!-- inactive-ok-file: SOTA-340, SOTA-477, SOTA-tmppcojc — Proposed. The first is filed from this reading; the second is named as the practice this paper adds an offloading condition to -->
 
 # NOTE-445: FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU
 
@@ -97,7 +97,19 @@ given up deliberately: the best OPT-175B block takes 11,916 s.
   0.49 with the OS page cache disabled, 0.30 on a 0.5 GB/s persistent disk.
   30B never touches the disk
 - **Four GPUs** (Table 3, pipeline parallel): 175B generation 2.33,
-  decoding 3.86 against 0.83 on one GPU; DeepSpeed on four 0.05
+  decoding 3.86 against 0.83 on one GPU; DeepSpeed on four 0.05. In full
+  (prompt 512, 32 output tokens, one T4 per machine), generation 25.26 →
+  201.12, 7.32 → 23.61 and 0.69 → 2.33 for 6.7B, 30B and 175B; decoding
+  38.28 → 764.65, 11.52 → 48.94 and 0.83 → 3.86. DeepSpeed (4), ZeRO data
+  parallel with the cache on the GPU: 50.00, 6.40, 0.05. By the record's
+  arithmetic, generation scales 8.0×, 3.2× and 3.4×, decoding 20.0×, 4.25×
+  and 4.65×. §4.4 partitions the layers equally and reuses the one-GPU
+  policy search per stage, choosing pipeline over tensor parallelism for its
+  low communication cost. The data-parallel alternative (four independent
+  copies) is called linear and not run, so against it the pipeline loses on
+  generation at 30B and 175B. The interconnect and per-stage policies are
+  not given (checked against the extracted text, 2026-12-10, while filing
+  [SOTA-tmppcojc](../practices.d/SOTA-tmppcojc.md))
 - **Other hardware** (Table 12, RTX 3090, 125 GB DRAM): 175B FlexGen 0.384,
   4-bit 1.114, Accelerate 0.026, DeepSpeed 0.019. 6.7B 4-bit 120.2
   against 233.8 uncompressed

@@ -176,8 +176,7 @@ dimensions.
 - Neural networks as interacting particle systems (Rotskoff & Vanden-
   Eijnden) ([LIT-365](../literature.d/LIT-365.md)) — Closely related contemporaneous mean-field
   analysis of two-layer nets.
-- Mean field analysis of neural networks (Sirignano & Spiliopoulos) (LIT-
-  tmp7pep0) — Contemporaneous mean-field PDE limit derivation for neural
+- Mean field analysis of neural networks (Sirignano & Spiliopoulos) ([LIT-267](../literature.d/LIT-267.md)) — Contemporaneous mean-field PDE limit derivation for neural
   network training.
 
 ## Recommendations

@@ -19,6 +19,7 @@ extended_by:
 - SOTA-118
 - SOTA-119
 ---
+<!-- inactive-ok-file: SOTA-tmprgiod — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-116: Use FSDP over DDP when model size exceeds single GPU memory
 
@@ -58,3 +59,5 @@ So the recommendation is a threshold rather than a preference, and the
 threshold is about *memory*, not model size in parameters: activations at
 long context can put a model that nominally fits over the edge, and the same
 model at short context back under it.
+
+One exception has a measurement: a very large input embedding table read a few rows per token is better row-sharded across data-parallel ranks and read by all-to-all than gathered by FSDP ([SOTA-tmprgiod](SOTA-tmprgiod.md), from [LIT-872](../literature.d/LIT-872.md)'s 4.6% overhead against a stated 25% FSDP slowdown).

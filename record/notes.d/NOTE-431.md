@@ -5,7 +5,15 @@ formerly:
 - NOTE-tmp3okgn
 paper: LIT-869
 title: 'Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-10'
+  note: >-
+    Figure 5 rendered from the v2 PDF and read; Table 2's three Engram
+    checkpoints and §2.5's training sharding checked. Added as readings
+    marked approximate; nothing earlier changed except the Limitations
+    line saying the figures were not inspected.
 date: '2026-12-09'
 summary: >-
   Engram: hashed 2/3-gram tables gated by the hidden state, on an mHC MoE.
@@ -16,7 +24,7 @@ summary: >-
   "MMLU +3.4" is the MMLU-Redux margin; MMLU is +3.0.
 ---
 
-<!-- inactive-ok-file: SOTA-326, SOTA-471, THEORY-136 — Proposed. Named in Bearing on the record as the practice this reading contests and the two it files -->
+<!-- inactive-ok-file: SOTA-326, SOTA-471, SOTA-tmp8bk59, SOTA-tmpifitm, SOTA-tmps97y0, THEORY-136 — Proposed. Named in Bearing on the record as the practice this reading contests and the two it files -->
 
 # NOTE-431: Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models
 
@@ -90,10 +98,36 @@ model holds some of each.
   tokenizer compression gives the largest regressions. Removing the
   convolution is marginal. Adding 4-grams at the same budget is slightly
   worse
+- **Component ablation, read from the rendered Figure 5** (added
+  2026-12-10, plot readings, approximate): the ablations are relative to
+  the **two-module reference** (layers 2 and 6, 1.768), not to the single
+  layer-2 table. Without per-branch gating about 1.775, without tokenizer
+  compression about 1.774, without the context gate about 1.773, with
+  4-grams about 1.770, without the convolution about 1.769. Against the
+  no-table 1.808, each removal costs an eighth to a seventh of the
+  table's gain at most. The single-layer sweep reads about 1.773 at layer
+  1, 1.770 at 2, then rising to about 1.783 at layer 11. The text prints
+  only 1.808, 1.770 and 1.768. What replaces the gate in "w/o gating" is
+  not stated
+- **Long-context checkpoint trend** (Table 2, checked 2026-12-10): across
+  Engram-27B at 41k, 46k and 50k steps (loss 1.66, 1.63, 1.62), LongPPL
+  improves on all four sets and RULER MK, MV, MQ and VT rise, but
+  single-needle NIAH (99.6, 97.6, 99.3), FWE (99.6, 98.6, 99.3) and QA
+  (44.0, 37.5, 40.5) do not. §5.2's "improves monotonically" holds for
+  perplexity and four of eight RULER categories. The matched-loss and
+  matched-step comparisons with MoE-27B reach the same verdict
+- **Training-time sharding** (§2.5, checked 2026-12-10): tables are sharded
+  across GPUs and active rows gathered by All-to-All. No training
+  throughput is reported
 - **Ablation at inference** (§6.3): zeroing the table keeps 29–44% of
   factual-QA scores and 81–93% of reading-comprehension scores
 - **Throughput** (§6.4, Table 4): 100B table in host DRAM at block 2,
   dense 4B 9,031.62 → 8,858.28 tok/s, dense 8B 6,315.52 → 6,140.02 tok/s
+- **Training configuration** (Table 5, §4.1; added 2026-12-10 from a
+  reading of those two passages only): base learning rate 4e-4 with step
+  decay, weight decay 0.1, 50,000 steps at batch 1,280 × 4,096, backbone on
+  Muon, token embedding on Adam. The Engram table alone has a 5× learning
+  rate and weight decay 0.0, and its convolution is zero-initialized
 
 ## Claims
 
@@ -160,7 +194,10 @@ split this paper calls better is within single-run noise. R3's
 normalization half is recorded on [SOTA-326](../practices.d/SOTA-326.md) as a disagreement between the
 two papers. R4 is recorded on [SOTA-326](../practices.d/SOTA-326.md) as the origin of the optimizer split
 it describes, still unexplained. C7 is filed as [THEORY-136](../theory.d/THEORY-136.md),
-`Proposed`.
+`Proposed`. R3 is filed as two practices, each
+`Proposed` on the Figure 5 readings above: [SOTA-tmpifitm](../practices.d/SOTA-tmpifitm.md) (the gate) and
+[SOTA-tmp8bk59](../practices.d/SOTA-tmp8bk59.md) (the normalization, contested by [LIT-152](../literature.d/LIT-152.md)). C11 is filed as
+[SOTA-tmps97y0](../practices.d/SOTA-tmps97y0.md).
 
 ## Limitations
 
@@ -175,8 +212,9 @@ it describes, still unexplained. C7 is filed as [THEORY-136](../theory.d/THEORY-
 - The effective-depth evidence probes named-entity tokens, the case a
   lookup table is built for. A general depth claim would need other tokens
 - The tokenizer-compression ablation is loss-only at 3B
-- Of this note: figures were not inspected, so the U-shape's width, the
-  layer-sweep curve and the per-benchmark ablation bars are recorded only
+- Of this note: Figure 5 was rendered and read on 2026-12-10 (readings
+  above, approximate). The other figures were not inspected, so the
+  U-shape's width and the per-benchmark ablation bars are recorded only
   as the text describes them
 
 ## Open questions

@@ -93,7 +93,8 @@ induced by the RMS–RMS operator norm. The paper's own framing is that these
 are "important and seemingly disparate" methods, one aimed at scalable
 training and the other at fast training.
 
-The record recommends both, in `SOTA-143` and `SOTA-168`, filed from different
+The record recommends muP in `SOTA-143`, and in `SOTA-168` recommends SOAP,
+which runs Adam in Shampoo's eigenbasis, in place of Shampoo; the two were filed from different
 literatures at different times, with nothing connecting them. That they are
 one object seen from two sides is the kind of claim `THEORY` exists to hold:
 it changes nothing about either recommendation and changes what a reader

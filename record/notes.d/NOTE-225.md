@@ -73,7 +73,7 @@ from parameters to functions.
 - The poisoned model's volume is *larger* for much of training and crosses
   below the clean model's at ~30,000 steps — coinciding with the divergence of
   validation and poison losses.
-- Preconditioners: Adam second moment, K-FAC and HesScale all work well and
+- Preconditioners: Adam second moment, diag(H) and HesScale all work well and
   similarly; the **full Hessian of the KL does no better than none**.
 - Volume vs cutoff follows a power law with log-log slope ≈ `d/2`, unlike LLC
   results where `d/2` is an unattained upper bound.

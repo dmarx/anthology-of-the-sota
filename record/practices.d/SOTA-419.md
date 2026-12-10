@@ -46,7 +46,7 @@ summary: >-
   permits.
 ---
 
-<!-- inactive-ok-file: SOTA-190 — Proposed, named as the claim this practice's
+<!-- inactive-ok-file: SOTA-190, SOTA-tmp4cuf6, SOTA-tmpkz4zb — Proposed, named as the claim this practice's
      source bounds at small budget without refuting -->
 
 # SOTA-419: Under a fixed compute budget, change the architecture only where it cuts step time at constant parameter count
@@ -109,6 +109,10 @@ because their gain in loss was cancelled by the loss of speed, and kept 12
 attention heads although fewer were faster, because fewer hurt fine-tuning.
 The rule does not say throughput always wins. It says to weigh every change
 per unit of wall-clock.
+
+When the architectures being compared do different amounts of arithmetic, time them rather than reading their achieved TFLOP/s; [SOTA-tmpkz4zb](SOTA-tmpkz4zb.md) records the argument.
+
+[SOTA-tmp4cuf6](SOTA-tmp4cuf6.md) files the opposite kind of reshape, a linear ramp of heads and FFN width from narrow early layers to wide late ones as OpenELM ships it, `Deferred` because it was never compared with the uniform model; this practice is the reason that practice expects little from it, and OpenELM's slower generation at 1.1B is a step-time cost of the kind this practice says to measure.
 
 ## Known implementations
 

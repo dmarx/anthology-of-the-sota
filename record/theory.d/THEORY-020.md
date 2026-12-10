@@ -21,7 +21,7 @@ summary: >-
   grows with depth, so it is not a small-model artifact.
 ---
 
-<!-- inactive-ok-file: THEORY-023 — Proposed, and named here precisely
+<!-- inactive-ok-file: SOTA-tmpjhp18, THEORY-023 — Proposed, and named here precisely
      to say the framework is weaker than this measurement. That is the
      reason the two are separate documents. -->
 
@@ -60,8 +60,18 @@ the *order* is partly negotiable, which is a stronger claim than redundancy:
 a layer that can be moved is not merely duplicating a neighbour, it is doing
 something whose position in the sequence is not what makes it work.
 
-**Robustness increases with the number of layers.** Deeper models tolerate
-more, which rules out the reading that this is small-model slack.
+**Robustness increases with the number of layers — counted in layers, not
+as a share of depth.** Deeper models tolerate more layers removed, which
+rules out the reading that this is small-model slack. [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md) finds
+Llama2 7B, 13B and 70B losing accuracy on nearly one curve when plotted
+against the *fraction* of layers skipped (read from its Figure 12), so the
+tolerated share did not grow from 7B to 70B. Under a different selection
+rule it did: [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md) removed Llama-2 layers by how little each turns
+the hidden state, and at 25% removed its five-task average kept about 71%
+of its above-chance accuracy at 7B, 84% at 13B and 80% at 70B (its Table 8,
+which has transcription errors in the 70B rows; the record's arithmetic in
+[NOTE-tmpniwa2](../notes.d/NOTE-tmpniwa2.md)), so whether the tolerated share grows with size is open,
+and nothing compares the two rules at matched size.
 
 **What could have come out the other way.** A transformer trained end to end
 in a fixed order had every opportunity to be brittle to both interventions at
@@ -94,9 +104,18 @@ gracefully, not free.
 from it, deliberately. Deleting a layer at inference to measure sensitivity
 and deleting one to ship a smaller model are different claims: the second
 needs a quality target, a comparison against a pruning method that repairs
-what it removes, and a measurement nobody in this line ran. The record holds
-no layer-pruning practice, and this document is not an argument for adding
-one.
+what it removes, and a measured saving. Two pruning papers have since run
+thin versions of each, and neither changes the refusal. [LIT-tmp2wjgl](../literature.d/LIT-tmp2wjgl.md) drops
+the layers whose input and output are most alike (a deep block, 9 of 32 in
+Llama2-7B) with no repair, keeps 93% of MMLU above chance, and measures
+1.19× throughput once, on a quantized model; its baselines are copied from
+another paper, and summarisation collapses to near zero at that ratio.
+[LIT-tmpd6yvy](../literature.d/LIT-tmpd6yvy.md) removes a contiguous deep block and heals it with QLoRA on
+164M–328M tokens: Llama-2-70B keeps MMLU to about 40% of layers removed,
+but GSM8K falls from the first layer removed, held-out loss rises
+throughout, and nothing is timed. Both find the last layer fragile, and
+both put the most removable block in the deep half rather than the middle.
+This document is not an argument for a pruning practice, and none rests on it. The record files the instruction those two papers support as [SOTA-tmpjhp18](../practices.d/SOTA-tmpjhp18.md), at `Proposed` and limited to short-answer use, because what survives deletion is short-answer recall; the evaluation that shows it is [SOTA-tmpzi71g](../practices.d/SOTA-tmpzi71g.md).
 
 **Aggregate, not per-token.** The paper's own limitation: the pattern
 describes aggregate trends, and individual tokens may take different paths
@@ -105,5 +124,7 @@ through the network.
 **Five families, one corpus.** Pythia, GPT-2, Qwen 2.5, LLaMA 3.2 and Phi,
 124M to 6.9B, on a million tokens of the Pile — and the layer-by-layer
 intervention grids are GPT-2 and Pythia. Whether the shape survives at the
-scales the practice registry mostly advises on is untested here. The paper
-does not isolate what drives the model-specific differences it does see.
+scales the practice registry mostly advises on is untested here. [LIT-tmp5deos](../literature.d/LIT-tmp5deos.md),
+from a different group, finds the same shape on Llama2 7B to 70B, Mistral-7B
+and BERT-Large — frozen, one run per point, every value read from a plot,
+and only skipping at 70B. The paper does not isolate what drives the model-specific differences it does see.

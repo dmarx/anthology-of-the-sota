@@ -57,9 +57,13 @@ summary: >-
   host-memory prefetch overlaps layer 1.
 explained_by:
 - THEORY-136
+extended_by:
+- SOTA-tmp8bk59
+- SOTA-tmpifitm
+- SOTA-tmpjbl3q
 ---
 
-<!-- inactive-ok-file: SOTA-471 — Proposed, filed from Engram as the opposite of this practice's second instruction; cited as the contesting practice -->
+<!-- inactive-ok-file: SOTA-471, SOTA-tmp32kcl, SOTA-tmp7eciq, SOTA-tmp8bk59, SOTA-tmpifitm, SOTA-tmpjbl3q, SOTA-tmpk01um — Proposed, filed from Engram as the opposite of this practice's second instruction; cited as the contesting practice -->
 
 # SOTA-326: Add n-gram embedding memory as one table read early in the network, on top of the expert budget rather than in place of experts
 
@@ -79,6 +83,16 @@ next to a 125B-A6B backbone. Routed experts cannot be fetched this way, because
 their address is a router's output: EdgeMoE ([LIT-874](../literature.d/LIT-874.md)) has to predict
 them from the earlier layers' routing, and notes that hash-routed experts,
 whose address is the token, can be prefetched exactly as this table is.
+
+What the offload costs has been measured twice, and at inference only. A
+100B-parameter Engram table in host DRAM, read at block 2 of dense 4B and
+8B models and prefetched while block 1 runs, cost 1.9% and 2.8% of
+throughput serving 512 sequences on an H800 ([LIT-869](../literature.d/LIT-869.md), Table 4).
+Over-Encoding's table offloaded to CPU cost a dense 1B model 7% of decode
+speed at batch 1 and 1% at batch 64 on one A100 ([LIT-872](../literature.d/LIT-872.md), Table 7). Neither
+measures an offloaded table in training. There [LIT-872](../literature.d/LIT-872.md) reports a 25%
+slowdown under plain FSDP, against 4.6% and 8.3% in its Table 6 with the
+table row-sharded across data-parallel ranks and read by all-to-all.
 
 The report's ablations support three instructions, and they are the whole
 practice. All three originate in [LIT-152](../literature.d/LIT-152.md)'s §2.3, where the Qwen team ablated
@@ -139,6 +153,11 @@ base vocabulary (1.553 → 1.526). MMLU is flat from 50× on, GSM8K *falls*
 from 65.09 to 62.96, and C-Eval rises from 71.75 to 74.94. Past a modest
 size, a bigger table buys mainly knowledge-heavy and Chinese-language
 benchmarks. Choose its size on the benchmarks you care about, not on loss.
+Engram shows the same parting at 27B. Adding 12.8B more table at the same
+active parameters (Engram-40B) lowered validation loss from 1.622 to 1.610
+and scored below Engram-27B on HumanEval (38.4 against 40.8), MBPP, C3 and
+MATH ([LIT-869](../literature.d/LIT-869.md), Table 1). The authors attribute this to under-training. One
+run each.
 
 ## Conditions
 
@@ -159,7 +178,8 @@ benchmarks. Choose its size on the benchmarks you care about, not on loss.
   Sinkhorn-balanced momentum update to save optimizer memory, which it says
   "empirically outperform[s] Adam" with no number. The no-decay half of
   the split has now been kept by three models, and the Adam half dropped
-  by one
+  by one. The exemption from decay is filed as its own `Deferred` practice,
+  [SOTA-tmpjbl3q](SOTA-tmpjbl3q.md), and V4.1's replacement for Adam as [SOTA-tmp32kcl](SOTA-tmp32kcl.md)
 - **Parameter-efficiency tricks did not help.** Token normalization to
   compress the vocabulary, uneven allocation across n-gram orders and
   frequency-based partitioning were all tried with "no consistent
@@ -167,6 +187,18 @@ benchmarks. Choose its size on the benchmarks you care about, not on loss.
   compression. Engram ([LIT-869](../literature.d/LIT-869.md), §6.2) found removing it among the
   three largest regressions in loss, on its 3B ablation model. The two
   results disagree, and neither reports seeds
+- **How the table is built was ablated in loss only, at small scale.** Keep
+  the ordinary token embedding beside the n-gram table: in [LIT-872](../literature.d/LIT-872.md) a
+  2-gram table without it did worse than no table at all (2.785 against
+  2.714 at 50B tokens, Table 3). Two- and three-grams are enough: Engram
+  ([LIT-869](../literature.d/LIT-869.md), §6.2) found adding 4-grams at the same budget slightly worse,
+  and BLT's byte-level tables favoured 3- to 5-grams over 6- to 8-grams at
+  equal size ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md), Table 8). Splitting a table into narrower
+  slices projected back to model width lowered loss by under 0.01 ([LIT-872](../literature.d/LIT-872.md),
+  Table 3: 2.678 → 2.670 at four slices), and sizing it at an exact multiple
+  of the base vocabulary, which forces collisions, cost 0.024 against a
+  table of about the same size that is not (Table 4: 2.702 against 2.678).
+  Every one of these is a single run
 
 ## What this does not say
 
@@ -174,7 +206,7 @@ benchmarks. Choose its size on the benchmarks you care about, not on loss.
 small *token*-keyed table at *every* layer, and ships it on device for the
 same off-accelerator reason. The two-layer result here is about splitting
 an *n-gram* table's fixed budget. It does not test Gemma's design and does
-not argue against it.
+not argue against it. Gemma's design is now filed on its own, as [SOTA-tmp7eciq](SOTA-tmp7eciq.md), Deferred for want of any ablation.
 
 **It does not establish n-gram memory against the alternatives.** The
 report compares table placements and table sizes with each other and
@@ -186,6 +218,10 @@ baseline at 400B tokens. That matches tokens, not parameters, and is loss
 only. On OLMoE at 1.3B and 7B total, the same table on top lowers loss by
 0.08 and raises the downstream average by 1.4 and 0.7 points, single
 runs.
+
+**It does not cover byte models.** Hashed n-gram tables at the input of a patch-based byte model are filed as [SOTA-tmpk01um](SOTA-tmpk01um.md), where BLT's ablation found them worth 0.024 bits per byte at 1B and found that they let a one-layer encoder hand its depth to the decoder; nothing there bears on the trade against experts.
+
+How to read and key the table is now filed separately from where to put it: [SOTA-tmpifitm](SOTA-tmpifitm.md) recommends gating the read with the hidden state, and [SOTA-tmp8bk59](SOTA-tmp8bk59.md) normalizing token ids before forming keys, the latter contested by this practice's own source ([LIT-152](../literature.d/LIT-152.md)), both from Engram's single-run loss ablations.
 
 ## Known implementations
 

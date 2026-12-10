@@ -6,8 +6,11 @@ formerly:
 consensus: unreplicated
 consensus_note: >-
   One group, two FLOP budgets up to 1.3B-equivalent, one run per
-  configuration. The record holds one other hierarchical byte-level
-  comparison against BPE, LIT-879: a single-stage BLT without hash
+  configuration. The record holds two other hierarchical byte-level
+  comparisons against BPE. BLT (LIT-tmpqo6u9): single-stage entropy
+  patching with hashed byte n-gram embeddings and Transformer local layers,
+  level with or ahead of Llama 3's 128k BPE at 8B (61.1 against 60.0
+  average, single runs). And LIT-879: a single-stage BLT without hash
   embeddings, which trails BPE by 0.039 bits per byte at 1e19 FLOPs and by
   0.002 at 2e21, single runs, and does not test the two-stage recipe. BPE remains the default everywhere the record looks (SOTA-007). Read
   as of 2026-09.
@@ -37,6 +40,7 @@ summary: >-
   should learn its chunk boundaries across **two** stages. One learned stage
   only ties BPE and whitespace chunking. Expect about 2× slower training.
 ---
+<!-- inactive-ok-file: SOTA-468, SOTA-tmp0xp88, SOTA-tmpiplu5, SOTA-tmpk01um — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-418: To drop the tokenizer without losing to BPE, use a two-stage hierarchy with learned chunk boundaries and SSM encoder and decoder layers, not an isotropic byte model
 
@@ -78,6 +82,14 @@ is Chinese in the source.
 
 ## Conditions
 
+- **Not the only route.** BLT ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md)) matches a 128k-vocabulary BPE
+  model at 8B, FLOP-matched, with one stage of entropy-based patching,
+  Transformer local layers and hashed byte n-gram embeddings. The
+  two-stage instruction is H-Net's finding against its own one-stage arm,
+  not against every one-stage design. BLT's own local-model recipe, hashed
+  byte n-gram tables feeding a one-layer encoder with the depth in the
+  decoder, is filed as [SOTA-tmpk01um](SOTA-tmpk01um.md), and its entropy patcher's inference
+  fix as [SOTA-tmp0xp88](SOTA-tmp0xp88.md).
 - **Up to 1.3B-equivalent FLOPs, one seed per configuration.** The source says
   it "remains to validate H-Net at larger model sizes".
 - **About 2× slower training in wall-clock** at matched FLOPs, and more
@@ -88,6 +100,17 @@ is Chinese in the source.
 - **Stability measures are part of the recipe**: norms at sub-network ends and
   per-stage learning-rate multipliers. Without the smoothing module the
   compression ratio "fluctuate[s] severely".
+- **The bits-per-byte margin is not tokenizer-neutral.** A model uniform
+  over bytes scores exactly 8 bits per byte. One uniform over an English BPE
+  vocabulary fitted to FineWeb-Edu scores between 3.24 and 3.93, depending
+  on the vocabulary size ([LIT-881](../literature.d/LIT-881.md), Table 2). GPT-2's tokenizer, H-Net's
+  baseline, is not in that table, but a BPE arm starts some four bits
+  ahead of a byte arm before either learns anything, and how much of that
+  head start survives 100B tokens has not been measured ([SOTA-468](SOTA-468.md)). Put the
+  weight on the downstream average, 58.2 against 55.5, which the head start
+  does not touch
+
+H-Net's second stage forming multi-word units is the record's strongest dissent from [SOTA-tmpiplu5](SOTA-tmpiplu5.md)'s default of keeping subword tokens inside word boundaries.
 
 ## Known implementations
 

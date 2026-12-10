@@ -32,7 +32,7 @@ summary: >-
   it is the explanation.
 ---
 
-<!-- inactive-ok-file: SOTA-286 — Proposed, cited as one of the two existing
+<!-- inactive-ok-file: SOTA-286, SOTA-tmpgnxjk, SOTA-tmpi6294 — Proposed, cited as one of the two existing
      practices this one completes a set with. The citation is about what the
      three are severally about, which does not wait on any of them being
      settled -->
@@ -139,3 +139,5 @@ model cannot do something. [SOTA-286](../practices.d/SOTA-286.md) says to measur
 parameter space behaves the way your sample does. This is the same discipline
 at the explanation end: what you found passing a criterion is one member of a
 set nobody has counted, and the criterion does not know which member it is.
+
+[SOTA-tmpgnxjk](SOTA-tmpgnxjk.md) is the adequacy test that comes before this one: score a circuit by faithfulness, by completeness against the worst knockout you can find, and by minimality. Passing those makes a circuit admissible; this practice says admissible is not unique. [SOTA-tmpi6294](SOTA-tmpi6294.md), circuits over SAE features, is a circuit-building practice to which this one applies; its source enumerates no alternative circuits.

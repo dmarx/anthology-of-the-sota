@@ -16,7 +16,10 @@ promote_when: >-
 consensus: unreplicated
 consensus_note: >-
   One group, one paper, one model. The technique it is measured against —
-  mean-embedding initialization — degrades the model, so the comparison is
+  mean-embedding initialization — degrades the *frozen* model on Llama2-7B
+  (followed by training it is a sound start, LIT-tmpnfi8d; on
+  XLM-R the same mean-of-pieces initialization, FVT, stays within 4.2 XNLI
+  points of the original, LIT-tmph0tqc), so the comparison is
   against a baseline rather than against a field position. Nobody has
   disagreed because nobody has tried it.
 title: "Add a multi-token word to a frozen model's vocabulary from the model's own detokenized representation of it"
@@ -41,6 +44,7 @@ summary: >-
 explained_by:
 - THEORY-021
 ---
+<!-- inactive-ok-file: SOTA-tmpc3lqw — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-247: Add a multi-token word to a frozen model's vocabulary from the model's own detokenized representation of it
 
@@ -86,8 +90,7 @@ against mean-embedding initialization:
 | Wiki40B Arabic | **0.402 vs 0.117** | 0.535 → 0.532 |
 
 Two things at once, and both are needed: the frozen model **uses** the new
-entries, and it does not get worse on the old ones. Mean-embedding
-initialization fails both — it struggles to use the new tokens and degrades
+entries, and it does not get worse on the old ones. On the frozen model, mean-embedding initialization fails both — it struggles to use the new tokens and degrades
 overall performance, badly on Arabic (0.211).
 
 Both the method and these measurements are [LIT-412](../literature.d/LIT-412.md)'s. Kaplan et al. first
@@ -119,6 +122,11 @@ are not like-for-like.
 missing serving measurement, not about doubt over the mechanism, which
 [THEORY-021](../theory.d/THEORY-021.md) holds `Active` on three
 independent lines of evidence.
+
+When the model will be trained after its vocabulary changes, the mean of the pieces is a sound start and the recommended default ([SOTA-tmpbut5w](SOTA-tmpbut5w.md)).
+
+Replacing a trained model's whole vocabulary with predicted embeddings, the rival route to the same question of what embedding a frozen network can use, is [SOTA-tmpc3lqw](SOTA-tmpc3lqw.md); no paper compares the two.
+
 
 ## Known implementations
 

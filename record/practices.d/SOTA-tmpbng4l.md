@@ -54,7 +54,7 @@ compared_against:
 implementations:
 - 'AlphaCode'
 summary: >-
-  Brown et al. (2024), LIT-tmp3tk47, and Li et al. (2022), LIT-650. Coverage,
+  Brown et al. (2024), [LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md), and Li et al. (2022), [LIT-650](../literature.d/LIT-650.md). Coverage,
   the share of problems with at least one correct sample, rises smoothly
   with the number of samples up to 10,000, and where an exact checker
   picks the correct sample it is the success rate. Without one it is only
@@ -94,7 +94,7 @@ conditions.
 ## Why
 
 **Coverage keeps rising long after one sample stops being informative.**
-LIT-tmp3tk47 drew 10,000 independent samples per problem (250 on SWE-bench
+[LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md) drew 10,000 independent samples per problem (250 on SWE-bench
 Lite) on five tasks, for Llama-3 8B and 70B, Gemma, all eight Pythia models
 and DeepSeek-Coder-V2, and found coverage rising smoothly with `k` on every
 task (Figures 2 and 3). Gemma-2B on CodeContests goes from 0.02% at one
@@ -115,7 +115,7 @@ benchmark's hidden grading tests, which is the subject of the first
 condition below.
 
 **Independent evidence with a selector a deployed system has.**
-LIT-650 (AlphaCode, 2022) sampled up to a million programs per
+[LIT-650](../literature.d/LIT-650.md) (AlphaCode, 2022) sampled up to a million programs per
 competitive-programming problem, filtered them on the example tests the
 problem statement gives, clustered the survivors and submitted at most ten.
 Its `10@k`, the solve rate within ten submissions, rose approximately
@@ -123,12 +123,12 @@ log-linearly with `k`, bending down at the highest budgets, and reached
 34.2% on held-out CodeContests problems. That is a real selector rather than
 an oracle, and it is the earlier and the stronger evidence that the
 instruction survives contact with deployment, from a group with no authors
-in common with LIT-tmp3tk47.
+in common with [LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md).
 
 **The checker is what makes the samples pay: without one, selection stops
-at about 100.** LIT-tmp3tk47's §4.1 is the comparison that bounds this
+at about 100.** [LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md)'s §4.1 is the comparison that bounds this
 practice. On 128-problem subsets of GSM8K and MATH, on the same pool of
-10,000 samples, it ran SOTA-280's majority vote, best-of-N under the
+10,000 samples, it ran [SOTA-280](SOTA-280.md)'s majority vote, best-of-N under the
 ArmoRM-Llama3-8B reward model and a reward-weighted vote, each averaged over
 100 random subsets per `k`, against coverage under the reference answer. All
 three selectors stop improving at about 100 samples. On MATH with
@@ -150,13 +150,13 @@ headline, 15.9% at one sample to 56% at 250 on SWE-bench Lite against 43%
 for the best single-submission system, is pass@250 under the grader against
 a system that submitted once, and the five-sample cost comparison in its
 Table 1 is pass@5 under the same grader. Those are upper bounds, of the kind
-SOTA-210 says pass@k always is. A checker counts for this practice
+[SOTA-210](SOTA-210.md) says pass@k always is. A checker counts for this practice
 only if the deployed system can run it.
 
-**Tests are an imperfect checker.** LIT-650 found filtering on the example
+**Tests are an imperfect checker.** [LIT-650](../literature.d/LIT-650.md) found filtering on the example
 tests removed about 99% of samples and left about 10% of problems with no
 surviving sample, and hand-checked HumanEval solutions passing every test
-at a 30% false-positive rate. LIT-tmp3tk47 found 34 of 300 SWE-bench Lite
+at a 30% false-positive rate. [LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md) found 34 of 300 SWE-bench Lite
 issues with flaky tests (30 flaky on the gold patch) and a reference
 solution failing its own tests on 35 of 122 CodeContests problems with
 Python solutions. A checker that passes wrong answers turns more samples
@@ -169,7 +169,7 @@ math datasets, one reward model, one sample pool each. In all four panels of
 Figure 7, best-of-N under the reward model also peaks between about 10 and
 100 samples and ends lower at 10,000 (MATH, 8B: about 0.35 to about 0.31,
 read off the plot by the record; the text calls it a plateau). That is the
-overoptimization shape LIT-795 measured, and it is the case SOTA-459's
+overoptimization shape [LIT-795](../literature.d/LIT-795.md) measured, and it is the case [SOTA-459](SOTA-459.md)'s
 small-N condition is about. No trained verifier or process reward model was
 tested, so whether a better scorer moves the plateau is open.
 
@@ -178,7 +178,7 @@ At matched inference FLOPs, Llama-3-8B-Instruct with more samples beats 70B
 with fewer on MiniF2F, GSM8K and MATH coverage, and 70B is "almost always"
 better on CodeContests (Figure 4). Two sizes of one family; FLOPs from a
 formula; the checker's cost not counted; coverage under the grader on three
-of the four tasks. LIT-650 reached the opposite emphasis on its task:
+of the four tasks. [LIT-650](../literature.d/LIT-650.md) reached the opposite emphasis on its task:
 larger models have steeper solve-rate curves, so model quality is the lever
 against the exponential growth in samples. That is why step 3 says to draw
 the curve per candidate on your own task rather than assume an allocation.
@@ -201,15 +201,15 @@ guessing; validity of correct chains was hand-checked only on GSM8K for one
 model (96 of 105 valid).
 
 **"Coverage" here is an empirical rate,** the share of benchmark problems
-with any correct sample. SOTA-284 uses the word for a property of one
+with any correct sample. [SOTA-284](SOTA-284.md) uses the word for a property of one
 model's distribution; the two are related and not the same.
 
 ## Source
 
-Brown et al. (2024), LIT-tmp3tk47 — ARXIV-2407.21787, read as NOTE-tmpepyd0.
-Li et al. (2022), LIT-650 — ARXIV-2203.07814.
+Brown et al. (2024), [LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md) — [ARXIV-2407.21787](https://arxiv.org/abs/2407.21787), read as [NOTE-tmpepyd0](../notes.d/NOTE-tmpepyd0.md).
+Li et al. (2022), [LIT-650](../literature.d/LIT-650.md) — [ARXIV-2203.07814](https://arxiv.org/abs/2203.07814).
 
 ## Known implementations
 
-- AlphaCode samples and filters at this scale (LIT-650). Adoption, not
+- AlphaCode samples and filters at this scale ([LIT-650](../literature.d/LIT-650.md)). Adoption, not
   evidence.

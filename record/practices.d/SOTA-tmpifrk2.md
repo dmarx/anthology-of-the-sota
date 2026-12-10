@@ -44,7 +44,7 @@ extends:
 - SOTA-227
 implementations: []
 summary: >-
-  Zhou et al. (2023), LIT-tmpjaeqc. Before speculative decoding, fine-tune
+  Zhou et al. (2023), [LIT-tmpjaeqc](../literature.d/LIT-tmpjaeqc.md). Before speculative decoding, fine-tune
   the small drafter to match the target's next-token distribution along
   sequences a model generated, scoring each position with the target's
   logits. With drafter, target and steps fixed, the drafter's own
@@ -60,7 +60,7 @@ summary: >-
 
 ## What to do
 
-When the drafter for SOTA-227 is a separate small model with its own weights
+When the drafter for [SOTA-227](SOTA-227.md) is a separate small model with its own weights
 and you can read the target's logits at training time:
 
 1. Take prompts from the task you will serve.
@@ -84,9 +84,9 @@ Verification is unchanged, so the output is still exactly the target's.
 ## Why
 
 **Acceptance is agreement, measured where the drafter will be.** The
-acceptance rate of SOTA-227's rule is one minus the total variation
+acceptance rate of [SOTA-227](SOTA-227.md)'s rule is one minus the total variation
 distance between the two next-token distributions, along the sequences
-actually being drafted. LIT-tmpjaeqc (DistillSpec) turns that into a
+actually being drafted. [LIT-tmpjaeqc](../literature.d/LIT-tmpjaeqc.md) (DistillSpec) turns that into a
 training objective and argues the training sequences should look like the
 ones verified, not like a dataset neither model reproduces. Its Theorem 4.1
 proves that a small divergence on the drafter's own samples bounds
@@ -123,7 +123,7 @@ and is level on WMT. Supervision from the full distribution adds the rest
 on two of four tasks.
 
 **It reached a second group and a larger drafter, as a baseline.**
-LIT-tmp3f6sn (SpecDiff-2) applied DistillSpec-style distillation to a 7B
+[LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md) (SpecDiff-2) applied DistillSpec-style distillation to a 7B
 diffusion drafter for Qwen2.5-14B and raised its block efficiency by 48%
 over the base drafter after 40K steps (Figure 12). Its own
 streak-distillation, which aligns the whole draft window, raised it by
@@ -162,10 +162,10 @@ the same undistilled drafter it is 4–24%.
 
 **It is for an autoregressive drafter with its own weights.** Theorem 4.1
 uses the drafter's autoregressive factorisation. For a drafter that fills
-its block in one pass (SOTA-tmpo8yhr), LIT-tmp3f6sn found a per-token objective
+its block in one pass ([SOTA-tmpo8yhr](SOTA-tmpo8yhr.md)), [LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md) found a per-token objective
 aligned later positions worse than an objective over the whole accepted
 streak. Whether on-policy data helps a drafter that reads the target's
-features (EAGLE, SOTA-229) is not tested anywhere in the record.
+features (EAGLE, [SOTA-229](SOTA-229.md)) is not tested anywhere in the record.
 
 **The target moves, and the drafter has to follow.** A drafter distilled
 against one checkpoint is aligned to that checkpoint; nothing here measures
@@ -173,8 +173,8 @@ how fast the gain decays when the target is post-trained again.
 
 ## Source
 
-Zhou et al. (2023), LIT-tmpjaeqc — DistillSpec, the controlled comparison.
-Sandler et al. (2025), LIT-tmp3f6sn — SpecDiff-2, the baseline at 14B.
+Zhou et al. (2023), [LIT-tmpjaeqc](../literature.d/LIT-tmpjaeqc.md) — DistillSpec, the controlled comparison.
+Sandler et al. (2025), [LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md) — SpecDiff-2, the baseline at 14B.
 
 ## Known implementations
 

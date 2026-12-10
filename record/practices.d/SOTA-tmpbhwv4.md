@@ -44,7 +44,7 @@ extends:
 implementations: []
 summary: >-
   A static draft tree spends its verify budget on the same positions in
-  every context. EAGLE-2 (LIT-tmptzjb3) keeps EAGLE's drafter unchanged and grows
+  every context. EAGLE-2 ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)) keeps EAGLE's drafter unchanged and grows
   the tree where the product of the drafter's confidences along the path is
   highest, then verifies the top 48–60 nodes. Against EAGLE's static tree,
   MT-bench speedup rises 16–39% at temperature 0, with the budgets
@@ -58,7 +58,7 @@ summary: >-
 
 ## What to do
 
-When you verify a tree of drafts in one target pass (SOTA-227's rule,
+When you verify a tree of drafts in one target pass ([SOTA-227](SOTA-227.md)'s rule,
 applied over a tree), with an autoregressive drafter that reports a
 probability for each token it drafts:
 
@@ -68,7 +68,7 @@ probability for each token it drafts:
    ancestors are.
 2. At each drafting step, expand only the top-k nodes of the newest layer
    by value, in one drafter pass with a tree attention mask
-   (LIT-tmptzjb3 uses k = 10 and depth 6).
+   ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md) uses k = 10 and depth 6).
 3. After the last step, rerank **all** drafted nodes by value and send the
    top m to the target as one tree (m = 60, 50 and 48 for 7–8B, 13B and
    70B targets in the paper). A child's value never exceeds its parent's,
@@ -83,14 +83,14 @@ before trusting it.
 
 **A fixed tree assumes acceptance depends on position; it also depends on
 context.** On Vicuna 7B with Alpaca prompts, acceptance at a given tree
-position varies widely (LIT-tmptzjb3, §3.1, Figure 5), and EAGLE's drafter
+position varies widely ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md), §3.1, Figure 5), and EAGLE's drafter
 is calibrated: tokens drafted with confidence below 0.05 are accepted about
 4% of the time, those above 0.95 about 98% (§3.2, Figure 6, the only two
 bins the text gives). If confidence tracks acceptance, the drafter already
 knows at drafting time which branches are worth the target's attention. In
 the paper's example, "10+2=" gets one candidate and "10+2" gets two.
 
-**The same drafter, reshaped, is faster.** LIT-tmptzjb3 leaves EAGLE's drafter,
+**The same drafter, reshaped, is faster.** [LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md) leaves EAGLE's drafter,
 its training and the verification stage untouched (§4; released weights for
 Vicuna and LLaMA2-Chat, drafters it trained itself for LLaMA3-Instruct), so
 the drafter is held fixed and only the tree changes. On MT-bench at
@@ -104,8 +104,8 @@ fastest in all 48 cells of its six-task table.
 
 **What the headline does not isolate, the ablation partly does.** EAGLE's
 static tree is hand-picked "based on intuition" and its size is not given
-in either paper (LIT-tmpxdztf, Appendix A.1), so the 16–39% mixes the shape
-with a possibly larger budget. LIT-tmptzjb3's Table 3 compares dynamic
+in either paper ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md), Appendix A.1), so the 16–39% mixes the shape
+with a possibly larger budget. [LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)'s Table 3 compares dynamic
 variants on Vicuna 7B at temperature 0, presumably at EAGLE-2's own budget
 (the paper does not say otherwise): growing the tree on each token's own
 confidence with no reranking gives 2.81× (MT-bench) and 2.85× (GSM8K),
@@ -116,7 +116,7 @@ rerank about 4% on top. So "dynamic" alone buys nothing here. Ranking by
 the path product does.
 
 **The path product was already the right criterion for a static tree.**
-Medusa (LIT-tmpjf0g5) builds its static tree by the same rule, averaged over
+Medusa ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md)) builds its static tree by the same rule, averaged over
 data: it measures each head's top-i accuracy on a calibration set, scores a
 path by the product of its nodes' accuracies, and adds nodes greedily up to
 64 at depth 4 (§2.3.3, Appendix C). That pruned 64-node tree accepts more
@@ -129,7 +129,7 @@ budget matched.
 
 **And a tree is worth having at all over a chain.** With EAGLE's drafter at
 batch 1 and temperature 0, a tree raises τ by 0.62–0.75 and speedup by
-about 0.3–0.5 over chain drafting, which gives 2.3–2.7× (LIT-tmpxdztf,
+about 0.3–0.5 over chain drafting, which gives 2.3–2.7× ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md),
 Table 5, six targets on MT-bench). That is the baseline the per-context
 shape then improves on.
 
@@ -137,12 +137,12 @@ shape then improves on.
 
 **Exact at temperature 0; at temperature 1 the record has no rule.** A
 tree kept by top-k on value is a deterministic selection, not a sample from
-the drafter, and SOTA-227's guarantee needs each drafted token to be a
-sample from the `q` in the ratio. LIT-tmptzjb3 calls the method "provably"
+the drafter, and [SOTA-227](SOTA-227.md)'s guarantee needs each drafted token to be a
+sample from the `q` in the ratio. [LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md) calls the method "provably"
 lossless, cites the proof for a chain of sampled tokens, states no
 multi-candidate rule for its tree, and runs no quality check. EAGLE's tree
-recursion (LIT-tmpxdztf) is attributed to SpecInfer and not proved there, and
-Medusa (LIT-tmpjf0g5) does not describe how rejection sampling runs over its
+recursion ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md)) is attributed to SpecInfer and not proved there, and
+Medusa ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md)) does not describe how rejection sampling runs over its
 tree. The temperature-1 speedups are therefore speedups of a sampler whose
 output distribution the record cannot vouch for. Under sampling, use this
 only with a verification rule you can show is exact for a selected tree.
@@ -150,11 +150,11 @@ only with a verification rule you can show is exact for a selected tree.
 **Batch 1, and a large verify budget is the first thing to lose under
 load.** No batch size is stated; batch 1 is the evident setting. EAGLE-2
 verifies 48–60 tokens a cycle, and Medusa's 64-node tree already costs
-1.18–1.27× a plain decoding step at batch 1 (LIT-tmpjf0g5, Table 1). DFlash
-(LIT-tmpeien5, Table 5) ran EAGLE-3 with a 60-token tree at EAGLE-2's
+1.18–1.27× a plain decoding step at batch 1 ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md), Table 1). DFlash
+([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md), Table 5) ran EAGLE-3 with a 60-token tree at EAGLE-2's
 budget and top-k for an 8B target in SGLang: it falls below 1× at
 concurrency 16 and to 0.5–0.6× at 32, where a 10-token tree holds
-0.9–1.2×. EAGLE itself drops its tree at batch 7 (LIT-tmpxdztf). Above
+0.9–1.2×. EAGLE itself drops its tree at batch 7 ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md)). Above
 batch 1, shrink m or measure; the per-context shape has never been tested
 there.
 
@@ -175,19 +175,19 @@ the controlled number.
 **It needs a drafter with per-token confidences and several passes.** The
 tree is grown step by step from an autoregressive drafter's outputs, and
 EAGLE-2's "no extra training" still presumes an EAGLE drafter trained for
-the target. A drafter that fills its block in one pass (SOTA-tmpo8yhr)
+the target. A drafter that fills its block in one pass ([SOTA-tmpo8yhr](SOTA-tmpo8yhr.md))
 verifies a chain and is a different trade; comparisons between the two
 compare a tree against a chain as well as two drafters. Whether EAGLE-3's
-reported 1.4× over EAGLE-2 (SOTA-229) was measured on the same dynamic
+reported 1.4× over EAGLE-2 ([SOTA-229](SOTA-229.md)) was measured on the same dynamic
 tree is not settled in the record.
 
 ## Source
 
-Li et al. (2024), LIT-tmptzjb3 — EAGLE-2, the method and its measurement.
-Li et al. (2024), LIT-tmpxdztf — EAGLE, the drafter and the static-tree baseline.
-Cai et al. (2024), LIT-tmpjf0g5 — Medusa, the static tree pruned by path accuracy.
+Li et al. (2024), [LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md) — EAGLE-2, the method and its measurement.
+Li et al. (2024), [LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md) — EAGLE, the drafter and the static-tree baseline.
+Cai et al. (2024), [LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md) — Medusa, the static tree pruned by path accuracy.
 
 ## Known implementations
 
 - The EAGLE repository (github.com/SafeAILab/EAGLE). Engine support is
-  adoption, not evidence (DP-005).
+  adoption, not evidence ([DP-005](../../docs/design-principles.md#dp-5)).

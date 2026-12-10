@@ -33,7 +33,7 @@ summary: >-
   2.76× adds DistilBERT-style halving of the depth, and no row isolates
   the two.
 ---
-<!-- inactive-ok-file: SOTA-247, SOTA-tmpcglct — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-247, SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpnfi8d: Fast Vocabulary Transfer for Language Model Compression
 
@@ -128,5 +128,5 @@ reported.
 
 **On tying.** BERT's MLM output layer is tied to its input embedding, and
 the paper says nothing about the output side. The downstream tasks discard
-that layer. Nothing here bears on [SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md), or on how to initialize an
+that layer. Nothing here bears on [SOTA-469](../practices.d/SOTA-469.md), or on how to initialize an
 unembedding.

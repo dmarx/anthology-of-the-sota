@@ -18,10 +18,10 @@ consensus_note: >-
   direction and not of the protocol. LIT-681 is the other direction: an outside
   group tested deep-narrow at a one-GPU-day budget and found no gain. That is
   a different regime, and it bounds the claim rather than contesting it.
-  MobileLLM (LIT-tmpq7bt1) corroborates the direction in decoder-only models
+  MobileLLM (LIT-876) corroborates the direction in decoder-only models
   at 125M and 350M, single runs, flat past about 24–32 layers, with all-in
   parameters held so that non-embedding parameters rise with depth.
-  Gemma 2 (LIT-tmpycr7b) corroborates the direction in a decoder-only 9B:
+  Gemma 2 (LIT-883) corroborates the direction in a decoder-only 9B:
   52.0 against 50.8 for an equal-parameter wide model on four unnamed
   benchmarks, single runs, no throughput.
 title: 'Increase depth before any other dimension when scaling a transformer'

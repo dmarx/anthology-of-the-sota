@@ -46,7 +46,7 @@ summary: >-
 Inan, Khosravi (Stanford) and Socher (Salesforce Research), ICLR 2017,
 [ARXIV-1611.01462](https://arxiv.org/abs/1611.01462), submitted 4 November 2016. Read here at v3 (11 March
 2017). The paper says it builds on a Stanford CS224D course report from
-spring 2016. Press and Wolf ([LIT-tmpu262a](LIT-tmpu262a.md)) reached the same tie
+spring 2016. Press and Wolf ([LIT-882](LIT-882.md)) reached the same tie
 concurrently; neither paper compares itself with the other in an
 experiment.
 
@@ -94,12 +94,12 @@ experiment.
   untied 66M variational LSTM at 73.4 and an ensemble of ten at 660M,
   68.7. The best row, a recurrent highway network with the tie at 24M and
   66.0, is attributed to Zilly et al. The same row appears in
-  [LIT-tmpu262a](LIT-tmpu262a.md)
+  [LIT-882](LIT-882.md)
 
 ## Standing in the anthology
 
 **Filed as the second controlled measurement of the tie, concurrent with
-the first.** Press and Wolf ([LIT-tmpu262a](LIT-tmpu262a.md)) tied Zaremba et al.'s LSTMs
+the first.** Press and Wolf ([LIT-882](LIT-882.md)) tied Zaremba et al.'s LSTMs
 at their original hyperparameters. This paper ties its own variational
 LSTMs at three widths and on two corpora, so it adds a middle width, a
 second vocabulary (33k against PTB's 10k) and an augmented-loss arm

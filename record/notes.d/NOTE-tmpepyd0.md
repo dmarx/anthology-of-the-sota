@@ -184,7 +184,7 @@ AlphaCode ([LIT-650](../literature.d/LIT-650.md)): performance still rising at a
 `n@k` as the bounded version of pass@k. That paper also built
 CodeContests. Majority vote is self-consistency ([LIT-468](../literature.d/LIT-468.md)). Verifier-ranked
 best-of-N is [LIT-389](../literature.d/LIT-389.md), which also built GSM8K. MATH is [LIT-411](../literature.d/LIT-411.md). The
-models include Llama 3 ([LIT-179](../literature.d/LIT-179.md)), Gemma ([LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md)) and a
+models include Llama 3 ([LIT-179](../literature.d/LIT-179.md)), Gemma ([LIT-871](../literature.d/LIT-871.md)) and a
 DeepSeek-Coder model the paper cites through DeepSeek-V2 ([LIT-174](../literature.d/LIT-174.md)).
 Pythia, SWE-bench, MiniF2F, ArmoRM and the shared-prefix kernels (§5;
 Hydragen is by the same authors) are not in the record. The training

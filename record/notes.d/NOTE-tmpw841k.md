@@ -226,7 +226,7 @@ drafter checkpoints are standalone diffusion LMs in the line of MDLM
 ([LIT-702](../literature.d/LIT-702.md)) and LLaDA ([LIT-217](../literature.d/LIT-217.md)). The paper cites LLaDA's confidence-threshold
 sampling as one way to set diffusion effort, and that is how SDAR's effort
 is set here. The verifiers are Qwen2.5 ([LIT-406](../literature.d/LIT-406.md)), Qwen3 ([LIT-182](../literature.d/LIT-182.md))
-and Gemma 4 ([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)). The benchmarks are GSM8K ([LIT-389](../literature.d/LIT-389.md)), HumanEval
+and Gemma 4 ([LIT-864](../literature.d/LIT-864.md)). The benchmarks are GSM8K ([LIT-389](../literature.d/LIT-389.md)), HumanEval
 ([LIT-388](../literature.d/LIT-388.md)) and GPQA ([LIT-416](../literature.d/LIT-416.md)). Of the other diffusion-drafter papers,
 it evaluates DFlash (arXiv 2602.06036) as a released checkpoint, and cites
 Speculative Diffusion Decoding (arXiv 2408.05636), DiffuSpec (arXiv
@@ -235,7 +235,7 @@ without running them. SpecDiff-2's appendix is cited for the claim that
 multi-step drafting "does not typically yield benefit". This paper's
 Appendix G.5 agrees for a one-step-trained drafter and disagrees for
 standalone diffusion models. DSpark, the drafter DeepSeek-V4.1-Flash
-ships ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)), is evaluated here as a Qwen3-8B checkpoint
+ships ([LIT-877](../literature.d/LIT-877.md)), is evaluated here as a Qwen3-8B checkpoint
 (block 7). Tree-based verification, from SpecInfer, is declared
 orthogonal and out of scope. EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)), Medusa and AR-drafter
 speculative decoding beyond Figure 2b's single pair are not compared.
@@ -310,7 +310,7 @@ standalone gaps are another data point for diffusion LMs at 7–8B trailing
 AR models of similar or larger size on GSM8K and HumanEval. They are not
 a controlled comparison, since the models differ in data and size.
 
-**[LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md) (DeepSeek-V4.1-Flash).** That report ships DSpark as its
+**[LIT-877](../literature.d/LIT-877.md) (DeepSeek-V4.1-Flash).** That report ships DSpark as its
 drafter without measuring it. This paper is a third-party measurement of
 a DSpark checkpoint, on Qwen3-8B, not on DeepSeek's model. It is about
 4× faster than Qwen3-8B at near-full accuracy on GSM8K, read from Figure

@@ -15,11 +15,11 @@ history:
 - version: 3
   date: '2026-12-09'
   note: >-
-    Records that DeepSeek-V4.1-Flash (LIT-tmpqqtcd) trained sparse
+    Records that DeepSeek-V4.1-Flash (LIT-877) trained sparse
     attention from scratch with no dense warm-up, without a comparison.
     Title, recommendation and status unchanged; whether the warm-up
     belongs in the title is left open. On reading LIT-142 in full
-    (NOTE-tmpp1b0w): removed the unsourced claim that an uninitialised
+    (NOTE-444): removed the unsourced claim that an uninitialised
     indexer selects noise, scoped the context range to what each paper
     evaluated, and recorded that the parity evidence is a comparison of
     two checkpoints with no matched dense control.
@@ -39,10 +39,10 @@ introduced_by:
 summary: >-
   DeepSeek-AI (2025), [LIT-142](../literature.d/LIT-142.md) — a small FP8 indexer scores past tokens and only the top-k enter attention; initialised for 2.1B tokens with dense attention on and the rest frozen; V4 repeats the pattern with a 1T-token dense warm-up.
 extended_by:
-- SOTA-tmp2gvcs
+- SOTA-465
 ---
 
-<!-- inactive-ok-file: SOTA-tmp0uzes — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-463 — Proposed, named as a practice this document bears on or sits beside -->
 # SOTA-138: Train sparse attention natively with a learned top-k indexer, warmed up under dense attention
 
 ## Source
@@ -74,13 +74,13 @@ attention, and neither ablates nor explains it. Its sparse-stage loss
 covers only the tokens the indexer has selected, which is one reason (this
 record's, not the paper's) a whole-sequence fit might be needed first. The
 length of the warm-up scaled from 2.1B tokens for a retrofit to 1T for pretraining. The lab that introduced
-the warm-up then dropped it: DeepSeek-V4.1-Flash ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)) trained
+the warm-up then dropped it: DeepSeek-V4.1-Flash ([LIT-877](../literature.d/LIT-877.md)) trained
 sparse attention from scratch at 64K "without any dense attention warmup
 stages", for 45T tokens "with no instability". No warmed-up comparison is
 reported, so this shows a from-scratch run can succeed without the
 warm-up, not that the warm-up buys nothing. NSA has no separate indexer
 (its selection reuses the compression branch's attention scores) and no
-dense warm-up either. <!-- inactive-ok: SOTA-tmp2gvcs — Proposed, the from-scratch counterpart filed beside this practice -->[SOTA-tmp2gvcs](SOTA-tmp2gvcs.md) files the from-scratch case. V3.2
+dense warm-up either. <!-- inactive-ok: SOTA-465 — Proposed, the from-scratch counterpart filed beside this practice -->[SOTA-465](SOTA-465.md) files the from-scratch case. V3.2
 was evaluated up to 128K and V4 ([LIT-139](../literature.d/LIT-139.md)) to 1M. At short context V3.2
 does not run DSA for prefill at all, but simulates it with masked MHA
 because that is faster. [LIT-142](../literature.d/LIT-142.md)'s evidence that DSA matches dense
@@ -101,8 +101,8 @@ for learning the pattern instead → NSA ([LIT-143](../literature.d/LIT-143.md),
 trained from scratch → DSA (this practice, December 2025): one learned
 indexer retrofitted by continued pretraining → CSA and HCA ([LIT-139](../literature.d/LIT-139.md), 2026):
 compress, then index, with a heavily compressed dense branch beside it →
-IndexCache ([LIT-tmp78mbj](../literature.d/LIT-tmp78mbj.md), March 2026): one indexer's top-k reused by the
-layers after it, each keeping its own cache ([SOTA-tmp0uzes](SOTA-tmp0uzes.md)) → CSA2 ([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md), 2026): the indexer's keys and cache shared across
+IndexCache ([LIT-866](../literature.d/LIT-866.md), March 2026): one indexer's top-k reused by the
+layers after it, each keeping its own cache ([SOTA-463](SOTA-463.md)) → CSA2 ([LIT-877](../literature.d/LIT-877.md), 2026): the indexer's keys and cache shared across
 groups of layers, some of which rescore them.
 
 ## Known implementations

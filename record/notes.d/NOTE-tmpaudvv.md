@@ -15,7 +15,7 @@ summary: >-
   appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-247, SOTA-tmpcglct, SOTA-294, SOTA-438, SOTA-209 — Proposed; each named as a practice this reading bears on, with what it does and does not show -->
+<!-- inactive-ok-file: SOTA-247, SOTA-469, SOTA-294, SOTA-438, SOTA-209 — Proposed; each named as a practice this reading bears on, with what it does and does not show -->
 
 # NOTE-tmpaudvv: WECHSEL: Effective initialization of subword embeddings for cross-lingual transfer of monolingual language models
 
@@ -193,7 +193,7 @@ Vocabulary Transfer), were filed alongside this paper. The recipe has the
 same shape as sparse upcycling ([LIT-227](../literature.d/LIT-227.md)) and HyperCloning ([LIT-765](../literature.d/LIT-765.md)): reuse
 a paid-for checkpoint and initialize the changed part from it rather than
 at random. Tying, which decides whether initializing the input embedding
-also initializes the output layer, is Press and Wolf ([LIT-tmpu262a](../literature.d/LIT-tmpu262a.md)).
+also initializes the output layer, is Press and Wolf ([LIT-882](../literature.d/LIT-882.md)).
 
 ## Recommendations
 
@@ -248,7 +248,7 @@ premise, that a tokenizer fitted to English is inefficient for another
 language, and does not test it. No arm keeps the English tokenizer. It
 is adoption of a target-fitted tokenizer, not evidence for one.
 
-**[SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)** (tie the output projection to the input embedding). The
+**[SOTA-469](../practices.d/SOTA-469.md)** (tie the output projection to the input embedding). The
 paper does not mention the output side. Both models tie by default, so
 the result is for a tied model and says nothing about tying.
 

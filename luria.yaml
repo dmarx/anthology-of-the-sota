@@ -518,6 +518,12 @@ vocabularies:
       file-paper:
         label: File one paper into the anthology
         blurb: filing one paper as a LIT note and a Read NOTE, with the corrections it forces and every instruction it gives as a candidate practice
+      file-practice:
+        label: File one practice from papers already in the record
+        blurb: filing one practice at the status and consensus its evidence supports, distinguished from its nearest neighbours
+      practice-sweep:
+        label: Sweep filed papers for instructions with no practice
+        blurb: listing every instruction a set of filed papers gives that the record holds no practice for, graded for filing
 issue_url: https://github.com/dmarx/anthology-of-the-sota/issues/{n}
 paths:
   docs: docs

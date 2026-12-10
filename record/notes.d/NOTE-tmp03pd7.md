@@ -14,7 +14,7 @@ summary: >-
   at arXiv v1, appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-293, SOTA-326, SOTA-418, SOTA-tmp2dktx, SOTA-tmp7yl0w, SOTA-tmpcglct, SOTA-tmpduqvi — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-293, SOTA-326, SOTA-418, SOTA-464, SOTA-468, SOTA-469, SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-tmp03pd7: Byte Latent Transformer: Patches Scale Better Than Tokens
 
 Read in full from the arXiv v1 PDF (13 December 2024) as extracted text:
@@ -149,7 +149,7 @@ and output layer (§2.4).
 | C6 | Hash n-gram embeddings are "vital" to match BPE | moderate | Table 8: 0.024 BPB at 1B, 100B bytes, single runs, table parameters uncounted |
 | C7 | Byte modelling improves noise robustness and character-level tasks | strong for character tasks, moderate for noise | Table 3: large gaps on CUTE spelling and substitution. Llama 3.1's zero rows suggest format failures, which the authors partly concede |
 | C8 | The optimal BPE data ratio "also applies to BLT, or at least it is not too far off" | unsupported | §5.1 infers it from BLT matching BPE when trained at BPE's ratio. No BLT ratio is fitted, and §9 says the ratio may be suboptimal |
-| C9 | Bits per byte is tokenizer-independent | contradicted | §4.6 asserts it. [LIT-tmps8wjj](../literature.d/LIT-tmps8wjj.md) shows the untrained value depends on the tokenizer |
+| C9 | Bits per byte is tokenizer-independent | contradicted | §4.6 asserts it. [LIT-881](../literature.d/LIT-881.md) shows the untrained value depends on the tokenizer |
 | C10 | Initializing from Llama 3.1 is "an effective approach in significantly reducing the training flops" | weak | Table 5, one run. It does not count the 15T-token pretraining, and it stays below Llama 3.1 on every task |
 
 ## Method
@@ -198,11 +198,11 @@ related work. The design descends from MegaByte's fixed stride and
 SpaceByte's whitespace boundaries, neither in the record, and from
 Nawrot et al.'s dynamic pooling, also absent. Hash n-gram embeddings are
 credited to Bai et al. (2010). In the record, the Over-Tokenized
-Transformer ([LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md)) came six weeks later and names BLT as
-concurrent work. Engram ([LIT-tmpco7id](../literature.d/LIT-tmpco7id.md)) and the Qwen report ([LIT-152](../literature.d/LIT-152.md))
+Transformer ([LIT-872](../literature.d/LIT-872.md)) came six weeks later and names BLT as
+concurrent work. Engram ([LIT-869](../literature.d/LIT-869.md)) and the Qwen report ([LIT-152](../literature.d/LIT-152.md))
 move the same kind of table deeper into token models. H-Net ([LIT-679](../literature.d/LIT-679.md))
 learns the boundaries end to end, which §9 names as future work. Compute
-Optimal Tokenization ([LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md)), from the same group, uses BLT
+Optimal Tokenization ([LIT-879](../literature.d/LIT-879.md)), from the same group, uses BLT
 without the hash embeddings as its instrument.
 
 ## Recommendations
@@ -251,11 +251,11 @@ challenger at larger scale.** This is not a contradiction. One 8B pair,
 one point of average, the authors' own baselines. The practice's body
 names H-Net as the only exception, and BLT is now a second.
 
-**[SOTA-tmpduqvi](../practices.d/SOTA-tmpduqvi.md): no contradiction, and its inference condition gains a
+**[SOTA-470](../practices.d/SOTA-470.md): no contradiction, and its inference condition gains a
 measurement.** At fixed *training* FLOPs, Figure 6 has patch size 4 at
 or below patch size 8 at every size. That agrees with the practice. Its
 Conditions note that a 3.3B model at compression 4 beat a 6.7B model at
-8 on HellaSwag at matched inference cost ([LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md)). That was at
+8 on HellaSwag at matched inference cost ([LIT-879](../literature.d/LIT-879.md)). That was at
 2e21 training FLOPs and 2.1e9 FLOPs per byte, the same inference class
 as BLT's larger one. At that budget BLT's Figure 1 also has BPE ahead.
 BLT's crossover in favour of patch size 8 comes only at about 6e21, past
@@ -264,7 +264,7 @@ practice's "Training cost, not inference" condition could say that past
 about 2.5× compute-optimal data the answer may differ. That rests on one
 paper's bits per byte.
 
-**[SOTA-tmp7yl0w](../practices.d/SOTA-tmp7yl0w.md): BLT is one of the cross-tokenizer comparisons the
+**[SOTA-468](../practices.d/SOTA-468.md): BLT is one of the cross-tokenizer comparisons the
 practice warns about, and the direction of its exposure can be stated.**
 §4.6 calls bits per byte "tokenizer independent". For an untrained
 model it is 8 bits for BLT's 256-way output, about 3.86 for Llama 3's
@@ -280,7 +280,7 @@ comparison in Figure 6 is exposed in full: there the untrained head
 start favours Llama 3 by about 0.19 bits, against an observed gap well
 under that.
 
-**[SOTA-326](../practices.d/SOTA-326.md) and [LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md): evidence that hashed n-gram input
+**[SOTA-326](../practices.d/SOTA-326.md) and [LIT-872](../literature.d/LIT-872.md): evidence that hashed n-gram input
 embeddings help, in a different setting, and filed earlier than either.**
 Table 8 is an ablation, not adoption. Adding hashed byte n-gram tables at
 the input lowers BPB by 0.024 at 1B, and table size per n-gram matters
@@ -288,13 +288,13 @@ most. That supports [SOTA-326](../practices.d/SOTA-326.md)'s first instruction o
 is read once, at the input, with no gate. It says nothing about the
 trade against experts. Like the Over-Tokenized Transformer, BLT costs the
 tables at zero FLOPs and leaves them out of its parameter counts.
-[LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md) is described as "the earliest n-gram input-memory paper in
+[LIT-872](../literature.d/LIT-872.md) is described as "the earliest n-gram input-memory paper in
 the record". BLT predates it by about six weeks, on bytes rather than
 tokens.
 
 **[SOTA-096](../practices.d/SOTA-096.md): the ratio is assumed, not tested.** BLT trains at Llama 3's
 compute-optimal ratio and infers from parity that the ratio "also
-applies to BLT". [LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md) later measured the ratio in bytes for the
+applies to BLT". [LIT-879](../literature.d/LIT-879.md) later measured the ratio in bytes for the
 hash-free BLT.
 
 **[SOTA-293](../practices.d/SOTA-293.md): the same reporting gap at 8B rather than at tiny scale.**
@@ -304,7 +304,7 @@ At matched FLOPs, BLT models therefore hold more parameters than the
 counts show. [SOTA-293](../practices.d/SOTA-293.md)'s scope is tiny models, so this is not evidence for
 it, but it is the same omission.
 
-**Tying and vocabulary size** (for [SOTA-tmp2dktx](../practices.d/SOTA-tmp2dktx.md) and [SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)).
+**Tying and vocabulary size** (for [SOTA-464](../practices.d/SOTA-464.md) and [SOTA-469](../practices.d/SOTA-469.md)).
 Nothing about tying is stated. On vocabulary, the only comparison is
 Llama 2's 32k tokenizer against Llama 3's 128k, at compute-optimal 1B–8B
 on the same data, single runs, in bits per byte. Llama 3's is better
@@ -312,11 +312,11 @@ on the same data, single runs, in bits per byte. Llama 3's is better
 well as in V. Non-embedding parameters are matched in Figure 6, and
 inference FLOPs per byte in Figure 1, where the two curves nearly
 coincide. The input embedding is free in FLOPs and the output projection
-is counted. This is the comparison [SOTA-tmp7yl0w](../practices.d/SOTA-tmp7yl0w.md) says not to read as
-model quality, and it is too confounded to move [SOTA-tmp2dktx](../practices.d/SOTA-tmp2dktx.md) either
+is counted. This is the comparison [SOTA-468](../practices.d/SOTA-468.md) says not to read as
+model quality, and it is too confounded to move [SOTA-464](../practices.d/SOTA-464.md) either
 way.
 
-**[LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md)** uses this paper's model as its instrument, without the
+**[LIT-879](../literature.d/LIT-879.md)** uses this paper's model as its instrument, without the
 hash embeddings. Its BLT-against-BPE gap (0.039 BPB at 1e19 FLOPs, 0.002
 at 2e21) is about what BLT's Table 8 says the tables are worth at 1B,
 0.024. That is a consistency between different datasets and evaluations,
@@ -351,8 +351,8 @@ not a measurement.
   parameter- or memory-matched comparison?
 - How much of BLT's parity depends on billions of uncounted hash-table
   parameters? A BPE model given hashed n-gram tables of the same size
-  ([LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md)) would be the matched comparison
-- What is BLT's own compute-optimal ratio? [LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md) answers this for
+  ([LIT-872](../literature.d/LIT-872.md)) would be the matched comparison
+- What is BLT's own compute-optimal ratio? [LIT-879](../literature.d/LIT-879.md) answers this for
   the hash-free variant only
 - With the entropy model learned end to end, as H-Net does, is the gain
   over space patching larger than the "very close" margin here?

@@ -10,7 +10,7 @@ consensus_note: >-
   comparisons against BPE. BLT (LIT-tmpqo6u9): single-stage entropy
   patching with hashed byte n-gram embeddings and Transformer local layers,
   level with or ahead of Llama 3's 128k BPE at 8B (61.1 against 60.0
-  average, single runs). And LIT-tmpr73ij: a single-stage BLT without hash
+  average, single runs). And LIT-879: a single-stage BLT without hash
   embeddings, which trails BPE by 0.039 bits per byte at 1e19 FLOPs and by
   0.002 at 2e21, single runs, and does not test the two-stage recipe. BPE remains the default everywhere the record looks (SOTA-007). Read
   as of 2026-09.

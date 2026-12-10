@@ -13,7 +13,7 @@ summary: >-
   tasks, mean of 3 runs, no variance. The size saving is a parameter count
   and the speedup's measurement is not described.
 ---
-<!-- inactive-ok-file: SOTA-247, SOTA-293, SOTA-294, SOTA-420, SOTA-tmpcglct — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-247, SOTA-293, SOTA-294, SOTA-420, SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmprjj66: Fast Vocabulary Transfer for Language Model Compression
 
@@ -206,7 +206,7 @@ experiments.
 **[SOTA-420](../practices.d/SOTA-420.md)** (distillation temperature). No bearing: the distillation
 recipe is DistilBERT's and nothing in it is varied.
 
-**[SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)** (tying). No bearing. The output side is never discussed,
+**[SOTA-469](../practices.d/SOTA-469.md)** (tying). No bearing. The output side is never discussed,
 and the downstream tasks discard BERT's tied MLM head.
 
 **[LIT-tmph0tqc](../literature.d/LIT-tmph0tqc.md), [LIT-tmpp6nq0](../literature.d/LIT-tmpp6nq0.md).** Both measure FVT zero-shot as a baseline,

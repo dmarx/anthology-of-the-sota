@@ -1,0 +1,69 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/practice-sweep.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/practice-sweep.md (ADR-tmpj1gpz) -#}
+---
+name: practice-sweep
+version: 1
+status: current
+purpose: >-
+  Read a set of filed papers and list every instruction they give that the record holds no practice for, graded so the lead can file each at an honest status.
+used: []
+---
+
+# Brief: sweep filed papers for instructions with no practice
+
+{{ standing("reader") }}
+
+## Parameters
+
+- `{PAPERS}`: the LIT codes to sweep, each with its Read NOTE if there is
+  one, and the path of the paper's extracted text where the lead has it.
+- `{SKIP}`: instructions the lead already plans to file. Do not repeat
+  them.
+- `{OUT}`: the file to write your table to.
+
+## The brief
+
+These papers were filed with a brief whose question on candidate practices
+asked whether a practice was "already covered" and, in one batch, demanded
+a controlled result. That is the bar for believing a claim used as the bar
+for filing it, which DP-006 rules out. Your job is to find what that cost.
+
+For each paper:
+
+1. **Read its LIT and NOTE in full**: above all the Recommendations,
+   Key results and Bearing on the record sections. Go to the paper text
+   when the note is not enough to grade the evidence.
+2. **List every instruction the paper gives or its results support**, each
+   worded as a practice title: an imperative, saying what to do and when.
+   An instruction the results show to be harmful counts too ("do not ...").
+   The question is only whether the paper contains the instruction, not
+   whether its evidence is strong.
+3. **For each, find the nearest existing practice** (grep
+   `record/practices.d`, and read the candidates) and say which of these it is:
+   - **same**: the same claim as an existing practice. Then it is evidence
+     for that one. Say whether that practice already cites this paper.
+   - **refinement**: a condition, limit or scope on an existing practice.
+     Then it is an edit to that one. Give the sentence.
+   - **new**: a different claim. Sharing a topic does not make it the same.
+4. **Grade the evidence** of each new one: ablated or not, controlled or
+   not, scale, runs, how many independent groups (other papers in the
+   record count). Propose a `status` and `consensus`.
+
+## Your report
+
+Write to `{OUT}` a table with one row per instruction: the paper's code,
+the instruction, the disposition (same, refinement or new) with the
+existing practice's code where there is one, the evidence grade, the
+proposed status and consensus, and the line or table it rests on. Group
+the **new** rows that several papers support into one row listing every
+paper. Then the refinement sentences in full. End with **For the retro**.
+Your reply gives the path and the count of rows by disposition.
+
+## Known failure modes
+
+None yet: v1.
+
+## Changes
+
+- v1 (2026-12-10): written for the sweep of the 2026-12-09 batches
+  (ADR-tmpj1gpz).

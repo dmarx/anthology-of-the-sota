@@ -156,7 +156,7 @@ and the authors note a 1.3B checkpoint that is unaccountably poor (Appendix
 D). It is reported in a table and called noise.
 
 **How it sits beside the compute-optimal compression result.** Limisiewicz
-et al. ([LIT-tmpr73ij](LIT-tmpr73ij.md)) vary compression with the tokenizer's construction
+et al. ([LIT-879](LIT-879.md)) vary compression with the tokenizer's construction
 held fixed and find a loss minimum near four bytes per token at matched
 compute. This paper varies the construction and lets compression follow.
 The two are compatible. This one bounds that one: compression is one

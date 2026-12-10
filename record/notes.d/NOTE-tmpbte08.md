@@ -189,7 +189,7 @@ Later papers use it as a baseline. SpecDiff ([LIT-tmpltvjx](../literature.d/LIT-
 lists it at 2.76× on Vicuna-33B from published numbers. SpecDiff-2
 ([LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md)) runs it at 2.24–2.86× on 70B-class targets. DFlash
 ([LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)) and TiDAR ([LIT-tmps4rqw](../literature.d/LIT-tmps4rqw.md)) cite the line and compare only with
-EAGLE-3. Gemma 4's drafter ([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)) is EAGLE-shaped: it reads the
+EAGLE-3. Gemma 4's drafter ([LIT-864](../literature.d/LIT-864.md)) is EAGLE-shaped: it reads the
 target's last hidden state with the token embedding. The MTP heads of
 [LIT-163](../literature.d/LIT-163.md), as Kimi K3 ([LIT-131](../literature.d/LIT-131.md)) uses them, end up fine-tuned into a head of
 this family.

@@ -198,7 +198,7 @@ path runs from a baseline input. Here the path runs between two activation
 values inside the model, so those failure accounts do not carry over
 directly. The SAE recipe follows Bricken et al. (2023), not in the record.
 Scaling SAEs is cited to Gao et al. ([LIT-571](../literature.d/LIT-571.md)). The Gemma SAEs are Gemma
-Scope on Gemma 2 ([LIT-tmpycr7b](../literature.d/LIT-tmpycr7b.md)). SAE training data and the clustering
+Scope on Gemma 2 ([LIT-883](../literature.d/LIT-883.md)). SAE training data and the clustering
 corpus are the Pile ([LIT-426](../literature.d/LIT-426.md)). Mean position-specific ablation follows the
 indirect-object-identification circuit of Wang et al. (2023), arXiv
 2211.00593, filed concurrently. Behaviour clustering follows Michaud et

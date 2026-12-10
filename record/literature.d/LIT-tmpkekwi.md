@@ -91,15 +91,15 @@ code; the text gives no address.
 **Filed as the record's only paper in which the vocabulary changes during
 one training run, and as weak evidence that it helps.** The record's other
 vocabulary papers choose one vocabulary per run and vary it across runs.
-Tao et al. ([LIT-tmpps3wh](LIT-tmpps3wh.md)), whom this paper cites for the
+Tao et al. ([LIT-875](LIT-875.md)), whom this paper cites for the
 point that the best vocabulary grows with model size, fit that choice
-across budgets. Limisiewicz et al. ([LIT-tmpr73ij](LIT-tmpr73ij.md)) vary bytes per token at fixed
+across budgets. Limisiewicz et al. ([LIT-879](LIT-879.md)) vary bytes per token at fixed
 compute. This paper holds model size fixed at 10M and grows the vocabulary
 in time, so it says nothing about how the best vocabulary moves with
 compute. Read in full: [NOTE-tmpijzez](../notes.d/NOTE-tmpijzez.md).
 
 **The comparison is within a vocabulary, the scaling claim is not.**
-Schaeffer et al. ([LIT-tmps8wjj](LIT-tmps8wjj.md)) show that an untrained model's bits per byte is
+Schaeffer et al. ([LIT-881](LIT-881.md)) show that an untrained model's bits per byte is
 (tokens per byte) × log₂ V, which differs by tokenizer. Here the
 curriculum and its baseline are scored at the same vocabulary size, and
 an entropy-guided vocabulary needs a trained model to exist, so the

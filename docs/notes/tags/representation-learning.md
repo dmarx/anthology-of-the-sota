@@ -4,7 +4,7 @@
 
 **representation-learning**.
 
-23 of 424 NOTE documents. Back to the [full index](../README.md).
+25 of 448 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -31,3 +31,5 @@
 | [NOTE-406](../../../record/notes.d/NOTE-406.md) | RotatE | Relations as rotations of complex vectors model symmetry, inversion and composition, and self-adversarial negative sampling trains them. The paper's own control shows TransE trained the same way nearly matches it on FB15k-237 and stays well behind on FB15k. Read in full, including the appendix proofs and ablations. | Read |
 | [NOTE-418](../../../record/notes.d/NOTE-418.md) | node2vec | A two-parameter biased random walk generalizes DeepWalk. With p and q tuned on labels it gains 22% Macro-F1 on BlogCatalog and Wikipedia and 1.3% on PPI, and node-pair features from it beat link-prediction heuristics. Read in full. | Read |
 | [NOTE-421](../../../record/notes.d/NOTE-421.md) | Deep Graph Infomax | Contrasting node embeddings against a graph summary, with feature-shuffled graphs as negatives, trains GNN encoders without labels to linear-probe accuracy near supervised GCN on the citation graphs. An untrained encoder is nearly as good on Reddit and PPI. Read in full, appendices included. | Read |
+| [NOTE-428](../../../record/notes.d/NOTE-428.md) | Rethinking Embedding Coupling in Pre-trained Language Models | In an mBERT-shaped encoder (12 layers, d = 768, 120k vocabulary, 26B tokens, one pre-training run per arm), untying at equal width moves the XTREME average 62.3 → 62.7. Cutting the input embedding to 128 costs 2.1 points, and spending the saving on 23 layers gains 3.9 at equal fine-tuning parameters but about twice the per-token compute. A wider output embedding, discarded after pre-training, helps (56.6 → 61.8). Encoder-only throughout. Read in full at arXiv v1, appendix included. | Read |
+| [NOTE-439](../../../record/notes.d/NOTE-439.md) | Using the Output Embedding to Improve Language Models | Tie the input embedding to the softmax matrix. Word-level LSTM language models up to 66M parameters, at the untied baseline's hyperparameters, one run per arm: PTB test perplexity 78.4 → 74.3 (66M → 51M) with dropout and 114.5 → 112.4 (4.65M → 2.65M) without. Training perplexity rises in the dropout pairs, so there the gain behaves as regularization. The tied matrix resembles the untied output embedding (rank correlation 0.65–0.77), not the input one. Harmful in word2vec. Vocabulary size is never varied. | Read |

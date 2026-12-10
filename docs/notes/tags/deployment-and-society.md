@@ -4,7 +4,7 @@
 
 **deployment-and-society**.
 
-11 of 424 NOTE documents. Back to the [full index](../README.md).
+12 of 448 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -19,3 +19,4 @@
 | [NOTE-374](../../../record/notes.d/NOTE-374.md) | Your Brain on ChatGPT (cognitive debt) | In a small four-month EEG study, participants who wrote essays with ChatGPT showed the weakest brain connectivity, the lowest sense of ownership and the worst recall of their own essays. Those switched from ChatGPT to no tools stayed under-engaged, which the authors call accumulated "cognitive debt". | Skimmed |
 | [NOTE-375](../../../record/notes.d/NOTE-375.md) | Burrell: automated decision-making as domination | Defining algorithmic injustice as allocative unfairness is a product of computer science's status and funding, not of the harms themselves. Redefining it as domination, following Iris Marion Young, widens the remedies from code fixes to law, participation, resistance and bans. | Skimmed |
 | [NOTE-377](../../../record/notes.d/NOTE-377.md) | Generative AI on social media: an experiment | In a randomized experiment with 680 US participants, generative-AI writing aids raised engagement and output on a simulated social platform but lowered perceived quality and authenticity, with negative spill-over into threads, and no single tool improved both producer and consumer experience. | Skimmed |
+| [NOTE-447](../../../record/notes.d/NOTE-447.md) | Gemma: Open Models Based on Gemini Research and Technology | A model report that lists its architecture (MQA at 2B, MHA at 7B, RoPE, GeGLU, RMSNorm, tied 256k embeddings) and ablates none of it in print, and gives no optimizer, learning rate or batch size. The base-model comparison is single evaluations, not parameter-matched, and mixes harnesses. Its own Table 7 shows the ordering against Mistral 7B reversing on three of five shared benchmarks under HuggingFace's harness. Read in full at arXiv v4, appendix included. | Read |

@@ -14,7 +14,7 @@ summary: >-
   singular value costs more loss than random truncation. Interventions only,
   no training. Read in full at v2, appendices included.
 ---
-<!-- inactive-ok-file: SOTA-293, SOTA-342, SOTA-378, SOTA-tmpcglct, THEORY-059, THEORY-063, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-293, SOTA-342, SOTA-378, SOTA-469, THEORY-059, THEORY-063, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpoewuq: The Smallest Singular Directions of the Unembedding Matter Disproportionately for Next-Token Prediction
 
@@ -210,7 +210,7 @@ than deletion. It also adds a remedy the practice lacks: a calibration
 ranking, or activation whitening, that removed the same fraction at less
 loss than random.
 
-**[SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md): no bearing.** Nothing here compares tied with untied
+**[SOTA-469](../practices.d/SOTA-469.md): no bearing.** Nothing here compares tied with untied
 heads. Of the ten models, Qwen3-1.7B ties its embedding to its output
 projection, by the Qwen3 report's own model table, and the other nine do
 not. The paper never mentions tying and reports nothing that separates

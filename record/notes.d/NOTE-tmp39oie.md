@@ -13,7 +13,7 @@ summary: >-
   WECHSEL and of the original vocabulary. No arm copies the overlap and
   fills the rest naively. Read in full at arXiv v2, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-tmpcglct — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmp39oie: FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models
 
@@ -171,7 +171,7 @@ at r² = 0.58 ([NOTE-tmpjemuv](NOTE-tmpjemuv.md)). So FOCUS's own evidence, whic
 after billions of tokens of training, and ZeTT's, which is the
 zero-shot case, cover different regimes.
 
-The size argument is the one Chung et al. ([LIT-tmpdm53d](../literature.d/LIT-tmpdm53d.md)) make about
+The size argument is the one Chung et al. ([LIT-870](../literature.d/LIT-870.md)) make about
 multilingual encoders: XLM-R base's 250k × 768 embedding is about 192M of
 its 278M parameters. That is why a 50k vocabulary gives 124M. Chung et al.
 attack it by decoupling the embeddings, and FOCUS by specializing the
@@ -244,7 +244,7 @@ trained model to it. The two agree in direction, that a vocabulary fitted
 to the data beats a general one, and they are not the same practice. No
 contradiction.
 
-**[SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)** (tying) is not moved. XLM-R ties its MLM head, the paper
+**[SOTA-469](../practices.d/SOTA-469.md)** (tying) is not moved. XLM-R ties its MLM head, the paper
 never mentions the output side, and every downstream result discards that
 head.
 

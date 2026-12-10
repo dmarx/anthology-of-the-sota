@@ -15,7 +15,7 @@ summary: >-
   never reported.
 ---
 
-<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-326, SOTA-378, SOTA-420, SOTA-tmp2dktx, SOTA-tmpcglct, THEORY-090, THEORY-105 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-326, SOTA-378, SOTA-420, SOTA-464, SOTA-469, THEORY-090, THEORY-105 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-tmpfdqfk: Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling
 
 Read in full from the arXiv v3 PDF (11 March 2017, the ICLR 2017 version)
@@ -173,12 +173,12 @@ teacher replaced by the model's own embedding table, and §4 repeats
 §3's argument for why the soft target helps, that each example updates
 every class in proportion to its probability and the update is less
 noisy, is the account [THEORY-105](../theory.d/THEORY-105.md) records for [LIT-680](../literature.d/LIT-680.md). Press and Wolf
-([LIT-tmpu262a](../literature.d/LIT-tmpu262a.md)) reached the tie concurrently. The paper names their work
+([LIT-882](../literature.d/LIT-882.md)) reached the tie concurrently. The paper names their work
 as "purely empirical" and runs none of it, and Press and Wolf in turn
 name this paper's explanation as "based on" distillation without
 testing it. The baselines are Zaremba et al.'s LSTMs with Gal's
 variational dropout, and WikiText-2 is Merity et al.'s; none of these is
-in the record. Later, Chung et al. ([LIT-tmpdm53d](../literature.d/LIT-tmpdm53d.md)) cite both tying papers
+in the record. Later, Chung et al. ([LIT-870](../literature.d/LIT-870.md)) cite both tying papers
 and test untying in an encoder.
 
 ## Recommendations
@@ -199,7 +199,7 @@ and test untying in an encoder.
 
 ## Bearing on the record
 
-**[SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md): evidence, in the same direction as its existing
+**[SOTA-469](../practices.d/SOTA-469.md): evidence, in the same direction as its existing
 sources.** The practice ties the output projection to the input
 embedding in small models, and names Press and Wolf as source and
 introducer. This paper is the concurrent second controlled measurement,
@@ -218,15 +218,15 @@ corpus. The practice's comment that this paper is "not in the record"
 is now stale, and its `introduced_by` could name it beside Press and
 Wolf.
 
-**[LIT-tmpu262a](../literature.d/LIT-tmpu262a.md) and [NOTE-tmpg1oqz](NOTE-tmpg1oqz.md): two stale sentences and one shared
+**[LIT-882](../literature.d/LIT-882.md) and [NOTE-439](NOTE-439.md): two stale sentences and one shared
 row.** Both say this paper is not in the record. Both papers print the
 same tied recurrent highway network, 24M parameters, validation 68.1 and
 test 66.0. Press and Wolf present it among their results; this paper
 attributes it to Zilly et al. and says it was developed following its
-own course report. Neither paper describes training it. [SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)'s
+own course report. Neither paper describes training it. [SOTA-469](../practices.d/SOTA-469.md)'s
 evidence table gives the row to Press and Wolf.
 
-**The regularization reading in [LIT-tmpu262a](../literature.d/LIT-tmpu262a.md): not tested, not
+**The regularization reading in [LIT-882](../literature.d/LIT-882.md): not tested, not
 contradicted.** Press and Wolf read the tie as regularization because
 training perplexity rose in every dropout pair. This paper says the tie
 is "not simply a kind of regularization", and reports no training
@@ -257,15 +257,15 @@ here.
 parameters all-in, embeddings included, which is [SOTA-293](../practices.d/SOTA-293.md)'s convention.
 Table 1, where the comparison is made, gives no counts at all.
 
-**[SOTA-tmp2dktx](../practices.d/SOTA-tmp2dktx.md): no bearing.** The vocabulary is fixed by each corpus and
+**[SOTA-464](../practices.d/SOTA-464.md): no bearing.** The vocabulary is fixed by each corpus and
 never chosen. Nothing here locates a best vocabulary.
 
-**[LIT-711](../literature.d/LIT-711.md), [LIT-681](../literature.d/LIT-681.md) and [LIT-tmpdm53d](../literature.d/LIT-tmpdm53d.md): no reconciliation.** These found
+**[LIT-711](../literature.d/LIT-711.md), [LIT-681](../literature.d/LIT-681.md) and [LIT-870](../literature.d/LIT-870.md): no reconciliation.** These found
 untying neutral or helpful in transformer encoders and an
 encoder-decoder. This paper's evidence is word-level LSTMs, and it does
-not touch the encoder case that [SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)'s conditions exclude.
+not touch the encoder case that [SOTA-469](../practices.d/SOTA-469.md)'s conditions exclude.
 
-**[LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md) (Gemma) and [LIT-119](../literature.d/LIT-119.md) (Falcon-H1-Tiny): adoption, no change.**
+**[LIT-871](../literature.d/LIT-871.md) (Gemma) and [LIT-119](../literature.d/LIT-119.md) (Falcon-H1-Tiny): adoption, no change.**
 Both tie without measuring it. This paper is evidence for the tie at a
 scale and architecture neither uses.
 

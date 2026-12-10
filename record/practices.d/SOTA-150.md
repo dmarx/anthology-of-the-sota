@@ -63,7 +63,7 @@ extended_by:
 - SOTA-149
 - SOTA-180
 - SOTA-209
-- SOTA-tmpnevio
+- SOTA-475
 explained_by:
 - THEORY-005
 ---

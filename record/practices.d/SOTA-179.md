@@ -21,7 +21,7 @@ history:
 - version: 2
   date: '2026-12-09'
   note: >-
-    Gemma 4 (LIT-tmp6ag2m) recorded as the first adopter: same
+    Gemma 4 (LIT-864) recorded as the first adopter: same
     organization, no comparison, and combined with a raised base. Status
     unchanged.
 tags:
@@ -92,7 +92,7 @@ trained Gemma 7B, and the perplexities from its own 2B training runs.
 
 Raising θ from 10,000 to 500,000 — introduced by Code Llama, adopted by Llama
 3 and copied everywhere since — is a blunt version of the same move: it
-pushes the fragile low-frequency channels toward being distance-agnostic. Gemma 3 ([LIT-tmp8r12e](../literature.d/LIT-tmp8r12e.md)) raises it only where long range is needed:
+pushes the fragile low-frequency channels toward being distance-agnostic. Gemma 3 ([LIT-868](../literature.d/LIT-868.md)) raises it only where long range is needed:
 to 1M on the global layers of a 5:1 sliding-window model, keeping 10k on
 the local ones, unablated. That is the base Gemma 4 then truncates. A
 widely copied hyperparameter turns out to have a mechanism, and a cleaner
@@ -113,7 +113,7 @@ before.
 
 ## Conditions, and why this is Proposed
 
-One group, one paper, 2B. The one adopter, Gemma 4 ([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)), ships
+One group, one paper, 2B. The one adopter, Gemma 4 ([LIT-864](../literature.d/LIT-864.md)), ships
 p = 0.25 on every global layer at up to 31B. That is the same
 organization, it reports no comparison, and it also raises the global
 base to 1M, so it truncates *and* rescales rather than choosing between
@@ -124,5 +124,5 @@ is not in the paper, which compares at fixed short-context validation.
 
 ## Known implementations
 
-- Gemma 4 ([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md)): p = 0.25 on global layers, combined with a 1M
+- Gemma 4 ([LIT-864](../literature.d/LIT-864.md)): p = 0.25 on global layers, combined with a 1M
   base. Most of the field still does the blunt version.

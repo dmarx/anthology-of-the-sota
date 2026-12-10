@@ -12,7 +12,7 @@ summary: >-
   hypernetwork embeddings before any merging. One seed, figure-read decoder
   numbers, FLOP-counted speed. Read in full at arXiv v3, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-tmp7yl0w, SOTA-tmpduqvi — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-468, SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpbj9ku: Retrofitting Large Language Models with Dynamic Tokenization
 
@@ -204,13 +204,13 @@ loses 4–13 MMLU points doing it, depending on how far. Contradiction of
 the sentence's letter, evidence for its point. Its merging is itself
 BPE, applied per batch.
 
-**[SOTA-tmpduqvi](../practices.d/SOTA-tmpduqvi.md)** (stop near four bytes per token). Not moved.
+**[SOTA-470](../practices.d/SOTA-470.md)** (stop near four bytes per token). Not moved.
 That practice is about training compute at matched FLOPs; this paper
 changes compression only at inference, on frozen weights, and reports no
 bytes per token. Its English headroom is 15% to word level, small next
 to the gaps that practice is about.
 
-**[SOTA-tmp7yl0w](../practices.d/SOTA-tmp7yl0w.md)** (bits per byte across tokenizers). Not touched: every
+**[SOTA-468](../practices.d/SOTA-468.md)** (bits per byte across tokenizers). Not touched: every
 comparison here is a downstream score, MMLU options scored under the
 original tokenizer, which is the evaluation that practice recommends.
 

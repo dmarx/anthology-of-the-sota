@@ -4,7 +4,7 @@
 
 **in-context-learning**.
 
-21 of 424 NOTE documents. Back to the [full index](../README.md).
+22 of 448 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -29,3 +29,4 @@
 | [NOTE-383](../../../record/notes.d/NOTE-383.md) | One for All (OFA) | Text-embedded features and a prompt graph with class nodes let one GNN train on citation, knowledge-graph and molecule datasets together. It matches or beats per-dataset GNNs on most supervised tasks. Zero-shot transfer to unseen graphs is weak, and joint training hurts link tasks. Read in full, with the dataset-construction appendix skimmed. | Read |
 | [NOTE-407](../../../record/notes.d/NOTE-407.md) | NLGraph | An instruction-tuned GPT-3 solves simple graph problems stated in prose well above chance. On harder ones, exemplars and chain of thought stop helping, and on chain graphs whose endpoints are rarely mentioned the model loses about half its accuracy. Main text and appendices read. The GPT-3.5/GPT-4 case tables were skimmed. | Read |
 | [NOTE-409](../../../record/notes.d/NOTE-409.md) | Talk like a graph | How a graph is written as text changes a frozen LLM's accuracy on basic graph questions by tens of points. Listing each node's neighbours helps most on neighbourhood and degree questions. The structure of the graph also moves results, through strong priors such as "graphs have cycles". Read in full, v1. | Read |
+| [NOTE-438](../../../record/notes.d/NOTE-438.md) | ZAYA1-8B Technical Report | A 0.76B-active, 8.4B-total MoE with top-1 routing over 16 experts, no shared expert and an MLP router, credited with beating linear routers and higher top-k in ablations whose numbers are not given. Measured: RL over the SFT checkpoint (AIME'26 68.3 → 89.1, one run), a test-time aggregation sweep (AIME'25 86.5 → 91.9 as the per-candidate budget goes 8K → 40K), an expert-overlap diagnostic and one min-p result. Router replay and momentum-free Muon are adopted without ablation. Read in full at arXiv v1, appendices included. | Read |

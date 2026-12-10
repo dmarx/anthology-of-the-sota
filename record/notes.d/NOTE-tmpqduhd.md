@@ -15,7 +15,7 @@ summary: >-
   Read in full at arXiv v2, appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-294, SOTA-326, SOTA-417, SOTA-tmp2dktx, SOTA-tmp7yl0w, SOTA-tmpduqvi, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-294, SOTA-326, SOTA-417, SOTA-464, SOTA-468, SOTA-470, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-tmpqduhd: Tokenization Is More Than Compression
 
 Read in full from the arXiv v2 PDF (7 October 2024, the EMNLP 2024
@@ -186,7 +186,7 @@ proposed Rényi efficiency. Uzan et al. (2024), from the same group, studied
 segmentation applied to vocabularies it was not built with. SaGe is
 Yehezkel and Pinter (2023). None of these is in the record. BPE is
 [LIT-003](../literature.d/LIT-003.md). The later work in the record that varies compression directly
-is [LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md). [LIT-tmps8wjj](../literature.d/LIT-tmps8wjj.md) makes a related argument about
+is [LIT-879](../literature.d/LIT-879.md). [LIT-881](../literature.d/LIT-881.md) makes a related argument about
 intrinsic metrics, bits per byte in its case, and also finds trained-model
 correlations weak.
 
@@ -211,8 +211,8 @@ correlations weak.
 
 ## Bearing on the record
 
-**[SOTA-tmpduqvi](../practices.d/SOTA-tmpduqvi.md) (keep English compression near four bytes per token):
-compatible, and a bound on it. Not a contradiction.** [LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md) holds
+**[SOTA-470](../practices.d/SOTA-470.md) (keep English compression near four bytes per token):
+compatible, and a bound on it. Not a contradiction.** [LIT-879](../literature.d/LIT-879.md) holds
 a tokenizer's construction fixed and varies compression, and finds an
 optimum. This paper varies construction and lets compression follow. Its
 finding that compression does not predict accuracy says the optimum is not
@@ -223,10 +223,10 @@ algorithm is narrow, 3% across the vocabulary sizes for BPE. Its 350M
 models are about 44 times past the compute-optimal bytes per parameter that
 result is fitted at (the record's arithmetic, assuming about 4 bytes per
 token). Its accuracy is downstream, not bits per byte. Its most compressed
-arm is its worst, in the direction [SOTA-tmpduqvi](../practices.d/SOTA-tmpduqvi.md) predicts, but that arm
+arm is its worst, in the direction [SOTA-470](../practices.d/SOTA-470.md) predicts, but that arm
 also lets tokens cross spaces. If CTC was counted on the 6GB MiniPile, its
 BPE sits near 4 bytes per token. The paper does not say which corpus.
-This is evidence for a condition [SOTA-tmpduqvi](../practices.d/SOTA-tmpduqvi.md) lacks: the optimum
+This is evidence for a condition [SOTA-470](../practices.d/SOTA-470.md) lacks: the optimum
 is over compression at fixed construction.
 
 **[SOTA-007](../practices.d/SOTA-007.md) (BPE as the default): evidence, of the "nothing beats it"
@@ -238,17 +238,17 @@ paper also contradicts compression as the reason BPE works.
 [SOTA-007](../practices.d/SOTA-007.md)'s body does not give that reason. It credits BPE's open
 vocabulary, which this paper does not test, since every variant has it.
 
-**[SOTA-tmp2dktx](../practices.d/SOTA-tmp2dktx.md) (grow vocabulary with compute): weak evidence on the
+**[SOTA-464](../practices.d/SOTA-464.md) (grow vocabulary with compute): weak evidence on the
 flatness, none on the direction.** Between 32,768 and 49,152 at 350M the
 choice moves a variant's accuracy by at most 2.1 points with no common
 direction. That
-fits a flat optimum, and it fits [LIT-tmps8wjj](../literature.d/LIT-tmps8wjj.md)'s point that the fitted
+fits a flat optimum, and it fits [LIT-881](../literature.d/LIT-881.md)'s point that the fitted
 law predicts very small differences near 32K. It does not test scaling,
 since vocabulary is varied at one model size only. Vocabularies there are
 built per size with the algorithm fixed, which is the design
-[SOTA-tmp2dktx](../practices.d/SOTA-tmp2dktx.md)'s condition asks for, but with one seed.
+[SOTA-464](../practices.d/SOTA-464.md)'s condition asks for, but with one seed.
 
-**[SOTA-tmp7yl0w](../practices.d/SOTA-tmp7yl0w.md) (bits per byte is not tokenizer-neutral): adjacent
+**[SOTA-468](../practices.d/SOTA-468.md) (bits per byte is not tokenizer-neutral): adjacent
 evidence.** No bits per byte is measured here. The paper does what that
 practice recommends, deciding on downstream scores, and finds a second
 intrinsic tokenizer metric, Rényi efficiency, uninformative (r = −0.151).
@@ -264,7 +264,7 @@ words are shared and the objects are not.
 
 **Embeddings and vocabulary (the batch's questions).** Tying is not
 stated or tested, so the paper has no bearing on [LIT-711](../literature.d/LIT-711.md), Gemma's tied
-256k table ([LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md)), the tied case in [LIT-606](../literature.d/LIT-606.md) and [THEORY-090](../theory.d/THEORY-090.md),
+256k table ([LIT-871](../literature.d/LIT-871.md)), the tied case in [LIT-606](../literature.d/LIT-606.md) and [THEORY-090](../theory.d/THEORY-090.md),
 [SOTA-293](../practices.d/SOTA-293.md), [SOTA-125](../practices.d/SOTA-125.md), [SOTA-326](../practices.d/SOTA-326.md), [LIT-119](../literature.d/LIT-119.md), [LIT-681](../literature.d/LIT-681.md) or [LIT-545](../literature.d/LIT-545.md).
 Embedding parameters are inside the reported sizes as far as the arithmetic
 shows. They are not matched across vocabulary sizes.
@@ -314,4 +314,4 @@ no document in the record. This paper is the evidence against it, C1.
   compression and accuracy change sign?
 - Does the 1.3B and 2.4B fall of PathPieceL-BPE survive a second seed?
 - At fixed construction and wider compression, does the downstream optimum
-  sit where [LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md)'s bits-per-byte optimum does?
+  sit where [LIT-879](../literature.d/LIT-879.md)'s bits-per-byte optimum does?

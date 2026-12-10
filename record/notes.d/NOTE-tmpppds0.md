@@ -182,7 +182,7 @@ on FineWeb-Edu ([LIT-184](../literature.d/LIT-184.md)), and code fine-tuning use
 explicit-KL predecessors, the paper's own NextLat, Kirchenbauer et al. and
 Zhao et al., are not in the record, nor are the fused-CE kernels it
 preserves (Liger, Cut Cross-Entropy). §7 cites DeepSeek-V4.1-Flash
-([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)) dropping MTP, and EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) as a post-trained
+([LIT-877](../literature.d/LIT-877.md)) dropping MTP, and EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) as a post-trained
 drafter.
 
 ## Recommendations
@@ -220,7 +220,7 @@ with model size" and does not test it above 1.2B.
 
 [SOTA-162](../practices.d/SOTA-162.md) is `Active` and has no `promote_when`, so there is no promotion
 condition to meet. Its `consensus_note` says "no adopter ablates it" and
-calls [LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md)'s Table 5 "the one other measurement". The first remains
+calls [LIT-872](../literature.d/LIT-872.md)'s Table 5 "the one other measurement". The first remains
 true, since this paper is not an adopter. The second is no longer true:
 this paper is a second measurement, at four sizes rather than one, and
 mostly null-to-negative for standard MTP below 1.2B.
@@ -249,14 +249,14 @@ of the decoding rule.
 **[LIT-163](../literature.d/LIT-163.md) and [LIT-160](../literature.d/LIT-160.md).** Extended and compared against, as declared on the
 LIT note. [LIT-163](../literature.d/LIT-163.md)'s takeaway "Improved downstream capability at no overhead
 in training time" carries the same unqualified overhead claim as [SOTA-162](../practices.d/SOTA-162.md).
-[LIT-160](../literature.d/LIT-160.md)'s standing records no measurement of MTP beyond the [LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md)
+[LIT-160](../literature.d/LIT-160.md)'s standing records no measurement of MTP beyond the [LIT-872](../literature.d/LIT-872.md)
 null, and this paper adds a four-scale controlled run of its MTP design.
 
-**[LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md).** Agreement. Its 260M-active MoE null for both MTP
+**[LIT-872](../literature.d/LIT-872.md).** Agreement. Its 260M-active MoE null for both MTP
 designs and this paper's 167M–689M dense result for standard sequential MTP
 point the same way.
 
-**[LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md).** No bearing on the evidence. The paper restates that
+**[LIT-877](../literature.d/LIT-877.md).** No bearing on the evidence. The paper restates that
 DeepSeek-V4.1-Flash dropped MTP and gives no reason beyond what that
 report gave, which was none.
 

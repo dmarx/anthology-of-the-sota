@@ -36,7 +36,7 @@ summary: >-
 compared_against:
 - LIT-tmpoinog
 ---
-<!-- inactive-ok-file: SOTA-247, SOTA-tmpcglct — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-247, SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmph0tqc: Zero-Shot Tokenizer Transfer
 
@@ -136,10 +136,10 @@ against 59.6). Every comparison is one run, and no speedup is timed.
 
 **What it does not bear on.** Its footnote 2 says sharing input and output
 embeddings "has been shown to be problematic", citing Chung et al.
-([LIT-tmpdm53d](LIT-tmpdm53d.md)). What that paper measured was a 0.4-point gain from untying
+([LIT-870](LIT-870.md)). What that paper measured was a 0.4-point gain from untying
 in a multilingual encoder. ZeTT itself measures tying only as a property of
 the hypernetwork's training (Appendix B). It says nothing about whether a
-language model should tie ([SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)). Nor does it say anything about
+language model should tie ([SOTA-469](../practices.d/SOTA-469.md)). Nor does it say anything about
 choosing a vocabulary size to train with. Its one vocabulary-size sweep is
 over target tokenizers for a model already trained.
 

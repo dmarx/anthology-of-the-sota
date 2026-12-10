@@ -1,0 +1,97 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/file-practice.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-practice.md (ADR-tmpj1gpz) -#}
+---
+name: file-practice
+version: 1
+status: current
+purpose: >-
+  File one practice (SOTA) from papers already in the record, at the status and consensus its evidence supports, with what would promote it and how it differs from its nearest neighbours.
+used: []
+---
+
+# Brief: file one practice from papers already in the record
+
+{{ standing("writer") }}
+
+## Parameters
+
+- `{INSTRUCTION}`: the instruction to file, worded by the lead as a draft
+  title. Reword it if the papers support something narrower or different,
+  and say why in your report.
+- `{SOURCES}`: the LIT codes the lead expects to be its sources, each with
+  its Read NOTE if there is one, and the path of each paper's extracted
+  text where the lead has it.
+- `{NEAREST}`: existing practices (and theories) the lead thinks are
+  closest. Read each in full before writing.
+- `{DATE}`: the filing date, for `date:`.
+- `{FOCUS}`: anything else the lead wants settled. Its premises are the
+  lead's and can be wrong: check them against the papers.
+
+## The brief
+
+<!-- inactive-ok: SOTA-tmpo8yhr — Proposed; cited as a worked example of the practice format, not for its claim -->
+The worked example is SOTA-tmpo8yhr. Copy its frontmatter shape (status,
+`promote_when`, consensus, `consensus_note`, title, version, tags, date,
+`source` with a comment saying what each source contributes,
+`introduced_by`, relations, `implementations`, summary) and its sections
+(What to do, Why, Conditions, Source, Known implementations).
+
+1. **Read the evidence first**: every LIT and NOTE in `{SOURCES}`, and the
+   paper text wherever the note does not give the number you need. Every
+   number you write comes from the paper, with its baseline, scale and
+   number of runs.
+2. **Decide whether it is a new practice.** Read every practice in
+   `{NEAREST}`, and grep `record/practices.d` for others. If the
+   instruction is the same claim as an existing practice, do not file:
+   report it as evidence for that one, with the sentence to add. If it is
+   a condition or refinement of one, do not file: report the edit. A
+   shared topic is not the same claim. Otherwise file it.
+3. **`luria new sota --title "..."`**, and fill it in.
+   - **The title is an imperative**: what to do, and when if it matters.
+   - **`status`** is the record's belief. Filing is not endorsement
+     (DP-006): weak but honest evidence is `Proposed`, not absent.
+     `Active` only where the evidence is controlled and replicated.
+     An instruction the evidence shows to be harmful is filed `Rejected`,
+     which on a practice means "do not do this".
+   - **`consensus`** is the field's: `unreplicated` (one group),
+     `emerging` (several independent groups), `contested` (credible
+     groups disagree), and so on; see the `consensus` vocabulary in
+     `luria.yaml`. Adoption by a lab or a library is not evidence (DP-005).
+   - **`promote_when`** names the result that would earn a stronger
+     status, and what would not count. It is required on `Proposed`.
+   - **Tags** come from the closed `topics` vocabulary; the first is the
+     primary topic; tag liberally.
+   - **Relations**: `source` (the papers with evidence), `introduced_by`
+     (where the instruction was first stated), and `extends`,
+     `compared_against`, `contested_by` or `corrects` against other
+     practices only where true. **Every code in a relation is cited again
+     in the body, in prose saying what that paper showed** (ADR-063). The
+     `## Source` list does not count, and nor does a code in backticks.
+4. **Conditions** carry the limits: the scale tested, what was not
+   measured, where it failed, which result is a single run.
+
+## Your report
+
+- The path and code you created, or why you filed nothing (same claim,
+  or a refinement), with the proposed text.
+- The title as filed, and why it differs from `{INSTRUCTION}` if it does.
+- The status, consensus and `promote_when`, with the evidence for each.
+- **Converse sentences to add**: `luria link --fix` will write the
+  converse of each relation onto the other document (a LIT's `sources`
+  list, a practice's `extended_by`). For each, one sentence the lead can
+  append to that document's body saying what your practice takes from it,
+  citing your practice's code.
+- **Edits to existing practices**: a cross-reference sentence for each
+  practice in `{NEAREST}` that a reader of it should be sent to yours,
+  with the file, the place and the text.
+- The numbers you relied on, each with the paper and its line or table.
+- **For the retro**, as the standing instructions say.
+
+## Known failure modes
+
+None yet: v1.
+
+## Changes
+
+- v1 (2026-12-10): written for filing the practices that the
+  `file-paper` v1 runs of 2026-12-09 left unfiled (ADR-tmpj1gpz).

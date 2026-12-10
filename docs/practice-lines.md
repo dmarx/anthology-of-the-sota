@@ -2,7 +2,7 @@
 
 # Lines of practice
 
-45 lines, walked from `extends:` and `corrects:` on SOTA documents. Each step explains itself; this page is the order they came in.
+48 lines, walked from `extends:` and `corrects:` on SOTA documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `tags`, which every line holds in common — a line about two things is listed under both.
 
@@ -51,11 +51,28 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - alongside: [SOTA-109](../record/practices.d/SOTA-109.md) — Prefer GQA to MQA or MHA *(Active, unassessed)*
 - alongside: [SOTA-147](../record/practices.d/SOTA-147.md) — Compress the KV cache into one shared latent vector instead of sharing key and value heads *(Active, emerging)*
+- alongside: [SOTA-478](../record/practices.d/SOTA-478.md) — Once the KV heads are cut as far as they go, tie the values to the keys to halve the cache again, and cut the heads first *(Proposed, unreplicated)*
 
 ### From Give linear-attention layers a gated delta rule: a decay gate for erasure plus a delta update for targeted writes
 
 - [SOTA-135](../record/practices.d/SOTA-135.md) — Give linear-attention layers a gated delta rule: a decay gate for erasure plus a delta update for targeted writes *(Active, unassessed)*
   - [SOTA-177](../record/practices.d/SOTA-177.md) — Decouple the erase address from the write address in a delta-rule recurrence *(Proposed, unreplicated)*
+
+### From Train sparse attention natively with a learned top-k indexer, warmed up under dense attention
+
+- [SOTA-138](../record/practices.d/SOTA-138.md) — Train sparse attention natively with a learned top-k indexer, warmed up under dense attention *(Active, unassessed)*
+  - [SOTA-465](../record/practices.d/SOTA-465.md) — Train sparse attention from scratch without a dense-attention warm-up, and keep the warm-up for retrofitting an indexer onto a trained dense model *(Proposed, unreplicated)*
+
+### From Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate
+
+- [SOTA-462](../record/practices.d/SOTA-462.md) — Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate *(Proposed, unreplicated)*
+  - [SOTA-473](../record/practices.d/SOTA-473.md) — Share the global KV cache across groups of layers in a sparse-attention model, and let some sharing layers re-select their own top-k *(Proposed, unreplicated)* — also carries further SOTA-463
+- [SOTA-463](../record/practices.d/SOTA-463.md) — In a learned-indexer sparse attention, run the indexer in a minority of layers and let the others reuse the nearest earlier top-k; train for it, or search for which layers keep one *(Proposed, unreplicated)*
+
+### From Interleave sliding-window and global softmax attention layers, about one global in four to six, to shrink the KV cache; and pay for it at long context, more so with GQA
+
+- [SOTA-476](../record/practices.d/SOTA-476.md) — Interleave sliding-window and global softmax attention layers, about one global in four to six, to shrink the KV cache; and pay for it at long context, more so with GQA *(Proposed, emerging)*
+  - [SOTA-472](../record/practices.d/SOTA-472.md) — Serve an interleaved sliding-window model with a narrower window than it was trained with, if you need the memory *(Proposed, unreplicated)*
 
 ## data-pipeline
 
@@ -165,6 +182,17 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [SOTA-227](../record/practices.d/SOTA-227.md) — Decode with a draft model and an accept-reject rule, which is exactly lossless *(Active, converged)*
   - [SOTA-229](../record/practices.d/SOTA-229.md) — Scale the draft model's training data, once nothing constrains it to predict the target's features *(Proposed, unreplicated)*
 
+### From Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate
+
+- [SOTA-462](../record/practices.d/SOTA-462.md) — Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate *(Proposed, unreplicated)*
+  - [SOTA-473](../record/practices.d/SOTA-473.md) — Share the global KV cache across groups of layers in a sparse-attention model, and let some sharing layers re-select their own top-k *(Proposed, unreplicated)* — also carries further SOTA-463
+- [SOTA-463](../record/practices.d/SOTA-463.md) — In a learned-indexer sparse attention, run the indexer in a minority of layers and let the others reuse the nearest earlier top-k; train for it, or search for which layers keep one *(Proposed, unreplicated)*
+
+### From Interleave sliding-window and global softmax attention layers, about one global in four to six, to shrink the KV cache; and pay for it at long context, more so with GQA
+
+- [SOTA-476](../record/practices.d/SOTA-476.md) — Interleave sliding-window and global softmax attention layers, about one global in four to six, to shrink the KV cache; and pay for it at long context, more so with GQA *(Proposed, emerging)*
+  - [SOTA-472](../record/practices.d/SOTA-472.md) — Serve an interleaved sliding-window model with a narrower window than it was trained with, if you need the memory *(Proposed, unreplicated)*
+
 ## model-architecture
 
 ### From Use SwiGLU activation for transformers
@@ -191,11 +219,18 @@ Grouped by `tags`, which every line holds in common — a line about two things 
   - [SOTA-149](../record/practices.d/SOTA-149.md) — Build the sparse layers from many small experts plus an always-on shared one, not a few large ones *(Active, emerging)*
   - [SOTA-180](../record/practices.d/SOTA-180.md) — Keep the routed experts' weights in a down-projected latent space and spend the saved bandwidth on more of them *(Active, emerging)*
   - [SOTA-209](../record/practices.d/SOTA-209.md) — Initialize a mixture-of-experts model from a dense checkpoint rather than training it from scratch *(Proposed, unassessed)*
+  - [SOTA-475](../record/practices.d/SOTA-475.md) — To run a mixture of experts that does not fit in device memory, keep the dense weights resident and page the experts: quantize them, cache them, and prefetch the next layer's from the routing so far *(Proposed, unreplicated)*
 
 ### From Train the language model as a masked diffusion model rather than autoregressively
 
 - [SOTA-157](../record/practices.d/SOTA-157.md) — Train the language model as a masked diffusion model rather than autoregressively *(Proposed, unreplicated)*
   - [SOTA-254](../record/practices.d/SOTA-254.md) — Train the language model as a masked diffusion model when the corpus is fixed and the compute is not *(Proposed, unreplicated)*
+
+### From Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate
+
+- [SOTA-462](../record/practices.d/SOTA-462.md) — Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate *(Proposed, unreplicated)*
+  - [SOTA-473](../record/practices.d/SOTA-473.md) — Share the global KV cache across groups of layers in a sparse-attention model, and let some sharing layers re-select their own top-k *(Proposed, unreplicated)* — also carries further SOTA-463
+- [SOTA-463](../record/practices.d/SOTA-463.md) — In a learned-indexer sparse attention, run the indexer in a minority of layers and let the others reuse the nearest earlier top-k; train for it, or search for which layers keep one *(Proposed, unreplicated)*
 
 ## model-stability
 

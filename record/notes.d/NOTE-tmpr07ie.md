@@ -218,10 +218,10 @@ quality is not yet lossless". None of them is compared, "due to lack of
 open-source implementation". PARD and Samragh et al.'s "Your LLM knows the
 future" (arXiv 2507.11851), the source of the claim that target hidden
 states encode future tokens, are not in the record. Gemma 4's drafter
-([LIT-tmp6ag2m](../literature.d/LIT-tmp6ag2m.md), [NOTE-tmp0u60d](NOTE-tmp0u60d.md)) is a nearby design: it is autoregressive but
+([LIT-864](../literature.d/LIT-864.md), [NOTE-427](NOTE-427.md)) is a nearby design: it is autoregressive but
 cross-attends to the target's cached keys and values, much as DFlash's
 layers attend to injected target features. DeepSeek-V4.1-Flash
-([LIT-tmpqqtcd](../literature.d/LIT-tmpqqtcd.md)) ships a separately trained block drafter, DSpark (arXiv
+([LIT-877](../literature.d/LIT-877.md)) ships a separately trained block drafter, DSpark (arXiv
 2607.05147), which is not in the record and whose relation to DFlash this
 reading could not check.
 

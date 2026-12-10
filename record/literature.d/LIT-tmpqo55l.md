@@ -33,7 +33,7 @@ summary: >-
   effect is an average carried by a tail: the median document's loss
   excess is −0.13 to 0.02 nats.
 ---
-<!-- inactive-ok-file: SOTA-tmpcglct — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpqo55l: The Smallest Singular Directions of the Unembedding Matter Disproportionately for Next-Token Prediction
 
@@ -139,6 +139,6 @@ beats the paper's own consequence-ranked truncation in most models.
 **What it does not move.** It does not test weight tying. Nine of its
 ten models have separate input and output matrices. Qwen3-1.7B ties them,
 by the Qwen3 report's model table, and the paper neither says so nor
-separates it, so [SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md) gains no evidence either way. It does not
+separates it, so [SOTA-469](../practices.d/SOTA-469.md) gains no evidence either way. It does not
 quantize the head, so [SOTA-317](../practices.d/SOTA-317.md)'s open question of reduced precision
 against deletion is untouched.

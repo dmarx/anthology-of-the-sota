@@ -15,7 +15,7 @@ consensus_note: >-
   Three independent groups published a correction within seventeen months
   (LIT-167, LIT-168, LIT-180), each locating the defect somewhere else and
   each keeping the group baseline. That the published objective needs
-  correcting is agreed; which correction is not. ZAYA1-8B (LIT-tmp7fdgw)
+  correcting is agreed; which correction is not. ZAYA1-8B (LIT-867)
   is the first recipe in the record to name what it runs: Dr. GRPO
   aggregation and DAPO dynamic sampling, plus a binary total-variation
   trust region and MaxRL normalization. It compares none of them.

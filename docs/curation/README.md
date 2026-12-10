@@ -4,16 +4,22 @@
 
 Why things entered the anthology, and why they left.
 
-## Currently — [October 2026](2026-10.md)
+## Currently — [December 2026](2026-12.md)
 
-- [22 Oct 03:26 — The graph pass, and a validation score captioned as a test score](2026-10.md#the-graph-pass-and-a-validation-score-captioned-as-a-test-score)
+- [9 Dec 06:45 — Tying and vocabulary size: the tie is measured only below 350M, and the vocabulary law is contested on its numbers but not its direction](2026-12.md#tying-and-vocabulary-size-the-tie-is-measured-only-below-350m-and-the-vocabulary-law-is-contested-on-its-numbers-but-not-its-direction)
+- [9 Dec 05:15 — The Gemma line, YOCO and IndexCache: the interleaved layout is ablated only at short context, and the layer axis now has three separable ideas](2026-12.md#the-gemma-line-yoco-and-indexcache-the-interleaved-layout-is-ablated-only-at-short-context-and-the-layer-axis-now-has-three-separable-ideas)
+- [9 Dec 04:50 — Raschka's architecture survey, read to its sources: what Gemma 4 ships is measured elsewhere, and ordered differently](2026-12.md#raschkas-architecture-survey-read-to-its-sources-what-gemma-4-ships-is-measured-elsewhere-and-ordered-differently)
+- [9 Dec 04:30 — The sparse-attention warm-up: nobody has tested skipping it, and the practice said why it mattered without a source](2026-12.md#the-sparse-attention-warm-up-nobody-has-tested-skipping-it-and-the-practice-said-why-it-mattered-without-a-source)
+- [9 Dec 04:07 — FlexGen, EdgeMoE and DeepSeek-V4.1-Flash: the memory hierarchy, read by three agents](2026-12.md#flexgen-edgemoe-and-deepseek-v41-flash-the-memory-hierarchy-read-by-three-agents)
+- [9 Dec 03:47 — Engram filed, and the reallocation it rests on found contested](2026-12.md#engram-filed-and-the-reallocation-it-rests-on-found-contested)
 
 ## All books
 
-256 entries across 3 books, newest first.
+262 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
+| [2026-12](2026-12.md) | 6 | 2026-12-09 | 2026-12-09 |
 | [2026-10](2026-10.md) | 1 | 2026-10-22 | 2026-10-22 |
 | [2026-09](2026-09.md) | 253 | 2026-09-05 | 2026-09-27 |
 | [2026-08](2026-08.md) | 2 | 2026-08-24 | 2026-08-24 |

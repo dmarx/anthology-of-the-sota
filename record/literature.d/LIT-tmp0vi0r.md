@@ -149,13 +149,13 @@ it cost 26% more FLOPs per token. The paper reads this as "consistent with
 Gloeckle et al.", and the trend does fit [LIT-163](LIT-163.md)'s claim that the benefit
 grows with size: standard MTP's zero-shot gap to NTP is −0.58, −0.41, −0.32
 and +0.05. It also fits the Over-Tokenized Transformer's null at 260M
-active ([LIT-tmpgswbk](LIT-tmpgswbk.md)). It is not compute-matched, since the MTP arms run
+active ([LIT-872](LIT-872.md)). It is not compute-matched, since the MTP arms run
 more FLOPs on the same tokens. The weight of 1.0 is heavier than
 DeepSeek-V4's 0.3 then 0.1 ([NOTE-361](../notes.d/NOTE-361.md)). The λ sweep in Figure 5 has no NTP
 arm, so whether a lighter weight closes the perplexity gap is not shown.
 
 **The future of MTP is raised and left open** (§7). The paper notes that
-DeepSeek-V4.1-Flash ([LIT-tmpqqtcd](LIT-tmpqqtcd.md)) dropped MTP for a separately trained
+DeepSeek-V4.1-Flash ([LIT-877](LIT-877.md)) dropped MTP for a separately trained
 drafter, and asks whether post-trained drafters such as EAGLE-3 ([LIT-185](LIT-185.md))
 work as well on a model never trained to predict ahead. It runs no such
 comparison.

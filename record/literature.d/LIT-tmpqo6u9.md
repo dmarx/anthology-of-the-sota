@@ -46,7 +46,7 @@ summary: >-
   from bits-per-byte curves. The one downstream model with fewer inference
   FLOPs, at 6.1 bytes per patch, scores 2 points below BPE.
 extended_by:
-- LIT-tmpr73ij
+- LIT-879
 ---
 
 # LIT-tmpqo6u9: Byte Latent Transformer: Patches Scale Better Than Tokens
@@ -168,7 +168,7 @@ classes. "Qualitative improvements on reasoning" has no reasoning
 evaluation behind it.
 
 **The unit decides more than the paper says.** §4.6 calls bits per byte
-"a tokenizer independent version of perplexity". [LIT-tmps8wjj](LIT-tmps8wjj.md) shows it is
+"a tokenizer independent version of perplexity". [LIT-881](LIT-881.md) shows it is
 not: an untrained model's BPB is (tokens per byte) × log₂ V, so 8 bits for
 a 256-way byte model and about 3.9 for Llama 3's BPE (the record's
 arithmetic). That head start favours the BPE side, so it does not
@@ -178,7 +178,7 @@ byte models. Nobody has measured how much of either survives training.
 The margins they would have to move are 0.005–0.02 BPB. Table 1, the
 only downstream comparison at scale, is not exposed to either.
 
-**It is the parent of a design already in the record.** [LIT-tmpr73ij](LIT-tmpr73ij.md),
+**It is the parent of a design already in the record.** [LIT-879](LIT-879.md),
 from the same group, uses a modified BLT as its instrument, with the hash
 n-gram embeddings removed. There it trails BPE by 0.039 BPB at 1e19 FLOPs
 and 0.002 at 2e21. That matches what Table 8 says the tables are worth,

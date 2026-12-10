@@ -15,7 +15,7 @@ summary: >-
   and every speedup is computed from sequence length. Read in full at
   arXiv v2, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-tmp2dktx, SOTA-tmp7yl0w, SOTA-tmpcglct, SOTA-tmpduqvi — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-464, SOTA-468, SOTA-469, SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-tmpjemuv: Zero-Shot Tokenizer Transfer
 
@@ -239,25 +239,25 @@ training. That is a revision, not a retraining from scratch, though
 Mistral-7B's pretraining token count is not public, so the ratio cannot
 be given. It is one model and one run.
 
-**[SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md)** (tying) is not moved. ZeTT predicts separate input and
+**[SOTA-469](../practices.d/SOTA-469.md)** (tying) is not moved. ZeTT predicts separate input and
 output embeddings because Mistral-7B is untied. Its only tied-against-untied
 comparison (Appendix B) is about whether the hypernetwork trains stably.
 Untying needed the auxiliary loss there, and with the loss the untied arm
 ended at slightly lower loss. That is one GPT-2 run per arm and says
 nothing about whether a language model should tie. Footnote 2 says tying
-"has been shown to be problematic", citing Chung et al. ([LIT-tmpdm53d](../literature.d/LIT-tmpdm53d.md)).
+"has been shown to be problematic", citing Chung et al. ([LIT-870](../literature.d/LIT-870.md)).
 That paper found a 0.4-point gain from untying in a multilingual encoder.
 The footnote is a citable sentence that outruns its source ([DP-010](../../docs/design-principles.md#dp-10)), and
 "many recent LLMs separate them" is adoption ([DP-005](../../docs/design-principles.md#dp-5)).
 
-**[SOTA-tmp7yl0w](../practices.d/SOTA-tmp7yl0w.md)** (bits per byte across tokenizers) is relevant to
+**[SOTA-468](../practices.d/SOTA-468.md)** (bits per byte across tokenizers) is relevant to
 Table 13, which compares bits per character across tokenization functions
 over one vocabulary. With V fixed the untrained baseline differs only by
 tokens per byte, so the record should read the 0.930 → 1.005 degradation
 as partly a shift in that baseline. The comparison between the original
 and predicted embeddings at a fixed tokenizer is unaffected.
 
-**[SOTA-294](../practices.d/SOTA-294.md), [SOTA-tmp2dktx](../practices.d/SOTA-tmp2dktx.md), [SOTA-tmpduqvi](../practices.d/SOTA-tmpduqvi.md)** (vocabulary size and
+**[SOTA-294](../practices.d/SOTA-294.md), [SOTA-464](../practices.d/SOTA-464.md), [SOTA-470](../practices.d/SOTA-470.md)** (vocabulary size and
 compression for training) are not moved. This paper chooses no vocabulary
 size to train with. Its Figure 4 varies only the target tokenizer of an
 already trained XLM-R, 30k to 100k, and the deficit grows slightly with

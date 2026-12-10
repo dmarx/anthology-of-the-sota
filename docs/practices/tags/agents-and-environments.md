@@ -6,8 +6,8 @@
 
 **Agents and environments** — systems that perceive, act and are changed by the consequences — percept–action loops, world models and the environments agents are trained in, multi-agent and collective behaviour, and what acting rather than only predicting changes about learning, memory and their costs.
 
-0 of 461 SOTA documents. Back to the [full index](../README.md).
+1 of 479 SOTA documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [SOTA-474](../../../record/practices.d/SOTA-474.md) | Train reasoning effort as a scalar in the prompt, with a length penalty that weakens exponentially as the requested effort rises | DeepSeek-AI (2026), [LIT-877](../../../record/literature.d/LIT-877.md). Prepend an effort level b from 1 to 100 to the system prompt during RL. Sample responses at several levels per prompt and normalize advantages within each (prompt, effort) subgroup. Subtract a length penalty whose coefficient is k₀·exp(−(b − b_min)/τ). One checkpoint then spans effort 25 to 100: the eight-benchmark reasoning average goes from 67.1 to 76.3 and DeepSWE from 66.0 to 74.2, for about 2.5× the tokens. No alternative control is compared. | Proposed |

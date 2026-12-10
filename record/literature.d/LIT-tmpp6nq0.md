@@ -36,7 +36,7 @@ summary: >-
   before any merging, from the hypernetwork's embeddings alone. One seed
   throughout; the speed-up is a FLOP count, not a timing.
 ---
-<!-- inactive-ok-file: SOTA-tmpduqvi — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
 
 # LIT-tmpp6nq0: Retrofitting Large Language Models with Dynamic Tokenization
 
@@ -120,7 +120,7 @@ there (Turkish −4.9, Arabic −3.8, English −1.6), so the accuracy gap
 between languages widens slightly.
 
 **What it does not move.** The record's compression optimum,
-[SOTA-tmpduqvi](../practices.d/SOTA-tmpduqvi.md), is about training compute at matched FLOPs. This paper
+[SOTA-470](../practices.d/SOTA-470.md), is about training compute at matched FLOPs. This paper
 trains nothing at a new compression and never reports bytes per token.
 For English the headroom it finds is small anyway: word-level merging
 shortens English MMLU prompts by 15% (682 to 578 tokens) and XNLI English

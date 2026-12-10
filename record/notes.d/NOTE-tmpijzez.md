@@ -15,7 +15,7 @@ summary: >-
   at arXiv v1.
 ---
 
-<!-- inactive-ok-file: SOTA-125, SOTA-239, SOTA-247, SOTA-293, SOTA-326, SOTA-418, SOTA-tmp2dktx, SOTA-tmp7yl0w, SOTA-tmpcglct, SOTA-tmpduqvi, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-125, SOTA-239, SOTA-247, SOTA-293, SOTA-326, SOTA-418, SOTA-464, SOTA-468, SOTA-469, SOTA-470, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-tmpijzez: Scaling LLM Pre-training with Vocabulary Curriculum
 
 Read in full from the arXiv v1 PDF (25 February 2025) as extracted text:
@@ -145,7 +145,7 @@ matrices, keeping any token another depends on (§3.1).
 
 The entropy criterion borrows the Byte Latent Transformer's idea of
 cutting where a model's next-byte entropy changes (Pagnoni et al., cited
-in §2.3 and in the record only through Limisiewicz et al., [LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md)).
+in §2.3 and in the record only through Limisiewicz et al., [LIT-879](../literature.d/LIT-879.md)).
 The difference the paper draws is that BLT's entropy model is separate and
 frozen, while here the model being trained decides. H-Net ([LIT-679](../literature.d/LIT-679.md))
 learns its chunk boundaries end to end instead, and [SOTA-418](../practices.d/SOTA-418.md) is filed
@@ -153,10 +153,10 @@ from it. Initialising a new token's embedding from the model's own hidden
 state over its constituents is the move Kaplan et al. ([LIT-412](../literature.d/LIT-412.md)) make for a
 frozen model, at an intermediate layer and with a measured comparison
 against mean initialisation; here it is the final layer, during training,
-and not compared with anything. Tao et al. ([LIT-tmpps3wh](../literature.d/LIT-tmpps3wh.md)) is cited for the
+and not compared with anything. Tao et al. ([LIT-875](../literature.d/LIT-875.md)) is cited for the
 point that the best vocabulary grows with model size, which the paper
 offers as the reason its gain should grow at larger scale (§4.4); it
-tests one size. Huang et al. ([LIT-tmpgswbk](../literature.d/LIT-tmpgswbk.md)) also report a loss falling
+tests one size. Huang et al. ([LIT-872](../literature.d/LIT-872.md)) also report a loss falling
 log-linearly in vocabulary size, for a hashed n-gram input table at fixed
 output vocabulary, which is a different quantity. Merging across spaces
 is what SuperBPE does, and SuperBPE lost to ordinary BPE at every budget
@@ -179,7 +179,7 @@ in Limisiewicz et al.
 
 ## Bearing on the record
 
-**[SOTA-tmp2dktx](../practices.d/SOTA-tmp2dktx.md) (grow the vocabulary with the compute budget)**: adjacent,
+**[SOTA-464](../practices.d/SOTA-464.md) (grow the vocabulary with the compute budget)**: adjacent,
 not evidence. That practice varies the vocabulary across runs at different
 budgets. This paper varies it within one run at one 10M model, and its
 §4.2 cap ("deterioration beyond" 18K) is asserted, not shown, so it adds
@@ -188,10 +188,10 @@ to forecast. If anything it adds a third option the practice does not
 name: the vocabulary need not be fixed for the whole run. One weak paper
 is not enough to change the practice.
 
-**[SOTA-tmp7yl0w](../practices.d/SOTA-tmp7yl0w.md) (bits per byte across tokenizers)**: an instance, and
+**[SOTA-468](../practices.d/SOTA-468.md) (bits per byte across tokenizers)**: an instance, and
 the reading divides. The headline gain, 5.96% at 18,276, compares two
 models at one vocabulary size, very probably one vocabulary, so the
-untrained-model offset that [LIT-tmps8wjj](../literature.d/LIT-tmps8wjj.md) derives cancels. Its weaknesses
+untrained-model offset that [LIT-881](../literature.d/LIT-881.md) derives cancels. Its weaknesses
 are elsewhere: one run, in-distribution, iterations not FLOPs. The
 "log-linear scaling" claim compares each arm across vocabularies and is
 exposed in full: the offset is log₂ 92 = 6.52 bits at the start and
@@ -200,13 +200,13 @@ reported, so the share of the slope that is offset cannot be computed.
 The paper also has no downstream score, which that practice asks for.
 Evidence for the practice's warning, not against it.
 
-**[SOTA-tmpduqvi](../practices.d/SOTA-tmpduqvi.md) (compression near four bytes per token)**: no evidence.
+**[SOTA-470](../practices.d/SOTA-470.md) (compression near four bytes per token)**: no evidence.
 Characters per token is never reported, so where the curriculum's
 vocabularies sit on that curve is unknown. Merging across spaces is
-SuperBPE's move, which [LIT-tmpr73ij](../literature.d/LIT-tmpr73ij.md) found worse than BPE at every budget,
+SuperBPE's move, which [LIT-879](../literature.d/LIT-879.md) found worse than BPE at every budget,
 but the paper has no BPE arm to compare.
 
-**[SOTA-tmpcglct](../practices.d/SOTA-tmpcglct.md) (tie the embeddings in a small model)**: no measurement.
+**[SOTA-469](../practices.d/SOTA-469.md) (tie the embeddings in a small model)**: no measurement.
 Eq. 1 initialises the input and output rows of a new token differently,
 so the method as written assumes untied matrices, and the paper does not
 say which it used. A tied version would have to choose one
@@ -234,7 +234,7 @@ it bears on data ordering.
 tokens chosen by the model rather than by counts. No comparison.
 
 None of the embedding documents in the tying and vocabulary cluster
-([LIT-711](../literature.d/LIT-711.md), [LIT-tmpdxc9g](../literature.d/LIT-tmpdxc9g.md), [LIT-606](../literature.d/LIT-606.md), [THEORY-090](../theory.d/THEORY-090.md), [LIT-119](../literature.d/LIT-119.md), [LIT-681](../literature.d/LIT-681.md), [SOTA-125](../practices.d/SOTA-125.md),
+([LIT-711](../literature.d/LIT-711.md), [LIT-871](../literature.d/LIT-871.md), [LIT-606](../literature.d/LIT-606.md), [THEORY-090](../theory.d/THEORY-090.md), [LIT-119](../literature.d/LIT-119.md), [LIT-681](../literature.d/LIT-681.md), [SOTA-125](../practices.d/SOTA-125.md),
 [SOTA-326](../practices.d/SOTA-326.md), [LIT-545](../literature.d/LIT-545.md)) is touched: the paper has no tying arm, no per-layer
 or n-gram embedding and no model above 10M.
 

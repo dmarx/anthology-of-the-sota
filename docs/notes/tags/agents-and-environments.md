@@ -4,9 +4,11 @@
 
 **agents-and-environments**.
 
-2 of 424 NOTE documents. Back to the [full index](../README.md).
+4 of 448 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [NOTE-249](../../../record/notes.d/NOTE-249.md) | MemGraphRAG: the pilot study is the contribution | Read from the [#180](https://github.com/dmarx/anthology-of-the-sota/issues/180) worklist in rank order. The system is a multi-agent GraphRAG pipeline with single-run numbers; the durable part is §3, which measures other people's systems and finds graph expansion trading relevance for recall at a net loss on the end task. That is the filing. | Read |
 | [NOTE-354](../../../record/notes.d/NOTE-354.md) | AgentSociety | The paper presents a simulator of about 10k LLM-driven agents in a realistic urban, social and economic environment. It claims that the simulator's outcomes on polarization, inflammatory-message spread, UBI, hurricane mobility shocks and urban sustainability qualitatively match real-world empirical findings, which would make it usable as a testbed for social science. | Skimmed |
+| [NOTE-443](../../../record/notes.d/NOTE-443.md) | DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression | V4's attention with the per-layer cache replaced by sharing: 38 global layers read 4 caches, the decoder's projected from the encoder (CED), all in FP4. The result is 890 bytes per token, a quarter of V4-Flash. More than a dozen changes ship together, and none is ablated with a number. Compared only with V4-Flash and V4-Pro, which were trained on different data. Long context at the base model barely moves (LongBench-V2 44.7 → 45.2). Engram ships at 196B, with no table-versus-expert comparison. | Read |
+| [NOTE-444](../../../record/notes.d/NOTE-444.md) | DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models | DSA retrofits a top-k lightning indexer (k = 2048) onto a 128K dense MLA checkpoint: 2.1B tokens fitting the indexer to dense attention, then 943.7B sparse. The dense warm-up is a recipe step, never ablated or justified. Parity with dense attention rests on one unnumbered benchmark sentence, an Elo "closely matched" and two third-party long-context evaluations. The paper's one ablation is about synthetic agent tasks. Read in full at arXiv v1, appendices included. Plots not inspected. | Read |

@@ -521,6 +521,9 @@ vocabularies:
       file-practice:
         label: File one practice from papers already in the record
         blurb: filing one practice at the status and consensus its evidence supports, distinguished from its nearest neighbours
+      record-reading:
+        label: Record a reading already done
+        blurb: filing, as a Read or Skimmed NOTE, the reading a worker did of a paper while checking something else, so it is not repeated
       register-origin:
         label: Register an origin paper as a Deferred note
         blurb: seeding a Deferred note from a cited paper's abstract and wiring it into the introduced_by or contested_by it completes

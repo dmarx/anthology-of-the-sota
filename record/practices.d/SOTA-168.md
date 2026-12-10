@@ -39,7 +39,7 @@ summary: >-
 explained_by:
 - THEORY-024
 ---
-<!-- inactive-ok-file: NOTE-tmpnkb4u, SOTA-tmpu3f4z — Proposed/Skimmed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: NOTE-490, SOTA-595 — Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # SOTA-168: Run Adam in Shampoo's eigenbasis (SOAP) instead of Shampoo itself
 
@@ -63,11 +63,11 @@ The obvious way to make Shampoo affordable is to eigendecompose less often.
 That degrades performance, and worse the less often you do it — so the
 efficiency knob and the quality knob are the same knob, turned opposite ways. In
 [LIT-157](../literature.d/LIT-157.md)'s Figure 1 Shampoo still beats AdamW at every interval up to 100,
-but by about a tenth of its lead at 100 ([NOTE-tmpnkb4u](../notes.d/NOTE-tmpnkb4u.md)).
-The original Shampoo paper ([LIT-tmpq1m62](../literature.d/LIT-tmpq1m62.md)) says the opposite, that
+but by about a tenth of its lead at 100 ([NOTE-490](../notes.d/NOTE-490.md)).
+The original Shampoo paper ([LIT-924](../literature.d/LIT-924.md)) says the opposite, that
 recomputing roots every 20–100 steps had "almost no impact on accuracy",
 but that sentence is unmeasured and on models of about 10M parameters;
-[LIT-157](../literature.d/LIT-157.md)'s is a measurement. The instruction itself is filed as [SOTA-tmpu3f4z](SOTA-tmpu3f4z.md), contested between this measurement and [LIT-158](../literature.d/LIT-158.md)'s flat ImageNet result.
+[LIT-157](../literature.d/LIT-157.md)'s is a measurement. The instruction itself is filed as [SOTA-595](SOTA-595.md), contested between this measurement and [LIT-158](../literature.d/LIT-158.md)'s flat ImageNet result.
 
 SOAP escapes it by continuing to update the second-moment running average in
 the current, slowly-rotating basis, which is what Adam does anyway. The stale

@@ -17,7 +17,7 @@ summary: >-
   attention. Read in full at arXiv v1, appendix included, figures inspected.
 ---
 
-<!-- inactive-ok-file: SOTA-176, SOTA-tmp4obbl, SOTA-tmp66uim — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-176, SOTA-500, SOTA-504 — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-179 — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-420 — Proposed, named as a practice this document bears on or sits beside -->
 # NOTE-442: Gemma 3 Technical Report
@@ -247,7 +247,7 @@ model by distillation. [SOTA-420](../practices.d/SOTA-420.md) is about classifie
 against the folk claim that a smaller teacher is better, and §5.4 gives
 no citation for that claim.
 
-**Added 2026-12-10.** §2.3's recipe is the source of [SOTA-tmp66uim](../practices.d/SOTA-tmp66uim.md) (a short QAT fine-tune against the unquantized model's probabilities), filed Deferred because Table 3 measures memory only. §6's audit is one of three Gemma generations behind [SOTA-tmp4obbl](../practices.d/SOTA-tmp4obbl.md) (report approximate as well as exact memorization).
+**Added 2026-12-10.** §2.3's recipe is the source of [SOTA-504](../practices.d/SOTA-504.md) (a short QAT fine-tune against the unquantized model's probabilities), filed Deferred because Table 3 measures memory only. §6's audit is one of three Gemma generations behind [SOTA-500](../practices.d/SOTA-500.md) (report approximate as well as exact memorization).
 
 ## Limitations
 

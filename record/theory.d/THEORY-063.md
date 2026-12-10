@@ -99,9 +99,9 @@ relationship.
 general.** It says concept directions are found there. This record now holds
 four unrelated results in which the small end of some spectrum carries more
 than its magnitude suggests — weight matrices, quantization residuals, this,
-and the unembedding's own bottom 5%, where [LIT-tmpqo55l](../literature.d/LIT-tmpqo55l.md) finds a change moves
+and the unembedding's own bottom 5%, where [LIT-926](../literature.d/LIT-926.md) finds a change moves
 the logits less and the prediction several times more than a random change
-of equal length, and where [LIT-tmpfwtc6](../literature.d/LIT-tmpfwtc6.md) finds LLaMA-2 parking its
+of equal length, and where [LIT-907](../literature.d/LIT-907.md) finds LLaMA-2 parking its
 attention-sink vector. Counted in the
 reading, joined nowhere, because no mechanism connecting them survives being
 written down. [DP-009](../../docs/design-principles.md#dp-9).

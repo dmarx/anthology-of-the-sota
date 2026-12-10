@@ -45,7 +45,7 @@ Adam is what to reach for absent a reason to do otherwise, and it is
 [LIT-001](../literature.d/LIT-001.md) that the record leans on for it.
 
 That is defensible and was more so when it was written. Adam combines
-AdaGrad's per-parameter scaling ([LIT-tmp5q4ao](../literature.d/LIT-tmp5q4ao.md), proved for online convex
+AdaGrad's per-parameter scaling ([LIT-894](../literature.d/LIT-894.md), proved for online convex
 problems and tested only on linear models) with RMSProp's decaying average
 and corrects the bias in both moments, which makes it insensitive to
 gradient scale. That it is therefore usable without per-problem tuning is

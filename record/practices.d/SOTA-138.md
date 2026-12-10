@@ -40,10 +40,10 @@ summary: >-
   DeepSeek-AI (2025), [LIT-142](../literature.d/LIT-142.md) — a small FP8 indexer scores past tokens and only the top-k enter attention; initialised for 2.1B tokens with dense attention on and the rest frozen; V4 repeats the pattern with a 1T-token dense warm-up.
 extended_by:
 - SOTA-465
-- SOTA-tmphvs2m
+- SOTA-555
 ---
 
-<!-- inactive-ok-file: SOTA-463, SOTA-tmphvs2m — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-463, SOTA-555 — Proposed, named as a practice this document bears on or sits beside -->
 # SOTA-138: Train sparse attention natively with a learned top-k indexer, warmed up under dense attention
 
 ## Source
@@ -108,7 +108,7 @@ groups of layers, some of which rescore them.
 
 The same paper bounds what those rescoring indexers search: the first
 indexer's best blocks form a candidate pool the later ones score within,
-filed as [SOTA-tmphvs2m](SOTA-tmphvs2m.md), which extends this practice and is argued by
+filed as [SOTA-555](SOTA-555.md), which extends this practice and is argued by
 complexity only.
 
 ## Known implementations

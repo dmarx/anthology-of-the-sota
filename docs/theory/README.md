@@ -115,6 +115,14 @@ bare code and run `luria link --fix`.
 **[Few-step generation](tags/few-step-generation.md)** (5) — getting a sample in one or a few network evaluations — progressive, distribution-matching and adversarial distillation, consistency, flow-map, shortcut and mean-flow models, and fast ODE solvers. A subtopic, worn beside `generative-modeling` or `inference-optimization`:
 [118](../../record/theory.d/THEORY-118.md) · [119](../../record/theory.d/THEORY-119.md) · [121](../../record/theory.d/THEORY-121.md) · [123](../../record/theory.d/THEORY-123.md) · [124](../../record/theory.d/THEORY-124.md)
 
+**[Reinforcement learning](tags/reinforcement-learning.md)** (1) — learning from a reward rather than a target — policy-gradient and value methods, group and learned baselines, reward models and their over-optimization, RL from human or verifiable feedback, rollout infrastructure, and the preference-optimization and evolution-strategies methods offered in its place:
+[122](../../record/theory.d/THEORY-122.md)
+
+**[Recommender systems](tags/recommender-systems.md)** (2) — models that choose what a person is shown — ranking and recommendation over sparse categorical features, the embedding tables they need and how those are sharded, and what a deployed feed does to the people using it:
+[047](../../record/theory.d/THEORY-047.md) · [048](../../record/theory.d/THEORY-048.md)
+
+**[Combinatorial optimization](tags/combinatorial-optimization.md)** (0) — learned solvers and heuristics for discrete search problems — routing, scheduling, assignment and graph problems — and how they compare with the classical solvers they replace.
+
 **By status:** [The current account](status/Active.md) (45) · [Offered](status/Proposed.md) (83) · [Not yet judged](status/Deferred.md) (1) · [Disbelieved](status/Rejected.md) (6) · [Replaced](status/Superseded.md) (1)
 
 ## Chronological

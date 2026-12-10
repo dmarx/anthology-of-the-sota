@@ -42,7 +42,7 @@ summary: >-
   matrix instead of globally is **~6.4×** better in perplexity than uniform
   reduction at 30% on LLaMA-2 7B and **~47×** at 40% on 13B.
 ---
-<!-- inactive-ok-file: SOTA-tmpjhp18 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-563 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-318: Choose the rank per matrix when you compress a transformer, because low-rank structure varies by component and by depth
 
@@ -59,7 +59,7 @@ a memory-constrained fine-tune will update. It does not apply to
 [SOTA-184](SOTA-184.md)'s adapters, where the rank sets how much *new* capacity the
 update has rather than how much existing structure it can capture.
 
-Removing whole layers rather than rank is [SOTA-tmpjhp18](SOTA-tmpjhp18.md); there the ends are fragile and the deep half tolerant, and the two are different questions.
+Removing whole layers rather than rank is [SOTA-563](SOTA-563.md); there the ends are fragile and the deep half tolerant, and the two are different questions.
 
 ## Do this
 

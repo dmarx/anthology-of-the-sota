@@ -36,7 +36,7 @@ summary: >-
   controlled comparison in a paper that is mostly about something else, and
   the effect is larger than the architecture change measured beside it.
 ---
-<!-- inactive-ok-file: SOTA-tmpcx10f — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-538 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-294: Fit the tokenizer to the corpus when the corpus is deliberately narrow
 
@@ -92,7 +92,7 @@ That is also the boundary. Nothing here says anything about a model trained
 on a broad corpus, where the general-purpose tokenizer is fitted to the right
 distribution and [SOTA-007](SOTA-007.md) is the incumbent for good reasons.
 
-Adapting an already trained model to a new tokenizer, rather than training from scratch, is [SOTA-tmpbut5w](SOTA-tmpbut5w.md).
+Adapting an already trained model to a new tokenizer, rather than training from scratch, is [SOTA-531](SOTA-531.md).
 
 ## Conditions
 
@@ -119,7 +119,7 @@ judged comparison is arguably the right call — and it is still a judge.
 
 **One corpus, one architecture family, one language.**
 
-Fitting a smaller tokenizer to a narrow domain for a model already trained, and transferring its embeddings, is [SOTA-tmpcx10f](SOTA-tmpcx10f.md); it agrees with this practice in direction and is evidence for neither.
+Fitting a smaller tokenizer to a narrow domain for a model already trained, and transferring its embeddings, is [SOTA-538](SOTA-538.md); it agrees with this practice in direction and is evidence for neither.
 
 
 ## Known implementations

@@ -54,7 +54,7 @@ summary: >-
 
 # SOTA-407: Interpolate the zero-shot and fine-tuned weights at about half way rather than shipping the fine-tuned model
 
-<!-- inactive-ok-file: SOTA-217 THEORY-010, SOTA-tmpet3ju — Proposed, both, and cited to route the reader to the separately-trained case this practice does
+<!-- inactive-ok-file: SOTA-217 THEORY-010, SOTA-541 — Proposed, both, and cited to route the reader to the separately-trained case this practice does
      NOT cover, with the account of why it is harder. Their being open is the point. -->
 
 ## Source
@@ -128,7 +128,7 @@ on text.
 recovers is the zero-shot model's own consistency across distributions. Starting
 from a model that was never robust leaves nothing to recover.
 
-[SOTA-tmpet3ju](SOTA-tmpet3ju.md), filed `Deferred`, carries this interpolation to RLHF: WARP's last step interpolates the merged policy back toward its initialization, to recover what the KL penalty was protecting.
+[SOTA-541](SOTA-541.md), filed `Deferred`, carries this interpolation to RLHF: WARP's last step interpolates the merged policy back toward its initialization, to recover what the KL penalty was protecting.
 
 ## Known implementations
 

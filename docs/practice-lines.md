@@ -2,7 +2,7 @@
 
 # Lines of practice
 
-48 lines, walked from `extends:` and `corrects:` on SOTA documents. Each step explains itself; this page is the order they came in.
+59 lines, walked from `extends:` and `corrects:` on SOTA documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `tags`, which every line holds in common — a line about two things is listed under both.
 
@@ -17,6 +17,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [SOTA-145](../record/practices.d/SOTA-145.md) — Estimate the RL baseline from a group of samples for the same prompt instead of training a critic *(Active, converged)*
   - [SOTA-146](../record/practices.d/SOTA-146.md) — Correct the GRPO objective before running it — the published form has three independently identified defects *(Proposed, emerging)*
+  - [SOTA-569](../record/practices.d/SOTA-569.md) — In asynchronous RL with group baselines, dispatch the next prompt whenever a group's worth of samples has completed, from any groups, not per batch or per finished group *(Proposed, unreplicated)*
 - [SOTA-154](../record/practices.d/SOTA-154.md) — Fine-tune with evolution strategies instead of policy-gradient reinforcement learning *(Active, contested)*
   - [SOTA-212](../record/practices.d/SOTA-212.md) — Post-train by scoring many random weight perturbations in one parallel pass and majority-voting the best of them *(Proposed, unreplicated)*
   - [SOTA-213](../record/practices.d/SOTA-213.md) — Control evolution-strategies drift with a larger population or an anchor penalty, not by stopping training early *(Proposed, emerging)*
@@ -28,12 +29,33 @@ Grouped by `tags`, which every line holds in common — a line about two things 
   - [SOTA-426](../record/practices.d/SOTA-426.md) — When you merge and reinitialise a low-rank adapter mid-training, prune the optimizer state and re-warm the learning rate from zero — both, not either *(Proposed, unreplicated)*
 - alongside: [SOTA-329](../record/practices.d/SOTA-329.md) — For short-output tasks, adapt a frozen model with a low-rank intervention on a few positions of the residual stream, not a weight adapter; do not use it for long chain-of-thought *(Proposed, unreplicated)*
 
+### From To add pre-training capacity to an encoder that is discarded before fine-tuning, pre-train a few extra top layers and drop them
+
+- alongside: [SOTA-509](../record/practices.d/SOTA-509.md) — To add pre-training capacity to an encoder that is discarded before fine-tuning, pre-train a few extra top layers and drop them *(Proposed, unreplicated)*
+- alongside: [SOTA-510](../record/practices.d/SOTA-510.md) — In an encoder pre-trained for transfer, make the untied output embedding wider than the hidden size; it is discarded before fine-tuning *(Proposed, unreplicated)*
+
+### From When you change a model's tokenizer and will keep training it, initialize each new token's embedding from the old model's embeddings, not at random
+
+- [SOTA-531](../record/practices.d/SOTA-531.md) — When you change a model's tokenizer and will keep training it, initialize each new token's embedding from the old model's embeddings, not at random *(Active, emerging)*
+  - [SOTA-538](../record/practices.d/SOTA-538.md) — To shrink a BERT-size encoder for one specialized domain, fit a smaller tokenizer to the domain text, transfer the embeddings by the mean of the pieces, retrain briefly, and choose the vocabulary size on validation *(Proposed, unreplicated)*
+  - [SOTA-592](../record/practices.d/SOTA-592.md) — To build a base-size model for a language with little text, start from a pretrained model in another language with a new tokenizer and its inner weights copied, rather than training from scratch *(Proposed, unreplicated)*
+
+### From When a trained model must take a new tokenizer with little or no further training, predict the new embeddings with a hypernetwork trained for that model, not with a mean-of-pieces or similarity heuristic
+
+- [SOTA-533](../record/practices.d/SOTA-533.md) — When a trained model must take a new tokenizer with little or no further training, predict the new embeddings with a hypernetwork trained for that model, not with a mean-of-pieces or similarity heuristic *(Proposed, unreplicated)*
+  - [SOTA-605](../record/practices.d/SOTA-605.md) — To shorten inputs whose text is known in advance, merge frequent adjacent subwords per batch up to word boundaries and embed the merged tokens with a hypernetwork; on a frozen decoder replace only the input embeddings *(Deferred, unreplicated)*
+
 ## analysis-and-evaluation
 
 ### From Report generative FID as an error bar over several training seeds, and treat any gap below about 2% of the mean as inconclusive
 
 - [SOTA-307](../record/practices.d/SOTA-307.md) — Report generative FID as an error bar over several training seeds, and treat any gap below about 2% of the mean as inconclusive *(Active, unreplicated)*
   - [SOTA-383](../record/practices.d/SOTA-383.md) — Fix the sample count before comparing FID values, and settle a close comparison with an unbiased estimator rather than a tighter error bar *(Active, unreplicated)*
+
+### From Treat the inference-time decision procedure as part of what you are comparing, and report the ordering under each one
+
+- [SOTA-313](../record/practices.d/SOTA-313.md) — Treat the inference-time decision procedure as part of what you are comparing, and report the ordering under each one *(Active, unassessed)*
+  - [SOTA-602](../record/practices.d/SOTA-602.md) — Score every model in a comparison under the same checkpoint treatment, or report the final and the averaged checkpoint side by side *(Proposed, unassessed)*
 
 ### From Use prediction-based word vectors rather than count-based distributional vectors
 
@@ -45,6 +67,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [SOTA-430](../record/practices.d/SOTA-430.md) — Before using an attribution map to debug a model or explain what it learned, check that the map changes when the weights are randomized and when the labels are permuted — do not validate it by how it looks *(Proposed, contested)*
   - [SOTA-435](../record/practices.d/SOTA-435.md) — Never rank attribution methods by a single faithfulness or stability score, and report the perturbation distribution when you report infidelity *(Active, unreplicated)*
 
+### From Do not read a bits-per-byte difference across tokenizers as a difference in model quality
+
+- [SOTA-468](../record/practices.d/SOTA-468.md) — Do not read a bits-per-byte difference across tokenizers as a difference in model quality *(Proposed, unreplicated)*
+  - [SOTA-542](../record/practices.d/SOTA-542.md) — To track multiple-choice accuracy smoothly across tokenizers, score the log loss renormalized over the options, not the code length of the correct answer *(Proposed, unreplicated)*
+
 ## attention-techniques
 
 ### From Prefer GQA to MQA or MHA
@@ -52,6 +79,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - alongside: [SOTA-109](../record/practices.d/SOTA-109.md) — Prefer GQA to MQA or MHA *(Active, unassessed)*
 - alongside: [SOTA-147](../record/practices.d/SOTA-147.md) — Compress the KV cache into one shared latent vector instead of sharing key and value heads *(Active, emerging)*
 - alongside: [SOTA-478](../record/practices.d/SOTA-478.md) — Once the KV heads are cut as far as they go, tie the values to the keys to halve the cache again, and cut the heads first *(Proposed, unreplicated)*
+- alongside: [SOTA-581](../record/practices.d/SOTA-581.md) — Run attention inside a compressed latent: down-project queries, keys and values, convolve queries and keys along the sequence, and share key-value heads within the latent *(Proposed, unreplicated)*
 
 ### From Give linear-attention layers a gated delta rule: a decay gate for erasure plus a delta update for targeted writes
 
@@ -62,6 +90,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [SOTA-138](../record/practices.d/SOTA-138.md) — Train sparse attention natively with a learned top-k indexer, warmed up under dense attention *(Active, unassessed)*
   - [SOTA-465](../record/practices.d/SOTA-465.md) — Train sparse attention from scratch without a dense-attention warm-up, and keep the warm-up for retrofitting an indexer onto a trained dense model *(Proposed, unreplicated)*
+  - [SOTA-555](../record/practices.d/SOTA-555.md) — In a learned-indexer sparse attention, let the first indexer pick candidate blocks by their best token score and have later layers' indexers search only those blocks, with the same restriction in training *(Deferred, unreplicated)*
 
 ### From Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate
 
@@ -155,15 +184,6 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [SOTA-307](../record/practices.d/SOTA-307.md) — Report generative FID as an error bar over several training seeds, and treat any gap below about 2% of the mean as inconclusive *(Active, unreplicated)*
   - [SOTA-383](../record/practices.d/SOTA-383.md) — Fix the sample count before comparing FID values, and settle a close comparison with an unbiased estimator rather than a tighter error bar *(Active, unreplicated)*
 
-## in-context-learning
-
-### From ICL permits few-shot task adaptability
-
-- [SOTA-038](../record/practices.d/SOTA-038.md) — ICL permits few-shot task adaptability *(Active, unassessed)*
-  - [SOTA-279](../record/practices.d/SOTA-279.md) — Put worked reasoning steps in the few-shot exemplars when the task needs more than one step, and only once the model is large enough *(Active, universal)*
-    - [SOTA-280](../record/practices.d/SOTA-280.md) — Sample several reasoning paths and take the majority answer rather than decoding one greedily *(Active, emerging)*
-    - [SOTA-281](../record/practices.d/SOTA-281.md) — Try the single step-by-step instruction before writing exemplars; it recovers most of the gain for none of the labour *(Active, universal)*
-
 ## inference-optimization
 
 ### From PagedAttention to accelerate batch inference for LLM sampling
@@ -181,6 +201,26 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [SOTA-227](../record/practices.d/SOTA-227.md) — Decode with a draft model and an accept-reject rule, which is exactly lossless *(Active, converged)*
   - [SOTA-229](../record/practices.d/SOTA-229.md) — Scale the draft model's training data, once nothing constrains it to predict the target's features *(Proposed, unreplicated)*
+  - [SOTA-498](../record/practices.d/SOTA-498.md) — With a general-purpose diffusion LM as drafter, and only where a lossy decoder is acceptable, sweep its denoising steps and the acceptance leniency together and choose from the joint frontier in both latency and throughput *(Proposed, unreplicated)*
+  - [SOTA-499](../record/practices.d/SOTA-499.md) — At batch 1, draft a tree of candidates and verify it in one tree-attention pass rather than a single chain *(Active, emerging)*
+    - [SOTA-525](../record/practices.d/SOTA-525.md) — Shape a draft tree per context by the drafter's path confidence, not by a fixed template *(Proposed, unreplicated)* — also carries further SOTA-227
+    - [SOTA-585](../record/practices.d/SOTA-585.md) — Shrink the draft tree as batch size or concurrency grows, and measure where a larger tree stops paying in the engine you serve with *(Proposed, unreplicated)*
+  - [SOTA-507](../record/practices.d/SOTA-507.md) — Let the drafter cross-attend to the target's KV cache instead of prefilling a cache of its own *(Deferred, unassessed)*
+  - [SOTA-511](../record/practices.d/SOTA-511.md) — When an off-the-shelf diffusion LM drafts under greedy decoding, verify a left-to-right path searched through its per-position candidates with a causal scorer, not its per-position argmax *(Proposed, unreplicated)*
+  - [SOTA-523](../record/practices.d/SOTA-523.md) — Train the draft head to regress the target's next hidden feature, with a token loss beside it, and read tokens off the predicted feature *(Superseded, unreplicated)*
+  - [SOTA-530](../record/practices.d/SOTA-530.md) — If you relax speculative acceptance, interpolate the target toward the draft, (1−λ)p + λq: among relaxations fixed before the draft token is seen, it accepts most under a total-variation budget *(Proposed, unreplicated)*
+  - [SOTA-537](../record/practices.d/SOTA-537.md) — Report a speculative or parallel decoder's speedup as tokens per second against an optimized plain decoder on the same stack, and state the load, the tokens verified per cycle and how the drafter and its baseline were trained *(Active, emerging)*
+  - [SOTA-539](../record/practices.d/SOTA-539.md) — Draft with decoding heads trained on the frozen target's last hidden state, and verify a pruned tree of their guesses exactly *(Superseded, contested)*
+    - [SOTA-544](../record/practices.d/SOTA-544.md) — When you may change the served model, train the draft heads jointly with the backbone: heads first, a lower learning rate for the backbone, its own loss kept, and on self-generated data a KL to the original model *(Proposed, unreplicated)*
+  - [SOTA-546](../record/practices.d/SOTA-546.md) — When aligning a one-pass diffusion drafter to its target, train it to maximize the expected accepted streak over the whole draft window, not per-token agreement *(Proposed, unreplicated)*
+  - [SOTA-550](../record/practices.d/SOTA-550.md) — With a drafter that gives per-position marginals in one pass, sample several drafts and let the target pick the one it expects to accept furthest before verifying, tuning the drafter's temperature with the number of drafts *(Proposed, unreplicated)*
+  - [SOTA-551](../record/practices.d/SOTA-551.md) — When a small drafter serves a large vocabulary, score token clusters and take the top few rather than projecting onto every token *(Deferred, unassessed)*
+  - [SOTA-558](../record/practices.d/SOTA-558.md) — Distil a separate drafter on the target's logits over generated text, not a fixed dataset; the drafter's own samples are the cheap source *(Proposed, unreplicated)*
+    - [SOTA-600](../record/practices.d/SOTA-600.md) — To trade quality for latency, serve a smaller model distilled from the target, speculate on it with a distilled drafter, and measure the quality lost at the temperature you serve *(Proposed, unreplicated)*
+  - [SOTA-576](../record/practices.d/SOTA-576.md) — When a diffusion drafter is not aligned to the target, draft the opening of each generation with an autoregressive drafter and switch to the diffusion drafter after it *(Proposed, unreplicated)*
+  - [SOTA-577](../record/practices.d/SOTA-577.md) — Draft the whole block in one pass with a small diffusion drafter conditioned on the target *(Proposed, emerging)*
+  - [SOTA-583](../record/practices.d/SOTA-583.md) — Give a draft head that reads the target's features the token actually sampled at the next position as well, not the feature alone *(Proposed, unreplicated)*
+  - [SOTA-594](../record/practices.d/SOTA-594.md) — Train the drafter after pretraining on the frozen backbone, and keep training it through post-training with no gradient into the backbone, rather than drafting with pretraining's MTP heads *(Deferred, unassessed)*
 
 ### From Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate
 
@@ -192,6 +232,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [SOTA-476](../record/practices.d/SOTA-476.md) — Interleave sliding-window and global softmax attention layers, about one global in four to six, to shrink the KV cache; and pay for it at long context, more so with GQA *(Proposed, emerging)*
   - [SOTA-472](../record/practices.d/SOTA-472.md) — Serve an interleaved sliding-window model with a narrower window than it was trained with, if you need the memory *(Proposed, unreplicated)*
+
+### From For latency-insensitive batch generation with a model larger than the GPU, offload the KV cache as well as the weights and reuse each loaded layer across a block of batches
+
+- [SOTA-477](../record/practices.d/SOTA-477.md) — For latency-insensitive batch generation with a model larger than the GPU, offload the KV cache as well as the weights and reuse each loaded layer across a block of batches *(Proposed, unassessed)*
+  - [SOTA-579](../record/practices.d/SOTA-579.md) — To scale offloaded batch generation across machines, split the layers across them by pipeline parallelism, when the outputs are long enough for decoding to dominate *(Proposed, unreplicated)*
 
 ## model-architecture
 
@@ -226,11 +271,23 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [SOTA-157](../record/practices.d/SOTA-157.md) — Train the language model as a masked diffusion model rather than autoregressively *(Proposed, unreplicated)*
   - [SOTA-254](../record/practices.d/SOTA-254.md) — Train the language model as a masked diffusion model when the corpus is fixed and the compute is not *(Proposed, unreplicated)*
 
+### From Add n-gram embedding memory as one table read early in the network, on top of the expert budget rather than in place of experts
+
+- [SOTA-326](../record/practices.d/SOTA-326.md) — Add n-gram embedding memory as one table read early in the network, on top of the expert budget rather than in place of experts *(Proposed, contested)*
+  - [SOTA-512](../record/practices.d/SOTA-512.md) — Before forming n-gram memory keys, collapse token ids that normalize to the same text *(Proposed, contested)*
+  - [SOTA-557](../record/practices.d/SOTA-557.md) — Gate an n-gram memory read with the hidden state it is added to *(Proposed, unreplicated)*
+  - [SOTA-561](../record/practices.d/SOTA-561.md) — Exempt an n-gram embedding table from weight decay, even when the rest of the model is decayed *(Deferred, emerging)*
+
 ### From Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate
 
 - [SOTA-462](../record/practices.d/SOTA-462.md) — Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate *(Proposed, unreplicated)*
   - [SOTA-473](../record/practices.d/SOTA-473.md) — Share the global KV cache across groups of layers in a sparse-attention model, and let some sharing layers re-select their own top-k *(Proposed, unreplicated)* — also carries further SOTA-463
 - [SOTA-463](../record/practices.d/SOTA-463.md) — In a learned-indexer sparse attention, run the indexer in a minority of layers and let the others reuse the nearest earlier top-k; train for it, or search for which layers keep one *(Proposed, unreplicated)*
+
+### From To add pre-training capacity to an encoder that is discarded before fine-tuning, pre-train a few extra top layers and drop them
+
+- alongside: [SOTA-509](../record/practices.d/SOTA-509.md) — To add pre-training capacity to an encoder that is discarded before fine-tuning, pre-train a few extra top layers and drop them *(Proposed, unreplicated)*
+- alongside: [SOTA-510](../record/practices.d/SOTA-510.md) — In an encoder pre-trained for transfer, make the untied output embedding wider than the hidden size; it is discarded before fine-tuning *(Proposed, unreplicated)*
 
 ## model-stability
 
@@ -281,6 +338,13 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - alongside: [SOTA-185](../record/practices.d/SOTA-185.md) — Quantize weights after training by compensating each rounding error into the columns not yet quantized *(Active, converged)*
 - alongside: [SOTA-356](../record/practices.d/SOTA-356.md) — Protect the salient weight channels by scaling them before rounding, choosing them from the activations rather than the weights *(Active, converged)*
 
+## reinforcement-learning
+
+### From Build a reasoning model in three stages: pretrain on general data, SFT on reasoning traces, then RL with verifiable rewards
+
+- alongside: [SOTA-129](../record/practices.d/SOTA-129.md) — Build a reasoning model in three stages: pretrain on general data, SFT on reasoning traces, then RL with verifiable rewards *(Active, unassessed)*
+- alongside: [SOTA-130](../record/practices.d/SOTA-130.md) — Skip the reasoning SFT stage and run RL with verifiable rewards directly on the base model *(Proposed, contested)*
+
 ## representation-and-encoding
 
 ### From use RoPE for LLM (1D sequence) positional embeddings
@@ -294,12 +358,45 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [SOTA-380](../record/practices.d/SOTA-380.md) — Use prediction-based word vectors rather than count-based distributional vectors *(Rejected, unassessed)*
   - [SOTA-379](../record/practices.d/SOTA-379.md) — Before crediting a word-embedding method over count-based ones, give the baselines the same design choices and tune every method alike *(Active, unreplicated)*
 
+### From Do not read a bits-per-byte difference across tokenizers as a difference in model quality
+
+- [SOTA-468](../record/practices.d/SOTA-468.md) — Do not read a bits-per-byte difference across tokenizers as a difference in model quality *(Proposed, unreplicated)*
+  - [SOTA-542](../record/practices.d/SOTA-542.md) — To track multiple-choice accuracy smoothly across tokenizers, score the log loss renormalized over the options, not the code length of the correct answer *(Proposed, unreplicated)*
+
+### From Tie the output projection to the input embedding in a small language model
+
+- [SOTA-469](../record/practices.d/SOTA-469.md) — Tie the output projection to the input embedding in a small language model *(Proposed, emerging)*
+  - [SOTA-488](../record/practices.d/SOTA-488.md) — In a small tied-embedding language model trained without dropout, insert an L2-penalized square projection before the output embedding *(Proposed, unreplicated)*
+  - [SOTA-575](../record/practices.d/SOTA-575.md) — In an encoder-decoder translation model with a joint subword vocabulary, share one embedding matrix across the encoder input, the decoder input and the decoder output *(Proposed, emerging)*
+  - [SOTA-606](../record/practices.d/SOTA-606.md) — In a small word-level language model, add a soft-target term pulling the output toward the softmax of the target word's embedding similarities *(Proposed, unreplicated)*
+
+### From Do not push English tokenizer compression much past four bytes per token
+
+- [SOTA-470](../record/practices.d/SOTA-470.md) — Do not push English tokenizer compression much past four bytes per token *(Proposed, unreplicated)*
+  - [SOTA-521](../record/practices.d/SOTA-521.md) — Do not carry English's optimal compression to other languages: target more bytes per token where a language needs more bytes to say the same thing *(Proposed, unreplicated)*
+
+### From When you change a model's tokenizer and will keep training it, initialize each new token's embedding from the old model's embeddings, not at random
+
+- [SOTA-531](../record/practices.d/SOTA-531.md) — When you change a model's tokenizer and will keep training it, initialize each new token's embedding from the old model's embeddings, not at random *(Active, emerging)*
+  - [SOTA-538](../record/practices.d/SOTA-538.md) — To shrink a BERT-size encoder for one specialized domain, fit a smaller tokenizer to the domain text, transfer the embeddings by the mean of the pieces, retrain briefly, and choose the vocabulary size on validation *(Proposed, unreplicated)*
+  - [SOTA-592](../record/practices.d/SOTA-592.md) — To build a base-size model for a language with little text, start from a pretrained model in another language with a new tokenizer and its inner weights copied, rather than training from scratch *(Proposed, unreplicated)*
+
+### From When a trained model must take a new tokenizer with little or no further training, predict the new embeddings with a hypernetwork trained for that model, not with a mean-of-pieces or similarity heuristic
+
+- [SOTA-533](../record/practices.d/SOTA-533.md) — When a trained model must take a new tokenizer with little or no further training, predict the new embeddings with a hypernetwork trained for that model, not with a mean-of-pieces or similarity heuristic *(Proposed, unreplicated)*
+  - [SOTA-605](../record/practices.d/SOTA-605.md) — To shorten inputs whose text is known in advance, merge frequent adjacent subwords per batch up to word boundaries and embed the merged tokens with a hypernetwork; on a frozen decoder replace only the input embeddings *(Deferred, unreplicated)*
+
 ## representation-learning
 
 ### From Use prediction-based word vectors rather than count-based distributional vectors
 
 - [SOTA-380](../record/practices.d/SOTA-380.md) — Use prediction-based word vectors rather than count-based distributional vectors *(Rejected, unassessed)*
   - [SOTA-379](../record/practices.d/SOTA-379.md) — Before crediting a word-embedding method over count-based ones, give the baselines the same design choices and tune every method alike *(Active, unreplicated)*
+
+### From To add pre-training capacity to an encoder that is discarded before fine-tuning, pre-train a few extra top layers and drop them
+
+- alongside: [SOTA-509](../record/practices.d/SOTA-509.md) — To add pre-training capacity to an encoder that is discarded before fine-tuning, pre-train a few extra top layers and drop them *(Proposed, unreplicated)*
+- alongside: [SOTA-510](../record/practices.d/SOTA-510.md) — In an encoder pre-trained for transfer, make the untied output embedding wider than the hidden size; it is discarded before fine-tuning *(Proposed, unreplicated)*
 
 ## systems-optimization
 
@@ -324,6 +421,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [SOTA-249](../record/practices.d/SOTA-249.md) — Recompute activations from a sqrt(n) subset of checkpoints when activation memory is the binding constraint *(Active, universal)*
 - alongside: [SOTA-108](../record/practices.d/SOTA-108.md) — Pad attention masks to block boundaries for better hardware utilization *(Rejected, unassessed)*
 
+### From For latency-insensitive batch generation with a model larger than the GPU, offload the KV cache as well as the weights and reuse each loaded layer across a block of batches
+
+- [SOTA-477](../record/practices.d/SOTA-477.md) — For latency-insensitive batch generation with a model larger than the GPU, offload the KV cache as well as the weights and reuse each loaded layer across a block of batches *(Proposed, unassessed)*
+  - [SOTA-579](../record/practices.d/SOTA-579.md) — To scale offloaded batch generation across machines, split the layers across them by pipeline parallelism, when the outputs are long enough for decoding to dominate *(Proposed, unreplicated)*
+
 ## training-optimization
 
 ### From Perform forward/backward passes in FP16
@@ -345,6 +447,8 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [SOTA-165](../record/practices.d/SOTA-165.md) — Precondition the gradient with matrices rather than entrywise scaling *(Active, emerging)*
   - [SOTA-121](../record/practices.d/SOTA-121.md) — Use Muon with decoupled weight decay and AdamW-matched update RMS in place of AdamW *(Active, unassessed)*
     - [SOTA-131](../record/practices.d/SOTA-131.md) — When training with Muon at scale, rescale query and key weights whenever attention logits exceed a threshold (QK-Clip) *(Active, unassessed)*
+    - [SOTA-493](../record/practices.d/SOTA-493.md) — Update the token embedding, output head and n-gram tables with a Sinkhorn-balanced momentum update instead of Adam, keeping one optimizer buffer instead of two *(Proposed, unreplicated)*
+    - [SOTA-601](../record/practices.d/SOTA-601.md) — Under Muon, orthogonalize the attention projections one head at a time, not as whole matrices *(Proposed, emerging)*
 - alongside: [SOTA-168](../record/practices.d/SOTA-168.md) — Run Adam in Shampoo's eigenbasis (SOAP) instead of Shampoo itself *(Proposed, unreplicated)*
 
 ### From Scale batch size with model size but sub-linearly
@@ -368,6 +472,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
     - [SOTA-275](../record/practices.d/SOTA-275.md) — Pick the depth parameterization from the residual branch: a Transformer branch has more than one transformation, so it needs the stricter rule *(Proposed, unassessed)*
   - [SOTA-159](../record/practices.d/SOTA-159.md) — Combine µP with unit scaling so the hyperparameters decouple and FP8 needs no loss scaling *(Proposed, unreplicated)*
 
+### From Train with auxiliary multi-token-prediction heads alongside next-token prediction
+
+- [SOTA-162](../record/practices.d/SOTA-162.md) — Train with auxiliary multi-token-prediction heads alongside next-token prediction *(Active, emerging)*
+  - [SOTA-480](../record/practices.d/SOTA-480.md) — With MTP heads that share the output head, train the heads and trunk on the self-distillation part of the MTP gradient only (Soft-MTP) *(Proposed, unreplicated)*
+
 ### From Parametrize the network so its prediction target has unit variance at every noise level, and sample training noise from a log-normal
 
 - [SOTA-188](../record/practices.d/SOTA-188.md) — Parametrize the network so its prediction target has unit variance at every noise level, and sample training noise from a log-normal *(Active, converged)*
@@ -387,3 +496,23 @@ Grouped by `tags`, which every line holds in common — a line about two things 
     - [SOTA-429](../record/practices.d/SOTA-429.md) — Drop half the image patches when training a CLIP-style model, spend the saving on more pairs and a larger batch, and unmask only for a short final tune *(Proposed, unassessed)* — also carries further SOTA-372
   - [SOTA-363](../record/practices.d/SOTA-363.md) — Decouple the negative set from the batch with a queue, and keep the encoder that fills it slow *(Active, emerging)*
 - [SOTA-372](../record/practices.d/SOTA-372.md) — Run the encoder on visible tokens only and push the mask tokens into a small decoder you discard *(Active, converged)*
+
+### From Do not push English tokenizer compression much past four bytes per token
+
+- [SOTA-470](../record/practices.d/SOTA-470.md) — Do not push English tokenizer compression much past four bytes per token *(Proposed, unreplicated)*
+  - [SOTA-521](../record/practices.d/SOTA-521.md) — Do not carry English's optimal compression to other languages: target more bytes per token where a language needs more bytes to say the same thing *(Proposed, unreplicated)*
+
+### From For a high-dimensional sparse linear model trained online, give each coordinate its own step size from its accumulated squared gradients
+
+- [SOTA-604](../record/practices.d/SOTA-604.md) — For a high-dimensional sparse linear model trained online, give each coordinate its own step size from its accumulated squared gradients *(Proposed, unassessed)*
+  - [SOTA-485](../record/practices.d/SOTA-485.md) — For a sparse online linear model, apply the ℓ1 penalty inside adaptive dual averaging (AdaGrad-RDA), not adaptive mirror descent *(Proposed, unreplicated)*
+
+## Sharing no `tags`
+
+### From ICL permits few-shot task adaptability
+
+- [SOTA-038](../record/practices.d/SOTA-038.md) — ICL permits few-shot task adaptability *(Active, unassessed)*
+  - [SOTA-279](../record/practices.d/SOTA-279.md) — Put worked reasoning steps in the few-shot exemplars when the task needs more than one step, and only once the model is large enough *(Active, universal)*
+    - [SOTA-280](../record/practices.d/SOTA-280.md) — Sample several reasoning paths and take the majority answer rather than decoding one greedily *(Active, emerging)*
+    - [SOTA-281](../record/practices.d/SOTA-281.md) — Try the single step-by-step instruction before writing exemplars; it recovers most of the gain for none of the labour *(Active, universal)*
+- alongside: [SOTA-528](../record/practices.d/SOTA-528.md) — Where a checker the deployed system has can judge each answer, draw many independent samples and keep one that passes, and set the budget from the coverage curve *(Proposed, emerging)*

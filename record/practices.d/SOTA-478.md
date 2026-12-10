@@ -47,7 +47,7 @@ summary: >-
   halves the cache again for about 3% more. Gemma 4 ships it in global
   layers only, with p-RoPE, untested.
 ---
-<!-- inactive-ok-file: SOTA-tmp0fhbd, SOTA-tmpq0ayw — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-482, SOTA-582 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-478: Once the KV heads are cut as far as they go, tie the values to the keys to halve the cache again, and cut the heads first
 
@@ -141,7 +141,7 @@ opposite, and the title orders the two accordingly.
 **It does not explain Gemma's 37.5%.** That figure needs p-RoPE in the
 account, and nothing in the record measures the pair.
 
-**It does not speak for encoders.** In the same paper's small non-causal image classifiers, tying queries to keys or all three projections cost no measurable accuracy ([LIT-884](../literature.d/LIT-884.md), Table 3); [SOTA-tmp0fhbd](SOTA-tmp0fhbd.md) files that scope. And every arm here ran at one learning rate, which [SOTA-tmpq0ayw](SOTA-tmpq0ayw.md) gives reason to distrust for gaps this size.
+**It does not speak for encoders.** In the same paper's small non-causal image classifiers, tying queries to keys or all three projections cost no measurable accuracy ([LIT-884](../literature.d/LIT-884.md), Table 3); [SOTA-482](SOTA-482.md) files that scope. And every arm here ran at one learning rate, which [SOTA-582](SOTA-582.md) gives reason to distrust for gaps this size.
 
 ## Known implementations
 

@@ -1,5 +1,5 @@
 # src/scripts/briefs/render_brief.py
-"""Render one brief for a run, from the tree as it stands (ADR-tmpj1gpz).
+"""Render one brief for a run, from the tree as it stands (ADR-069).
 
 A brief's page, `docs/briefs/<name>.md`, is regenerated on `main` only. A
 lead whose branch changes a brief's template or the standing instructions

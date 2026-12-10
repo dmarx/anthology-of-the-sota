@@ -45,7 +45,7 @@ summary: >-
   FLOPs, one run each. The constants are contested by [LIT-881](../literature.d/LIT-881.md).
 ---
 
-<!-- inactive-ok-file: SOTA-293, SOTA-468, SOTA-469, SOTA-470, SOTA-tmphcpwb, SOTA-tmpr6pz9 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-293, SOTA-468, SOTA-469, SOTA-470, SOTA-552, SOTA-584 — Proposed; cited as related work, its status noted where it bears -->
 # SOTA-464: Grow the vocabulary with the compute budget, sub-linearly
 
 ## Source
@@ -127,14 +127,14 @@ against checkpoint-to-checkpoint scatter of about 0.009.
   49,152 tokens at 350M, with the construction method fixed and the
   vocabulary rebuilt for each size, each of 18 tokenizer variants moved by
   at most 2.1 points of downstream average, with no common direction
-  ([LIT-tmpgowld](../literature.d/LIT-tmpgowld.md), §5.1 and Table 1: the default BPE 49.3, 49.4, 49.4; BPE
+  ([LIT-909](../literature.d/LIT-909.md), §5.1 and Table 1: the default BPE 49.3, 49.4, 49.4; BPE
   with merge segmentation 49.0, 50.0, 48.1), single runs. That fits
   [LIT-881](../literature.d/LIT-881.md)'s point that the law itself predicts tiny differences there. It
   says nothing about how the optimum moves with compute.
 
-[SOTA-tmphcpwb](SOTA-tmphcpwb.md) adds a narrower caution from a different kind of evidence: on a synthetic grammar, a larger input vocabulary helped a 2.4M model while a larger output vocabulary hurt it, so input-side gains are not evidence about the output side.
+[SOTA-552](SOTA-552.md) adds a narrower caution from a different kind of evidence: on a synthetic grammar, a larger input vocabulary helped a 2.4M model while a larger output vocabulary hurt it, so input-side gains are not evidence about the output side.
 
-A vocabulary need not be fixed for the whole run: [SOTA-tmpr6pz9](SOTA-tmpr6pz9.md) files the one result, on a 10M model, for growing it during training, which says nothing about how the final size should move with compute.
+A vocabulary need not be fixed for the whole run: [SOTA-584](SOTA-584.md) files the one result, on a 10M model, for growing it during training, which says nothing about how the final size should move with compute.
 
 ## Known implementations
 

@@ -20,12 +20,12 @@ consensus_note: >-
   activation covariance, and benchmark damage — and it reconciles two
   previously conflicting published results by varying only the order of
   pruning and fine-tuning. A second group has since reached the same
-  instruction at a matrix LIT-517 did not test: LIT-tmpqo55l truncated the
+  instruction at a matrix LIT-517 did not test: LIT-926 truncated the
   unembedding of ten pretrained models up to 8B without retraining, and
   dropping directions by singular value cost 0.11–1.24 nats more than
   random truncation of equal rank. That does not cover the fine-tuning-order
   claim or reduced precision. A third group reached the same instruction
-  with a different instrument: LIT-tmpfwtc6 projected LLaMA-2 13B's
+  with a different instrument: LIT-907 projected LLaMA-2 13B's
   residual stream onto bands of the unembedding spectrum, and a filter that
   suppressed 25% of the singular vectors while keeping the head and the
   bottom 5% band moved NLL only from 2.47 to 2.74 after layer 12, where
@@ -152,7 +152,7 @@ model's behaviour is ordered differently. [SOTA-318](SOTA-318.md) chooses *how
 much* rank per matrix from the magnitude spectrum and is the right companion;
 neither replaces the other.
 
-**What to rank by instead, for the output head.** [LIT-tmpqo55l](../literature.d/LIT-tmpqo55l.md) truncated the
+**What to rank by instead, for the output head.** [LIT-926](../literature.d/LIT-926.md) truncated the
 unembedding of ten models without retraining. At 20% of the rank, ranking
 directions by their expected Fisher term on calibration text raised the loss
 0.07–0.28 nats less than random truncation, in all ten models (at 5% of the

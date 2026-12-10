@@ -1,5 +1,5 @@
 {% from ".claude/briefs/parts/standing.md.j2" import standing %}
-{#- .claude/briefs/record-reading.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/record-reading.md (ADR-tmpj1gpz) -#}
+{#- .claude/briefs/record-reading.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/record-reading.md (ADR-069) -#}
 ---
 name: record-reading
 version: 3
@@ -55,7 +55,7 @@ For each paper:
    - **`status`** says how deeply you read, honestly: `Read` only if you
      read the paper through; `Skimmed` for the abstract, figures and
      selected sections, which is the usual case here. A `Skimmed` note
-     can source a practice on what its sections show (ADR-tmpnobjd), so
+     can source a practice on what its sections show (ADR-071), so
      the list of what you read is what makes it usable.
    - **Say exactly what you read**, near the top: which sections,
      tables, figures (rendered or not), and which you did not.
@@ -100,10 +100,10 @@ editing the tree. Bare codes only: `grep -n "]("` your own lines.
 
 - v1 (2026-12-10): written at the owner's word, after the workers of the
   batch filing and the origin registrations had read parts of some
-  thirty papers and recorded none of it as a reading (ADR-tmpj1gpz).
+  thirty papers and recorded none of it as a reading (ADR-069).
 - v2 (2026-12-10): `{PAPERS}` comes from what was opened; quoted-code
   grep; extending a note bumps it, and where appends go; Claims is for
   `Read` notes only; the `Active` LIT case; a one-table reading still
   earns a note.
 - v3 (2026-12-10): a `Skimmed` note can source a practice on what it
-  read (ADR-tmpnobjd); the prohibition is gone.
+  read (ADR-071); the prohibition is gone.

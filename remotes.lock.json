@@ -56,6 +56,9 @@
     "ARXIV/1503.03585": {
       "title": "Deep Unsupervised Learning using Nonequilibrium Thermodynamics"
     },
+    "ARXIV/1503.05671": {
+      "title": "Optimizing Neural Networks with Kronecker-factored Approximate Curvature"
+    },
     "ARXIV/1506.02142": {
       "title": "Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning"
     },
@@ -112,6 +115,12 @@
     },
     "ARXIV/1610.09038": {
       "title": "Professor Forcing: A New Algorithm for Training Recurrent Networks"
+    },
+    "ARXIV/1611.01462": {
+      "title": "Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling"
+    },
+    "ARXIV/1611.09940": {
+      "title": "Neural Combinatorial Optimization with Reinforcement Learning"
     },
     "ARXIV/1612.06493": {
       "title": "The mean field analysis for the Kuramoto model on graphs I. The mean field equation and transition point formulas"
@@ -235,6 +244,9 @@
     },
     "ARXIV/1802.05799": {
       "title": "Horovod: fast and easy distributed deep learning in TensorFlow"
+    },
+    "ARXIV/1802.09568": {
+      "title": "Shampoo: Preconditioned Stochastic Tensor Optimization"
     },
     "ARXIV/1803.01498": {
       "title": "Byzantine-Robust Distributed Learning: Towards Optimal Statistical Rates"
@@ -368,6 +380,9 @@
     "ARXIV/1905.13727": {
       "title": "PowerSGD: Practical Low-Rank Gradient Compression for Distributed Optimization"
     },
+    "ARXIV/1906.00091": {
+      "title": "Deep Learning Recommendation Model for Personalization and Recommendation Systems"
+    },
     "ARXIV/1906.08632": {
       "title": "Dynamics of stochastic gradient descent for two-layer neural networks in the teacher-student setup"
     },
@@ -494,6 +509,9 @@
     "ARXIV/2004.05150": {
       "title": "Longformer: The Long-Document Transformer"
     },
+    "ARXIV/2004.10102": {
+      "title": "Attention is Not Only a Weight: Analyzing Transformers with Vector Norms"
+    },
     "ARXIV/2004.10964": {
       "title": "Don't Stop Pretraining: Adapt Language Models to Domains and Tasks"
     },
@@ -550,6 +568,9 @@
     },
     "ARXIV/2007.12927": {
       "title": "Neural networks with late-phase weights"
+    },
+    "ARXIV/2008.00623": {
+      "title": "DeLighT: Deep and Light-weight Transformer"
     },
     "ARXIV/2009.01325": {
       "title": "Learning to summarize from human feedback"
@@ -631,6 +652,9 @@
     },
     "ARXIV/2102.09844": {
       "title": "E(n) Equivariant Graph Neural Networks"
+    },
+    "ARXIV/2102.11174": {
+      "title": "Linear Transformers Are Secretly Fast Weight Programmers"
     },
     "ARXIV/2102.11742": {
       "title": "Classifying high-dimensional Gaussian mixtures: Where kernel methods fail and neural networks succeed"
@@ -776,6 +800,9 @@
     "ARXIV/2110.07875": {
       "title": "Graph Neural Networks with Learnable Structural and Positional Representations"
     },
+    "ARXIV/2110.12894": {
+      "title": "The Efficiency Misnomer"
+    },
     "ARXIV/2110.14168": {
       "title": "Training Verifiers to Solve Math Word Problems"
     },
@@ -799,6 +826,9 @@
     },
     "ARXIV/2112.06304": {
       "title": "Phase transitions, logarithmic Sobolev inequalities, and uniform-in-time propagation of chaos for weakly interacting diffusions"
+    },
+    "ARXIV/2112.06598": {
+      "title": "WECHSEL: Effective initialization of subword embeddings for cross-lingual transfer of monolingual language models"
     },
     "ARXIV/2112.10684": {
       "title": "Efficient Large Scale Language Modeling with Mixtures of Experts"
@@ -1010,8 +1040,14 @@
     "ARXIV/2210.17323": {
       "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers"
     },
+    "ARXIV/2210.17546": {
+      "title": "Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy"
+    },
     "ARXIV/2211.00235": {
       "title": "Efficient AlphaFold2 Training using Parallel Evoformer and Branch Parallelism"
+    },
+    "ARXIV/2211.00593": {
+      "title": "Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small"
     },
     "ARXIV/2211.01095": {
       "title": "DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models"
@@ -1178,6 +1214,9 @@
     "ARXIV/2305.08891": {
       "title": "Common Diffusion Noise Schedules and Sample Steps are Flawed"
     },
+    "ARXIV/2305.09781": {
+      "title": "SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification"
+    },
     "ARXIV/2305.10037": {
       "title": "Can Language Models Solve Graph Problems in Natural Language?"
     },
@@ -1201,6 +1240,9 @@
     },
     "ARXIV/2305.14314": {
       "title": "QLoRA: Efficient Finetuning of Quantized LLMs"
+    },
+    "ARXIV/2305.14481": {
+      "title": "FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models"
     },
     "ARXIV/2305.16264": {
       "title": "Scaling Data-Constrained Language Models"
@@ -1310,6 +1352,9 @@
     "ARXIV/2309.16588": {
       "title": "Vision Transformers Need Registers"
     },
+    "ARXIV/2309.16620": {
+      "title": "Depthwise Hyperparameter Transfer in Residual Networks: Dynamics and Scaling Limit"
+    },
     "ARXIV/2309.17453": {
       "title": "Efficient Streaming Language Models with Attention Sinks"
     },
@@ -1328,6 +1373,12 @@
     "ARXIV/2310.01972": {
       "title": "Epidemic Learning: Boosting Decentralized Learning with Randomized Communication"
     },
+    "ARXIV/2310.02244": {
+      "title": "Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks"
+    },
+    "ARXIV/2310.03744": {
+      "title": "Improved Baselines with Visual Instruction Tuning"
+    },
     "ARXIV/2310.04560": {
       "title": "Talk like a Graph: Encoding Graphs for Large Language Models"
     },
@@ -1342,6 +1393,9 @@
     },
     "ARXIV/2310.07707": {
       "title": "MatFormer: Nested Transformer for Elastic Inference"
+    },
+    "ARXIV/2310.08461": {
+      "title": "DistillSpec: Improving Speculative Decoding via Knowledge Distillation"
     },
     "ARXIV/2310.08540": {
       "title": "Do pretrained Transformers Learn In-Context by Gradient Descent?"
@@ -1442,11 +1496,23 @@
     "ARXIV/2401.10020": {
       "title": "Self-Rewarding Language Models"
     },
+    "ARXIV/2401.10774": {
+      "title": "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads"
+    },
+    "ARXIV/2401.12187": {
+      "title": "WARM: On the Benefits of Weight Averaged Reward Models"
+    },
     "ARXIV/2401.13782": {
       "title": "Position: AI/ML Influencers Have a Place in the Academic Process"
     },
+    "ARXIV/2401.15077": {
+      "title": "EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty"
+    },
     "ARXIV/2402.01306": {
       "title": "KTO: Model Alignment as Prospect Theoretic Optimization"
+    },
+    "ARXIV/2402.02082": {
+      "title": "GliDe with a CaPE: A Low-Hassle Method to Accelerate Speculative Decoding"
     },
     "ARXIV/2402.02216": {
       "title": "Position: Graph Foundation Models are Already Here"
@@ -1459,6 +1525,12 @@
     },
     "ARXIV/2402.05862": {
       "title": "Let Your Graph Do the Talking: Encoding Structured Data for LLMs"
+    },
+    "ARXIV/2402.09221": {
+      "title": "Spectral Filters, Dark Signals, and Attention Sinks"
+    },
+    "ARXIV/2402.09977": {
+      "title": "Fast Vocabulary Transfer for Language Model Compression"
     },
     "ARXIV/2402.12376": {
       "title": "FiT: Flexible Vision Transformer for Diffusion Model"
@@ -1478,11 +1550,17 @@
     "ARXIV/2402.17764": {
       "title": "The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits"
     },
+    "ARXIV/2402.18376": {
+      "title": "Tokenization Is More Than Compression"
+    },
     "ARXIV/2402.19427": {
       "title": "Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models"
     },
     "ARXIV/2403.03206": {
       "title": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis"
+    },
+    "ARXIV/2403.03853": {
+      "title": "ShortGPT: Layers in Large Language Models are More Redundant Than You Expect"
     },
     "ARXIV/2403.06925": {
       "title": "Transformers Learn Low Sensitivity Functions: Investigations and Implications"
@@ -1495,6 +1573,12 @@
     },
     "ARXIV/2403.16952": {
       "title": "Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance"
+    },
+    "ARXIV/2403.17887": {
+      "title": "The Unreasonable Ineffectiveness of the Deeper Layers"
+    },
+    "ARXIV/2403.19647": {
+      "title": "Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models"
     },
     "ARXIV/2404.02418": {
       "title": "Auxiliary task demands mask the capabilities of smaller language models"
@@ -1511,6 +1595,9 @@
     "ARXIV/2404.06395": {
       "title": "MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies"
     },
+    "ARXIV/2404.06709": {
+      "title": "CQIL: Inference Latency Optimization with Concurrent Computation of Quasi-Independent Layers"
+    },
     "ARXIV/2404.10830": {
       "title": "Fewer Truncations Improve Language Modeling"
     },
@@ -1525,6 +1612,9 @@
     },
     "ARXIV/2405.05254": {
       "title": "You Only Cache Once: Decoder-Decoder Architectures for Language Models"
+    },
+    "ARXIV/2405.07883": {
+      "title": "Zero-Shot Tokenizer Transfer"
     },
     "ARXIV/2405.07987": {
       "title": "The Platonic Representation Hypothesis"
@@ -1583,6 +1673,12 @@
     "ARXIV/2406.15720": {
       "title": "Scaling Laws for Fact Memorization of Large Language Models"
     },
+    "ARXIV/2406.16768": {
+      "title": "WARP: On the Benefits of Weight Averaged Rewarded Policies"
+    },
+    "ARXIV/2406.16858": {
+      "title": "EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees"
+    },
     "ARXIV/2406.17557": {
       "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale"
     },
@@ -1595,6 +1691,9 @@
     "ARXIV/2406.20086": {
       "title": "Token Erasure as a Footprint of Implicit Vocabulary Items in LLMs"
     },
+    "ARXIV/2407.01082": {
+      "title": "Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs"
+    },
     "ARXIV/2407.01392": {
       "title": "Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion"
     },
@@ -1604,11 +1703,17 @@
     "ARXIV/2407.07852": {
       "title": "OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training"
     },
+    "ARXIV/2407.09298": {
+      "title": "Transformer Layers as Painters"
+    },
     "ARXIV/2407.11239": {
       "title": "From Low Rank Gradient Subspace Stabilization to Low-Rank Weights: Observations, Theories, and Applications"
     },
     "ARXIV/2407.13623": {
       "title": "Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies"
+    },
+    "ARXIV/2407.14622": {
+      "title": "BOND: Aligning LLMs with Best-of-N Distillation"
     },
     "ARXIV/2407.15595": {
       "title": "Discrete Flow Matching"
@@ -1619,11 +1724,17 @@
     "ARXIV/2407.21783": {
       "title": "The Llama 3 Herd of Models"
     },
+    "ARXIV/2407.21787": {
+      "title": "Large Language Monkeys: Scaling Inference Compute with Repeated Sampling"
+    },
     "ARXIV/2408.00118": {
       "title": "Gemma 2: Improving Open Language Models at a Practical Size"
     },
     "ARXIV/2408.02111": {
       "title": "Understanding Deep Learning via Notions of Rank"
+    },
+    "ARXIV/2408.05636": {
+      "title": "Speculative Diffusion Decoding: Accelerating Language Generation through Diffusion"
     },
     "ARXIV/2408.06072": {
       "title": "CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer"
@@ -1724,6 +1835,9 @@
     "ARXIV/2411.15124": {
       "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training"
     },
+    "ARXIV/2411.18553": {
+      "title": "Retrofitting Large Language Models with Dynamic Tokenization"
+    },
     "ARXIV/2412.01993": {
       "title": "Generalized EXTRA stochastic gradient Langevin dynamics"
     },
@@ -1747,6 +1861,9 @@
     },
     "ARXIV/2412.07772": {
       "title": "From Slow Bidirectional to Fast Autoregressive Video Diffusion Models"
+    },
+    "ARXIV/2412.09871": {
+      "title": "Byte Latent Transformer: Patches Scale Better Than Tokens"
     },
     "ARXIV/2412.12091": {
       "title": "Wonderland: Navigating 3D Scenes from a Single Image"
@@ -1835,6 +1952,9 @@
     "ARXIV/2502.17019": {
       "title": "Erwin: A Tree-based Hierarchical Transformer for Large-scale Physical Systems"
     },
+    "ARXIV/2502.17910": {
+      "title": "Scaling LLM Pre-training with Vocabulary Curriculum"
+    },
     "ARXIV/2502.20914": {
       "title": "Everything, Everywhere, All at Once: Is Mechanistic Interpretability Identifiable?"
     },
@@ -1850,11 +1970,17 @@
     "ARXIV/2503.08827": {
       "title": "Synaptic Field Theory for Neural Networks"
     },
+    "ARXIV/2503.09573": {
+      "title": "Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models"
+    },
     "ARXIV/2503.09642": {
       "title": "Open-Sora 2.0: Training a Commercial-Level Video Generation Model in $200k"
     },
     "ARXIV/2503.11651": {
       "title": "VGGT: Visual Geometry Grounded Transformer"
+    },
+    "ARXIV/2503.13423": {
+      "title": "SuperBPE: Space Travel for Language Models"
     },
     "ARXIV/2503.13431": {
       "title": "Measuring In-Context Computation Complexity via Hidden State Prediction"
@@ -2051,6 +2177,15 @@
     "ARXIV/2509.26030": {
       "title": "Muon Outperforms Adam in Tail-End Associative Memory Learning"
     },
+    "ARXIV/2509.26626": {
+      "title": "Recursive Self-Aggregation Unlocks Deep Thinking in Large Language Models"
+    },
+    "ARXIV/2510.02358": {
+      "title": "DiffuSpec: Unlocking Diffusion Language Models for Speculative Decoding"
+    },
+    "ARXIV/2510.03264": {
+      "title": "Front-Loading Reasoning: The Synergy between Pretraining and Post-Training Data"
+    },
     "ARXIV/2510.04115": {
       "title": "On the Statistical Query Complexity of Learning Semiautomata: a Random Walk Approach"
     },
@@ -2060,11 +2195,17 @@
     "ARXIV/2510.04476": {
       "title": "Compressed Convolutional Attention: Efficient Attention in a Compressed Latent Space"
     },
+    "ARXIV/2510.06557": {
+      "title": "The Markovian Thinker: Architecture-Agnostic Linear Scaling of Reasoning"
+    },
     "ARXIV/2510.07019": {
       "title": "Native Hybrid Attention for Efficient Sequence Modeling"
     },
     "ARXIV/2510.08431": {
       "title": "Large Scale Diffusion Distillation via Score-Regularized Continuous-Time Consistency"
+    },
+    "ARXIV/2510.11370": {
+      "title": "Stabilizing MoE Reinforcement Learning by Aligning Training and Inference Routers"
     },
     "ARXIV/2510.15020": {
       "title": "The Coverage Principle: How Pre-Training Enables Post-Training"
@@ -2072,8 +2213,14 @@
     "ARXIV/2510.26692": {
       "title": "Kimi Linear: An Expressive, Efficient Attention Architecture"
     },
+    "ARXIV/2511.00606": {
+      "title": "SpecDiff-2: Scaling Diffusion Drafter Alignment For Faster Speculative Decoding"
+    },
     "ARXIV/2511.06390": {
       "title": "Ghost in the Transformer: Detecting Model Reuse with Invariant Spectral Signatures"
+    },
+    "ARXIV/2511.08923": {
+      "title": "TiDAR: Think in Diffusion, Talk in Autoregression"
     },
     "ARXIV/2511.13949": {
       "title": "Introducing AI to an Online Petition Platform Changed Outputs but not Outcomes"
@@ -2086,6 +2233,9 @@
     },
     "ARXIV/2511.16904": {
       "title": "Warm Diffusion: Recipe for Blur-Noise Mixture Diffusion Models"
+    },
+    "ARXIV/2511.17127": {
+      "title": "Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design"
     },
     "ARXIV/2512.02193": {
       "title": "From monoliths to modules: Decomposing transducers for efficient world modelling"
@@ -2141,6 +2291,9 @@
     "ARXIV/2602.03120": {
       "title": "Quantized Evolution Strategies: High-precision Fine-tuning of Quantized LLMs at Low-precision Cost"
     },
+    "ARXIV/2602.06036": {
+      "title": "DFlash: Block Diffusion for Flash Speculative Decoding"
+    },
     "ARXIV/2603.00541": {
       "title": "Spectral Condition for $\u03bc$P under Width-Depth Scaling"
     },
@@ -2186,6 +2339,9 @@
     "ARXIV/2605.12492": {
       "title": "Pion: A Spectrum-Preserving Optimizer via Orthogonal Equivalence Transformation"
     },
+    "ARXIV/2605.17084": {
+      "title": "The Smallest Singular Directions of the Unembedding Matter Disproportionately for Next-Token Prediction"
+    },
     "ARXIV/2605.19095": {
       "title": "ScheduleFree+: Scaling Learning-Rate-Free & Schedule-Free Learning to Large Language Models"
     },
@@ -2228,6 +2384,9 @@
     "ARXIV/2607.09204": {
       "title": "Complexity-Guided Component-wise Initialization for Language Model Pretraining"
     },
+    "ARXIV/2607.12422": {
+      "title": "Accepted Prefixes Are Not All You Need: A Negative Result on PEFT-Based Block-Diffusion Drafting"
+    },
     "ARXIV/2607.17397": {
       "title": "The unintended consequences of large language models as a labor-augmenting technology in science"
     },
@@ -2269,6 +2428,12 @@
     },
     "ARXIV/2610.02188": {
       "title": "DMAD: Distribution Matching as Adversarial Distillation for Fast Visual Generation"
+    },
+    "ARXIV/2610.31819": {
+      "title": "Speculative Diffusion is a Tale of Two Tradeoffs"
+    },
+    "ARXIV/2610.38331": {
+      "title": "Multi-Token Prediction Done Right"
     },
     "ARXIV/2611.04215": {
       "title": "Tokenizer Myths and Where To Find Them"

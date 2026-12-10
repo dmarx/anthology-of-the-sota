@@ -15,7 +15,7 @@ history:
 - version: 2
   date: '2026-12-10'
   note: >-
-    Conditions gain the unembedding's bottom band (LIT-tmpfwtc6): a lens
+    Conditions gain the unembedding's bottom band (LIT-907): a lens
     ending in the unembedding barely sees it, and in LLaMA-2 13B the
     beginning-of-sequence state carries a large vector there. Recorded as a
     reason to check the first position, not an instruction. The
@@ -76,7 +76,7 @@ When asking what a pre-LN transformer "predicts" at an intermediate layer:
   use loses to a Mahalanobis baseline on most tasks, and for eliciting
   hidden knowledge it is not reliably better than the logit lens
 - **A lens that ends in the unembedding barely sees the bottom of its
-  spectrum, and something lives there.** [LIT-tmpfwtc6](../literature.d/LIT-tmpfwtc6.md) found that in
+  spectrum, and something lives there.** [LIT-907](../literature.d/LIT-907.md) found that in
   LLaMA-2 13B an early MLP writes a large vector onto the
   beginning-of-sequence state in the 5% of directions the unembedding
   amplifies least, that NLL depends on it, and that later layers erase it

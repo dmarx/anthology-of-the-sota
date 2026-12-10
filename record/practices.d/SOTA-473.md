@@ -57,7 +57,7 @@ summary: >-
   errors as an uncharacterized failure boundary.
 ---
 
-<!-- inactive-ok-file: SOTA-463, SOTA-tmphvs2m — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-463, SOTA-555 — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-467 — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-462 — Proposed, named as a practice this paper bears on -->
 <!-- inactive-ok-file: SOTA-479 — Proposed, the precision half of the same KV budget, filed from the same paper -->
@@ -161,7 +161,7 @@ with both. The paper's point is that the three axes multiply.
 
 **It does not bound what a Reindex layer searches.** In V4.1's decoder
 the Reindex layers score only a candidate pool built by the first
-indexer, a separate mechanism filed as [SOTA-tmphvs2m](SOTA-tmphvs2m.md).
+indexer, a separate mechanism filed as [SOTA-555](SOTA-555.md).
 
 ## Known implementations
 

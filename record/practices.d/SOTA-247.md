@@ -17,9 +17,9 @@ consensus: unreplicated
 consensus_note: >-
   One group, one paper, one model. The technique it is measured against —
   mean-embedding initialization — degrades the *frozen* model on Llama2-7B
-  (followed by training it is a sound start, LIT-tmpnfi8d; on
+  (followed by training it is a sound start, LIT-918; on
   XLM-R the same mean-of-pieces initialization, FVT, stays within 4.2 XNLI
-  points of the original, LIT-tmph0tqc), so the comparison is
+  points of the original, LIT-910), so the comparison is
   against a baseline rather than against a field position. Nobody has
   disagreed because nobody has tried it.
 title: "Add a multi-token word to a frozen model's vocabulary from the model's own detokenized representation of it"
@@ -44,7 +44,7 @@ summary: >-
 explained_by:
 - THEORY-021
 ---
-<!-- inactive-ok-file: SOTA-tmpc3lqw — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-533 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-247: Add a multi-token word to a frozen model's vocabulary from the model's own detokenized representation of it
 
@@ -123,9 +123,9 @@ missing serving measurement, not about doubt over the mechanism, which
 [THEORY-021](../theory.d/THEORY-021.md) holds `Active` on three
 independent lines of evidence.
 
-When the model will be trained after its vocabulary changes, the mean of the pieces is a sound start and the recommended default ([SOTA-tmpbut5w](SOTA-tmpbut5w.md)).
+When the model will be trained after its vocabulary changes, the mean of the pieces is a sound start and the recommended default ([SOTA-531](SOTA-531.md)).
 
-Replacing a trained model's whole vocabulary with predicted embeddings, the rival route to the same question of what embedding a frozen network can use, is [SOTA-tmpc3lqw](SOTA-tmpc3lqw.md); no paper compares the two.
+Replacing a trained model's whole vocabulary with predicted embeddings, the rival route to the same question of what embedding a frozen network can use, is [SOTA-533](SOTA-533.md); no paper compares the two.
 
 
 ## Known implementations

@@ -14,7 +14,7 @@ history:
     §4 and §6.4.3 read while registering origins: Key results gain Table 14
     (factuality tuning against an arm without it), and Limitations no
     longer say nothing is isolated or that no interval appears anywhere.
-    Table 14 now sources SOTA-tmp18ceg.
+    Table 14 now sources SOTA-486.
 summary: >-
   Read from the [#180](https://github.com/dmarx/anthology-of-the-sota/issues/180) worklist for the model and filed for the appendices. The
   headline — first model to exceed human-expert MMLU — holds under one
@@ -24,7 +24,7 @@ summary: >-
   instance of `DP-010`.
 ---
 
-<!-- inactive-ok-file: SOTA-tmp18ceg, SOTA-tmpvkt8r — Proposed; named in Bearing on the record as the practice Table 14 sources and the one §4 is an older form of -->
+<!-- inactive-ok-file: SOTA-486, SOTA-597 — Proposed; named in Bearing on the record as the practice Table 14 sources and the one §4 is an older form of -->
 <!-- inactive-ok-file: SOTA-309 — Proposed, and named only as one item in
      the tally of five measurement-sensitivity practices this document
      declines to join. Citing a practice in order to say the count does NOT
@@ -174,14 +174,14 @@ the flattering row. So the remedy cannot be "disclose more", and the count
 does not extend — this is [DP-010](../../docs/design-principles.md#dp-10) rather than the others' shape.
 Counted, not generalized: [DP-009](../../docs/design-principles.md#dp-9).
 
-**Origin of two practices filed 2026-12-10.** [SOTA-tmp18ceg](../practices.d/SOTA-tmp18ceg.md) (include
+**Origin of two practices filed 2026-12-10.** [SOTA-486](../practices.d/SOTA-486.md) (include
 attribution, hedging and refusal examples in post-training data) holds this
 paper as `introduced_by`, the Gemini the Gemma reports say they follow.
 Table 14 is more than that practice's sources give: a with-and-without
 comparison, where the Gemma reports have only a sentence, and it is now
 that practice's measured source. It is bundled (three behaviours, SFT with
 RLHF) and has no measure of the "no degradation elsewhere" half, which is
-why the practice is `Proposed` and not `Active`. [SOTA-tmpvkt8r](../practices.d/SOTA-tmpvkt8r.md)
+why the practice is `Proposed` and not `Active`. [SOTA-597](../practices.d/SOTA-597.md)
 (raise the share of high-quality data in the final decay) cites §4 as the
 older, narrower form: domain-relevant data late in training, not
 higher-quality data in the learning-rate decay, and no result.

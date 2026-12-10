@@ -211,7 +211,7 @@ model, and is the source of [SOTA-473](../practices.d/SOTA-473.md).
 Keys reused as values are measured in Kayyam, Gopal and Lewis
 ([LIT-884](../literature.d/LIT-884.md)), which Gemma cites; [SOTA-478](../practices.d/SOTA-478.md) files the practice.
 
-The drafter cites speculative decoding ([LIT-376](../literature.d/LIT-376.md)) and EAGLE ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md)). It is EAGLE-shaped, taking the target's last
+The drafter cites speculative decoding ([LIT-376](../literature.d/LIT-376.md)) and EAGLE ([LIT-939](../literature.d/LIT-939.md)). It is EAGLE-shaped, taking the target's last
 hidden state with the token embedding, and EAGLE-3 ([LIT-185](../literature.d/LIT-185.md)) is the
 record's nearest relative. Reading the target's KV cache, rather than only
 its features, is the report's own addition. It shares the name, and not

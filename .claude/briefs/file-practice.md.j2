@@ -1,5 +1,5 @@
 {% from ".claude/briefs/parts/standing.md.j2" import standing %}
-{#- .claude/briefs/file-practice.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-practice.md (ADR-tmpj1gpz) -#}
+{#- .claude/briefs/file-practice.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-practice.md (ADR-069) -#}
 ---
 name: file-practice
 version: 5
@@ -57,8 +57,8 @@ used:
 
 ## The brief
 
-<!-- inactive-ok: SOTA-tmpo8yhr — Proposed; cited as a worked example of the practice format, not for its claim -->
-The worked example is SOTA-tmpo8yhr. Copy its frontmatter shape (status,
+<!-- inactive-ok: SOTA-577 — Proposed; cited as a worked example of the practice format, not for its claim -->
+The worked example is SOTA-577. Copy its frontmatter shape (status,
 `promote_when`, consensus, `consensus_note`, title, version, tags, date,
 `source` with a comment saying what each source contributes,
 `introduced_by`, relations, `implementations`, summary) and its sections
@@ -74,7 +74,7 @@ because `luria link --fix` has already run on it. Write bare codes.
    if the claim rests on it, and mark each reading approximate.
    A source whose only reading is a `Skimmed` note, or your own reading
    of a few sections, is a valid source for what those sections show
-   (ADR-tmpnobjd). Name them in the body. Put what you did not read in
+   (ADR-071). Name them in the body. Put what you did not read in
    Conditions when it could bear on the claim.
 2. **Decide whether it is a new practice.** Read every practice in
    `{NEAREST}`, and grep `record/practices.d` for others. If the
@@ -198,7 +198,7 @@ sweep's you corrected. Then the files you edited, and the retro.
 ## Changes
 
 - v5 (2026-12-10): a source read only in part names the sections it
-  rests on (ADR-tmpnobjd).
+  rests on (ADR-071).
 - v4 (2026-12-10): after the sixteen v3 runs. Consensus counts
   adoption, status does not; claimed-but-not-shown and adoption-only
   statuses; everything in `record/` is rendered; evidence outside the
@@ -212,4 +212,4 @@ sweep's you corrected. Then the files you edited, and the retro.
   what a refinement is; splitting one instruction into two documents; plot
   readings marked approximate.
 - v1 (2026-12-10): written for filing the practices that the
-  `file-paper` v1 runs of 2026-12-09 left unfiled (ADR-tmpj1gpz).
+  `file-paper` v1 runs of 2026-12-09 left unfiled (ADR-069).

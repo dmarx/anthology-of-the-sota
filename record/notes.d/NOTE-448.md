@@ -18,7 +18,7 @@ summary: >-
   and 1.64. Read in full at arXiv v3, references and author list included.
 ---
 
-<!-- inactive-ok-file: SOTA-173, SOTA-tmp18ceg, SOTA-tmp4obbl — Proposed, named as a practice this document bears on or sits beside -->
+<!-- inactive-ok-file: SOTA-173, SOTA-486, SOTA-500 — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-190 — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-257 — Proposed, named as a practice this document bears on or sits beside -->
 <!-- inactive-ok-file: SOTA-322 — Proposed, named as a practice this document bears on or sits beside -->
@@ -296,7 +296,7 @@ is loose, since Longformer's global attention is per-token and Gemma 2's is
 per-layer, but the sliding window did survive into production through this
 line.
 
-**Added 2026-12-10.** §7's finding that the approximate-over-exact lift was small or absent, against about 1.5× in Gemma and 24× in Gemma 3, is the middle point of [SOTA-tmp4obbl](../practices.d/SOTA-tmp4obbl.md)'s argument that one rate does not predict the other. The post-training sentence on attribution, hedging and refusal data is named in [SOTA-tmp18ceg](../practices.d/SOTA-tmp18ceg.md) as a repetition of Gemma's claim.
+**Added 2026-12-10.** §7's finding that the approximate-over-exact lift was small or absent, against about 1.5× in Gemma and 24× in Gemma 3, is the middle point of [SOTA-500](../practices.d/SOTA-500.md)'s argument that one rate does not predict the other. The post-training sentence on attribution, hedging and refusal data is named in [SOTA-486](../practices.d/SOTA-486.md) as a repetition of Gemma's claim.
 
 ## Limitations
 

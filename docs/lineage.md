@@ -2,7 +2,7 @@
 
 # Lines of work
 
-57 lines, walked from `extends:` and `corrects:` on LIT documents. Each step explains itself; this page is the order they came in.
+55 lines, walked from `extends:` and `corrects:` on LIT documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `tags`, which every line holds in common — a line about two things is listed under both.
 
@@ -22,6 +22,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - alongside: [LIT-674](../record/literature.d/LIT-674.md) — Robust fine-tuning of zero-shot models *(Active)*
 - alongside: [LIT-675](../record/literature.d/LIT-675.md) — Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time *(Active)*
+
+### From Zero-Shot Tokenizer Transfer
+
+- alongside: [LIT-910](../record/literature.d/LIT-910.md) — Zero-Shot Tokenizer Transfer *(Active)*
+- alongside: [LIT-920](../record/literature.d/LIT-920.md) — FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models *(Active)*
 
 ## analysis-and-evaluation
 
@@ -68,11 +73,6 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - alongside: [LIT-568](../record/literature.d/LIT-568.md) — Are Sparse Autoencoders Useful? A Case Study in Sparse Probing *(Active)*
 - alongside: [LIT-571](../record/literature.d/LIT-571.md) — Scaling and evaluating sparse autoencoders *(Active)*
 
-### From interpreting GPT: the logit lens
-
-- [LIT-570](../record/literature.d/LIT-570.md) — interpreting GPT: the logit lens *(Active)*
-  - [LIT-569](../record/literature.d/LIT-569.md) — Eliciting Latent Predictions from Transformers with the Tuned Lens *(Active)*
-
 ### From Transformer Feed-Forward Layers Are Key-Value Memories
 
 - [LIT-575](../record/literature.d/LIT-575.md) — Transformer Feed-Forward Layers Are Key-Value Memories *(Active)*
@@ -109,11 +109,6 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - alongside: [LIT-074](../record/literature.d/LIT-074.md) — FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness *(Active)*
 - alongside: [LIT-655](../record/literature.d/LIT-655.md) — Self-attention Does Not Need O(n²) Memory *(Active)*
-
-### From Efficient Streaming Language Models with Attention Sinks
-
-- [LIT-191](../record/literature.d/LIT-191.md) — Efficient Streaming Language Models with Attention Sinks *(Active)*
-  - [LIT-748](../record/literature.d/LIT-748.md) — SepLLM: Accelerate Large Language Models by Compressing One Segment into One Separator *(Active)*
 
 ### From Swin Transformer: Hierarchical Vision Transformer using Shifted Windows
 
@@ -218,15 +213,6 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [LIT-834](../record/literature.d/LIT-834.md) — Translating Embeddings for Modeling Multi-relational Data *(Active)*
   - [LIT-819](../record/literature.d/LIT-819.md) — RotatE: Knowledge Graph Embedding by Relational Rotation in Complex Space *(Active)*
 
-## in-context-learning
-
-### From Language Models are Few-Shot Learners
-
-- [LIT-035](../record/literature.d/LIT-035.md) — Language Models are Few-Shot Learners *(Active)*
-  - [LIT-467](../record/literature.d/LIT-467.md) — Chain-of-Thought Prompting Elicits Reasoning in Large Language Models *(Active)*
-    - [LIT-468](../record/literature.d/LIT-468.md) — Self-Consistency Improves Chain of Thought Reasoning in Language Models *(Active)*
-    - [LIT-469](../record/literature.d/LIT-469.md) — Large Language Models are Zero-Shot Reasoners *(Active)*
-
 ## inference-optimization
 
 ### From GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers
@@ -237,13 +223,10 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ## model-architecture
 
-### From An Attention Free Transformer
+### From The Remarkable Robustness of LLMs: Stages of Inference?
 
-- [LIT-431](../record/literature.d/LIT-431.md) — An Attention Free Transformer *(Active)*
-  - [LIT-430](../record/literature.d/LIT-430.md) — RWKV: Reinventing RNNs for the Transformer Era *(Active)*
-    - [LIT-429](../record/literature.d/LIT-429.md) — Eagle and Finch: RWKV with Matrix-Valued States and Dynamic Recurrence *(Active)*
-      - [LIT-173](../record/literature.d/LIT-173.md) — RWKV-7 "Goose" with Expressive Dynamic State Evolution *(Active)*
-- alongside: [LIT-428](../record/literature.d/LIT-428.md) — Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention *(Active)*
+- [LIT-417](../record/literature.d/LIT-417.md) — The Remarkable Robustness of LLMs: Stages of Inference? *(Active)*
+  - [LIT-892](../record/literature.d/LIT-892.md) — Transformer Layers as Painters *(Active)*
 
 ### From Highly accurate protein structure prediction with AlphaFold
 
@@ -274,6 +257,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [LIT-114](../record/literature.d/LIT-114.md) — On Layer Normalization in the Transformer Architecture *(Active)*
   - [LIT-639](../record/literature.d/LIT-639.md) — ResiDual: Transformer with Dual Residual Connections *(Active)*
+  - [LIT-887](../record/literature.d/LIT-887.md) — ShortGPT: Layers in Large Language Models are More Redundant Than You Expect *(Active)*
 
 ### From Improving neural networks by preventing co-adaptation of feature detectors
 
@@ -336,11 +320,6 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ## representation-and-encoding
 
-### From Neural Machine Translation of Rare Words with Subword Units
-
-- alongside: [LIT-003](../record/literature.d/LIT-003.md) — Neural Machine Translation of Rare Words with Subword Units *(Active)*
-- alongside: [LIT-679](../record/literature.d/LIT-679.md) — Dynamic Chunking for End-to-End Hierarchical Sequence Modeling *(Active)*
-
 ### From Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences
 
 - [LIT-505](../record/literature.d/LIT-505.md) — Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences *(Active)*
@@ -395,6 +374,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [LIT-834](../record/literature.d/LIT-834.md) — Translating Embeddings for Modeling Multi-relational Data *(Active)*
   - [LIT-819](../record/literature.d/LIT-819.md) — RotatE: Knowledge Graph Embedding by Relational Rotation in Complex Space *(Active)*
+
+### From Zero-Shot Tokenizer Transfer
+
+- alongside: [LIT-910](../record/literature.d/LIT-910.md) — Zero-Shot Tokenizer Transfer *(Active)*
+- alongside: [LIT-920](../record/literature.d/LIT-920.md) — FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models *(Active)*
 
 ## representation-learning
 
@@ -470,24 +454,17 @@ Grouped by `tags`, which every line holds in common — a line about two things 
           - [LIT-149](../record/literature.d/LIT-149.md) — u-µP: The Unit-Scaled Maximal Update Parametrization *(Active)*
           - [LIT-150](../record/literature.d/LIT-150.md) — Don't be lazy: CompleteP enables compute-efficient deep transformers *(Active)*
             - [LIT-462](../record/literature.d/LIT-462.md) — Spectral Condition for μP under Width-Depth Scaling *(Active)* — also carries further LIT-437
+          - [LIT-929](../record/literature.d/LIT-929.md) — Depthwise Hyperparameter Transfer in Residual Networks: Dynamics and Scaling Limit *(Active)*
+          - [LIT-933](../record/literature.d/LIT-933.md) — Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks *(Active)* — also carries further LIT-548
         - [LIT-437](../record/literature.d/LIT-437.md) — A Spectral Condition for Feature Learning *(Active)* — also corrects LIT-686
           - [LIT-436](../record/literature.d/LIT-436.md) — Scalable Optimization in the Modular Norm *(Active)* — also carries further LIT-686
             - [LIT-438](../record/literature.d/LIT-438.md) — Modular Duality in Deep Learning *(Active)*
 - [LIT-558](../record/literature.d/LIT-558.md) — Tensor Programs I: Wide Feedforward or Recurrent Neural Networks of Any Architecture are Gaussian Processes *(Active)*
-- alongside: [LIT-001](../record/literature.d/LIT-001.md) — Adam: A Method for Stochastic Optimization *(Active)*
-
-### From Scaling Laws for Neural Language Models
-
-- [LIT-028](../record/literature.d/LIT-028.md) — Scaling Laws for Neural Language Models *(Active)*
-  - [LIT-443](../record/literature.d/LIT-443.md) — Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training *(Active)*
-  - [LIT-445](../record/literature.d/LIT-445.md) — How Does Critical Batch Size Scale in Pre-training? *(Active)*
-  - [LIT-688](../record/literature.d/LIT-688.md) — Reconciling Kaplan and Chinchilla Scaling Laws *(Active)* — also carries further LIT-068
-  - [LIT-690](../record/literature.d/LIT-690.md) — Resolving Discrepancies in Compute-Optimal Scaling of Language Models *(Active)* — also carries further LIT-068
-- [LIT-068](../record/literature.d/LIT-068.md) — Training Compute-Optimal Large Language Models *(Active)*
-  - [LIT-875](../record/literature.d/LIT-875.md) — Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies *(Active)*
-  - [LIT-879](../record/literature.d/LIT-879.md) — Compute Optimal Tokenization *(Active)*
-- alongside: [LIT-617](../record/literature.d/LIT-617.md) — Scaling Language Models: Methods, Analysis & Insights from Training Gopher *(Active)*
-- alongside: [LIT-685](../record/literature.d/LIT-685.md) — Sub-Scaling Laws: On the Role of Data Density and Training Strategies in LLMs *(Active)*
+- [LIT-894](../record/literature.d/LIT-894.md) — Adaptive Subgradient Methods for Online Learning and Stochastic Optimization *(Active)*
+  - [LIT-001](../record/literature.d/LIT-001.md) — Adam: A Method for Stochastic Optimization *(Active)*
+  - [LIT-924](../record/literature.d/LIT-924.md) — Shampoo: Preconditioned Stochastic Tensor Optimization *(Active)*
+    - [LIT-157](../record/literature.d/LIT-157.md) — SOAP: Improving and Stabilizing Shampoo using Adam *(Active)*
+    - [LIT-158](../record/literature.d/LIT-158.md) — A Distributed Data-Parallel PyTorch Implementation of the Distributed Shampoo Optimizer for Training Neural Networks At-Scale *(Active)*
 
 ### From Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations
 
@@ -523,6 +500,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [LIT-758](../record/literature.d/LIT-758.md) — Net2Net: Accelerating Learning via Knowledge Transfer *(Active)*
   - [LIT-749](../record/literature.d/LIT-749.md) — bert2BERT: Towards Reusable Pretrained Language Models *(Active)*
     - [LIT-765](../record/literature.d/LIT-765.md) — Scaling Smart: Accelerating Large Language Model Pre-training with Small Model Initialization *(Active)* — also carries further LIT-758
+
+### From Optimizing Neural Networks with Kronecker-factored Approximate Curvature
+
+- [LIT-895](../record/literature.d/LIT-895.md) — Optimizing Neural Networks with Kronecker-factored Approximate Curvature *(Active)*
+  - [LIT-768](../record/literature.d/LIT-768.md) — Kronecker-factored Approximate Curvature (KFAC) From Scratch *(Active)*
 
 ## vision-and-graphics
 
@@ -581,6 +563,25 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [LIT-024](../record/literature.d/LIT-024.md) — Fast Transformer Decoding: One Write-Head is All You Need *(Active)*
   - [LIT-880](../record/literature.d/LIT-880.md) — Reducing Transformer Key-Value Cache Size with Cross-Layer Attention *(Active)*
+- [LIT-028](../record/literature.d/LIT-028.md) — Scaling Laws for Neural Language Models *(Active)*
+  - [LIT-443](../record/literature.d/LIT-443.md) — Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training *(Active)*
+  - [LIT-445](../record/literature.d/LIT-445.md) — How Does Critical Batch Size Scale in Pre-training? *(Active)*
+  - [LIT-688](../record/literature.d/LIT-688.md) — Reconciling Kaplan and Chinchilla Scaling Laws *(Active)* — also carries further LIT-068
+  - [LIT-690](../record/literature.d/LIT-690.md) — Resolving Discrepancies in Compute-Optimal Scaling of Language Models *(Active)* — also carries further LIT-068
+- [LIT-045](../record/literature.d/LIT-045.md) — RoFormer: Enhanced Transformer with Rotary Position Embedding *(Active)*
+  - [LIT-192](../record/literature.d/LIT-192.md) — Extending Context Window of Large Language Models via Positional Interpolation *(Active)*
+    - [LIT-193](../record/literature.d/LIT-193.md) — YaRN: Efficient Context Window Extension of Large Language Models *(Active)*
+  - [LIT-210](../record/literature.d/LIT-210.md) — Round and Round We Go! What makes Rotary Positional Encodings useful? *(Active)*
+  - [LIT-638](../record/literature.d/LIT-638.md) — A Length-Extrapolatable Transformer *(Active)*
+- [LIT-068](../record/literature.d/LIT-068.md) — Training Compute-Optimal Large Language Models *(Active)*
+  - [LIT-875](../record/literature.d/LIT-875.md) — Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies *(Active)*
+  - [LIT-879](../record/literature.d/LIT-879.md) — Compute Optimal Tokenization *(Active)* — also carries further LIT-927
+- [LIT-130](../record/literature.d/LIT-130.md) — Olmo 3 *(Active)*
+- [LIT-142](../record/literature.d/LIT-142.md) — DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models *(Active)*
+  - [LIT-866](../record/literature.d/LIT-866.md) — IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse *(Active)*
+- [LIT-161](../record/literature.d/LIT-161.md) — Mamba: Linear-Time Sequence Modeling with Selective State Spaces *(Active)*
+  - [LIT-162](../record/literature.d/LIT-162.md) — Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality *(Active)*
+    - [LIT-165](../record/literature.d/LIT-165.md) — Mamba-3: Improved Sequence Modeling using State Space Principles *(Active)*
 - [LIT-188](../record/literature.d/LIT-188.md) — Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer *(Active)*
   - [LIT-187](../record/literature.d/LIT-187.md) — GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding *(Active)*
     - [LIT-170](../record/literature.d/LIT-170.md) — DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models *(Active)*
@@ -588,30 +589,96 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [LIT-199](../record/literature.d/LIT-199.md) — Language Modeling with Gated Convolutional Networks *(Active)*
   - [LIT-030](../record/literature.d/LIT-030.md) — GLU Variants Improve Transformer *(Active)*
     - [LIT-200](../record/literature.d/LIT-200.md) — PowLU: An Activation Function for Stable Pre-Training of LLMs *(Active)*
+- [LIT-207](../record/literature.d/LIT-207.md) — The Impact of Positional Encoding on Length Generalization in Transformers *(Active)*
+  - [LIT-208](../record/literature.d/LIT-208.md) — Rope to Nope and Back Again: A New Hybrid Attention Strategy *(Active)*
+  - [LIT-209](../record/literature.d/LIT-209.md) — SWAN-GPT: An Efficient and Scalable Approach for Long-Context Language Modeling *(Active)*
+- [LIT-375](../record/literature.d/LIT-375.md) — Accelerating Large Language Model Decoding with Speculative Sampling *(Active)*
+  - [LIT-912](../record/literature.d/LIT-912.md) — Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads *(Active)* — also carries further LIT-376
+  - [LIT-917](../record/literature.d/LIT-917.md) — Speculative Diffusion Decoding: Accelerating Language Generation through Diffusion *(Active)* — also carries further LIT-376
+  - [LIT-936](../record/literature.d/LIT-936.md) — EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees *(Active)* — also carries further LIT-376
+  - [LIT-937](../record/literature.d/LIT-937.md) — Speculative Diffusion is a Tale of Two Tradeoffs *(Active)* — also carries further LIT-376
+  - [LIT-939](../record/literature.d/LIT-939.md) — EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty *(Active)* — also carries further LIT-376
+    - [LIT-185](../record/literature.d/LIT-185.md) — EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test *(Active)*
+- [LIT-376](../record/literature.d/LIT-376.md) — Fast Inference from Transformers via Speculative Decoding *(Active)*
+  - [LIT-905](../record/literature.d/LIT-905.md) — DFlash: Block Diffusion for Flash Speculative Decoding *(Active)*
+  - [LIT-911](../record/literature.d/LIT-911.md) — DistillSpec: Improving Speculative Decoding via Knowledge Distillation *(Active)* — also carries further LIT-680
+  - [LIT-914](../record/literature.d/LIT-914.md) — DiffuSpec: Unlocking Diffusion Language Models for Speculative Decoding *(Active)*
+- [LIT-428](../record/literature.d/LIT-428.md) — Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention *(Active)*
+  - [LIT-900](../record/literature.d/LIT-900.md) — Linear Transformers Are Secretly Fast Weight Programmers *(Active)*
+    - [LIT-195](../record/literature.d/LIT-195.md) — Parallelizing Linear Transformers with the Delta Rule over Sequence Length *(Active)*
+      - [LIT-137](../record/literature.d/LIT-137.md) — Gated Delta Networks: Improving Mamba2 with Delta Rule *(Active)* — also carries further LIT-162
+        - [LIT-133](../record/literature.d/LIT-133.md) — Kimi Linear: An Expressive, Efficient Attention Architecture *(Active)*
+          - [LIT-802](../record/literature.d/LIT-802.md) — Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention *(Active)* — also carries further LIT-137
+        - [LIT-799](../record/literature.d/LIT-799.md) — Olmo Hybrid: From Theory to Practice and Back *(Active)* — also carries further LIT-130
+- [LIT-431](../record/literature.d/LIT-431.md) — An Attention Free Transformer *(Active)*
+  - [LIT-430](../record/literature.d/LIT-430.md) — RWKV: Reinventing RNNs for the Transformer Era *(Active)*
+    - [LIT-429](../record/literature.d/LIT-429.md) — Eagle and Finch: RWKV with Matrix-Valued States and Dynamic Recurrence *(Active)*
+      - [LIT-173](../record/literature.d/LIT-173.md) — RWKV-7 "Goose" with Expressive Dynamic State Evolution *(Active)* — also carries further LIT-900
+- [LIT-510](../record/literature.d/LIT-510.md) — Gemini: A Family of Highly Capable Multimodal Models *(Active)*
+  - [LIT-871](../record/literature.d/LIT-871.md) — Gemma: Open Models Based on Gemini Research and Technology *(Active)*
+    - [LIT-883](../record/literature.d/LIT-883.md) — Gemma 2: Improving Open Language Models at a Practical Size *(Active)*
+      - [LIT-868](../record/literature.d/LIT-868.md) — Gemma 3 Technical Report *(Active)*
+        - [LIT-864](../record/literature.d/LIT-864.md) — Gemma 4 Technical Report *(Active)* — also carries further LIT-210, LIT-545
+- [LIT-547](../record/literature.d/LIT-547.md) — Matryoshka Representation Learning *(Active)*
+  - [LIT-546](../record/literature.d/LIT-546.md) — MatFormer: Nested Transformer for Elastic Inference *(Active)*
+    - [LIT-545](../record/literature.d/LIT-545.md) — Gemma 3n model overview *(Active)*
 - [LIT-666](../record/literature.d/LIT-666.md) — Sparse Distributed Memory *(Active)*
   - [LIT-669](../record/literature.d/LIT-669.md) — Sparse Distributed Memory and Related Models *(Active)*
     - [LIT-641](../record/literature.d/LIT-641.md) — Attention Approximates Sparse Distributed Memory *(Active)* — also carries further LIT-666
 - [LIT-670](../record/literature.d/LIT-670.md) — BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding *(Active)*
   - [LIT-870](../record/literature.d/LIT-870.md) — Rethinking Embedding Coupling in Pre-trained Language Models *(Active)*
+- [LIT-671](../record/literature.d/LIT-671.md) — RoBERTa: A Robustly Optimized BERT Pretraining Approach *(Active)*
+  - [LIT-934](../record/literature.d/LIT-934.md) — WECHSEL: Effective initialization of subword embeddings for cross-lingual transfer of monolingual language models *(Active)* — also carries further LIT-733
+- [LIT-680](../record/literature.d/LIT-680.md) — Distilling the Knowledge in a Neural Network *(Active)*
+  - [LIT-928](../record/literature.d/LIT-928.md) — Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling *(Active)*
+- [LIT-733](../record/literature.d/LIT-733.md) — Language Models are Unsupervised Multitask Learners *(Active)*
+- [LIT-927](../record/literature.d/LIT-927.md) — Byte Latent Transformer: Patches Scale Better Than Tokens *(Active)*
+- alongside: [LIT-003](../record/literature.d/LIT-003.md) — Neural Machine Translation of Rare Words with Subword Units *(Active)*
 - alongside: [LIT-008](../record/literature.d/LIT-008.md) — Attention Is All You Need *(Active)*
 - alongside: [LIT-020](../record/literature.d/LIT-020.md) — Pay Less Attention with Lightweight and Dynamic Convolutions *(Active)*
 - alongside: [LIT-023](../record/literature.d/LIT-023.md) — Root Mean Square Layer Normalization *(Active)*
 - alongside: [LIT-047](../record/literature.d/LIT-047.md) — ReZero is All You Need: Fast Convergence at Large Depth *(Active)*
+- alongside: [LIT-048](../record/literature.d/LIT-048.md) — Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation *(Active)*
 - alongside: [LIT-052](../record/literature.d/LIT-052.md) — Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers *(Active)*
+- alongside: [LIT-069](../record/literature.d/LIT-069.md) — PaLM: Scaling Language Modeling with Pathways *(Active)*
+- alongside: [LIT-099](../record/literature.d/LIT-099.md) — PaLM 2 Technical Report *(Active)*
 - alongside: [LIT-100](../record/literature.d/LIT-100.md) — GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints *(Active)*
+- alongside: [LIT-120](../record/literature.d/LIT-120.md) — Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance *(Active)*
 - alongside: [LIT-174](../record/literature.d/LIT-174.md) — DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model *(Active)*
+- alongside: [LIT-179](../record/literature.d/LIT-179.md) — The Llama 3 Herd of Models *(Active)*
+- alongside: [LIT-182](../record/literature.d/LIT-182.md) — Qwen3 Technical Report *(Active)*
+- alongside: [LIT-183](../record/literature.d/LIT-183.md) — Nemotron 3 Nano: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning *(Active)*
+- alongside: [LIT-217](../record/literature.d/LIT-217.md) — Large Language Diffusion Models *(Active)*
+- alongside: [LIT-406](../record/literature.d/LIT-406.md) — Qwen2.5 Technical Report *(Active)*
 - alongside: [LIT-425](../record/literature.d/LIT-425.md) — Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer *(Active)*
+- alongside: [LIT-617](../record/literature.d/LIT-617.md) — Scaling Language Models: Methods, Analysis & Insights from Training Gopher *(Active)*
 - alongside: [LIT-640](../record/literature.d/LIT-640.md) — Query-Key Normalization for Transformers *(Active)*
 - alongside: [LIT-651](../record/literature.d/LIT-651.md) — Transformers without Tears: Improving the Normalization of Self-Attention *(Active)*
+- alongside: [LIT-665](../record/literature.d/LIT-665.md) — Transformer Language Models without Positional Encodings Still Learn Positional Information *(Active)*
 - alongside: [LIT-668](../record/literature.d/LIT-668.md) — ALBERT: A Lite BERT for Self-supervised Learning of Language Representations *(Active)*
-- alongside: [LIT-671](../record/literature.d/LIT-671.md) — RoBERTa: A Robustly Optimized BERT Pretraining Approach *(Active)*
 - alongside: [LIT-672](../record/literature.d/LIT-672.md) — Should You Mask 15% in Masked Language Modeling? *(Active)*
+- alongside: [LIT-679](../record/literature.d/LIT-679.md) — Dynamic Chunking for End-to-End Hierarchical Sequence Modeling *(Active)*
 - alongside: [LIT-681](../record/literature.d/LIT-681.md) — Cramming: Training a Language Model on a Single GPU in One Day *(Active)*
+- alongside: [LIT-685](../record/literature.d/LIT-685.md) — Sub-Scaling Laws: On the Role of Data Density and Training Strategies in LLMs *(Active)*
 - alongside: [LIT-708](../record/literature.d/LIT-708.md) — A Controlled Study of Attention-Only Transformers *(Active)*
 - alongside: [LIT-709](../record/literature.d/LIT-709.md) — Primer: Searching for Efficient Transformers for Language Modeling *(Active)*
 - alongside: [LIT-711](../record/literature.d/LIT-711.md) — Do Transformer Modifications Transfer Across Implementations and Applications? *(Active)*
+- alongside: [LIT-801](../record/literature.d/LIT-801.md) — Cracks in the Foundation: Seemingly Minor Architectural Choices Impact Long Context Extension *(Active)*
+- alongside: [LIT-867](../record/literature.d/LIT-867.md) — ZAYA1-8B Technical Report *(Active)*
+- alongside: [LIT-873](../record/literature.d/LIT-873.md) — You Only Cache Once: Decoder-Decoder Architectures for Language Models *(Active)*
 - alongside: [LIT-878](../record/literature.d/LIT-878.md) — Compressed Convolutional Attention: Efficient Attention in a Compressed Latent Space *(Active)*
 - alongside: [LIT-884](../record/literature.d/LIT-884.md) — Do Transformers Need Three Projections? Systematic Study of QKV Variants *(Active)*
+- alongside: [LIT-888](../record/literature.d/LIT-888.md) — SpecDiff-2: Scaling Diffusion Drafter Alignment For Faster Speculative Decoding *(Active)*
+- alongside: [LIT-909](../record/literature.d/LIT-909.md) — Tokenization Is More Than Compression *(Active)*
+- alongside: [LIT-932](../record/literature.d/LIT-932.md) — TiDAR: Think in Diffusion, Talk in Autoregression *(Active)*
+
+### From Language Models are Few-Shot Learners
+
+- [LIT-035](../record/literature.d/LIT-035.md) — Language Models are Few-Shot Learners *(Active)*
+  - [LIT-467](../record/literature.d/LIT-467.md) — Chain-of-Thought Prompting Elicits Reasoning in Large Language Models *(Active)*
+    - [LIT-468](../record/literature.d/LIT-468.md) — Self-Consistency Improves Chain of Thought Reasoning in Language Models *(Active)*
+    - [LIT-469](../record/literature.d/LIT-469.md) — Large Language Models are Zero-Shot Reasoners *(Active)*
+- alongside: [LIT-890](../record/literature.d/LIT-890.md) — Large Language Monkeys: Scaling Inference Compute with Repeated Sampling *(Active)*
 
 ### From Denoising Diffusion Implicit Models
 
@@ -732,6 +799,8 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [LIT-689](../record/literature.d/LIT-689.md) — Common Diffusion Noise Schedules and Sample Steps are Flawed *(Active)*
   - [LIT-687](../record/literature.d/LIT-687.md) — Fine-Tuning Image-Conditional Diffusion Models is Easier than You Think *(Active)* — also corrects LIT-691
 - [LIT-691](../record/literature.d/LIT-691.md) — Repurposing Diffusion-Based Image Generators for Monocular Depth Estimation *(Active)*
+- [LIT-702](../record/literature.d/LIT-702.md) — Simple and Effective Masked Diffusion Language Models *(Active)*
+  - [LIT-942](../record/literature.d/LIT-942.md) — Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models *(Active)*
 - [LIT-772](../record/literature.d/LIT-772.md) — Neural Ordinary Differential Equations *(Active)*
   - [LIT-780](../record/literature.d/LIT-780.md) — FFJORD: Free-form Continuous Dynamics for Scalable Reversible Generative Models *(Active)*
 - [LIT-781](../record/literature.d/LIT-781.md) — Density estimation using Real NVP *(Active)*
@@ -748,50 +817,8 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - alongside: [LIT-661](../record/literature.d/LIT-661.md) — Photorealistic Video Generation with Diffusion Models *(Active)*
 - alongside: [LIT-676](../record/literature.d/LIT-676.md) — DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models *(Active)*
 - alongside: [LIT-701](../record/literature.d/LIT-701.md) — Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution *(Active)*
-- alongside: [LIT-702](../record/literature.d/LIT-702.md) — Simple and Effective Masked Diffusion Language Models *(Active)*
 - alongside: [LIT-722](../record/literature.d/LIT-722.md) — Score-Based Generative Modeling through Stochastic Differential Equations *(Active)*
 - alongside: [LIT-751](../record/literature.d/LIT-751.md) — "Principal Components" Enable A New Language of Images *(Active)*
-
-### From RoFormer: Enhanced Transformer with Rotary Position Embedding
-
-- [LIT-045](../record/literature.d/LIT-045.md) — RoFormer: Enhanced Transformer with Rotary Position Embedding *(Active)*
-  - [LIT-192](../record/literature.d/LIT-192.md) — Extending Context Window of Large Language Models via Positional Interpolation *(Active)*
-    - [LIT-193](../record/literature.d/LIT-193.md) — YaRN: Efficient Context Window Extension of Large Language Models *(Active)*
-  - [LIT-210](../record/literature.d/LIT-210.md) — Round and Round We Go! What makes Rotary Positional Encodings useful? *(Active)*
-  - [LIT-638](../record/literature.d/LIT-638.md) — A Length-Extrapolatable Transformer *(Active)*
-- [LIT-130](../record/literature.d/LIT-130.md) — Olmo 3 *(Active)*
-- [LIT-142](../record/literature.d/LIT-142.md) — DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models *(Active)*
-  - [LIT-866](../record/literature.d/LIT-866.md) — IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse *(Active)*
-- [LIT-161](../record/literature.d/LIT-161.md) — Mamba: Linear-Time Sequence Modeling with Selective State Spaces *(Active)*
-  - [LIT-162](../record/literature.d/LIT-162.md) — Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality *(Active)*
-    - [LIT-137](../record/literature.d/LIT-137.md) — Gated Delta Networks: Improving Mamba2 with Delta Rule *(Active)* — also carries further LIT-195
-      - [LIT-133](../record/literature.d/LIT-133.md) — Kimi Linear: An Expressive, Efficient Attention Architecture *(Active)*
-        - [LIT-802](../record/literature.d/LIT-802.md) — Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention *(Active)* — also carries further LIT-137
-      - [LIT-799](../record/literature.d/LIT-799.md) — Olmo Hybrid: From Theory to Practice and Back *(Active)* — also carries further LIT-130
-    - [LIT-165](../record/literature.d/LIT-165.md) — Mamba-3: Improved Sequence Modeling using State Space Principles *(Active)*
-- [LIT-195](../record/literature.d/LIT-195.md) — Parallelizing Linear Transformers with the Delta Rule over Sequence Length *(Active)*
-- [LIT-207](../record/literature.d/LIT-207.md) — The Impact of Positional Encoding on Length Generalization in Transformers *(Active)*
-  - [LIT-208](../record/literature.d/LIT-208.md) — Rope to Nope and Back Again: A New Hybrid Attention Strategy *(Active)*
-  - [LIT-209](../record/literature.d/LIT-209.md) — SWAN-GPT: An Efficient and Scalable Approach for Long-Context Language Modeling *(Active)*
-- [LIT-510](../record/literature.d/LIT-510.md) — Gemini: A Family of Highly Capable Multimodal Models *(Active)*
-  - [LIT-871](../record/literature.d/LIT-871.md) — Gemma: Open Models Based on Gemini Research and Technology *(Active)*
-    - [LIT-883](../record/literature.d/LIT-883.md) — Gemma 2: Improving Open Language Models at a Practical Size *(Active)*
-      - [LIT-868](../record/literature.d/LIT-868.md) — Gemma 3 Technical Report *(Active)*
-        - [LIT-864](../record/literature.d/LIT-864.md) — Gemma 4 Technical Report *(Active)* — also carries further LIT-210, LIT-545
-- [LIT-547](../record/literature.d/LIT-547.md) — Matryoshka Representation Learning *(Active)*
-  - [LIT-546](../record/literature.d/LIT-546.md) — MatFormer: Nested Transformer for Elastic Inference *(Active)*
-    - [LIT-545](../record/literature.d/LIT-545.md) — Gemma 3n model overview *(Active)*
-- alongside: [LIT-048](../record/literature.d/LIT-048.md) — Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation *(Active)*
-- alongside: [LIT-069](../record/literature.d/LIT-069.md) — PaLM: Scaling Language Modeling with Pathways *(Active)*
-- alongside: [LIT-099](../record/literature.d/LIT-099.md) — PaLM 2 Technical Report *(Active)*
-- alongside: [LIT-120](../record/literature.d/LIT-120.md) — Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance *(Active)*
-- alongside: [LIT-179](../record/literature.d/LIT-179.md) — The Llama 3 Herd of Models *(Active)*
-- alongside: [LIT-182](../record/literature.d/LIT-182.md) — Qwen3 Technical Report *(Active)*
-- alongside: [LIT-183](../record/literature.d/LIT-183.md) — Nemotron 3 Nano: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning *(Active)*
-- alongside: [LIT-665](../record/literature.d/LIT-665.md) — Transformer Language Models without Positional Encodings Still Learn Positional Information *(Active)*
-- alongside: [LIT-801](../record/literature.d/LIT-801.md) — Cracks in the Foundation: Seemingly Minor Architectural Choices Impact Long Context Extension *(Active)*
-- alongside: [LIT-867](../record/literature.d/LIT-867.md) — ZAYA1-8B Technical Report *(Active)*
-- alongside: [LIT-873](../record/literature.d/LIT-873.md) — You Only Cache Once: Decoder-Decoder Architectures for Language Models *(Active)*
 
 ### From DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence
 
@@ -801,14 +828,24 @@ Grouped by `tags`, which every line holds in common — a line about two things 
     - [LIT-151](../record/literature.d/LIT-151.md) — oHC: Orthogonal Hyper-Connections on SO(4) via Quaternions *(Active)*
     - [LIT-181](../record/literature.d/LIT-181.md) — Beyond the Birkhoff Polytope: Spectral-Sphere-Constrained Hyper-Connections *(Active)*
     - [LIT-877](../record/literature.d/LIT-877.md) — DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression *(Active)* — also carries further LIT-139, LIT-869
+- [LIT-160](../record/literature.d/LIT-160.md) — DeepSeek-V3 Technical Report *(Active)*
+  - [LIT-886](../record/literature.d/LIT-886.md) — Multi-Token Prediction Done Right *(Active)* — also carries further LIT-163
+- [LIT-163](../record/literature.d/LIT-163.md) — Better & Faster Large Language Models via Multi-token Prediction *(Active)*
 - [LIT-869](../record/literature.d/LIT-869.md) — Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models *(Active)*
   - [LIT-152](../record/literature.d/LIT-152.md) — On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability *(Active)*
 - alongside: [LIT-134](../record/literature.d/LIT-134.md) — Attention Residuals *(Active)*
 - alongside: [LIT-154](../record/literature.d/LIT-154.md) — 2 OLMo 2 Furious *(Active)*
-- alongside: [LIT-160](../record/literature.d/LIT-160.md) — DeepSeek-V3 Technical Report *(Active)*
-- alongside: [LIT-163](../record/literature.d/LIT-163.md) — Better & Faster Large Language Models via Multi-token Prediction *(Active)*
 - alongside: [LIT-513](../record/literature.d/LIT-513.md) — mHC-lite: You Don't Need 20 Sinkhorn-Knopp Iterations *(Active)*
 - alongside: [LIT-872](../record/literature.d/LIT-872.md) — Over-Tokenized Transformer: Vocabulary is Generally Worth Scaling *(Active)*
+
+### From Efficient Streaming Language Models with Attention Sinks
+
+- [LIT-191](../record/literature.d/LIT-191.md) — Efficient Streaming Language Models with Attention Sinks *(Active)*
+  - [LIT-748](../record/literature.d/LIT-748.md) — SepLLM: Accelerate Large Language Models by Compressing One Segment into One Separator *(Active)*
+  - [LIT-907](../record/literature.d/LIT-907.md) — Spectral Filters, Dark Signals, and Attention Sinks *(Active)* — also carries further LIT-570
+- [LIT-570](../record/literature.d/LIT-570.md) — interpreting GPT: the logit lens *(Active)*
+  - [LIT-569](../record/literature.d/LIT-569.md) — Eliciting Latent Predictions from Transformers with the Tuned Lens *(Active)*
+  - [LIT-893](../record/literature.d/LIT-893.md) — A Mathematical Framework for Transformer Circuits *(Active)*
 
 ### From How Powerful are Graph Neural Networks?
 

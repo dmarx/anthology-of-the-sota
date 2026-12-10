@@ -37,7 +37,7 @@ summary: >-
 
 # SOTA-409: Average the fine-tuned models from your hyperparameter sweep instead of keeping only the best, adding each one in validation order and only if it helps
 
-<!-- inactive-ok-file: SOTA-217 SOTA-408, SOTA-tmpb9v3h, SOTA-tmpet3ju — Proposed, both, and cited to route the reader to the neighbouring cases — the separately-trained
+<!-- inactive-ok-file: SOTA-217 SOTA-408, SOTA-524, SOTA-541 — Proposed, both, and cited to route the reader to the neighbouring cases — the separately-trained
      one this practice does not cover, and the along-one-trajectory one it shares a precondition with. -->
 
 ## Source
@@ -113,7 +113,7 @@ tasks, the BERT greedy soup gains **+0.0, +0.7, +0.0 and +0.5** — two of four
 gain nothing, and the authors call the NLP work preliminary. Treat this as
 established for fine-tuning image models and as untested elsewhere.
 
-[SOTA-tmpb9v3h](SOTA-tmpb9v3h.md) applies the same averaging to reward models in RLHF (WARM), filed `Deferred` from one adoption, and [SOTA-tmpet3ju](SOTA-tmpet3ju.md) applies it to RLHF policies merged across runs (WARP); both rest on the shared initialization this practice requires.
+[SOTA-524](SOTA-524.md) applies the same averaging to reward models in RLHF (WARM), filed `Deferred` from one adoption, and [SOTA-541](SOTA-541.md) applies it to RLHF policies merged across runs (WARP); both rest on the shared initialization this practice requires.
 
 ## Known implementations
 

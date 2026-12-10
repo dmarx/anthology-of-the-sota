@@ -24,7 +24,7 @@ summary: >-
   "MMLU +3.4" is the MMLU-Redux margin; MMLU is +3.0.
 ---
 
-<!-- inactive-ok-file: SOTA-326, SOTA-471, SOTA-tmp8bk59, SOTA-tmpifitm, SOTA-tmps97y0, THEORY-136 — Proposed. Named in Bearing on the record as the practice this reading contests and the two it files -->
+<!-- inactive-ok-file: SOTA-326, SOTA-471, SOTA-512, SOTA-557, SOTA-591, THEORY-136 — Proposed. Named in Bearing on the record as the practice this reading contests and the two it files -->
 
 # NOTE-431: Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models
 
@@ -195,9 +195,9 @@ normalization half is recorded on [SOTA-326](../practices.d/SOTA-326.md) as a di
 two papers. R4 is recorded on [SOTA-326](../practices.d/SOTA-326.md) as the origin of the optimizer split
 it describes, still unexplained. C7 is filed as [THEORY-136](../theory.d/THEORY-136.md),
 `Proposed`. R3 is filed as two practices, each
-`Proposed` on the Figure 5 readings above: [SOTA-tmpifitm](../practices.d/SOTA-tmpifitm.md) (the gate) and
-[SOTA-tmp8bk59](../practices.d/SOTA-tmp8bk59.md) (the normalization, contested by [LIT-152](../literature.d/LIT-152.md)). C11 is filed as
-[SOTA-tmps97y0](../practices.d/SOTA-tmps97y0.md).
+`Proposed` on the Figure 5 readings above: [SOTA-557](../practices.d/SOTA-557.md) (the gate) and
+[SOTA-512](../practices.d/SOTA-512.md) (the normalization, contested by [LIT-152](../literature.d/LIT-152.md)). C11 is filed as
+[SOTA-591](../practices.d/SOTA-591.md).
 
 ## Limitations
 

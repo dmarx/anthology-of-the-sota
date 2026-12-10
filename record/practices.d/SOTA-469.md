@@ -19,20 +19,20 @@ tags:
 - representation-and-encoding
 date: '2026-12-09'
 source:
-# LIT-882 and LIT-tmpqodqx are the two original controlled
+# LIT-882 and LIT-928 are the two original controlled
 # comparisons, concurrent, both word-level LSTMs.
 # LIT-876 repeats it on a transformer decoder at 125M and 350M, and
 # is the only arm that spends the saving. LIT-711's Table 1 has the one
 # equal-parameter comparison, inside the decoder of an encoder-decoder.
 - LIT-882
-- LIT-tmpqodqx
+- LIT-928
 - LIT-876
 - LIT-711
 introduced_by:
 # Introduced concurrently: Press and Wolf (arXiv v1 2016-08-20) and Inan,
 # Khosravi and Socher (arXiv v1 2016-11-04), from different arguments.
 - LIT-882
-- LIT-tmpqodqx
+- LIT-928
 implementations: []
 consensus: emerging
 consensus_note: >-
@@ -50,12 +50,12 @@ summary: >-
   saving 16M and 29M parameters, and gained 0.2 once the saving bought two
   more layers. Single runs throughout.
 extended_by:
-- SOTA-tmp1sh4j
-- SOTA-tmpn11k8
-- SOTA-tmpy5dh5
+- SOTA-488
+- SOTA-575
+- SOTA-606
 ---
 
-<!-- inactive-ok-file: SOTA-293, SOTA-tmp1sh4j, SOTA-tmpl3dhv, SOTA-tmpn11k8, SOTA-tmpy5dh5 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-293, SOTA-488, SOTA-571, SOTA-575, SOTA-606 — Proposed; cited as related work, its status noted where it bears -->
 # SOTA-469: Tie the output projection to the input embedding in a small language model
 
 ## Source
@@ -73,7 +73,7 @@ lookup reads row *i* of a V × d matrix for token *i*, and the output
 projection multiplies the final hidden state by the same matrix,
 transposed, to produce the logits. The untied model has two such
 matrices. Tying removes one of them. Inan et al. drop the output bias along
-with the separate matrix, setting W = Lᵀ and b = 0 ([LIT-tmpqodqx](../literature.d/LIT-tmpqodqx.md), §4). No
+with the separate matrix, setting W = Lᵀ and b = 0 ([LIT-928](../literature.d/LIT-928.md), §4). No
 paper in the record measures the bias on its own.
 
 **The reason is the parameter budget, and it is large only when the model
@@ -109,7 +109,7 @@ Zilly et al., "developed following our work". Neither paper describes
 training it.
 
 **Inan et al. ran the tie as one arm of a two-by-two design.**
-[LIT-tmpqodqx](../literature.d/LIT-tmpqodqx.md) crosses the tie with an augmented loss of its own (below) on
+[LIT-928](../literature.d/LIT-928.md) crosses the tie with an augmented loss of its own (below) on
 variational-dropout LSTMs, embedding width equal to hidden width, and adds
 WikiText-2, a corpus with a 33k vocabulary against PTB's 10k. Test
 perplexity, untied against tied, without the augmented loss (Table 1):
@@ -222,9 +222,9 @@ It also does not say
 that large models should untie: the record has no measurement there in
 either direction.
 
-Three practices build on the tie and are filed separately, each at its own strength: [SOTA-tmpn11k8](SOTA-tmpn11k8.md) extends it to the encoder's input in a translation model with a joint vocabulary (no BLEU lost at about half the parameters, in two groups' runs), [SOTA-tmp1sh4j](SOTA-tmp1sh4j.md) adds Press and Wolf's penalized projection for a tied model trained without dropout, and [SOTA-tmpy5dh5](SOTA-tmpy5dh5.md) adds Inan et al.'s embedding-similarity soft target on top of the tie, whose gain shrank from 2.4 to 0.5 perplexity as the LSTM widened.
+Three practices build on the tie and are filed separately, each at its own strength: [SOTA-575](SOTA-575.md) extends it to the encoder's input in a translation model with a joint vocabulary (no BLEU lost at about half the parameters, in two groups' runs), [SOTA-488](SOTA-488.md) adds Press and Wolf's penalized projection for a tied model trained without dropout, and [SOTA-606](SOTA-606.md) adds Inan et al.'s embedding-similarity soft target on top of the tie, whose gain shrank from 2.4 to 0.5 perplexity as the LSTM widened.
 
-For the encoder case this practice excludes, [SOTA-tmpl3dhv](SOTA-tmpl3dhv.md) files [LIT-870](../literature.d/LIT-870.md)'s opposite recommendation: untie, narrow only the input table, and spend the saving on depth.
+For the encoder case this practice excludes, [SOTA-571](SOTA-571.md) files [LIT-870](../literature.d/LIT-870.md)'s opposite recommendation: untie, narrow only the input table, and spend the saving on depth.
 
 ## Known implementations
 

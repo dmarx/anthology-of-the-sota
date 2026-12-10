@@ -27,9 +27,9 @@ summary: >-
   sample-and-marginalize: GSM8K +17.9, SVAMP +11.0, AQuA +12.2. Five or ten
   paths recover most of it, which is the whole cost question.
 compared_against:
-- SOTA-tmpbng4l
+- SOTA-528
 ---
-<!-- inactive-ok-file: SOTA-tmp1cffj, SOTA-tmpbng4l — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-487, SOTA-528 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-280: Sample several reasoning paths and take the majority answer rather than decoding one greedily
 
@@ -72,13 +72,13 @@ come from the answer distribution, not from the traces being any better.
   across samples. Arithmetic and multiple choice qualify; open-ended
   generation does not, and the paper does not claim it.
 - **Cost is linear in paths** and is the one limitation the authors name.
-  Five or ten is the source's rule of thumb. [LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md) carried majority
+  Five or ten is the source's rule of thumb. [LIT-890](../literature.d/LIT-890.md) carried majority
   voting to 10,000 samples on 128-problem subsets of GSM8K and MATH with
   Llama-3 8B and 70B: it stops improving at about 100 samples, and on MATH
   with the 8B model it ends at 41.41% while 98.44% of problems have a
   correct sample. Past the plateau more paths buy nothing; where the model
   reaches the right answer in only a small share of samples, the vote
-  returns the commoner wrong one however many are drawn. Weighting the vote by an outcome reward model does not rescue it: in all four panels of [LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md)'s Figure 7 (Llama-3 8B and 70B, GSM8K and MATH), the reward-weighted vote tracks the plain one. Weighting by likelihood was not tested.
+  returns the commoner wrong one however many are drawn. Weighting the vote by an outcome reward model does not rescue it: in all four panels of [LIT-890](../literature.d/LIT-890.md)'s Figure 7 (Llama-3 8B and 70B, GSM8K and MATH), the reward-weighted vote tracks the plain one. Weighting by likelihood was not tested.
 - **Sampling must be diverse enough** to produce genuinely different paths,
   or this degenerates to greedy decoding at `N` times the price.
 - **It does not make the traces trustworthy.** The authors note models
@@ -101,6 +101,6 @@ sampled chains to come from exemplars rather than a trigger sentence — but
 that pairing is not what either paper measured, and the record should not
 imply it was.
 
-Where a checker can judge each answer, [SOTA-tmpbng4l](SOTA-tmpbng4l.md) replaces the vote with the checker: on the same 10,000-sample pools [LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md) found the vote flat from about 100 samples while coverage kept rising.
+Where a checker can judge each answer, [SOTA-528](SOTA-528.md) replaces the vote with the checker: on the same 10,000-sample pools [LIT-890](../literature.d/LIT-890.md) found the vote flat from about 100 samples while coverage kept rising.
 
-Markovian RSA ([SOTA-tmp1cffj](SOTA-tmp1cffj.md)) spends 440K–740K generated tokens per problem on aggregating candidates across rounds instead of voting over them, and was never compared with this practice at matched tokens; that comparison is its promotion condition.
+Markovian RSA ([SOTA-487](SOTA-487.md)) spends 440K–740K generated tokens per problem on aggregating candidates across rounds instead of voting over them, and was never compared with this practice at matched tokens; that comparison is its promotion condition.

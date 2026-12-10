@@ -47,7 +47,7 @@ explained_by:
 - THEORY-012
 ---
 
-<!-- inactive-ok-file: SOTA-tmpq0ayw, THEORY-012 — Proposed, and cited here AS the
+<!-- inactive-ok-file: SOTA-582, THEORY-012 — Proposed, and cited here AS the
      Proposed account: a synthesis neither of its two papers states, whose
      `promote_when` names the experiment that would settle it. This practice
      does not rest on it — the retuning rule stands on LIT-058 alone — it
@@ -140,4 +140,4 @@ a claim about sufficiency for one target; this practice is about what a curve
 means. [THEORY-012](../theory.d/THEORY-012.md) is the account under both, and it is where the reason
 they do not collide is written down.
 
-[SOTA-tmpq0ayw](SOTA-tmpq0ayw.md) is the same rule for a different variable: when the arms are attention variants of a language model, [LIT-880](../literature.d/LIT-880.md)'s sweeps show their ordering reversing at a shared learning rate.
+[SOTA-582](SOTA-582.md) is the same rule for a different variable: when the arms are attention variants of a language model, [LIT-880](../literature.d/LIT-880.md)'s sweeps show their ordering reversing at a shared learning rate.

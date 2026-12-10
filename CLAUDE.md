@@ -29,7 +29,7 @@ it disagrees with `luria --help` or with the record, this file is wrong.
   `README.stub` beside the sources and run `luria index`.
 - `.claude/briefs/` holds the briefs delegated workers are given (paper
   filers, checkers), as versioned templates rendered with the standing
-  instructions of each kind of worker ([ADR-tmpj1gpz](record/decisions.d/ADR-tmpj1gpz.md)). Render one with
+  instructions of each kind of worker ([ADR-069](record/decisions.d/ADR-069.md)). Render one with
   `python3 src/scripts/briefs/render_brief.py <name> <path>` and point the
   worker at the file with its parameters; never paraphrase a brief into
   the invoking message. Fix a brief in the pull request of the run that

@@ -41,25 +41,25 @@ summary: >-
   away.
 extended_by:
 - SOTA-229
-- SOTA-tmpo8yhr
-- SOTA-tmpbhwv4
-- SOTA-tmpdco7u
-- SOTA-tmpifrk2
-- SOTA-tmp4f8ed
-- SOTA-tmp4ix89
-- SOTA-tmp7dqrx
-- SOTA-tmp888ch
-- SOTA-tmpb295u
-- SOTA-tmpbo4ly
-- SOTA-tmpcv828
-- SOTA-tmpg5n20
-- SOTA-tmph6mmk
-- SOTA-tmphbx8d
-- SOTA-tmpnz80k
-- SOTA-tmpqcpjv
-- SOTA-tmptxr94
+- SOTA-577
+- SOTA-525
+- SOTA-539
+- SOTA-558
+- SOTA-498
+- SOTA-499
+- SOTA-507
+- SOTA-511
+- SOTA-523
+- SOTA-530
+- SOTA-537
+- SOTA-546
+- SOTA-550
+- SOTA-551
+- SOTA-576
+- SOTA-583
+- SOTA-594
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-tmp4f8ed, SOTA-tmp7dqrx, SOTA-tmp888ch, SOTA-tmpb295u, SOTA-tmpbhwv4, SOTA-tmpbo4ly, SOTA-tmpdco7u, SOTA-tmpg5n20, SOTA-tmph6mmk, SOTA-tmphbx8d, SOTA-tmpifrk2, SOTA-tmpnz80k, SOTA-tmpo8yhr, SOTA-tmpqcpjv, SOTA-tmprdsf8, SOTA-tmptxr94 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-229, SOTA-498, SOTA-507, SOTA-511, SOTA-523, SOTA-525, SOTA-530, SOTA-539, SOTA-546, SOTA-550, SOTA-551, SOTA-558, SOTA-576, SOTA-577, SOTA-583, SOTA-585, SOTA-594 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-227: Decode with a draft model and an accept-reject rule, which is exactly lossless
 
@@ -69,7 +69,7 @@ Put a cheaper model in front of the one you are serving.
 
 1. Draft `gamma` tokens with the small model — usually autoregressively,
    though a model that fills the whole draft in one or a few parallel passes
-   is admissible under the same rule ([SOTA-tmpo8yhr](SOTA-tmpo8yhr.md)).
+   is admissible under the same rule ([SOTA-577](SOTA-577.md)).
 2. Run the target **once**, scoring all `gamma + 1` prefixes in a single
    batched pass.
 3. Walk the draft left to right. Accept position `i` when
@@ -83,10 +83,10 @@ Any model that exposes logits over the same vocabulary is admissible as the
 draft. The accept-reject rule — not the draft's quality — is what carries the
 guarantee, provided each drafted token really is a sample from the `q` used
 in the ratio. A draft chosen by beam search and scored with a proxy `q`, as
-DiffuSpec does ([LIT-tmpjs8q8](../literature.d/LIT-tmpjs8q8.md)), keeps the guarantee only at temperature 0.
+DiffuSpec does ([LIT-914](../literature.d/LIT-914.md)), keeps the guarantee only at temperature 0.
 A rule that needs only the target's probability is also exactly lossless:
 accept a drafted token with probability `p(x)`, otherwise resample from `p`
-with that token removed ([LIT-tmp3f6sn](../literature.d/LIT-tmp3f6sn.md)). It admits any proposer at the cost of
+with that token removed ([LIT-888](../literature.d/LIT-888.md)). It admits any proposer at the cost of
 lower single-draft acceptance, and no paper in the record compares the two
 rules.
 
@@ -124,7 +124,7 @@ is evaluated on measured `alpha` and `c` rather than on its benchmark scores.
 For a near-free draft the improvement approaches `1/(1 - alpha)`. The
 `gamma*c` term assumes the draft runs `gamma` times; a drafter that fills the
 block in one pass pays `c` once, which is why such drafters run long blocks
-([LIT-tmpltvjx](../literature.d/LIT-tmpltvjx.md), [LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)).
+([LIT-917](../literature.d/LIT-917.md), [LIT-905](../literature.d/LIT-905.md)).
 
 ## Conditions
 
@@ -142,7 +142,7 @@ sizes". That is one framework at one batch size with a very good draft, so it
 does not establish a new rule — but the first version of this practice said
 the record held no measurement of the crossover, and the measurement was in
 [LIT-185](../literature.d/LIT-185.md), unread, at the time. Treat the crossover as workload- and
-draft-specific, and measure it rather than assuming its sign. [LIT-tmpeien5](../literature.d/LIT-tmpeien5.md)'s
+draft-specific, and measure it rather than assuming its sign. [LIT-905](../literature.d/LIT-905.md)'s
 Table 5 now measures it with the training data held fixed: on LLaMA-3.1-8B in
 SGLang, EAGLE-3 with a 60-token tree falls to 0.5–0.6× at concurrency 32,
 a 10-token tree to 0.9–1.2×, and a one-pass block drafter holds 1.4–1.8×.
@@ -150,7 +150,7 @@ The sign depends on how many tokens each cycle verifies.
 
 **Count target evaluations only where a verify pass costs one decoding
 step.** The "cannot be slower" argument below counts serial target runs. In
-[LIT-tmpp518a](../literature.d/LIT-tmpp518a.md)'s integration a verify pass cost roughly eighteen greedy steps,
+[LIT-922](../literature.d/LIT-922.md)'s integration a verify pass cost roughly eighteen greedy steps,
 and a block drafter that accepted 2.9 tokens per cycle ran at 34 tokens/s
 against 431 for plain greedy decoding. Measure the per-pass cost in the
 engine you serve with.
@@ -159,8 +159,8 @@ At sub-billion targets the margin may not exist at all. On Qwen3-0.6B in
 SGLang, FastMTP with CUDA graphs on also ran slower than greedy decoding,
 188 tokens/s against 431 (0.44×; the block drafter above is 0.079×), and
 the authors say optimized greedy decoding beat both speculative methods at
-that scale ([LIT-tmpp518a](../literature.d/LIT-tmpp518a.md), Table 3, one model, three serving runs each).
-[LIT-tmp0vi0r](../literature.d/LIT-tmp0vi0r.md) reports the opposite sign at the same size: self-speculative
+that scale ([LIT-922](../literature.d/LIT-922.md), Table 3, one model, three serving runs each).
+[LIT-886](../literature.d/LIT-886.md) reports the opposite sign at the same size: self-speculative
 decoding with MTP heads ran 1.70–1.96× faster than autoregressive decoding
 from 167M to 1.2B (its Table 2), on a serving stack it does not describe.
 Measure before assuming either sign at this scale.
@@ -174,7 +174,7 @@ a target that keeps being post-trained will quietly get worse, and nothing in
 either paper addresses that. A drafter can be trained for `alpha`:
 distilling a 77M drafter on a 3B target's distributions over generated text
 raised the wall-clock speedup by 2–24% with exactness untouched
-([LIT-tmpjaeqc](../literature.d/LIT-tmpjaeqc.md), batch 1, one drafter per cell).
+([LIT-911](../literature.d/LIT-911.md), batch 1, one drafter per cell).
 
 **2022-2023 infrastructure.** T5-XXL and LaMDA in one paper, Chinchilla in the
 other. Neither interacts with paged attention ([SOTA-105](SOTA-105.md)) or continuous
@@ -186,36 +186,36 @@ the three.
 estimates up to ~60% further improvement from adapting it within a generation
 and does not pursue it. The one measurement in the record, with a diffusion
 drafter at batch 1, found adaptive length worth 0.10× over the best fixed
-length and 0.04× on its own ([LIT-tmpjs8q8](../literature.d/LIT-tmpjs8q8.md), Tables 2 and 5). EAGLE-2
-([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)) adapts the shape of the draft tree per context over a fixed
+length and 0.04× on its own ([LIT-914](../literature.d/LIT-914.md), Tables 2 and 5). EAGLE-2
+([LIT-936](../literature.d/LIT-936.md)) adapts the shape of the draft tree per context over a fixed
 drafter and gains 16–39% over a static tree at temperature 0 on MT-bench,
 batch 1, with the two trees' budgets unmatched.
 
 **A tree chosen by top-k on the draft's confidence is not a sample from
-it.** EAGLE-2 ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)) claims losslessness at temperature 1 without
+it.** EAGLE-2 ([LIT-936](../literature.d/LIT-936.md)) claims losslessness at temperature 1 without
 stating a multi-candidate acceptance rule; exactness is shown at
 temperature 0. A tree verify pass costs more than a step: 1.18–1.27× for
-Medusa's 64-node tree at batch 1 ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md), Table 1).
+Medusa's 64-node tree at batch 1 ([LIT-912](../literature.d/LIT-912.md), Table 1).
 
 **Lossy relaxations exist, and are a different practice.** Interpolating the
 target toward the draft is the per-token optimum under a total-variation
-budget ([LIT-tmpu956o](../literature.d/LIT-tmpu956o.md), Theorem 1), and trades accuracy for speed by design.
-Nothing here recommends it. The two lossy practices are filed apart: [SOTA-tmpbo4ly](SOTA-tmpbo4ly.md) takes Theorem 1 as the rule to use if you relax at all, and [SOTA-tmp4f8ed](SOTA-tmp4f8ed.md) scopes relaxing to general-purpose diffusion drafters, swept jointly with their denoising steps.
+budget ([LIT-937](../literature.d/LIT-937.md), Theorem 1), and trades accuracy for speed by design.
+Nothing here recommends it. The two lossy practices are filed apart: [SOTA-530](SOTA-530.md) takes Theorem 1 as the rule to use if you relax at all, and [SOTA-498](SOTA-498.md) scopes relaxing to general-purpose diffusion drafters, swept jointly with their denoising steps.
 
 ## What builds on this
 
 The record already held two refinements of a practice it did not hold:
 
-- **EAGLE ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md))** drove the draft's cost toward the `c ≈ 0`
+- **EAGLE ([LIT-939](../literature.d/LIT-939.md))** drove the draft's cost toward the `c ≈ 0`
   regime by making it a single decoder layer over the target's features,
   sharing the target's frozen embedding and output head (0.24–0.99B
   trainable for 7B–70B targets). In its hands the family's own 7B model as
   drafter gave nothing on a 13B target, 1.12× on 33B and 1.88× on 70B,
-  greedy, best of draft lengths 2–10. EAGLE-2 ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md)) keeps that
+  greedy, best of draft lengths 2–10. EAGLE-2 ([LIT-936](../literature.d/LIT-936.md)) keeps that
   drafter and shapes the draft tree per context; **[LIT-185](../literature.d/LIT-185.md) (EAGLE-3)**
   keeps the layer and changes what it predicts and which features it reads.
   It is `Active` here, and read since ([NOTE-163](../notes.d/NOTE-163.md)).
-- **Medusa ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md))** drafts with extra heads on the target's last
+- **Medusa ([LIT-912](../literature.d/LIT-912.md))** drafts with extra heads on the target's last
   hidden state, verified as a tree in one pass. Its exact mode is this
   practice's rule; its shipped "typical acceptance" is lossy and fixes the
   first token to the greedy choice.
@@ -228,11 +228,11 @@ That ordering is [DP-007](../../docs/design-principles.md#dp-7)'s second failure
 before the thing it refines. Filing this does not change either document's
 content; it gives both something to stand on.
 
-- **[SOTA-tmpbhwv4](SOTA-tmpbhwv4.md)** shapes the draft tree per context by the drafter's path confidence; EAGLE-2's own ablation puts the gain on that ranking rather than on the tree being dynamic.
-- **[SOTA-tmpifrk2](SOTA-tmpifrk2.md)** trains a separate drafter for `alpha`: distil it on the target's logits over generated text, the drafter's own samples being the cheap source.
-- **[SOTA-tmpdco7u](SOTA-tmpdco7u.md)** is Medusa's frozen-backbone heads as a practice, retired: EAGLE's group ran the released heads at 1.76–2.07× against EAGLE's 2.78–2.95× on the same devices ([LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md), Table 1).
-- **[SOTA-tmpqcpjv](SOTA-tmpqcpjv.md)** gives a feature-reading drafter the token sampled at the next position, EAGLE's one ablated idea; **[SOTA-tmpb295u](SOTA-tmpb295u.md)** is EAGLE's feature-regression objective, retired in favour of [SOTA-229](SOTA-229.md).
-- **[SOTA-tmp4ix89](SOTA-tmp4ix89.md)** verifies a tree of drafts rather than a chain at batch 1, and **[SOTA-tmprdsf8](SOTA-tmprdsf8.md)** shrinks the tree as load grows; **[SOTA-tmpcv828](SOTA-tmpcv828.md)** says how to report a speedup for anything built on this rule. **[SOTA-tmp7dqrx](SOTA-tmp7dqrx.md)**, **[SOTA-tmphbx8d](SOTA-tmphbx8d.md)** and **[SOTA-tmptxr94](SOTA-tmptxr94.md)** (all Deferred) cut a drafter's cost by reading the target's KV cache and by scoring token clusters, and train it after pretraining with no gradient into the backbone. For diffusion drafters, **[SOTA-tmpnz80k](SOTA-tmpnz80k.md)** warms an unaligned one up with an autoregressive drafter, **[SOTA-tmp888ch](SOTA-tmp888ch.md)** searches a causal path through its candidates at temperature 0, **[SOTA-tmpg5n20](SOTA-tmpg5n20.md)** aligns it on the expected accepted streak, and **[SOTA-tmph6mmk](SOTA-tmph6mmk.md)** lets the target choose among several of its drafts.
+- **[SOTA-525](SOTA-525.md)** shapes the draft tree per context by the drafter's path confidence; EAGLE-2's own ablation puts the gain on that ranking rather than on the tree being dynamic.
+- **[SOTA-558](SOTA-558.md)** trains a separate drafter for `alpha`: distil it on the target's logits over generated text, the drafter's own samples being the cheap source.
+- **[SOTA-539](SOTA-539.md)** is Medusa's frozen-backbone heads as a practice, retired: EAGLE's group ran the released heads at 1.76–2.07× against EAGLE's 2.78–2.95× on the same devices ([LIT-936](../literature.d/LIT-936.md), Table 1).
+- **[SOTA-583](SOTA-583.md)** gives a feature-reading drafter the token sampled at the next position, EAGLE's one ablated idea; **[SOTA-523](SOTA-523.md)** is EAGLE's feature-regression objective, retired in favour of [SOTA-229](SOTA-229.md).
+- **[SOTA-499](SOTA-499.md)** verifies a tree of drafts rather than a chain at batch 1, and **[SOTA-585](SOTA-585.md)** shrinks the tree as load grows; **[SOTA-537](SOTA-537.md)** says how to report a speedup for anything built on this rule. **[SOTA-507](SOTA-507.md)**, **[SOTA-551](SOTA-551.md)** and **[SOTA-594](SOTA-594.md)** (all Deferred) cut a drafter's cost by reading the target's KV cache and by scoring token clusters, and train it after pretraining with no gradient into the backbone. For diffusion drafters, **[SOTA-576](SOTA-576.md)** warms an unaligned one up with an autoregressive drafter, **[SOTA-511](SOTA-511.md)** searches a causal path through its candidates at temperature 0, **[SOTA-546](SOTA-546.md)** aligns it on the expected accepted streak, and **[SOTA-550](SOTA-550.md)** lets the target choose among several of its drafts.
 
 ## Known implementations
 

@@ -28,7 +28,7 @@ summary: >-
   from baselines denied the same pooling or selection. Use logistic
   regression on activations, and hold any SAE method to it.
 ---
-<!-- inactive-ok-file: SOTA-tmp43za8, SOTA-tmpi6294 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-496, SOTA-556 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-345: Probe language-model activations with logistic regression on the raw activations, and credit sparse-autoencoder probes only against that baseline under validation-based selection
 
@@ -68,8 +68,8 @@ with Llama Scope SAEs.
 - **Public SAEs.** A better SAE could change the result, though eight
   architectures over two years moved it less than the spread
 
-For circuit analysis see [SOTA-tmpi6294](SOTA-tmpi6294.md), where SAE features are easier to read than neurons but carry less of the behaviour than their error terms do.
+For circuit analysis see [SOTA-556](SOTA-556.md), where SAE features are easier to read than neurons but carry less of the behaviour than their error terms do.
 
-The first such result in the record, [LIT-tmpbjetx](../literature.d/LIT-tmpbjetx.md), ablated the SAE features a human judged irrelevant in a classifier's circuit, and lifted worst-group accuracy on a gender-confounded Bias in Bios split from 24.4 to 76.0 on Pythia-70M, where ablating neurons reached 41.5. A probe on 20 hand-chosen concept directions came within 9 points on Pythia (67.7) and beat it on Gemma-2-2B until the head was retrained (86.7 against 50.0). It did not run this practice's baseline, a probe on raw activations given the same human prior. One dataset, single runs.
+The first such result in the record, [LIT-901](../literature.d/LIT-901.md), ablated the SAE features a human judged irrelevant in a classifier's circuit, and lifted worst-group accuracy on a gender-confounded Bias in Bios split from 24.4 to 76.0 on Pythia-70M, where ablating neurons reached 41.5. A probe on 20 hand-chosen concept directions came within 9 points on Pythia (67.7) and beat it on Gemma-2-2B until the head was retrained (86.7 against 50.0). It did not run this practice's baseline, a probe on raw activations given the same human prior. One dataset, single runs.
 
-[SOTA-tmp43za8](SOTA-tmp43za8.md) files that classifier edit (SHIFT) as a practice of its own, at Proposed, with this practice's baseline named in its promotion condition.
+[SOTA-496](SOTA-496.md) files that classifier edit (SHIFT) as a practice of its own, at Proposed, with this practice's baseline named in its promotion condition.

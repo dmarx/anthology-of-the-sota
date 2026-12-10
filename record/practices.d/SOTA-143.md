@@ -75,8 +75,8 @@ steps and is a measurement of this practice's resolution, not a challenge to
 its claim; [SOTA-307](../practices.d/SOTA-307.md) carries the underlying variance result.
 
 Conditions: transfer is across *width*. Depth, batch size and training
-duration are not covered by the original result — [LIT-tmpskozh](../literature.d/LIT-tmpskozh.md) and
-[LIT-tmpre8ky](../literature.d/LIT-tmpre8ky.md) first extended it to depth in 2023 with a 1/√L branch
+duration are not covered by the original result — [LIT-933](../literature.d/LIT-933.md) and
+[LIT-929](../literature.d/LIT-929.md) first extended it to depth in 2023 with a 1/√L branch
 <!-- inactive-ok: SOTA-144 — a Proposed extension of µP transfer, named as part of the chain -->
 multiplier, and [LIT-150](../literature.d/LIT-150.md) ([SOTA-144](SOTA-144.md)) with the 1/L multiplier the record
 recommends for Transformers; [LIT-146](../literature.d/LIT-146.md) ([SOTA-142](SOTA-142.md)) handles tokens and batch size

@@ -64,7 +64,7 @@ vocabularies:
   #   ADR-068 representation-learning -- about seventy documents on
   #            learning representations from an objective sat under a topic
   #            about input encoding
-  #   ADR-tmpn26ws reinforcement-learning, recommender-systems,
+  #   ADR-070 reinforcement-learning, recommender-systems,
   #            combinatorial-optimization -- origin papers registered for
   #            the practice sweep had subjects no topic named, and RL had
   #            been carried by `adaptation-and-tuning` alone
@@ -379,7 +379,7 @@ vocabularies:
 
       Skimmed:
         label: Skimmed
-        blurb: abstract, figures and selected sections, each named in the note; enough to source a practice on what those sections show, and nothing beyond them (ADR-tmpnobjd)
+        blurb: abstract, figures and selected sections, each named in the note; enough to source a practice on what those sections show, and nothing beyond them (ADR-071)
 
       Unread:
         label: Unread
@@ -521,7 +521,7 @@ vocabularies:
 
   # The briefs delegated workers are given, one term per template in
   # .claude/briefs/, each rendered with the standing instructions of its
-  # role into docs/briefs/<term>.md (ADR-tmpj1gpz). A new brief is a new
+  # role into docs/briefs/<term>.md (ADR-069). A new brief is a new
   # term and a new template; a retired one leaves the list.
   briefs:
     label: Briefs
@@ -1188,7 +1188,7 @@ schemes:
     # finished it. A `Skimmed` note is a real document and deliberately not in
     # force: citing one is acknowledged at the site, which is where the citing
     # document says which of its sections it rests on. A practice may source
-    # a skimmed paper for what the skim read (ADR-tmpnobjd, amending ADR-025).
+    # a skimmed paper for what the skim read (ADR-071, amending ADR-025).
     active: Read
     render: index
     allocate: merge
@@ -1388,7 +1388,7 @@ code:
   globs:
   - src/**/*.py
   # The briefs and their parts cite rules by code, so a rule that changes
-  # stays findable from the brief that carries it (ADR-tmpj1gpz).
+  # stays findable from the brief that carries it (ADR-069).
   - .claude/briefs/*.md
   - .claude/briefs/**/*.j2
   # The config itself, which is the most decision-dense file in the repository
@@ -1607,7 +1607,7 @@ views:
     template: luria:scheme-value.md.j2
     each: ADR.status
     output: docs/decisions/status/{term}.md
-  # One page per brief, and their index (ADR-tmpj1gpz).
+  # One page per brief, and their index (ADR-069).
   brief:
     each: briefs
     template: .claude/briefs/parts/page.md.j2

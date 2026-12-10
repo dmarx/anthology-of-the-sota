@@ -37,7 +37,7 @@ consensus_note: >-
   large the dependence is after training is unmeasured, and the paper's
   trained-model correlations run on models that match neither parameters
   nor compute. The record's cross-tokenizer comparisons (LIT-679,
-  LIT-879, LIT-tmpqo6u9, and LIT-tmpkekwi's bits per character across
+  LIT-879, LIT-927, and LIT-915's bits per character across
   vocabulary sizes) report the metric without the baseline.
 summary: >-
   Schaeffer et al. (2026), [LIT-881](../literature.d/LIT-881.md). A model that has learned nothing
@@ -47,10 +47,10 @@ summary: >-
   to pick a vocabulary size. Report each tokenizer's untrained baseline
   beside it, and decide on downstream scores.
 extended_by:
-- SOTA-tmpeurgp
+- SOTA-542
 ---
 
-<!-- inactive-ok-file: SOTA-418, SOTA-464, SOTA-470, SOTA-tmpbz20n, SOTA-tmpeurgp — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-418, SOTA-464, SOTA-470, SOTA-532, SOTA-542 — Proposed; cited as related work, its status noted where it bears -->
 # SOTA-468: Do not read a bits-per-byte difference across tokenizers as a difference in model quality
 
 ## Source
@@ -124,7 +124,7 @@ character only across model sizes, not within one ([SOTA-464](SOTA-464.md)).
 
 - **Cross-tokenizer only.** [SOTA-470](SOTA-470.md)'s latent grid shares one byte
   vocabulary and is less exposed. H-Net's comparison with BPE ([LIT-679](../literature.d/LIT-679.md),
-  [SOTA-418](SOTA-418.md)) and [LIT-879](../literature.d/LIT-879.md)'s subword grid are not, and nor is BLT's ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md)), which
+  [SOTA-418](SOTA-418.md)) and [LIT-879](../literature.d/LIT-879.md)'s subword grid are not, and nor is BLT's ([LIT-927](../literature.d/LIT-927.md)), which
   calls bits per byte tokenizer-independent. There the untrained head
   start runs against the byte model: 8 bits per byte against about 3.9 for
   a 128k BPE at 4.4 bytes per token.
@@ -133,7 +133,7 @@ character only across model sizes, not within one ([SOTA-464](SOTA-464.md)).
   someone does, a cross-tokenizer bits-per-byte margin is a claim about
   the model plus an unknown tokenizer offset.
 
-For multiple-choice benchmarks, [SOTA-tmpeurgp](SOTA-tmpeurgp.md) extends this practice with a smooth score that stays on the downstream side of the comparison, the log loss renormalized over the options; [SOTA-tmpbz20n](SOTA-tmpbz20n.md) rules out token count and Rényi efficiency for the same job this practice rules out bits per byte for.
+For multiple-choice benchmarks, [SOTA-542](SOTA-542.md) extends this practice with a smooth score that stays on the downstream side of the comparison, the log loss renormalized over the options; [SOTA-532](SOTA-532.md) rules out token count and Rényi efficiency for the same job this practice rules out bits per byte for.
 
 ## Known implementations
 

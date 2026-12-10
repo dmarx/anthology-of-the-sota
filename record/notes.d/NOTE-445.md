@@ -16,7 +16,7 @@ summary: >-
   inspected.
 ---
 
-<!-- inactive-ok-file: SOTA-340, SOTA-477, SOTA-tmppcojc — Proposed. The first is filed from this reading; the second is named as the practice this paper adds an offloading condition to -->
+<!-- inactive-ok-file: SOTA-340, SOTA-477, SOTA-579 — Proposed. The first is filed from this reading; the second is named as the practice this paper adds an offloading condition to -->
 
 # NOTE-445: FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU
 
@@ -109,7 +109,7 @@ given up deliberately: the best OPT-175B block takes 11,916 s.
   copies) is called linear and not run, so against it the pipeline loses on
   generation at 30B and 175B. The interconnect and per-stage policies are
   not given (checked against the extracted text, 2026-12-10, while filing
-  [SOTA-tmppcojc](../practices.d/SOTA-tmppcojc.md))
+  [SOTA-579](../practices.d/SOTA-579.md))
 - **Other hardware** (Table 12, RTX 3090, 125 GB DRAM): 175B FlexGen 0.384,
   4-bit 1.114, Accelerate 0.026, DeepSpeed 0.019. 6.7B 4-bit 120.2
   against 233.8 uncompressed

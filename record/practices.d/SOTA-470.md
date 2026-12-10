@@ -36,10 +36,10 @@ summary: >-
   bytes per token, was worse than ordinary 128k BPE at 4.57 at every budget.
   Longer tokens save sequence length but cost the model compute per byte.
 extended_by:
-- SOTA-tmpaj96n
+- SOTA-521
 ---
 
-<!-- inactive-ok-file: SOTA-464, SOTA-468, SOTA-tmpaj96n, SOTA-tmpbz20n — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-464, SOTA-468, SOTA-521, SOTA-532 — Proposed; cited as related work, its status noted where it bears -->
 # SOTA-470: Do not push English tokenizer compression much past four bytes per token
 
 ## Source
@@ -96,7 +96,7 @@ embedding rows and disable merges, so their embedding cost is BPE's.
 ## Conditions
 
 - **An optimum over compression, not a ranking of tokenizers.** Schmidt
-  et al. ([LIT-tmpgowld](../literature.d/LIT-tmpgowld.md)) vary algorithm, pre-tokenization and segmentation
+  et al. ([LIT-909](../literature.d/LIT-909.md)) vary algorithm, pre-tokenization and segmentation
   across 54 models of 350M, single runs, and find corpus token count
   correlates with downstream accuracy at r = +0.24, the wrong sign for
   "fewer tokens is better". On one BPE vocabulary, re-segmenting by
@@ -115,7 +115,7 @@ embedding rows and disable merges, so their embedding cost is BPE's.
   latent grid shares one byte-level vocabulary and is less exposed.
 - **Training cost, not inference.** At matched inference cost a 3.3B model
   at compression 4 beat a 6.7B model at 8 on HellaSwag, 70.6 against 68.6,
-  but the paper's claim is about training compute. BLT ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md),
+  but the paper's claim is about training compute. BLT ([LIT-927](../literature.d/LIT-927.md),
   Figure 1 and Table 2) finds that the inference-matched answer can flip
   with more data. In the 2.1e9 inference-FLOPs-per-byte class, BPE leads up
   to about 1T training bytes, 2.5 times its compute-optimal 400B. Past that,
@@ -125,7 +125,7 @@ embedding rows and disable merges, so their embedding cost is BPE's.
   tokenizer head start running against the byte model, and patches are not
   a tokenizer's compression.
 
-For other languages, [SOTA-tmpaj96n](SOTA-tmpaj96n.md) extends this practice with the same paper's per-language sweeps: the optimum rises with byte parity, to 8.09 bytes per token on Hindi at 1e20, so four is an English number. For choosing between tokenizers that differ in construction rather than compression, see [SOTA-tmpbz20n](SOTA-tmpbz20n.md).
+For other languages, [SOTA-521](SOTA-521.md) extends this practice with the same paper's per-language sweeps: the optimum rises with byte parity, to 8.09 bytes per token on Hindi at 1e20, so four is an English number. For choosing between tokenizers that differ in construction rather than compression, see [SOTA-532](SOTA-532.md).
 
 ## Known implementations
 

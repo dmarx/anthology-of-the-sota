@@ -25,7 +25,7 @@ summary: >-
   Encoder-only throughout. Read in full at arXiv v1, appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-326, SOTA-403, SOTA-tmp7mw2r, SOTA-tmp80srp, SOTA-tmpl3dhv, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-326, SOTA-403, SOTA-509, SOTA-510, SOTA-571, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-428: Rethinking Embedding Coupling in Pre-trained Language Models
 
 Read in full from the arXiv v1 PDF (24 October 2020, "Preprint. Under
@@ -264,8 +264,8 @@ parameter-matched comparison between them flatters the side with more
 layers.
 
 Filed on 2026-12-10, each `Proposed` and unreplicated: R1 with R3 folded
-in as [SOTA-tmpl3dhv](../practices.d/SOTA-tmpl3dhv.md), R2 as [SOTA-tmp80srp](../practices.d/SOTA-tmp80srp.md), and the 15-to-12 layer arm as
-[SOTA-tmp7mw2r](../practices.d/SOTA-tmp7mw2r.md), which the paper tested as R2's rival.
+in as [SOTA-571](../practices.d/SOTA-571.md), R2 as [SOTA-510](../practices.d/SOTA-510.md), and the 15-to-12 layer arm as
+[SOTA-509](../practices.d/SOTA-509.md), which the paper tested as R2's rival.
 
 ## Limitations
 

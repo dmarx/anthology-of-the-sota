@@ -37,7 +37,7 @@ summary: >-
   actually serve, and pay for it in accuracy only where it buys speed.
 ---
 
-<!-- inactive-ok-file: SOTA-477, SOTA-tmp9sqkn — Proposed, named as the offloaded regime this practice's batch ceiling does not reach -->
+<!-- inactive-ok-file: SOTA-477, SOTA-516 — Proposed, named as the offloaded regime this practice's batch ceiling does not reach -->
 
 # SOTA-340: Expect weight-only 4-bit quantization to speed up batched serving only while the batch keeps the matmul memory-bound, and use a kernel built to stay there
 
@@ -88,4 +88,4 @@ at batch 1, 2.74× at 16 and 1.20× at 128.
   because the compressed model fit in DRAM and left the disk. The batch
   ceiling here applies to resident weights ([SOTA-477](SOTA-477.md))
 
-The general rule this batch dependence is a case of, that a speedup has to be timed and reported with its batch and hardware rather than inferred from a proxy, is [SOTA-tmp9sqkn](SOTA-tmp9sqkn.md).
+The general rule this batch dependence is a case of, that a speedup has to be timed and reported with its batch and hardware rather than inferred from a proxy, is [SOTA-516](SOTA-516.md).

@@ -49,7 +49,7 @@ extended_by:
 - SOTA-473
 ---
 
-<!-- inactive-ok-file: SOTA-473, SOTA-tmpq0ayw — Proposed, the sparse-attention extension of this practice, filed from DeepSeek-V4.1-Flash -->
+<!-- inactive-ok-file: SOTA-473, SOTA-582 — Proposed, the sparse-attention extension of this practice, filed from DeepSeek-V4.1-Flash -->
 
 # SOTA-462: Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate
 
@@ -134,7 +134,7 @@ cites Shazeer's MQA paper for it rather than Cross-Layer Attention. It
 shows that a production on-device family took the depth axis. It does
 not show what the depth axis cost that family.
 
-**The learning-rate paragraph is filed on its own.** [SOTA-tmpq0ayw](SOTA-tmpq0ayw.md) states this practice's "Retune the learning rate" as a rule for comparing attention variants, with the readings from [LIT-880](../literature.d/LIT-880.md)'s sweeps (Appendix A) that show the arms' ordering reversing at a shared rate.
+**The learning-rate paragraph is filed on its own.** [SOTA-582](SOTA-582.md) states this practice's "Retune the learning rate" as a rule for comparing attention variants, with the readings from [LIT-880](../literature.d/LIT-880.md)'s sweeps (Appendix A) that show the arms' ordering reversing at a shared rate.
 
 ## Known implementations
 

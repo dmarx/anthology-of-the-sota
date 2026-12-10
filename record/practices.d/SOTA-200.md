@@ -62,7 +62,7 @@ explained_by:
 - THEORY-040
 - THEORY-069
 ---
-<!-- inactive-ok-file: SOTA-tmpeurgp — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-542 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-200: Check whether an emergent capability is a metric artefact before believing it
 
@@ -198,7 +198,7 @@ evidence of anything — so the objection is open on both sides at once.
 None of these sources licenses "emergence is not real". They license
 **asking**, and they name three specific things to ask about.
 
-If the rescoring ever runs across models with different tokenizers, the code length of the correct answer is the wrong continuous metric for multiple choice: most of its difference between tokenizers is probability outside the options, and [SOTA-tmpeurgp](SOTA-tmpeurgp.md)'s log loss renormalized over the options tracked accuracy better ([LIT-881](../literature.d/LIT-881.md), Appendix G).
+If the rescoring ever runs across models with different tokenizers, the code length of the correct answer is the wrong continuous metric for multiple choice: most of its difference between tokenizers is probability outside the options, and [SOTA-542](SOTA-542.md)'s log loss renormalized over the options tracked accuracy better ([LIT-881](../literature.d/LIT-881.md), Appendix G).
 
 ## Known implementations
 

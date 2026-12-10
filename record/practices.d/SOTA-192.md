@@ -111,7 +111,7 @@ explained_by:
 - THEORY-097
 - THEORY-127
 ---
-<!-- inactive-ok-file: SOTA-tmpjplen, THEORY-062 — Proposed, filed in this same
+<!-- inactive-ok-file: SOTA-564, THEORY-062 — Proposed, filed in this same
      contribution and named in a condition that says it is one group's
      unadjudicated counterexample. The condition depends on it being
      unsettled. -->
@@ -209,7 +209,7 @@ layer, with no QK-norm, through 13T tokens. It is unablated and the paper
 gives no reason for it, so it is adoption, not a comparison. Gemma 3
 ([LIT-868](../literature.d/LIT-868.md)) replaced the soft-cap with QK-norm, also unablated.
 
-That third route is filed on its own as [SOTA-tmpjplen](SOTA-tmpjplen.md), Deferred, so a measurement of it has somewhere to go; nothing in the record says whether it or QK-normalization bounds the logits better.
+That third route is filed on its own as [SOTA-564](SOTA-564.md), Deferred, so a measurement of it has somewhere to go; nothing in the record says whether it or QK-normalization bounds the logits better.
 
 ## A third arrival, from generative modelling
 

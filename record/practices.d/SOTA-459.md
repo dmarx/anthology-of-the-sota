@@ -25,7 +25,7 @@ source:
 introduced_by:
 - LIT-389
 ---
-<!-- inactive-ok-file: SOTA-tmpbng4l — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-528 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-459: To steer generation with a learned critic, rerank several candidate outputs and veto on outcome signals the critic was not trained on, rather than optimizing the generator against the critic
 
@@ -56,9 +56,9 @@ trained on a small record's outcomes is in.
 - Small N while the critic is weak: a near-chance critic selecting from many candidates is
   selecting on noise.
 
-With an exact checker instead of a critic, large N pays; see [SOTA-tmpbng4l](SOTA-tmpbng4l.md).
+With an exact checker instead of a critic, large N pays; see [SOTA-528](SOTA-528.md).
 
-Measured with an off-the-shelf outcome reward model on GSM8K and MATH, best-of-N peaks between about 10 and 100 samples and is lower at 10,000, for Llama-3 8B and 70B alike ([LIT-tmp3tk47](../literature.d/LIT-tmp3tk47.md), Figure 7, read from the plot).
+Measured with an off-the-shelf outcome reward model on GSM8K and MATH, best-of-N peaks between about 10 and 100 samples and is lower at 10,000, for Llama-3 8B and 70B alike ([LIT-890](../literature.d/LIT-890.md), Figure 7, read from the plot).
 
 ## Why it is Deferred
 

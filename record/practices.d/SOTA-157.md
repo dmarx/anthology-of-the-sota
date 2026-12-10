@@ -68,7 +68,7 @@ summary: >-
 extended_by:
 - SOTA-254
 ---
-<!-- inactive-ok-file: SOTA-tmplzudb, SOTA-tmpo8yhr — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-573, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-157: Train the language model as a masked diffusion model rather than autoregressively
 <!-- inactive-ok-file: SOTA-254 — Proposed, and filed in this same contribution as the conditional form of this practice -->
@@ -120,7 +120,7 @@ close it. That half of the recommendation is well supported, at GPT-2 scale.
 the other way. MDLM retrains an autoregressive baseline on its own backbone
 and data, which makes it one of two same-architecture comparisons in the
 record from a group other than LLaDA's, both from MDLM's group. The second,
-Block Diffusion ([LIT-tmpyzx4l](../literature.d/LIT-tmpyzx4l.md)), moves the same 110M backbone toward AR
+Block Diffusion ([LIT-942](../literature.d/LIT-942.md)), moves the same 110M backbone toward AR
 block by block and likelihood improves at every step without reaching it:
 LM1B ≤31.78 → ≤28.23 against AR 22.83, OpenWebText ≤22.98 → ≤20.73
 against 17.54, part of the trend being the bound tightening as blocks
@@ -157,10 +157,10 @@ and the split has not been checked by anyone:
   left-to-right and cached; under a masked-diffusion decoder some are
   unnecessary and some are incoherent. Speculative decoding changes role
   rather than vanishing: a diffusion model can be the *drafter* for an
-  autoregressive target ([SOTA-tmpo8yhr](SOTA-tmpo8yhr.md)), which says nothing for training the
+  autoregressive target ([SOTA-577](SOTA-577.md)), which says nothing for training the
   served model this way, and a hybrid that keeps a causal half, TiDAR
-  ([LIT-tmps4rqw](../literature.d/LIT-tmps4rqw.md)), trains with a masked-diffusion loss and still keeps an
-  exact KV cache and checks its own drafts. A diffusion model made autoregressive over blocks keeps the cache and generates to any length as well, and is filed as [SOTA-tmplzudb](SOTA-tmplzudb.md), which records that at 110M it improves toward autoregression without reaching it.
+  ([LIT-932](../literature.d/LIT-932.md)), trains with a masked-diffusion loss and still keeps an
+  exact KV cache and checks its own drafts. A diffusion model made autoregressive over blocks keeps the cache and generates to any length as well, and is filed as [SOTA-573](SOTA-573.md), which records that at 110M it improves toward autoregression without reaching it.
 
 That sort is one reader's first pass and the boundary runs through the
 attention material, where a practice can be about the cache or about the

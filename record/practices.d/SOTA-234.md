@@ -41,7 +41,7 @@ summary: >-
   argument assumes hardware built for the format, and only the memory saving
   is measured on machines that exist.
 ---
-<!-- inactive-ok-file: SOTA-tmp66uim — Deferred; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-504 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-234: Train in the target low-bit format from scratch rather than quantizing a finished model
 
@@ -115,4 +115,4 @@ training there is no compression step to be damaged, and the token budget
 stops trading against the serving precision. The two papers never cite each
 other; the tension is the record's own to notice.
 
-A third route sits between this branch and quantizing a finished model without training: a short quantization-aware fine-tune of the finished checkpoint against its own probabilities, filed Deferred as [SOTA-tmp66uim](SOTA-tmp66uim.md) because the reports that ship it measure only memory.
+A third route sits between this branch and quantizing a finished model without training: a short quantization-aware fine-tune of the finished checkpoint against its own probabilities, filed Deferred as [SOTA-504](SOTA-504.md) because the reports that ship it measure only memory.

@@ -47,7 +47,7 @@ introduced_by:
 - LIT-174
 compared_against:
 - SOTA-109
-- SOTA-tmppqpsv
+- SOTA-581
 implementations:
 - DeepSeek-V2
 - DeepSeek-V3
@@ -61,7 +61,7 @@ summary: >-
   93.3% and raising maximum generation throughput 5.76× against the same
   team's dense 67B. Every DeepSeek model since is built on it.
 ---
-<!-- inactive-ok-file: SOTA-tmppqpsv — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-581 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-147: Compress the KV cache into one shared latent vector instead of sharing key and value heads
 
@@ -123,4 +123,4 @@ It does not retire [SOTA-109](SOTA-109.md). GQA remains the right default for
 a model that is not paying MLA's implementation cost, which is most models —
 the two are `compared_against` rather than one superseding the other.
 
-[SOTA-tmppqpsv](SOTA-tmppqpsv.md) files the alternative [LIT-878](../literature.d/LIT-878.md) proposes, attention run inside a compressed latent with grouped key-value heads. In that paper's 1B comparison at matched parameters and cache, MLA had the highest loss of the five arms (2.321) and the latent design the lowest (2.286), one run each.
+[SOTA-581](SOTA-581.md) files the alternative [LIT-878](../literature.d/LIT-878.md) proposes, attention run inside a compressed latent with grouped key-value heads. In that paper's 1B comparison at matched parameters and cache, MLA had the highest loss of the five arms (2.321) and the latent design the lowest (2.286), one run each.

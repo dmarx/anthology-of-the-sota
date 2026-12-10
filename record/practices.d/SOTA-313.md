@@ -34,10 +34,10 @@ summary: >-
   procedure on both is not enough — the ordering is a property of the
   procedure you chose to report.
 extended_by:
-- SOTA-tmpwldmw
+- SOTA-602
 ---
 
-<!-- inactive-ok-file: SOTA-309, SOTA-tmpwldmw — Proposed, and named only as one item in
+<!-- inactive-ok-file: SOTA-309, SOTA-602 — Proposed, and named only as one item in
      the tally of five measurement-sensitivity practices this document
      declines to join. Citing a practice in order to say the count does NOT
      extend to it is not citing it as settled. -->
@@ -143,7 +143,7 @@ reached the abstract, which is [DP-010](../../docs/design-principles.md#dp-10) a
 share. Five of those and this one is a count, not a principle —
 [DP-009](../../docs/design-principles.md#dp-9).
 
-**Checkpoint treatment is the training-side analogue.** [SOTA-tmpwldmw](SOTA-tmpwldmw.md)
+**Checkpoint treatment is the training-side analogue.** [SOTA-602](SOTA-602.md)
 carries this rule to scoring one model as a checkpoint average and its
 baselines as released, using [LIT-684](../literature.d/LIT-684.md)'s measurement of how far an average
 moves a score.

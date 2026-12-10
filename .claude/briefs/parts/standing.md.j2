@@ -1,4 +1,4 @@
-{#- .claude/briefs/parts/standing.md.j2: the standing instructions a brief's worker gets (ADR-tmpj1gpz)
+{#- .claude/briefs/parts/standing.md.j2: the standing instructions a brief's worker gets (ADR-069)
     A brief calls `standing(role)` under its title. The macro gives a worker
     of that role the class `all`, then the role's own class. A role with no
     file under parts/standing/ is a render error, so a misspelt role cannot
@@ -6,7 +6,7 @@
 {% macro standing(role) %}
 ## Standing instructions
 
-These bind every brief of this kind (ADR-tmpj1gpz). Where the brief below
+These bind every brief of this kind (ADR-069). Where the brief below
 is stricter, it wins; it never relaxes them.
 
 {% include ".claude/briefs/parts/standing/all.md.j2" %}

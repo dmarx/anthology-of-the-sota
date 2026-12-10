@@ -46,7 +46,7 @@ explained_by:
 compared_against:
 - SOTA-412
 ---
-<!-- inactive-ok-file: SOTA-tmptfl57 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-593 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-264: Fix the noise schedule's endpoints against the bound and choose its shape to minimise the loss estimator's variance
 
@@ -129,7 +129,7 @@ variance-minimizing target is also specific to *this* estimator; how much of
 the gain survives a different time-sampling strategy is unexamined, which
 matters because the low-discrepancy sampler is itself one such change.
 
-For masked discrete diffusion the variance criterion has been carried to the endpoints as well: [SOTA-tmptfl57](SOTA-tmptfl57.md) clips the mask-rate range by estimator variance rather than fixing it against the bound, about one perplexity point at block 4 in one group's single runs, and the two choices of endpoint have not been compared.
+For masked discrete diffusion the variance criterion has been carried to the endpoints as well: [SOTA-593](SOTA-593.md) clips the mask-rate range by estimator variance rather than fixing it against the bound, about one perplexity point at block 4 in one group's single runs, and the two choices of endpoint have not been compared.
 
 ## Known implementations
 

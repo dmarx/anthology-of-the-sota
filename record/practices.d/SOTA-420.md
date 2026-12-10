@@ -36,7 +36,7 @@ summary: >-
 explained_by:
 - THEORY-105
 ---
-<!-- inactive-ok-file: SOTA-tmpifrk2 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-558 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-420: When distilling a classifier, match the teacher's temperature-softened outputs at the same temperature and keep a down-weighted hard-label term
 
@@ -89,7 +89,7 @@ above 8. A starved one (30 units) needed 2.5–4.
 - **Compression size.** Big-to-small was shown only on MNIST. The speech
   result compresses an ensemble into one member-sized model.
 
-Distilling a speculative-decoding drafter, with both temperatures at 1, is [SOTA-tmpifrk2](SOTA-tmpifrk2.md).
+Distilling a speculative-decoding drafter, with both temperatures at 1, is [SOTA-558](SOTA-558.md).
 
 ## Known implementations
 

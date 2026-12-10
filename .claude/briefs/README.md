@@ -3,7 +3,7 @@
 
 The prompts delegated workers receive (paper filers, checkers, sweepers),
 kept so that they are reused and improved rather than written afresh each
-batch (ADR-tmpj1gpz, adopted from Nucleation's decisions 163 and 189). A
+batch (ADR-069, adopted from Nucleation's decisions 163 and 189). A
 paraphrase of a brief in an invoking message is a new, unreviewed version.
 
 ## How a brief is used

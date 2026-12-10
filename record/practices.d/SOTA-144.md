@@ -52,7 +52,7 @@ explained_by:
 extended_by:
 - SOTA-275
 ---
-<!-- inactive-ok-file: SOTA-tmp5ognk — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-503 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-144: Extend µP's transfer to depth with CompleteP so one sweep serves deeper models too
 
@@ -122,7 +122,7 @@ discharged.
 
 **Normalization can hide the problem this practice solves.** Pre-LN ViTs
 transferred their learning rate across depths 12 to 60 under plain µP, with
-no depth multiplier, over 20 epochs of Tiny ImageNet ([LIT-tmpre8ky](../literature.d/LIT-tmpre8ky.md), Figure
+no depth multiplier, over 20 epochs of Tiny ImageNet ([LIT-929](../literature.d/LIT-929.md), Figure
 3c). What a 1/√L branch multiplier added there was continued improvement
 with depth, where the Pre-LN models saturated. So transfer at moderate depth
 under normalization is not evidence that depth scaling is unneeded; [LIT-462](../literature.d/LIT-462.md)
@@ -136,6 +136,6 @@ transferred across depth along with the learning rate. That is under a
 1/√L multiplier rather than CompleteP's 1/L, over 20 epochs or fewer.
 
 The end-of-training condition in `promote_when` is now a practice of its
-own, [SOTA-tmp5ognk](SOTA-tmp5ognk.md), which rests on [LIT-tmpskozh](../literature.d/LIT-tmpskozh.md)'s Megatron depth sweep,
+own, [SOTA-503](SOTA-503.md), which rests on [LIT-933](../literature.d/LIT-933.md)'s Megatron depth sweep,
 where the best learning rate a third of the way through was not the one
 at the end.

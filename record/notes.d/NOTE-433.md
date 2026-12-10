@@ -23,7 +23,7 @@ summary: >-
   rests on a synthetic grammar. Read in full at arXiv v2, appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-293, SOTA-tmphcpwb, SOTA-tmprgiod — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-293, SOTA-552, SOTA-586 — Proposed; cited as related work, its status noted where it bears -->
 <!-- inactive-ok-file: SOTA-326, SOTA-471, THEORY-136 — Proposed. The n-gram memory practices and the theory this reading is set against; nothing here depends on their being adopted -->
 
 # NOTE-433: Over-Tokenized Transformer: Vocabulary is Generally Worth Scaling
@@ -196,7 +196,7 @@ N-Grammer (Roy et al., 2022), neither in the record. Motivated by Tao et
 al., arXiv 2407.13623, on scaling vocabulary with model size, which is
 being filed beside this note. The dense baselines follow OLMo 2 ([LIT-154](../literature.d/LIT-154.md)).
 The MoE baselines follow OLMoE (not in the record). The MTP arms are
-Gloeckle et al. ([LIT-163](../literature.d/LIT-163.md)) and DeepSeek-V3 ([LIT-160](../literature.d/LIT-160.md)). BLT ([LIT-tmpqo6u9](../literature.d/LIT-tmpqo6u9.md)) is acknowledged as
+Gloeckle et al. ([LIT-163](../literature.d/LIT-163.md)) and DeepSeek-V3 ([LIT-160](../literature.d/LIT-160.md)). BLT ([LIT-927](../literature.d/LIT-927.md)) is acknowledged as
 concurrent work using n-gram hash embeddings on bytes. Engram ([LIT-869](../literature.d/LIT-869.md))
 is the next design in the line: it adds a context-aware gate and a
 convolution, reads the table at layer 2 instead of the input, and in its
@@ -311,8 +311,8 @@ input. They share only the off-accelerator storage argument, which this
 paper makes in §3.3 and measures with CPU offload in Table 7.
 
 R4 and R5 are filed as practices on 2026-12-10, each `Proposed` and
-unreplicated: [SOTA-tmphcpwb](../practices.d/SOTA-tmphcpwb.md) (do not carry input-side gains to the output
-vocabulary of a small model) and [SOTA-tmprgiod](../practices.d/SOTA-tmprgiod.md) (row-shard the table and
+unreplicated: [SOTA-552](../practices.d/SOTA-552.md) (do not carry input-side gains to the output
+vocabulary of a small model) and [SOTA-586](../practices.d/SOTA-586.md) (row-shard the table and
 read it by all-to-all rather than through FSDP).
 
 ## Limitations

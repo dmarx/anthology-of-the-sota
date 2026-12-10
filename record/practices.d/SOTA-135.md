@@ -20,19 +20,19 @@ history:
   note: >-
     "Where it is incomplete" gains the pass-key cost of the gate from
     LIT-137's own Table 2 (ungated DeltaNet ahead at 2K–8K), and points to
-    SOTA-tmpbi3m6 and SOTA-tmp2hhe0. The recommendation is unchanged.
+    SOTA-526 and SOTA-490. The recommendation is unchanged.
 tags:
 - attention-techniques
 date: '2026-09-05'
 source:
-# LIT-tmpazhvc is the controlled test of the delta half alone: delta
+# LIT-900 is the controlled test of the delta half alone: delta
 # against additive write, no gate, at 40M and 90M (its Table 2).
 # LIT-799 joined at v2: an independent comparison of the gated delta
 # rule against Mamba-2 at seven scales, pure and hybrid (its Table 5). It
 # does not run DeltaNet without the gate.
 - LIT-137
 - LIT-799
-- LIT-tmpazhvc
+- LIT-900
 introduced_by:
 - LIT-137
 summary: >-
@@ -40,7 +40,7 @@ summary: >-
 extended_by:
 - SOTA-177
 ---
-<!-- inactive-ok-file: SOTA-tmp2hhe0, SOTA-tmpbi3m6 — Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-490, SOTA-526 — Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-135: Give linear-attention layers a gated delta rule: a decay gate for erasure plus a delta update for targeted writes
 
@@ -50,7 +50,7 @@ Yang et al. (2024), [LIT-137](../literature.d/LIT-137.md) — Gated DeltaNet.
 
 A linear-attention layer keeps a fixed-size state and has to manage it. A
 decay gate, as in Mamba2, lets the state forget fast; the delta rule,
-introduced for linear attention by Schlag et al. ([LIT-tmpazhvc](../literature.d/LIT-tmpazhvc.md)) and
+introduced for linear attention by Schlag et al. ([LIT-900](../literature.d/LIT-900.md)) and
 parallelised as DeltaNet, replaces the value stored under the current key
 and leaves associations under keys orthogonal to it untouched — with
 overlapping keys it changes them in proportion to the overlap.
@@ -77,7 +77,7 @@ tokens, with the negative-eigenvalue extension that lets the state
 transition take an eigenvalue of −1. Whether that extension matters for language modelling is open:
 the same ablations find positive eigenvalues scale about as well. The paper
 did not test the delta update without the gate, which is the other half of
-what this practice says. That half has its own controlled comparison, at small scale. Schlag et al. ([LIT-tmpazhvc](../literature.d/LIT-tmpazhvc.md)) changed only the write rule of a linear transformer, and the delta update beat the additive outer-product write in all four pairs of their Table 2 on WikiText-103 at 40M and 90M parameters, one run each: test perplexity 38.3 → 35.5 and 33.0 → 31.5 for the Linear Transformer, 39.6 → 37.2 and 33.8 → 31.8 for the Performer. It compared the delta update with no forgetting at all, not with a decay gate, and its Appendix B argues against the gate from two orthonormal keys, which [LIT-137](../literature.d/LIT-137.md)'s measurement at 1.3B outweighs.
+what this practice says. That half has its own controlled comparison, at small scale. Schlag et al. ([LIT-900](../literature.d/LIT-900.md)) changed only the write rule of a linear transformer, and the delta update beat the additive outer-product write in all four pairs of their Table 2 on WikiText-103 at 40M and 90M parameters, one run each: test perplexity 38.3 → 35.5 and 33.0 → 31.5 for the Linear Transformer, 39.6 → 37.2 and 33.8 → 31.8 for the Performer. It compared the delta update with no forgetting at all, not with a decay gate, and its Appendix B argues against the gate from two orthonormal keys, which [LIT-137](../literature.d/LIT-137.md)'s measurement at 1.3B outweighs.
 YOCO ([LIT-873](../literature.d/LIT-873.md), Appendix G, Table 8) adds one point for the gate alone: at
 160M, gated retention with a data-dependent decay scored 3.600 on what the
 table calls validation perplexity, against 3.633 for RetNet's fixed decay
@@ -92,7 +92,7 @@ Qwen3.8-27B ([LIT-135](../literature.d/LIT-135.md)).
 
 ## Sequence
 
-The delta rule ([LIT-tmpazhvc](../literature.d/LIT-tmpazhvc.md)), parallelised as DeltaNet ([LIT-195](../literature.d/LIT-195.md)), and
+The delta rule ([LIT-900](../literature.d/LIT-900.md)), parallelised as DeltaNet ([LIT-195](../literature.d/LIT-195.md)), and
 Mamba2 → the gated delta rule (this practice) → Kimi Delta
 Attention ([LIT-133](../literature.d/LIT-133.md)), which replaces the scalar decay with a channel-wise
 one and is what Kimi K3 uses. Each keeps the delta update; the variation is
@@ -133,8 +133,8 @@ gate. That says the two remedies stack, in one run at one scale.
 The gate is not free. In [LIT-137](../literature.d/LIT-137.md)'s own single-needle tests the ungated
 DeltaNet kept a lone pass-key better at 2K–8K tokens (96.8–99.0 against
 88.4–91.8, its Table 2), the retention cost that Schlag et al.'s case for
-the plain rule, filed for the contrast as [SOTA-tmpbi3m6](SOTA-tmpbi3m6.md), predicted. The
-normalisation this recurrence inherits is filed as [SOTA-tmp2hhe0](SOTA-tmp2hhe0.md).
+the plain rule, filed for the contrast as [SOTA-526](SOTA-526.md), predicted. The
+normalisation this recurrence inherits is filed as [SOTA-490](SOTA-490.md).
 
 ## Known implementations
 

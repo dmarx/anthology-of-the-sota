@@ -61,7 +61,7 @@ summary: >-
   Tay et al. (2021), [LIT-052](../literature.d/LIT-052.md) — the DeepNarrow strategy. Small 16L matches T5-Base downstream at 60% of the parameters, 63% of the FLOPs and 40% faster; the limit is parallelism rather than quality.
 ---
 
-<!-- inactive-ok-file: SOTA-419, SOTA-tmpjhp18 — Proposed, named as the practice for the
+<!-- inactive-ok-file: SOTA-419, SOTA-563 — Proposed, named as the practice for the
      small-budget regime this section bounds off; its status is not relied on -->
 
 # SOTA-190: Increase depth before any other dimension when scaling a transformer
@@ -122,7 +122,7 @@ the same wall.
 They are declared as a comparison rather than a lineage because neither builds
 on the other; they are separate measurements of one question.
 
-A finished model tolerating the loss of a deep block ([SOTA-tmpjhp18](SOTA-tmpjhp18.md)) is not evidence against this: the cut is made after training, and it costs held-out loss from the first layer removed.
+A finished model tolerating the loss of a deep block ([SOTA-563](SOTA-563.md)) is not evidence against this: the cut is made after training, and it costs held-out loss from the first layer removed.
 
 ## Known implementations
 

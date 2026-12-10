@@ -18,7 +18,7 @@ summary: >-
   at arXiv v1, appendices included.
 ---
 
-<!-- inactive-ok-file: SOTA-146, SOTA-tmp9np00 — Proposed, named as a practice this paper bears on -->
+<!-- inactive-ok-file: SOTA-146, SOTA-515 — Proposed, named as a practice this paper bears on -->
 <!-- inactive-ok-file: SOTA-148 — Proposed, named as a practice this paper bears on -->
 <!-- inactive-ok-file: SOTA-152 — Proposed, named as a practice this paper bears on -->
 # NOTE-438: ZAYA1-8B Technical Report
@@ -79,7 +79,7 @@ and not shown.
 
 - **Architecture** (§II): no measured result in the report. The 1.8B
   router-entropy plot (Figure 4) has no number in its caption or text.
-  Rendered (page 5, added 2026-12-10 while filing [SOTA-tmp9np00](../practices.d/SOTA-tmp9np00.md)), it holds
+  Rendered (page 5, added 2026-12-10 while filing [SOTA-515](../practices.d/SOTA-515.md)), it holds
   two curves over the first 1,000 steps, Linear and MLP + EDA, with shaded
   bands the caption does not explain. Read off the plot, approximate: the
   linear router falls to a normalized load entropy of about 0.1 within 50

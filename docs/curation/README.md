@@ -6,6 +6,15 @@ Why things entered the anthology, and why they left.
 
 ## Currently — [December 2026](2026-12.md)
 
+- [10 Dec 07:00 — The owner's answers on sourcing from a skim, the readings' evidence, Gemini, and three topics](2026-12.md#the-owners-answers-on-sourcing-from-a-skim-the-readings-evidence-gemini-and-three-topics)
+- [10 Dec 06:00 — Readings done in passing recorded as notes](2026-12.md#readings-done-in-passing-recorded-as-notes)
+- [10 Dec 05:00 — The declined rows filed at Deferred, and twenty origin papers registered](2026-12.md#the-declined-rows-filed-at-deferred-and-twenty-origin-papers-registered)
+- [10 Dec 04:00 — The sweep candidates filed: 112 practices, and what the papers changed](2026-12.md#the-sweep-candidates-filed-112-practices-and-what-the-papers-changed)
+- [10 Dec 03:00 — Eight practices filed, and the earlier batches swept for the rest](2026-12.md#eight-practices-filed-and-the-earlier-batches-swept-for-the-rest)
+- [9 Dec 23:58 — The filing brief applied the endorsement bar as the filing bar](2026-12.md#the-filing-brief-applied-the-endorsement-bar-as-the-filing-bar)
+- [9 Dec 22:46 — Third batch: speculative decoding, pruning, embedding init, circuits](2026-12.md#third-batch-speculative-decoding-pruning-embedding-init-circuits)
+- [9 Dec 20:57 — Diffusion drafters: five papers, one controlled comparison, and a lossless rule the record did not hold](2026-12.md#diffusion-drafters-five-papers-one-controlled-comparison-and-a-lossless-rule-the-record-did-not-hold)
+- [9 Dec 19:24 — Nucleation first tier: the optimizer originals are lineage, not evidence, and a K-FAC result the record held was never run](2026-12.md#nucleation-first-tier-the-optimizer-originals-are-lineage-not-evidence-and-a-k-fac-result-the-record-held-was-never-run)
 - [9 Dec 06:45 — Tying and vocabulary size: the tie is measured only below 350M, and the vocabulary law is contested on its numbers but not its direction](2026-12.md#tying-and-vocabulary-size-the-tie-is-measured-only-below-350m-and-the-vocabulary-law-is-contested-on-its-numbers-but-not-its-direction)
 - [9 Dec 05:15 — The Gemma line, YOCO and IndexCache: the interleaved layout is ablated only at short context, and the layer axis now has three separable ideas](2026-12.md#the-gemma-line-yoco-and-indexcache-the-interleaved-layout-is-ablated-only-at-short-context-and-the-layer-axis-now-has-three-separable-ideas)
 - [9 Dec 04:50 — Raschka's architecture survey, read to its sources: what Gemma 4 ships is measured elsewhere, and ordered differently](2026-12.md#raschkas-architecture-survey-read-to-its-sources-what-gemma-4-ships-is-measured-elsewhere-and-ordered-differently)
@@ -15,11 +24,11 @@ Why things entered the anthology, and why they left.
 
 ## All books
 
-262 entries across 4 books, newest first.
+271 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 6 | 2026-12-09 | 2026-12-09 |
+| [2026-12](2026-12.md) | 15 | 2026-12-09 | 2026-12-10 |
 | [2026-10](2026-10.md) | 1 | 2026-10-22 | 2026-10-22 |
 | [2026-09](2026-09.md) | 253 | 2026-09-05 | 2026-09-27 |
 | [2026-08](2026-08.md) | 2 | 2026-08-24 | 2026-08-24 |

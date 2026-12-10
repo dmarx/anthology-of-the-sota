@@ -47,7 +47,7 @@ introduced_by:
 - LIT-tmpoviwl
 implementations: []
 summary: >-
-  Wang et al. (2022), LIT-tmpoviwl, with Marks et al. (2024), LIT-tmpbjetx. A
+  Wang et al. (2022), [LIT-tmpoviwl](../literature.d/LIT-tmpoviwl.md), with Marks et al. (2024), [LIT-tmpbjetx](../literature.d/LIT-tmpbjetx.md). A
   circuit that keeps the behaviour on its own (faithfulness) can still miss
   components the model uses: IOI's 26-head circuit keeps 87% of GPT-2
   small's logit difference, a naive circuit without its backup and negative
@@ -66,7 +66,7 @@ You have a candidate circuit: a subgraph of heads, neurons or dictionary
 features that you claim carries a behaviour, measured by some metric `F`
 with everything outside the circuit knocked out (ablated to a reference
 value). Before describing it as the mechanism, score it three ways
-(LIT-tmpoviwl, §4):
+([LIT-tmpoviwl](../literature.d/LIT-tmpoviwl.md), §4):
 
 1. **Faithfulness.** Run the circuit alone, everything else knocked out,
    and report how much of the full model's `F` it keeps, on inputs not used
@@ -95,7 +95,7 @@ redundant routes will pass it with half its mechanism missing.
 
 **Faithfulness does not separate a circuit from a naive one.** IOI's
 circuit of 26 heads keeps a mean logit difference within 0.46 of GPT-2
-small's 3.56, so 87% of it (LIT-tmpoviwl, §4). A naive circuit with the
+small's 3.56, so 87% of it ([LIT-tmpoviwl](../literature.d/LIT-tmpoviwl.md), §4). A naive circuit with the
 name movers, S-inhibition, induction, duplicate-token and previous-token
 heads, but no backup or negative name movers, scores a faithfulness gap of
 0.1, closer to the model than the full circuit (§4.3). By faithfulness
@@ -136,7 +136,7 @@ knockout set has to be chosen per node, since for a redundant node the
 effect only shows once its stand-ins are gone.
 
 **On dictionary features the same criteria travel, and the search did
-not.** LIT-tmpbjetx scores circuits over SAE features and SAE error terms
+not.** [LIT-tmpbjetx](../literature.d/LIT-tmpbjetx.md) scores circuits over SAE features and SAE error terms
 for subject-verb agreement in Pythia-70M and Gemma-2-2B by faithfulness,
 normalized as `(m(C) − m(∅)) / (m(M) − m(∅))` against the fully
 mean-ablated model, on held-out contrastive pairs, and by completeness
@@ -156,7 +156,7 @@ first completeness test.
 **One model, one task, no seeds.** Everything above about what the
 criteria catch is GPT-2 small on indirect object identification from 15
 templates, with mean logit difference as the only metric and no variance
-reported for any circuit-level number (LIT-tmpoviwl). The feature-circuit
+reported for any circuit-level number ([LIT-tmpoviwl](../literature.d/LIT-tmpoviwl.md)). The feature-circuit
 paper is two small models and single runs. Whether the adversarial gap is
 as large, or as easy to find, in other circuits is unmeasured.
 
@@ -188,16 +188,16 @@ only, because its early layers are token-specific (§3.2). The numbers do
 not compare.
 
 **Passing all three does not make the circuit the mechanism.** These
-criteria say whether a circuit is adequate. SOTA-310 says that adequacy
+criteria say whether a circuit is adequate. [SOTA-310](SOTA-310.md) says that adequacy
 is satisfied by many circuits at once, by exhaustive enumeration in small
 MLPs, and asks you to report what you did to rule the others out. The two
 stack: run these, then report how many others would also have passed.
 
 ## Source
 
-Wang, Variengien, Conmy, Shlegeris and Steinhardt (2022), LIT-tmpoviwl,
-read as NOTE-tmp1qclh. Marks, Rager, Michaud, Belinkov, Bau and Mueller
-(2024), LIT-tmpbjetx, read as NOTE-tmptss75.
+Wang, Variengien, Conmy, Shlegeris and Steinhardt (2022), [LIT-tmpoviwl](../literature.d/LIT-tmpoviwl.md),
+read as [NOTE-tmp1qclh](../notes.d/NOTE-tmp1qclh.md). Marks, Rager, Michaud, Belinkov, Bau and Mueller
+(2024), [LIT-tmpbjetx](../literature.d/LIT-tmpbjetx.md), read as [NOTE-tmptss75](../notes.d/NOTE-tmptss75.md).
 
 ## Known implementations
 

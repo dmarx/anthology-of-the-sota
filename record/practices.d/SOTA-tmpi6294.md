@@ -41,7 +41,7 @@ introduced_by:
 implementations:
 - github.com/saprmarks/feature-circuits
 summary: >-
-  Marks et al. (2024), LIT-tmpbjetx. Pythia-70M raters scored SAE features
+  Marks et al. (2024), [LIT-tmpbjetx](../literature.d/LIT-tmpbjetx.md). Pythia-70M raters scored SAE features
   52.8 and neurons 32.6 out of 100, and circuit features 62.3 against
   circuit neurons 30.2. With error nodes counted one each, feature circuits
   of about 100 (Pythia) and 500 (Gemma-2-2B) nodes explain most of
@@ -75,7 +75,7 @@ choose:
 
 ## Why
 
-**The units are easier to read.** LIT-tmpbjetx had raters score units of
+**The units are easier to read.** [LIT-tmpbjetx](../literature.d/LIT-tmpbjetx.md) had raters score units of
 Pythia-70M on a 0–100 scale, from their top activations, their effects on
 output tokens and example contexts (Appendix F, Table 7). Random SAE features
 scored 52.8 against 32.6 for random neurons. The top 30 features of the
@@ -85,7 +85,7 @@ features 81.5 against 36.0. The paper calls the difference significant
 without reporting a test, the number of raters or the spread.
 
 **Being able to read them is what made the edit possible.** For SHIFT,
-LIT-tmpbjetx tried the same procedure with neurons and gave it up: "essentially
+[LIT-tmpbjetx](../literature.d/LIT-tmpbjetx.md) tried the same procedure with neurons and gave it up: "essentially
 none of the neurons are interpretable, making it difficult to tell if they
 ought to be ablated" (§4). It substituted a neuron skyline that picked
 neurons with the balanced labels the method is denied. Worst-group accuracy
@@ -99,7 +99,7 @@ SHIFT on Gemma until the head was retrained.
 is the share of the full model's logit difference recovered with everything
 outside the circuit mean-ablated, on held-out pairs, averaged over four
 agreement structures, over the last two thirds of the model only (§3.2).
-LIT-tmpbjetx reports that about 100 nodes in Pythia-70M and 500 in Gemma-2-2B
+[LIT-tmpbjetx](../literature.d/LIT-tmpbjetx.md) reports that about 100 nodes in Pythia-70M and 500 in Gemma-2-2B
 explain "the majority of performance", where about 1,500 and 50,000 neurons
 explain half. Completeness points the same way: ablating a few dozen feature nodes
 (Pythia) or a few hundred (Gemma) removes the behaviour even with every
@@ -130,7 +130,7 @@ than neurons. That is why step 3 is part of the instruction and not an
 optional extra: without it a reader cannot tell how much of a circuit's
 faithfulness is carried by the units the write-up describes.
 
-**The interpreted circuits are partial.** The two circuits LIT-tmpbjetx
+**The interpreted circuits are partial.** The two circuits [LIT-tmpbjetx](../literature.d/LIT-tmpbjetx.md)
 annotated by hand, for agreement across a relative clause, have 86 nodes
 (Pythia) and 223 (Gemma) and a faithfulness of 0.21 each, with thresholds
 chosen to keep annotation manageable (§3.3, Appendix C.1).
@@ -160,25 +160,25 @@ not stated.
 pairs differ in tokens, so early-layer units are unevaluated.
 
 **One SAE per site, one seed.** A circuit is a circuit of those
-dictionaries. If the write-up names particular features, SOTA-461's check
-applies: LIT-863 found only 30–42% of latents recur across seeds.
+dictionaries. If the write-up names particular features, [SOTA-461](SOTA-461.md)'s check
+applies: [LIT-863](../literature.d/LIT-863.md) found only 30–42% of latents recur across seeds.
 
-**A faithful circuit is one admissible explanation.** SOTA-310 applies to
+**A faithful circuit is one admissible explanation.** [SOTA-310](SOTA-310.md) applies to
 feature circuits as to any other, and the paper enumerates no alternatives.
 
 **Fidelity of the SAEs bounds the result.** The Pythia SAEs report 88–99%
 "loss recovered" against zero ablation beside increases of up to 0.58 nats,
-which is the reporting SOTA-342 advises against. The size of ε is what
+which is the reporting [SOTA-342](SOTA-342.md) advises against. The size of ε is what
 step 3 makes visible.
 
-**This is not a case for SAE probes.** SOTA-345 holds that for probing, raw
+**This is not a case for SAE probes.** [SOTA-345](SOTA-345.md) holds that for probing, raw
 activations do as well. This practice is about circuit units, which that
 practice leaves open.
 
 ## Source
 
-Marks, Rager, Michaud, Belinkov, Bau and Mueller (2024), LIT-tmpbjetx — Sparse
-Feature Circuits. Read as NOTE-tmptss75.
+Marks, Rager, Michaud, Belinkov, Bau and Mueller (2024), [LIT-tmpbjetx](../literature.d/LIT-tmpbjetx.md) — Sparse
+Feature Circuits. Read as [NOTE-tmptss75](../notes.d/NOTE-tmptss75.md).
 
 ## Known implementations
 

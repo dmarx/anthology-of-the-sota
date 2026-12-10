@@ -65,7 +65,7 @@ summary: >-
   counted.
 ---
 
-<!-- inactive-ok-file: SOTA-459, SOTA-tmp5617a — Deferred; named only as a neighbour whose small-N condition the reward-model result bears on, not for its claim -->
+<!-- inactive-ok-file: SOTA-459, SOTA-tmp5617a, SOTA-tmp9xha2 — Deferred; named only as a neighbour whose small-N condition the reward-model result bears on, not for its claim -->
 <!-- inactive-ok-file: SOTA-284 — Proposed; named only as the practice whose sense of "coverage" differs from this one's -->
 
 # SOTA-tmpbng4l: Where a checker the deployed system has can judge each answer, draw many independent samples and keep one that passes, and set the budget from the coverage curve
@@ -203,6 +203,8 @@ model (96 of 105 valid).
 **"Coverage" here is an empirical rate,** the share of benchmark problems
 with any correct sample. [SOTA-284](SOTA-284.md) uses the word for a property of one
 model's distribution; the two are related and not the same.
+
+Where the selector is a learned reward model and inference must cost one sample, [SOTA-tmp9xha2](SOTA-tmp9xha2.md) (BOND, `Deferred`) distils the best-of-N choice into the policy instead; it gives up the checker's guarantee this practice relies on.
 
 ## Source
 

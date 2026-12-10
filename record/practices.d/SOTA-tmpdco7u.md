@@ -40,8 +40,8 @@ source:
 introduced_by:
 # Medusa (2024) first stated the instruction: heads on a frozen target,
 # trained after the fact, verified as a tree. The heads descend from Stern
-# et al.'s blockwise parallel decoding (2018) and the tree from SpecInfer,
-# neither of which is in the record.
+# et al.'s blockwise parallel decoding (2018), not in the record, and the
+# tree from SpecInfer (LIT-tmpudcfc).
 - LIT-tmpjf0g5
 extends:
 - SOTA-227
@@ -65,7 +65,7 @@ summary: >-
 extended_by:
 - SOTA-tmpf5nsz
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-tmpf5nsz, SOTA-tmpo8yhr, SOTA-tmpqcpjv — Proposed; SOTA-229 is named as the successor and SOTA-tmpo8yhr as related work -->
+<!-- inactive-ok-file: LIT-tmpudcfc, SOTA-229, SOTA-tmpf5nsz, SOTA-tmpo8yhr, SOTA-tmpqcpjv — Proposed; SOTA-229 is named as the successor and SOTA-tmpo8yhr as related work -->
 
 # SOTA-tmpdco7u: Draft with decoding heads trained on the frozen target's last hidden state, and verify a pruned tree of their guesses exactly
 

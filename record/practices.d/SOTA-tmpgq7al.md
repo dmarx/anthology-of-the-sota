@@ -14,8 +14,8 @@ consensus: unreplicated
 consensus_note: >-
   One measurement in the record, by one group (LIT-867, Appendix E), on one
   checkpoint and with a detector its authors call imprecise. Min-p itself
-  (Nguyen et al., arXiv 2407.01082) is not in the record, and the record
-  holds no other paper applying it to RL rollouts. The replay half is a
+  is LIT-tmp3qro7's, registered from its abstract and not read, and the
+  record holds no other paper applying it to RL rollouts. The replay half is a
   recommendation with no measurement.
 title: "Sample RL rollouts with a min-p floor near 10⁻⁵ to stop rare-token gibberish, and compute the trainer's probabilities over the same kept tokens"
 version: 1
@@ -28,7 +28,7 @@ source:
 # LIT-867 (ZAYA1-8B), Appendix E: the only measurement, flagged gibberish
 # 19.9% → 0.1% under min-p 10⁻⁵ on one degraded checkpoint, and the
 # recommendation to replay the kept-token mask in the trainer. Min-p
-# sampling is Nguyen et al. (arXiv 2407.01082), not in the record.
+# sampling itself is LIT-tmp3qro7's, cited in the body.
 - LIT-867
 implementations: []
 summary: >-
@@ -42,7 +42,7 @@ summary: >-
   One checkpoint, an imprecise detector, accuracy not reported, and the
   replay half not tested.
 ---
-<!-- inactive-ok-file: SOTA-tmpa0efl, SOTA-tmps4ydg — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmp3qro7, SOTA-tmpa0efl, SOTA-tmps4ydg — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpgq7al: Sample RL rollouts with a min-p floor near 10⁻⁵ to stop rare-token gibberish, and compute the trainer's probabilities over the same kept tokens
 
@@ -51,7 +51,12 @@ summary: >-
 When sampling RL rollouts from the model's full distribution, add a
 min-p floor so that tokens with probability far below the most likely
 token's are never sampled. ZAYA1-8B ([LIT-867](../literature.d/LIT-867.md), Appendix E) used a threshold
-of 10⁻⁵, which removes only the extreme tail.
+of 10⁻⁵, which removes only the extreme tail. Min-p is Nguyen et al.'s
+([LIT-tmp3qro7](../literature.d/LIT-tmp3qro7.md)), proposed for open-ended generation: keep the tokens whose
+probability is at least the threshold times the top token's, so the cut
+tightens when the model is confident and loosens when it is not. That
+paper recommends a threshold of 0.05 to 0.1; at 10⁻⁵ it is a floor on the
+extreme tail rather than a quality-diversity trade.
 
 Then make the trainer compute each token's probability under the same
 truncated distribution: pass the engine's kept (or omitted) token set to
@@ -100,8 +105,8 @@ whether its production RL used min-p at all.
   fraction of tokens from the top of the tokenizer's ID range as a cheap
   early canary (§IV-F); a rising fraction "often precedes other failure
   indicators". That is an observation without a number.
-- **Min-p's own evidence is not in the record** (Nguyen et al., arXiv
-  2407.01082). It was introduced for creative generation at high
+- **Min-p's own evidence has not been read here** ([LIT-tmp3qro7](../literature.d/LIT-tmp3qro7.md), registered
+  from its abstract). It was introduced for creative generation at high
   temperature, not for RL.
 
 ## Source

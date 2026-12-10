@@ -16,7 +16,7 @@ consensus_note: >-
   Two independent groups compare a decay on higher-quality data with a
   decay on the pretraining mix and both find the former better: MiniCPM
   (LIT-144, 1.2B and 2.4B) and OLMo 2 (LIT-154, 7B), single runs each.
-  Gemma (LIT-871) adopts it, citing Gemini, with no comparison. Neither controlled comparison holds the high-quality
+  Gemma (LIT-871) adopts it, citing Gemini (LIT-510), with no comparison. Neither controlled comparison holds the high-quality
   data's total exposure fixed against spreading it through pretraining.
 title: 'Raise the share of high-quality data in the final learning-rate decay of pretraining, rather than holding it back for fine-tuning'
 version: 1
@@ -34,7 +34,8 @@ source:
 - LIT-144
 introduced_by:
 # Gemma (February 2024) is the first work in the record to state it, citing
-# Gemini (2023), which is not in the record. MiniCPM (April 2024) is the
+# Gemini (LIT-510), whose older form stages toward domain-relevant data,
+# not high-quality data; the body says so. MiniCPM (April 2024) is the
 # first to test it.
 - LIT-871
 implementations:
@@ -72,6 +73,12 @@ highest-quality sources:
 Gemma ([LIT-871](../literature.d/LIT-871.md)) describes its version as staging the corpus mixture "to
 increase the weight of relevant, high-quality data towards the end of
 training", following Gemini, and gives neither the weights nor the stages.
+That Gemini is [LIT-510](../literature.d/LIT-510.md) (§4 of its first version), which staged its
+training "to alter the mixture composition during training – increasing
+the weight of domain-relevant data towards the end of training", with the
+mixtures set by ablations on smaller models that it does not report. It
+is the older, narrower form: domain-relevant rather than higher-quality
+data, and not tied to the learning-rate decay.
 
 ## Why
 

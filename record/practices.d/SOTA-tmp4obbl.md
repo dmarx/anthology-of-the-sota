@@ -14,10 +14,10 @@ promote_when: >-
 consensus: unreplicated
 consensus_note: >-
   One lab, three model generations, one protocol: Gemma (LIT-871), Gemma 2
-  (LIT-883) and Gemma 3 (LIT-868) each report both rates. The approximate
-  criterion is Ippolito et al. (2022), cited by all three and not in the
-  record, so the paper that first argued exact-match audits understate
-  memorization has not been read here. PaLM 2 (LIT-099) is the source of the
+  (LIT-883) and Gemma 3 (LIT-868) each report both rates. All three credit
+  the approximate criterion to Ippolito et al. (2022, LIT-tmprrmtu), the
+  paper that first argued exact-match audits understate memorization; it
+  is registered and has not been read in full here. PaLM 2 (LIT-099) is the source of the
   sampling protocol, not of the approximate criterion.
 title: "Audit a language model's memorization of its training data with approximate matches as well as exact ones, and report both rates"
 version: 1
@@ -34,10 +34,10 @@ source:
 - LIT-868
 - LIT-883
 introduced_by:
-# The approximate criterion is Ippolito et al. (2022), not in the record.
-# Gemma (2024) is the first work in the record to state and run the
-# two-criterion audit.
-- LIT-871
+# Ippolito et al. (2022) first scored one extraction both ways and argued
+# for it, with a BLEU threshold; the 10% edit-distance protocol is
+# Gemma's (LIT-871). The body says which is which.
+- LIT-tmprrmtu
 implementations:
 - Gemma, Gemma 2 and Gemma 3 release audits
 summary: >-
@@ -48,6 +48,7 @@ summary: >-
   barely above it, and about 24 times exact: exact counts understate by an
   amount that one rate does not predict. One lab, one protocol.
 ---
+<!-- inactive-ok-file: LIT-tmprrmtu — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-tmp4obbl: Audit a language model's memorization of its training data with approximate matches as well as exact ones, and report both rates
 
@@ -93,6 +94,15 @@ it does by the looser criterion, and nothing in the exact rate would have
 said by how much. That is the case for running both: the second number
 cannot be recovered from the first.
 
+**The argument is older than the audits.** Ippolito et al. ([LIT-tmprrmtu](../literature.d/LIT-tmprrmtu.md),
+§3.3 and Figure 3) scored the same extractions both ways on GPT-Neo and
+GPT-3 models and found significantly more continuations approximately
+memorized than exactly, and showed that a filter blocking every verbatim
+match still let training data leak. Their criterion was BLEU above 0.75
+against the true continuation, with edit similarity as a second measure,
+and they warn it can over- and under-count; the 10% edit distance above
+is the Gemma reports' ([LIT-871](../literature.d/LIT-871.md)).
+
 **It costs almost nothing.** The generations are the same; only the
 comparison with the reference suffix changes. Every one of these audits
 already decodes the 50 tokens it needs.
@@ -101,7 +111,7 @@ already decodes the 50 tokens it needs.
 
 **One lab and one instrument.** All three reports are Google's, share the
 protocol, and cite the same origin for the approximate criterion (Ippolito
-et al., 2022, not in the record). Nobody else's gap is on record here.
+et al., 2022, [LIT-tmprrmtu](../literature.d/LIT-tmprrmtu.md)). Nobody else's gap is on record here.
 
 **Nobody explains the spread.** The data, tokenizer, model sizes and
 training length all change between generations, so whether the 24-fold gap

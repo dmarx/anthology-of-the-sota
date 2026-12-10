@@ -13,9 +13,9 @@ promote_when: >-
 consensus: unreplicated
 consensus_note: >-
   One group, one model, two small benchmarks, one run (LIT-867). The
-  method combines Recursive Self-Aggregation (arXiv 2509.26626) with the
-  Markovian Thinker's bounded carry-over (arXiv 2510.06557); neither is in
-  the record. PaCoRe (arXiv 2601.05593), also not in the record, bounds
+  method combines Recursive Self-Aggregation (LIT-tmpkmoag) with the
+  Markovian Thinker's bounded carry-over (LIT-tmpgf5j9); both are
+  registered from their abstracts and unread. PaCoRe (arXiv 2601.05593), also not in the record, bounds
   the aggregation context another way. Not assessed beyond that.
 title: 'For test-time compute, aggregate candidate solutions over rounds while carrying forward only a fixed-length tail of each, and train the model on aggregation prompts'
 version: 1
@@ -31,8 +31,9 @@ source:
 # uncontrolled comparison with a model not trained for it.
 - LIT-867
 introduced_by:
-# Markovian RSA is LIT-867's. Its parts, RSA and the Markovian Thinker,
-# are not in the record.
+# Markovian RSA is LIT-867's. Its parts, RSA (LIT-tmpkmoag) and the
+# Markovian Thinker (LIT-tmpgf5j9), are registered separately and cited
+# in the body.
 - LIT-867
 implementations: []
 summary: >-
@@ -44,6 +45,7 @@ summary: >-
   rollout, at about 740K generated tokens per problem. No baseline at
   matched tokens, majority voting included, and one run.
 ---
+<!-- inactive-ok-file: LIT-tmpgf5j9, LIT-tmpkmoag — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-tmp1cffj: For test-time compute, aggregate candidate solutions over rounds while carrying forward only a fixed-length tail of each, and train the model on aggregation prompts
 
@@ -61,6 +63,16 @@ rounds T, per-candidate reasoning budget β and tail length τ:
    for the best solution, and generate a new candidate under the same
    budget β. Reduce it to its tail.
 4. **Answer** from the final round's candidates.
+
+The two halves are older. Recursive Self-Aggregation ([LIT-tmpkmoag](../literature.d/LIT-tmpkmoag.md))
+introduced the loop of steps 1 and 3, refining a population of reasoning
+chains by having the model aggregate random subsets of it round after
+round, with full chains in the prompt, and proposed RL that trains the
+model to aggregate. The Markovian Thinker ([LIT-tmpgf5j9](../literature.d/LIT-tmpgf5j9.md)) introduced
+reasoning that conditions on a bounded state, resetting the context at the
+end of each fixed-size chunk and keeping only a short carry-over. Step 2,
+passing each candidate's tail instead of its whole chain, is how [LIT-867](../literature.d/LIT-867.md)
+joins them.
 
 ZAYA1-8B's default is (N, C, T) = (16, 4, 2) with τ ≤ β/2. The paper
 recommends β = 16K, τ = 4K for deployment and reserves β = 40K for

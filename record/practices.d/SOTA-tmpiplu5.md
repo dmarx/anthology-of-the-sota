@@ -16,8 +16,8 @@ consensus_note: >-
   merging, which is adoption, not evidence (DP-005), and until now the
   record had no document for the default. The controlled evidence for it
   is one family of one paper (LIT-tmpgowld §6.1). The dissent is public and
-  credible: SuperBPE (Liu et al. 2025, ARXIV-2503.13423, not in the
-  record) lets tokens cross spaces deliberately and, by LIT-879's account,
+  credible: SuperBPE (Liu et al. 2025, LIT-tmps1vcc, registered from
+  its abstract) lets tokens cross spaces deliberately and, by LIT-879's account,
   reports downstream gains, and H-Net's second learned stage forms multi-word units and beats
   BPE (LIT-679). LIT-879 finds SuperBPE worse than BPE in bits per byte at
   every budget, with compression changed at the same time.
@@ -42,6 +42,7 @@ introduced_by:
 - LIT-tmpgowld
 contested_by:
 - LIT-679
+- LIT-tmps1vcc
 implementations: []
 summary: >-
   Schmidt et al. (2024), [LIT-tmpgowld](../literature.d/LIT-tmpgowld.md), §6.1. In one tokenizer family at
@@ -51,7 +52,7 @@ summary: >-
   scored worse than BPE in bits per byte at every budget in [LIT-879](../literature.d/LIT-879.md), but
   also compresses more. Weak, and the dissent is credible.
 ---
-<!-- inactive-ok-file: SOTA-418, SOTA-468, SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmps1vcc, SOTA-418, SOTA-468, SOTA-470 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpiplu5: Keep word-boundary pre-tokenization: do not let a subword tokenizer's tokens cross spaces
 
@@ -102,10 +103,14 @@ vocabulary ([SOTA-470](SOTA-470.md)).
 - **Matched tokens.** [LIT-tmpgowld](../literature.d/LIT-tmpgowld.md) trains every arm for about 200B
   tokens, so the unconstrained arm sees the most text per step, and still
   lost.
-- **The dissent.** SuperBPE's authors ([ARXIV-2503.13423](https://arxiv.org/abs/2503.13423), not in the
-  record) report downstream performance rising with compression even
-  where bits per byte got worse, as [LIT-879](../literature.d/LIT-879.md) summarizes them (§6.2); the
-  record has not read that paper.
+- **The dissent.** SuperBPE ([LIT-tmps1vcc](../literature.d/LIT-tmps1vcc.md)) learns subwords first and then
+  lets merges cross spaces, and its abstract reports, for 8B models at
+  fixed model size, vocabulary size and training compute, a 4.0-point
+  average gain over BPE across 30 downstream tasks with up to 33% fewer
+  tokens. [LIT-879](../literature.d/LIT-879.md) summarizes it as downstream performance rising with
+  compression even where bits per byte got worse (§6.2). The paper is
+  registered from its abstract and not read here, so whether its
+  comparison separates crossing spaces from compressing more is open.
   H-Net ([LIT-679](../literature.d/LIT-679.md)) learns its boundaries, which fall mostly at whitespace
   at the first stage and form multi-word units such as "the backbone" at
   the second, and its two-stage model beats BPE downstream ([SOTA-418](SOTA-418.md)). The

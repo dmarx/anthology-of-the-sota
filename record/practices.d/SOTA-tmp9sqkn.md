@@ -32,9 +32,11 @@ source:
 - LIT-567
 # introduced_by is empty on purpose (ADR-053). The rule is the record's,
 # written as a recommendation in the reading notes of LIT-tmpnfi8d,
-# LIT-tmph0tqc and LIT-tmpp6nq0 because each paper lacked it. Dehghani et al.,
-# "The Efficiency Misnomer" (arXiv 2110.12894), argues it at length and is not
-# in the record; filing it would be how a reader names the origin.
+# LIT-tmph0tqc and LIT-tmpp6nq0 because each paper lacked it. The Efficiency
+# Misnomer (LIT-tmpxnq2o) was checked: its §4 recommends reporting all cost
+# indicators and scoping a claim to the setup measured, a broader rule that
+# asks for no timing, batch, padding or one-time cost, so it is cited in the
+# body and not named as the origin.
 introduced_by: []
 implementations: []
 summary: >-
@@ -46,7 +48,7 @@ summary: >-
   it, and say on what hardware, at what batch and how inputs were padded, and
   count the one-time cost of making the faster model.
 ---
-<!-- inactive-ok-file: SOTA-340, SOTA-470, SOTA-tmpkz4zb — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmpxnq2o, SOTA-340, SOTA-470, SOTA-tmpkz4zb — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmp9sqkn: Report an inference speedup as measured latency or throughput with its hardware, batch size and padding, and with one-time costs included; do not report a length ratio, a FLOP count or a parameter share as speed
 
@@ -116,6 +118,13 @@ conclusion. The `promote_when` asks for the systematic version.
 unit for training compute ([SOTA-470](SOTA-470.md)'s matched-FLOP comparisons) and a
 useful upper bound on what a method can save. The rule is against calling it
 speed.
+
+**A broader rule came first.** The Efficiency Misnomer ([LIT-tmpxnq2o](../literature.d/LIT-tmpxnq2o.md))
+argued that parameter count, FLOPs and speed can disagree about which model
+is cheaper, that reporting one of them gives a partial picture, and
+recommended reporting all of them and confining an efficiency claim to the
+setup it was measured in. This practice is the narrower rule for a speed
+claim: it asks for the timing itself and names what the setup must include.
 
 **Narrower versions exist for particular methods.** For weight-only
 quantization the batch dependence is a practice of its own ([SOTA-340](SOTA-340.md)). This

@@ -13,8 +13,8 @@ promote_when: >-
 consensus: unreplicated
 consensus_note: >-
   One table from one lab (LIT-868, Table 8), one checkpoint per size, one
-  evaluation each. The method is credited to LLaVA, which is not in the
-  record. Wide use of tiling in open vision-language models is adoption,
+  evaluation each. The method is LLaVA-1.5-HD's (LIT-tmp8ky9c), registered
+  from its abstract and not read. Wide use of tiling in open vision-language models is adoption,
   not evidence (DP-005), and the same lab's next generation dropped it for
   a variable-resolution encoder with a token budget (LIT-864), which is
   not evidence against it either.
@@ -31,10 +31,12 @@ source:
 # at 4B and 27B, evaluated with and without Pan & Scan.
 - LIT-868
 introduced_by:
-# Gemma 3 says it took "inspiration from LLaVA (Liu et al., 2024)" for
-# the method. LLaVA is not in the record; LIT-868 is the earliest statement
-# the record holds, with the only measurement.
-- LIT-868
+# LLaVA-1.5-HD (LIT-tmp8ky9c, §3.4 of its v2, May 2024) splits the image into
+# encoder-sized crops and encodes each separately, which is this instruction
+# with a downsampled global view added and the grid trained in. Gemma 3
+# (LIT-868) says it took "inspiration from LLaVA (Liu et al., 2024)", but its
+# reference for that is the original LLaVA paper, which has no crops.
+- LIT-tmp8ky9c
 implementations:
 - Gemma 3 (4B, 12B, 27B), as Pan & Scan
 summary: >-
@@ -47,7 +49,7 @@ summary: >-
   under 2 points of TextVQA. Single evaluations; the token cost is not
   reported.
 ---
-<!-- inactive-ok-file: SOTA-398, SOTA-tmp9lmz9 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmp8ky9c, SOTA-398, SOTA-tmp9lmz9 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpk3sps: When a fixed-resolution vision encoder must read text in non-square or high-resolution images, cut each image into equal crops at inference and encode every crop
 
@@ -76,6 +78,14 @@ encoder works at 896 × 896, and its report says that non-square and
 high-resolution inputs come out with "unreadable text, or small objects
 disappearing" (§2.1). Cropping keeps each region near its native aspect
 ratio and resolution.
+
+**The cut is LLaVA-1.5-HD's.** LLaVA-1.5 ([LIT-tmp8ky9c](../literature.d/LIT-tmp8ky9c.md), §3.4 and Appendix
+A.1, added in its v2) first split a high-resolution image into crops at the
+encoder's own resolution, encoded each separately and merged the features,
+so that a CLIP encoder limited to 336 pixels could take larger images
+without interpolating its positional embeddings. It also appended a
+downsampled view of the whole image and trained with the grid. Pan & Scan
+is the same cut, without the global view, applied at inference only.
 
 **The toggle is clean, and the gain is where text is.** [LIT-868](../literature.d/LIT-868.md)'s Table 8
 evaluates the same checkpoint with and without Pan & Scan, 4-shot on the

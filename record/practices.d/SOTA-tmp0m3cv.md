@@ -39,7 +39,7 @@ summary: >-
   at each context length. The paper reports no comparison with dropping or
   end-truncation, only that it "did not observe obvious artifacts".
 ---
-<!-- inactive-ok-file: SOTA-152 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-152, SOTA-tmpga53t — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmp0m3cv: When a reasoning trace is longer than the training context, cut the tail of the reasoning and keep the answer, rather than dropping the sample or truncating the end
 
@@ -97,6 +97,8 @@ boundaries, not about this trim, and does not test it.
   short.** Whether that teaches the model to jump to answers at inference
   is exactly what the missing comparison would show.
 - **Single run**, one model (ZAYA1-8B, 0.76B active).
+
+The trimming exists because ZAYA1-8B puts long traces into 4K and 32K phases at all; that placement is filed separately as [SOTA-tmpga53t](SOTA-tmpga53t.md), `Deferred`.
 
 ## Source
 

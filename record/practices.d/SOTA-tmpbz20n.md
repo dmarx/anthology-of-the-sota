@@ -40,7 +40,7 @@ summary: >-
   metrics did not rank tokenizers; trained models did. Single runs, one
   group, confounded points.
 ---
-<!-- inactive-ok-file: SOTA-468, SOTA-470, SOTA-tmpca8a7 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: SOTA-468, SOTA-470, SOTA-tmpawo4b, SOTA-tmpca8a7 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpbz20n: Do not choose between tokenizers by corpus token count or Rényi efficiency; train models on them and compare downstream
 
@@ -103,6 +103,8 @@ for should be run at more than one size if the choice matters.
   English, with ten easy-to-moderate tasks about 17 points above random.
 - **The tests have power only for gaps of about a point.** "Level" here
   means not distinguishable at that resolution.
+
+Comparing tokenizers by training on each is cheaper if the corpus is stored as text and tokenized in the loader, which [SOTA-tmpawo4b](SOTA-tmpawo4b.md) files `Deferred` from OpenELM's statement of it, with no measurement of its cost.
 
 ## Source
 

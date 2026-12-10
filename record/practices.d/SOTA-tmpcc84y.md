@@ -27,9 +27,10 @@ source:
 # gives "similar benefits" to gated attention in the authors' experiments.
 - LIT-867
 introduced_by:
-# Zyphra's earlier ZAYA1 base-model report (arXiv 2511.17127), not in the
-# record, may be where it first appeared; LIT-867 is the record's document
-# that states it.
+# Zyphra's earlier ZAYA1-base report (LIT-tmpdhoz7) has an earlier form,
+# with the second scale and shift on the layer's input before RMSNorm
+# rather than on its output, so not the same instruction; LIT-867 is the
+# first to state this one. The body cites both.
 - LIT-867
 implementations:
 - ZAYA1-8B
@@ -43,7 +44,7 @@ summary: >-
   control residual-norm growth with depth. No number, size or comparison
   table is given. Deferred until one is.
 ---
-<!-- inactive-ok-file: SOTA-282 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmpdhoz7, SOTA-282 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpcc84y: Put a learned per-channel scale and shift on the residual stream and on each branch output, as a cheaper alternative to gating attention
 
@@ -60,6 +61,15 @@ initialized to ones and each β to zeros, so the model starts as a plain
 residual network ([LIT-867](../literature.d/LIT-867.md), §II-A3, Eq. 6). Apply it to every attention and
 feed-forward block. It adds four vectors per layer, 4 × L × D parameters,
 which the authors compare to LayerNorm's cost.
+
+An earlier form is in Zyphra's ZAYA1-base report ([LIT-tmpdhoz7](../literature.d/LIT-tmpdhoz7.md), §IV-A,
+Eqs. 6–7): the same learned per-channel coefficient and bias on the
+residual stream, but the second pair applied to each layer's input before
+RMSNorm instead of to its output, `x_next = α ⊙ x + b +
+Layer(RMSNorm(α′ ⊙ x + b′))`. That report made the same claim without a
+number, that residual scaling "achieves the same benefits as Qwen's
+proposed attention gating scheme" and helps control residual-norm growth.
+Neither report says whether the two placements were compared.
 
 ## Why
 

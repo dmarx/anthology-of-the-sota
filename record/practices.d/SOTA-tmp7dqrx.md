@@ -13,11 +13,11 @@ promote_when: >-
 consensus: unassessed
 consensus_note: >-
   One lab ships it (Gemma 4, LIT-864) and reports no acceptance rate,
-  draft length or speedup for it. GliDe (Du et al., 2024, arXiv
-  2402.02082) proposed a draft model that reuses the target's cached keys
-  and values and reports walltime speedups on Vicuna; it is not in the
-  record, so its evidence has not been read here. Not judged against the
-  field until it is.
+  draft length or speedup for it. GliDe (LIT-tmpji3pi) gave a draft model
+  cross-attention to the target's cached keys and values beside its own
+  self-attention cache, and reports walltime speedups on Vicuna; it is
+  registered from its abstract, not read, so its evidence has not been
+  weighed here. Not judged against the field until it is.
 title: "Let the drafter cross-attend to the target's KV cache instead of prefilling a cache of its own"
 version: 1
 tags:
@@ -33,12 +33,13 @@ source:
 # target's context beat feeding the target's features in once at the input.
 - LIT-864
 - LIT-tmpeien5
-# Searched and not found in the record: the earliest statement known here
-# is GliDe (Du et al., 2024, arXiv 2402.02082), "a modified draft model
-# architecture that reuses the cached keys and values from the target LLM",
-# which predates Gemma 4 by more than two years and is not filed. Naming
-# LIT-864 would assert an origin the record knows to be false (ADR-053).
-# Filing GliDe is how this field gets filled.
+# Searched: GliDe (LIT-tmpji3pi, 2024) is the earliest drafter known here
+# that reads the target's cached keys and values, but its §3 keeps the
+# drafter's own self-attention cache and adds the cross-attention beside
+# it, so it does not state "instead of prefilling a cache of its own". No
+# earlier statement of that was found; nothing was searched beyond GliDe.
+# LIT-864 is left out because a near design two years older makes it an
+# unsafe origin to assert (ADR-053).
 introduced_by: []
 extends:
 - SOTA-227
@@ -53,7 +54,7 @@ summary: >-
   draft length or speedup anywhere. Deferred: a shipped design with no
   measurement.
 ---
-<!-- inactive-ok-file: SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmpji3pi, SOTA-229 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmp7dqrx: Let the drafter cross-attend to the target's KV cache instead of prefilling a cache of its own
 
@@ -105,9 +106,12 @@ and no measurement. The rationale is arithmetic about the drafter's
 prefill and is sound as far as it goes, but whether the drafter that reads
 the target's cache accepts as many tokens as one with its own context, and
 what the cross-attention costs per drafted token, is unmeasured. The
-earliest statement known here, GliDe (Du et al., 2024, arXiv 2402.02082),
-reports walltime speedups for exactly this design and is not in the record;
-read it before promoting or retiring this.
+nearest earlier design known here, GliDe ([LIT-tmpji3pi](../literature.d/LIT-tmpji3pi.md)), gives a small
+drafter cross-attention to the target's cached keys and values but keeps the
+drafter's own self-attention cache over the sequence, and reports walltime
+speedups on Vicuna for that. It reads the target's cache in addition to its
+own, not instead of it, so its numbers bear on the conditioning and not on
+the removed prefill. Read it before promoting or retiring this.
 
 **It ties the drafter to the target's cache layout.** The drafter must be
 trained against the target's own keys and values at the layers it reads,

@@ -28,10 +28,7 @@ source:
 # FLOP-matched ablations with no numbers.
 - LIT-867
 introduced_by:
-# The router was first described in Zyphra's earlier ZAYA1 base-model report
-# (arXiv 2511.17127), which is not in the record. LIT-867 is the record's
-# document that states the instruction and its reasons.
-- LIT-867
+- LIT-tmpdhoz7
 implementations:
 - ZAYA1-8B
 summary: >-
@@ -46,7 +43,7 @@ summary: >-
   load in roughly 300 steps, the linear router in roughly 1,000 (read from
   a plot). Deferred until a quality comparison is published.
 ---
-<!-- inactive-ok-file: SOTA-148 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmpdhoz7, SOTA-148 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmp9np00: For top-1 expert routing without a shared expert, route with a small MLP over a down-projected state mixed with the previous layer's router state, not a linear router
 
@@ -68,6 +65,15 @@ the one ZAYA1-8B describes ([LIT-867](../literature.d/LIT-867.md), §II-A2, Eqs.
 
 The MLP works in the 256-dimensional latent, so the parameters and FLOPs it
 adds are small next to an expert.
+
+The router predates ZAYA1-8B. Zyphra's ZAYA1-base report ([LIT-tmpdhoz7](../literature.d/LIT-tmpdhoz7.md),
+§IV-A, Eqs. 2–5) first described it in this form, down-projection to 256,
+Exponential Depth Averaging, a three-layer GeLU MLP and a top-1 balancing
+bias, in a model trained with top-1 routing and no residual expert, and
+made the same claims without numbers: that it significantly improves MoE
+performance, that parameter-matched ablations favour it for marginal
+parameters, that top-1 beat higher top-k in FLOP-matched experiments with
+it, and that it makes a residual expert unnecessary.
 
 ## Why
 

@@ -24,11 +24,8 @@ source:
 - LIT-tmpxdztf
 - LIT-tmpjf0g5
 - LIT-tmpeien5
-# Searched and not found in the record: tree-structured drafting with
-# tree-attention verification is SpecInfer's (Miao et al., 2023, arXiv
-# 2305.09781), to which EAGLE attributes its tree verification. It is not
-# filed. Filing it is how this field gets filled (ADR-053).
-introduced_by: []
+introduced_by:
+- LIT-tmpudcfc
 extends:
 - SOTA-227
 implementations: []
@@ -46,7 +43,7 @@ extended_by:
 - SOTA-tmpbhwv4
 - SOTA-tmprdsf8
 ---
-<!-- inactive-ok-file: SOTA-tmpbhwv4, SOTA-tmpo8yhr, SOTA-tmprdsf8 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmpudcfc, SOTA-tmpbhwv4, SOTA-tmpo8yhr, SOTA-tmprdsf8 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmp4ix89: At batch 1, draft a tree of candidates and verify it in one tree-attention pass rather than a single chain
 
@@ -72,7 +69,11 @@ data, and [SOTA-tmpbhwv4](SOTA-tmpbhwv4.md) does per context), not by a dense te
 drafter's top choice at some position is wrong, everything after it is
 discarded. A tree carrying the second and third choices there can still
 extend the accepted prefix, and since the target scores the whole tree in
-one pass, the number of serial target runs does not grow.
+one pass, the number of serial target runs does not grow. The arrangement
+is SpecInfer's ([LIT-tmpudcfc](../literature.d/LIT-tmpudcfc.md)): it first had small models draft a token tree
+and the LLM verify every node of it in one pass, under a causal mask that
+lets each token attend only to its ancestors, and EAGLE credits its tree
+verification to it.
 
 **The same drafter is faster with a tree, in two groups' hands.** EAGLE
 ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md), Table 5) held its drafter fixed and verified a chain and its
@@ -114,7 +115,8 @@ because its evidence is one measurement.
 **Exact at temperature 0; under sampling it needs a tree rule.** [SOTA-227](SOTA-227.md)'s
 guarantee is proved for a chain. Verifying a tree under sampling needs a
 multi-candidate acceptance rule, which EAGLE attributes to SpecInfer and
-does not prove, and which neither Medusa nor EAGLE-2 states. A tree chosen
+does not prove (SpecInfer, [LIT-tmpudcfc](../literature.d/LIT-tmpudcfc.md), states one and claims a proof,
+which nobody here has read), and which neither Medusa nor EAGLE-2 states. A tree chosen
 by top-k on the drafter's confidence is a deterministic selection, not a
 sample. All the measurements above are greedy.
 

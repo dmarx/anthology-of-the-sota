@@ -16,8 +16,8 @@ consensus_note: >-
   BERT-Large fine-tuned after the intervention, Mistral-7B and Pythia-6.9B
   in one summary plot each, every value read off a plot, one run per point.
   Running a frozen model's layers in parallel to save latency was proposed
-  earlier by Zou et al. (2024, CQIL), which the source cites and the record
-  does not hold. Nobody has timed it against a deletion of the kind the
+  earlier by CQIL (LIT-tmp4ks4c), which the source cites; it is registered
+  from its abstract and not read. Nobody has timed it against a deletion of the kind the
   depth-pruning papers recommend.
 title: "If a frozen decoder's sequential depth must be cut with no retraining, run a block of its middle layers in parallel and loop that block two or three times, rather than skipping the block"
 version: 1
@@ -32,8 +32,9 @@ source:
 - LIT-tmp5deos
 introduced_by:
 # The looped-parallel variant is this paper's own. Running a frozen
-# model's layers in parallel for latency was proposed earlier by Zou et al.
-# (2024, CQIL), cited by LIT-tmp5deos and not in the record.
+# model's layers in parallel for latency was proposed earlier by CQIL
+# (LIT-tmp4ks4c), cited by LIT-tmp5deos: the older, narrower form, parallel
+# without the loop, so it is cited in the body and not named here.
 - LIT-tmp5deos
 implementations: []
 summary: >-
@@ -48,7 +49,7 @@ summary: >-
   timed, and the deletion compared is not the one the depth-pruning papers
   recommend.
 ---
-<!-- inactive-ok-file: SOTA-tmpjhp18 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmp4ks4c, SOTA-tmpjhp18 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmp5a1p6: If a frozen decoder's sequential depth must be cut with no retraining, run a block of its middle layers in parallel and loop that block two or three times, rather than skipping the block
 
@@ -120,6 +121,10 @@ starting at layer 8 that "should be about half" Llama2-7B's latency, sits
 at about 0.05 of the normalized median on its own Figure 8. Running M layers
 at once needs their activations in memory together, and whether that is
 faster depends on batch size and hardware the paper does not consider.
+The earlier proposal, CQIL ([LIT-tmp4ks4c](../literature.d/LIT-tmp4ks4c.md)), ran a pretrained model's middle
+layers concurrently on separate GPUs, without the loop, and reports a
+measured latency cut of up to 48.3% on LLaMA-33B. That is a timing of the
+unlooped form on several devices, and nobody here has read it.
 
 **Reasoning breaks first and stays broken.** GSM8K is about 0.18 with 3
 layers in parallel (Figure 8), and falls fastest under every variant. A

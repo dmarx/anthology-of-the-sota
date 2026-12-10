@@ -14,8 +14,9 @@ consensus: unreplicated
 consensus_note: >-
   One group (LIT-tmptzjb3), one ablation on one 7B target, and a headline
   comparison whose tree budgets are not matched. Partly dynamic trees came
-  first (BiLD and Kangaroo stop on low confidence, GLIDE with CAPE adds
-  candidates), none of them in the record. Later drafter papers run the
+  first: BiLD and Kangaroo stop on low confidence, neither in the record,
+  and GliDe with CaPE (LIT-tmpji3pi, registered and not read) adds
+  candidates where the drafter is unsure. Later drafter papers run the
   method as their baseline, EAGLE-3 (LIT-185) and DFlash's EAGLE-3 tree
   among them, which is adoption and not a second measurement of the tree.
 title: "Shape a draft tree per context by the drafter's path confidence, not by a fixed template"
@@ -36,8 +37,9 @@ source:
 - LIT-tmpjf0g5
 introduced_by:
 # EAGLE-2 (2024) is the first to choose the whole tree per context from the
-# drafter's confidences. Partly dynamic trees (BiLD, Kangaroo, GLIDE with
-# CAPE) predate it and are not in the record.
+# drafter's confidences. Partly dynamic trees predate it: BiLD and Kangaroo,
+# not in the record, and GliDe with CaPE (LIT-tmpji3pi), which expands a
+# single draft with extra candidates rather than shaping a whole tree.
 - LIT-tmptzjb3
 extends:
 - SOTA-227
@@ -53,7 +55,7 @@ summary: >-
   tree grown on local confidence is no faster than the static one. One
   group, batch 1, exact only at temperature 0 as far as the record shows.
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-tmpo8yhr, SOTA-tmprdsf8 — Proposed; cited as related practices, not for their claims -->
+<!-- inactive-ok-file: LIT-tmpji3pi, LIT-tmpudcfc, SOTA-229, SOTA-tmpo8yhr, SOTA-tmprdsf8 — Proposed; cited as related practices, not for their claims -->
 
 # SOTA-tmpbhwv4: Shape a draft tree per context by the drafter's path confidence, not by a fixed template
 
@@ -142,7 +144,7 @@ the drafter, and [SOTA-227](SOTA-227.md)'s guarantee needs each drafted token to
 sample from the `q` in the ratio. [LIT-tmptzjb3](../literature.d/LIT-tmptzjb3.md) calls the method "provably"
 lossless, cites the proof for a chain of sampled tokens, states no
 multi-candidate rule for its tree, and runs no quality check. EAGLE's tree
-recursion ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md)) is attributed to SpecInfer and not proved there, and
+recursion ([LIT-tmpxdztf](../literature.d/LIT-tmpxdztf.md)) is attributed to SpecInfer ([LIT-tmpudcfc](../literature.d/LIT-tmpudcfc.md)) and not proved there, and
 Medusa ([LIT-tmpjf0g5](../literature.d/LIT-tmpjf0g5.md)) does not describe how rejection sampling runs over its
 tree. The temperature-1 speedups are therefore speedups of a sampler whose
 output distribution the record cannot vouch for. Under sampling, use this

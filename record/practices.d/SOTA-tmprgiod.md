@@ -14,8 +14,9 @@ consensus_note: >-
   measured overheads of 4.6% and 8.3% for its own sharded design. Engram
   (LIT-869) trains its tables the same way, sharded with an all-to-all,
   and measures nothing about it; that is adoption (DP-005). The technique
-  is older than both, in recommendation models' embedding tables, which
-  the record does not hold.
+  is older than both in part: DLRM (LIT-tmpbv7lk) read model-parallel
+  embedding tables by all-to-all in 2019, placing whole tables on devices
+  rather than splitting one by rows.
 title: 'Shard a very large input embedding table by rows across data-parallel ranks and read it by all-to-all, rather than through FSDP'
 version: 1
 tags:
@@ -27,9 +28,12 @@ source:
 # LIT-872 (Over-Tokenized Transformer): §3.3 states the FSDP comparison,
 # Table 6 measures the sharded design's overhead against no table.
 - LIT-872
-# No introduced_by: row-sharded embedding tables read by all-to-all are
-# standard for recommendation models (DLRM, 2019), which the record does
-# not hold, and LIT-872 does not claim them as new.
+# Empty on purpose (ADR-053). LIT-872 does not claim the scheme as new.
+# DLRM (LIT-tmpbv7lk) was checked: its §3 places whole embedding tables on
+# separate devices and reads them by all-to-all, but splits no table by
+# rows, so it is the older, narrower form, cited in the body. The paper
+# that first split one table by rows was not searched for.
+introduced_by: []
 implementations: []
 summary: >-
   Huang et al. (2025), [LIT-872](../literature.d/LIT-872.md). A hashed n-gram input table of 10⁷ rows is
@@ -40,7 +44,7 @@ summary: >-
   4.6% throughput on OLMoE-1.3B (32 A100s) and 8.3% on OLMoE-7B (64
   A100s). The FSDP figure is a sentence, not a table.
 ---
-<!-- inactive-ok-file: SOTA-326 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmpbv7lk, SOTA-326 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmprgiod: Shard a very large input embedding table by rows across data-parallel ranks and read it by all-to-all, rather than through FSDP
 
@@ -80,6 +84,14 @@ went from 1.211 to 1.155M tokens/s (−4.6%), and OLMoE-7B on 64 A100s from
 0.494 to 0.453M (−8.3%), which the authors say they had not tuned. The
 paper calls the scheme tensor parallelism for the embedding layer; it is
 the data-parallel group that holds the shards.
+
+**The all-to-all is older than either paper.** DLRM ([LIT-tmpbv7lk](../literature.d/LIT-tmpbv7lk.md), §3)
+kept a recommendation model's embedding tables out of data parallelism
+because replicating tables of many gigabytes on every device was
+prohibitive: it placed whole tables on separate devices and exchanged the
+looked-up vectors with a personalized all-to-all. It distributes tables,
+not the rows of one table, so it is the older and narrower form of this
+instruction.
 
 **Engram does the same and measures nothing.** [LIT-869](../literature.d/LIT-869.md) (§2.5) shards its
 training tables across GPUs and gathers active rows with an all-to-all,

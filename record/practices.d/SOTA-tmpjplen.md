@@ -27,9 +27,11 @@ source:
 # specifies the caps. It contains no run without them.
 - LIT-883
 introduced_by:
-# Gemma 2 cites Bello et al. (2016), Neural Combinatorial Optimization
-# with Reinforcement Learning, for capping logits with tanh; that paper is
-# not in the record. LIT-883 is the earliest statement the record holds.
+# Gemma 2 cites Bello et al. (LIT-tmpnfmvd) for capping logits with tanh.
+# Its Appendix A.2 caps one pointer network's output logits, for exploration
+# under RL: the older, narrower form, cited in the body. LIT-883 is the
+# earliest statement the record holds of capping every attention layer's
+# logits and a language model's output logits.
 - LIT-883
 implementations:
 - Gemma 2 (2.6B, 9B, 27B)
@@ -43,7 +45,7 @@ summary: >-
   unablated. Filed so the record has a place for the evidence when it
   comes.
 ---
-<!-- inactive-ok-file: SOTA-158 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmpnfmvd, SOTA-158 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmpjplen: Bound the attention logits and the final output logits with a tanh soft-cap
 
@@ -84,6 +86,15 @@ prevent. A tanh cap enforces the same bound on the logits themselves,
 without touching queries, keys or weights. [SOTA-192](SOTA-192.md) records it as the
 third route beside those two. The output-logit cap bounds the final
 softmax in the same way; the record has no other practice that does.
+
+**The function is older than the practice.** Bello et al. ([LIT-tmpnfmvd](../literature.d/LIT-tmpnfmvd.md),
+Appendix A.2), whom Gemma 2 cites for it, replaced a pointer network's
+output logits u with C · tanh(u) to keep its tour distribution from
+becoming too sharp during policy-gradient training, and report at C = 10
+that it "helps with exploration and yields marginal performance gains"
+(§5). That is one cap on one output distribution, for exploration, not a
+bound on every attention layer's logits for stability, so it is the older
+and narrower form and the practice's origin stays with Gemma 2.
 
 ## Conditions
 

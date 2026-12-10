@@ -11,8 +11,8 @@ promote_when: >-
 consensus: unassessed
 consensus_note: >-
   Stated as a principle by Schlag et al. (LIT-tmpazhvc), who credit it to
-  earlier work by Irie et al. (2019) that is not in the record, and
-  followed in their one carried-state run. No paper in the record isolates
+  earlier work by Irie et al. (2019, LIT-tmp7850l), registered from its
+  abstract and unread, and followed in their one carried-state run. No paper in the record isolates
   it, so there is no result for anyone to have replicated or disputed.
 title: "If a recurrent layer's state will be carried across segments at inference, carry it across segments in training too"
 version: 1
@@ -28,10 +28,9 @@ source:
 # the training choice.
 - LIT-tmpazhvc
 introduced_by:
-# The earliest statement in the record. LIT-tmpazhvc attributes the
-# principle, "make the training consistent with the evaluation mode", to
-# Irie et al. (2019b), a language-modelling paper not filed here.
-- LIT-tmpazhvc
+# LIT-tmpazhvc attributes the principle, "make the training consistent
+# with the evaluation mode", to Irie et al. (2019b), which is LIT-tmp7850l.
+- LIT-tmp7850l
 implementations: []
 summary: >-
   Schlag et al. (2021), [LIT-tmpazhvc](../literature.d/LIT-tmpazhvc.md), §6.3. To evaluate a linear-attention
@@ -41,7 +40,7 @@ summary: >-
   "crucial". The one run, a 90M Delta Net at 29.4 test perplexity, changes
   training and evaluation together, so it does not test the instruction.
 ---
-<!-- inactive-ok-file: SOTA-tmp2hhe0 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmp7850l, SOTA-tmp2hhe0 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmphph47: If a recurrent layer's state will be carried across segments at inference, carry it across segments in training too
 
@@ -70,6 +69,16 @@ trained on independent segments and evaluated with a 384-token window
 training and evaluation together. There is no arm trained on independent
 segments and evaluated with the state carried, which is the comparison the
 instruction needs.
+
+**The principle is older, and may have been tested.** Schlag et al. cite
+it to Irie et al. ([LIT-tmp7850l](../literature.d/LIT-tmp7850l.md)), who studied how the construction of
+training sequences interacts with the evaluation mode for LSTM and
+Transformer language models. Their abstract reports that training on
+concatenated sentences with the state carried over across sequences beat
+sentence-level training, in perplexity and in word error rate for
+cross-utterance speech recognition. It is registered from that abstract
+and not read here; whether it holds the arm this practice needs, trained
+one way and evaluated the other, is what a reading should check.
 
 **What makes it plausible.** A model that has only ever started from a
 zero state has never seen the state statistics that accumulate over a long

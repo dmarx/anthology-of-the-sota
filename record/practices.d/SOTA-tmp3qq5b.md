@@ -14,8 +14,9 @@ consensus_note: >-
   Two groups in the record observed the premise independently: heads put
   most of their mass on default positions whose values are small
   (LIT-tmp5kwmu in toy attention-only models, LIT-414 in BERT-base and
-  ViT). Kobayashi et al. proposed norm-weighting independently, as the
-  framework paper says, and are not in the record. IOI (LIT-tmpoviwl) shows
+  ViT). Kobayashi et al. (LIT-tmptqal7) proposed norm-weighting first,
+  in 2020, and the framework paper says it reached the idea
+  independently; the earlier paper is registered, not read in full. IOI (LIT-tmpoviwl) shows
   value-weighted patterns in its figures without comment. That is uptake
   of a reading tool, not a comparison of it with raw attention, which
   nobody in the record has run (DP-005). Read as of 2026-12.
@@ -34,10 +35,9 @@ source:
 - LIT-tmp5kwmu
 - LIT-414
 introduced_by:
-# The framework paper (2021) is the first in the record to state it.
-# Kobayashi et al. stated it independently, as the framework paper itself
-# says, and are not in the record.
-- LIT-tmp5kwmu
+# Kobayashi et al. (2020) proposed it before the framework paper (2021),
+# weighting by the norm after the output projection; see Conditions.
+- LIT-tmptqal7
 implementations: []
 summary: >-
   Elhage et al. (2021), [LIT-tmp5kwmu](../literature.d/LIT-tmp5kwmu.md), with Bondarenko et al. (2023),
@@ -49,7 +49,7 @@ summary: >-
   softmax mass went. Two groups saw the premise, in figures and without
   counts; nobody has compared the two readings against a causal test.
 ---
-<!-- inactive-ok-file: THEORY-117 — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmptqal7, THEORY-117 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmp3qq5b: Read an attention pattern weighted by the norm of each source position's value vector, so positions a head parks on do not look like attention to their content
 
@@ -59,8 +59,7 @@ When you inspect a head's attention pattern to say what it does, read the
 **value-weighted pattern** beside or instead of the raw one: the weight
 `A[i, j]` from destination `i` to source `j`, multiplied by `‖v_j‖`, the
 norm of the head's value vector at the source position. It is "how big a
-vector is moved from each position", in the words of the paper that
-proposed it. Say which of the two your figure shows.
+vector is moved from each position", in the framework paper's words. Say which of the two your figure shows.
 
 Use it in particular before calling a position important because a head
 attends to it heavily. A first token, a separator, a period or a
@@ -68,6 +67,15 @@ background patch that takes most of the mass and has a small value is a
 place the head rests, not something it reads.
 
 ## Why
+
+**It was first proposed to correct readings of BERT.** Kobayashi et al.
+([LIT-tmptqal7](../literature.d/LIT-tmptqal7.md), §3) proposed reading ‖α_ij f(x_j)‖ instead of α_ij, with
+f(x) the value projection followed by the output projection, because an
+attention weight is only one of the two factors in what a head outputs.
+In BERT they found the large weights on [SEP] go with small ‖f(x)‖, and
+α and ‖f(x)‖ negatively correlated on [CLS], [SEP], periods and commas
+(§4.2), so the tokens weight-based studies had called most attended
+contribute little.
 
 **Heads rest on default positions, and the values there are small.** The
 framework paper ([LIT-tmp5kwmu](../literature.d/LIT-tmp5kwmu.md), in the two-layer section, beside its
@@ -122,10 +130,11 @@ receives idle attention is the open question of [THEORY-117](../theory.d/THEORY-
 value-norm measurement on decoder separators is one of the results that
 would settle it.
 
-**The norm is of `v`, not of what is written.** The head writes `W_O v`
-into the residual stream, and the framework paper's definition scales by
-`‖v_j‖`. The two norms need not agree, and no paper in the record compares
-them. A small value norm also says nothing about direction: a small vector
+**Which norm.** The head writes `W_O v` into the residual stream. The
+framework paper's definition scales by `‖v_j‖`; Kobayashi et al.'s scales
+by the norm of what is written, after `W_O` and with the value bias
+([LIT-tmptqal7](../literature.d/LIT-tmptqal7.md), Eq. 4). The two norms need not agree, and no paper in the
+record compares them. A small value norm also says nothing about direction: a small vector
 aimed at a feature a later layer reads closely may still matter.
 
 **Layer norm sits outside it.** In a model with layer norm before

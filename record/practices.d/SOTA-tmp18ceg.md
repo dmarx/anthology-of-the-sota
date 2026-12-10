@@ -30,9 +30,7 @@ source:
 - LIT-871
 - LIT-864
 introduced_by:
-# The reports attribute the practice to Gemini (2023), not in the record.
-# Gemma is the first work in the record to state it.
-- LIT-871
+- LIT-510
 implementations:
 - Gemma 1, 2, 3 and 4 instruction-tuned models
 summary: >-
@@ -69,6 +67,18 @@ degrading model performance on other metrics." Gemma 2 ([LIT-883](../literature.
 metrics, the size of the subsets, how they were built, or the arm without
 them. It is the same lab reporting, across four generations, a result it
 has never published.
+
+The Gemini the reports follow is [LIT-510](../literature.d/LIT-510.md) (§6.4.3 of its first version),
+which first stated the practice: it tuned for attribution to a given
+context, for not hallucinating on closed-book fact-seeking prompts, and
+for hedging on unanswerable ones, through curated supervised fine-tuning
+sets and RLHF. Unlike the Gemma reports it gives a comparison (Table 14):
+against an instruction-tuned Gemini Pro without the factuality-focused
+adaptation, the inaccurate rate on its factuality set fell from 7.9% to
+3.4%, attribution (AIS) rose from 40.2% to 59.7%, and accurate hedging
+from 0% to 69.3%. That is SFT and RLHF together, on Google's own
+challenge sets, with no measure of the other abilities the Gemma
+sentence says do not degrade.
 
 The mechanism the sentence implies is plausible, and that is all it is: a
 model that has seen responses which stop short of an unsupported claim has

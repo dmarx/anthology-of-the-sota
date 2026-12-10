@@ -12,9 +12,9 @@ promote_when: >-
 consensus: unreplicated
 consensus_note: >-
   The record holds one report of router replay, ZAYA1-8B (LIT-867), which
-  adopts it from Ma et al. (arXiv 2510.11370, not in the record) and
+  adopts it from Ma et al. (LIT-tmpymgzp) and
   measures it in one figure and one qualitative sentence. The originating
-  paper's own evidence is not in the record, so the record cannot yet say
+  paper is registered from its abstract and has not been read, so the record cannot yet say
   whether a second group's result agrees. Use in a lab's recipe is adoption,
   not evidence (DP-005).
 title: "In RL on a mixture-of-experts model whose rollouts come from a separate inference engine, replay the engine's expert choices in the trainer"
@@ -29,10 +29,12 @@ source:
 # LIT-867 (ZAYA1-8B) is the only evidence in the record: Figure 6's
 # engine-against-trainer probability plots with and without replay, the
 # final one quantified, and the report that learning rates which diverged
-# without replay became usable with it. The method is Ma et al. (arXiv
-# 2510.11370), not in the record; file it and add it here and as
-# introduced_by.
+# without replay became usable with it. The method is Ma et al.
+# (LIT-tmpymgzp), registered from its abstract and unread, so it is
+# introduced_by and not evidence.
 - LIT-867
+introduced_by:
+- LIT-tmpymgzp
 implementations: []
 summary: >-
   When an MoE's rollouts are sampled by one engine and its gradient is
@@ -44,7 +46,7 @@ summary: >-
   tightening engine–trainer agreement to KL 1.3 × 10⁻⁴; the stability claim
   itself has no number, and it is one run.
 ---
-<!-- inactive-ok-file: SOTA-146, SOTA-tmpa0efl — Proposed; cited as related work, its status noted where it bears -->
+<!-- inactive-ok-file: LIT-tmpymgzp, SOTA-146, SOTA-tmpa0efl — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-tmps4ydg: In RL on a mixture-of-experts model whose rollouts come from a separate inference engine, replay the engine's expert choices in the trainer
 
@@ -113,9 +115,13 @@ MoE-specific change for RL stability" (§IV-C).
 - **Replay fixes the trainer to the engine's routing; it does not make the
   routing correct.** If the engine's routing is itself the problem (a
   quantized router, a different kernel), replay trains the policy on it.
-- **The method is Ma et al.'s** (arXiv 2510.11370), which is not in the
-  record. Its own evidence may be stronger than ZAYA1-8B's and should be
-  filed before this practice's status is reconsidered.
+- **The method is Ma et al.'s.** [LIT-tmpymgzp](../literature.d/LIT-tmpymgzp.md) first stated it as Rollout
+  Routing Replay: record the inference engine's routing and replay it in
+  training, which its abstract says reduces the training–inference KL,
+  prevents collapse of RL training and beats GSPO and TIS. It is
+  registered from that abstract and not read here. Its own evidence may
+  be stronger than ZAYA1-8B's and should be read before this practice's
+  status is reconsidered.
 
 ## Source
 

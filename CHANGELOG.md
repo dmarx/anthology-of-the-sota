@@ -6,6 +6,258 @@ in `.github/workflows/docs.yml` moves them here.
 
 <!-- luria-insert-here -->
 
+## 2026-12-15
+
+### Added
+
+- FlexGen ([LIT-885](record/literature.d/LIT-885.md), `Read` as [NOTE-445](record/notes.d/NOTE-445.md)), with [SOTA-477](record/practices.d/SOTA-477.md)
+  (`Proposed`): for latency-insensitive batch generation with a model larger
+  than the GPU, keep the KV cache in host memory and reuse each loaded layer
+  across a block of batches.
+- EdgeMoE ([LIT-874](record/literature.d/LIT-874.md), `Read` as [NOTE-426](record/notes.d/NOTE-426.md)), with [SOTA-475](record/practices.d/SOTA-475.md)
+  (`Proposed`, extends [SOTA-150](record/practices.d/SOTA-150.md)): page an MoE's experts from storage,
+  quantized per expert, cached and prefetched from earlier routing. And
+  [THEORY-135](record/theory.d/THEORY-135.md) (`Proposed`): routing is predictable because token paths
+  are concentrated.
+- DeepSeek-V4.1-Flash ([LIT-877](record/literature.d/LIT-877.md), `Read` as [NOTE-443](record/notes.d/NOTE-443.md), extends
+  [LIT-139](record/literature.d/LIT-139.md), [LIT-140](record/literature.d/LIT-140.md) and [LIT-869](record/literature.d/LIT-869.md)), with three `Proposed` practices, none
+  ablated in the source: cross-layer KV sharing with re-selection
+  ([SOTA-473](record/practices.d/SOTA-473.md)), an FP4 QAT main KV cache ([SOTA-479](record/practices.d/SOTA-479.md)), and trained
+  reasoning-effort control ([SOTA-474](record/practices.d/SOTA-474.md)).
+- [SOTA-465](record/practices.d/SOTA-465.md) (`Proposed`, extends [SOTA-138](record/practices.d/SOTA-138.md)): train sparse attention
+  from scratch without a dense warm-up, and keep the warm-up for
+  retrofitting an indexer onto a trained dense model. No paper compares the
+  two; promoted when one does.
+- Read notes for DeepSeek-V3.2 ([NOTE-444](record/notes.d/NOTE-444.md)) and NSA ([NOTE-434](record/notes.d/NOTE-434.md)).
+
+### Changed
+
+- [SOTA-138](record/practices.d/SOTA-138.md) (v3) records that V4.1-Flash trained sparse attention from
+  scratch with no dense warm-up. Its title and status are unchanged.
+- [SOTA-326](record/practices.d/SOTA-326.md) records V4.1's optimizer change on the Engram table and its
+  stated reason for placement. [SOTA-147](record/practices.d/SOTA-147.md) and [SOTA-162](record/practices.d/SOTA-162.md) record V4.1 as an
+  adopter of MLA and the first to drop MTP from pretraining. [SOTA-471](record/practices.d/SOTA-471.md)
+  records that V4.1 adopts neither allocation. [LIT-139](record/literature.d/LIT-139.md) records which of its
+  choices the successor dropped.
+- [SOTA-340](record/practices.d/SOTA-340.md) gains a condition for offloaded weights. [SOTA-228](record/practices.d/SOTA-228.md) lists the
+  offloading and expert-paging practices as answers outside its regime.
+- On reading [LIT-142](record/literature.d/LIT-142.md) and [LIT-143](record/literature.d/LIT-143.md) in full: [SOTA-138](record/practices.d/SOTA-138.md) no longer claims an
+  uninitialised indexer selects noise (unsourced), scopes its context range
+  to what each paper evaluated, and records that DSA's parity evidence has
+  no matched dense control. [LIT-143](record/literature.d/LIT-143.md) gives NSA's speedups as kernel and
+  computed figures and its quality as single-run averages. [LIT-142](record/literature.d/LIT-142.md) gains
+  its post-training takeaways and two tags. [LIT-174](record/literature.d/LIT-174.md) no longer puts NSA on
+  MLA.
+
+Three topics added: `reinforcement-learning`, `recommender-systems` and `combinatorial-optimization` ([ADR-070](record/decisions.d/ADR-070.md)). A `Skimmed` note can source a practice for the sections it read ([ADR-071](record/decisions.d/ADR-071.md), amending [ADR-025](record/decisions.d/ADR-025.md)). Attribution, hedging and refusal data in post-training ([SOTA-486](record/practices.d/SOTA-486.md)) moves to `Proposed` on Gemini's Table 14. Briefs `record-reading` v3 and `file-practice` v5.
+
+Readings the batch and registration workers had already done are recorded: twenty-one new `Skimmed` notes and ten existing notes extended, with nothing re-read to pad them. New brief `record-reading` (v2).
+
+Six more practices filed at Deferred (layer-wise scaling, tokenizing on the fly, WARM, WARP, BOND, long chain-of-thought in pretraining), and twenty origin papers registered as Deferred notes seeded from their abstracts and wired into the `introduced_by` and `contested_by` relations they complete. New brief `register-origin` (v2).
+
+112 practices filed from the sweep's candidates (72 Proposed, 35 Deferred, 3 Active, 2 Superseded), with converse and cross-reference sentences in the notes and practices they touch, refinements to [SOTA-468](record/practices.d/SOTA-468.md), [SOTA-343](record/practices.d/SOTA-343.md), [SOTA-403](record/practices.d/SOTA-403.md), [SOTA-135](record/practices.d/SOTA-135.md) and [SOTA-531](record/practices.d/SOTA-531.md), a corrected reading of [NOTE-438](record/notes.d/NOTE-438.md)'s Figure 4, and tags added where a source and its practice shared none ([LIT-152](record/literature.d/LIT-152.md), [LIT-864](record/literature.d/LIT-864.md), [LIT-868](record/literature.d/LIT-868.md)). Brief `file-practice` is at v4.
+
+Nine practices filed from the eight instructions the third batch's notes held and the filing brief had passed over: [SOTA-528](record/practices.d/SOTA-528.md), [SOTA-525](record/practices.d/SOTA-525.md), [SOTA-558](record/practices.d/SOTA-558.md), [SOTA-548](record/practices.d/SOTA-548.md), [SOTA-556](record/practices.d/SOTA-556.md), [SOTA-539](record/practices.d/SOTA-539.md) (filed `Superseded` by [SOTA-229](record/practices.d/SOTA-229.md)), [SOTA-563](record/practices.d/SOTA-563.md), [SOTA-607](record/practices.d/SOTA-607.md) and [SOTA-531](record/practices.d/SOTA-531.md), with the converse and cross-reference sentences in the notes and practices they touch. The earlier batches were swept for the same omission: 52 refinements applied to 27 practices, and 131 new candidates listed, unfiled, in the curation journal. Briefs `file-practice` and `practice-sweep` are at v2, and `apply-refinements` is new.
+
+luria 1.13.0 → 2.0.0, locally and in every workflow pin, with the `value-views` upgrade (the tag, status and consensus pages are now declared views) and `luria repair`'s rejoining of codes split across lines in 20 files. [LIT-494](record/literature.d/LIT-494.md)'s `formerly:` named its own code, a migration artefact luria 2.0 now refuses; the line is removed. Briefs for delegated workers are now persisted in `.claude/briefs/` as versioned templates rendered as luria views with role-specific standing instructions ([ADR-069](record/decisions.d/ADR-069.md)), starting with `file-paper` v2, whose candidate-practice question now applies [DP-006](docs/design-principles.md#dp-6).
+
+Filed fifteen papers with Read notes: two speculative-decoding generations (Medusa [LIT-912](record/literature.d/LIT-912.md), EAGLE [LIT-939](record/literature.d/LIT-939.md), EAGLE-2 [LIT-936](record/literature.d/LIT-936.md), DistillSpec [LIT-911](record/literature.d/LIT-911.md)), Block Diffusion ([LIT-942](record/literature.d/LIT-942.md)), layer pruning (ShortGPT [LIT-887](record/literature.d/LIT-887.md), Gromov et al. [LIT-903](record/literature.d/LIT-903.md)), embedding initialisation for new vocabularies (FVT [LIT-918](record/literature.d/LIT-918.md), WECHSEL [LIT-934](record/literature.d/LIT-934.md), FOCUS [LIT-920](record/literature.d/LIT-920.md)), circuits (A Mathematical Framework [LIT-893](record/literature.d/LIT-893.md), IOI [LIT-921](record/literature.d/LIT-921.md), Sparse Feature Circuits [LIT-901](record/literature.d/LIT-901.md)), Large Language Monkeys ([LIT-890](record/literature.d/LIT-890.md)) and Fast Weight Programmers ([LIT-900](record/literature.d/LIT-900.md)). No new practice: each reading judged its evidence covered by an existing one or too thin. Corrected [SOTA-007](record/practices.d/SOTA-007.md), [SOTA-247](record/practices.d/SOTA-247.md), [SOTA-227](record/practices.d/SOTA-227.md), [SOTA-229](record/practices.d/SOTA-229.md), [SOTA-162](record/practices.d/SOTA-162.md), [SOTA-135](record/practices.d/SOTA-135.md), [SOTA-280](record/practices.d/SOTA-280.md), [SOTA-210](record/practices.d/SOTA-210.md), [SOTA-157](record/practices.d/SOTA-157.md), [SOTA-577](record/practices.d/SOTA-577.md), [THEORY-020](record/theory.d/THEORY-020.md), [LIT-137](record/literature.d/LIT-137.md) and [LIT-917](record/literature.d/LIT-917.md) against the new readings, and replaced "not in the record" mentions in earlier notes with the new codes.
+
+### Added
+
+- Diffusion models as drafters for speculative decoding, which the record
+  had no literature on: Speculative Diffusion Decoding ([LIT-917](record/literature.d/LIT-917.md)),
+  DiffuSpec ([LIT-914](record/literature.d/LIT-914.md)), DFlash ([LIT-905](record/literature.d/LIT-905.md)), SpecDiff-2
+  ([LIT-888](record/literature.d/LIT-888.md)), TiDAR ([LIT-932](record/literature.d/LIT-932.md)), the two-tradeoffs analysis
+  ([LIT-937](record/literature.d/LIT-937.md)) and a negative result ([LIT-922](record/literature.d/LIT-922.md)), each with a Read
+  note.
+- [SOTA-577](record/practices.d/SOTA-577.md), `Proposed`: draft the whole block in one pass with a small
+  diffusion drafter conditioned on the target. Extends [SOTA-227](record/practices.d/SOTA-227.md); sourced to
+  DFlash's controlled comparison, with the matched 1.2–1.6× over EAGLE-3
+  rather than the headline 2.5×.
+- Second tier of nucleation's candidates, each with a Read note: Tensor
+  Programs VI ([LIT-933](record/literature.d/LIT-933.md)), depthwise hyperparameter transfer
+  ([LIT-929](record/literature.d/LIT-929.md)), Transformer Layers as Painters ([LIT-892](record/literature.d/LIT-892.md)), the
+  unembedding's smallest singular directions ([LIT-926](record/literature.d/LIT-926.md)), spectral
+  filters and attention sinks ([LIT-907](record/literature.d/LIT-907.md)), Zero-Shot Tokenizer Transfer
+  ([LIT-910](record/literature.d/LIT-910.md)) and retrofitted dynamic tokenization ([LIT-923](record/literature.d/LIT-923.md)).
+
+### Changed
+
+- [SOTA-227](record/practices.d/SOTA-227.md): drafting need not be autoregressive; the guarantee needs each
+  drafted token to be a sample from the `q` in the ratio; a `p(x)`-only
+  rule is also exact; target evaluations are the right unit only where a
+  verify pass costs one step; the batch crossover is now measured at
+  matched data; lossy relaxations are named and not recommended.
+- [SOTA-229](record/practices.d/SOTA-229.md): training-time test is scoped to drafters that draft in steps.
+- [SOTA-157](record/practices.d/SOTA-157.md): speculative decoding changes role under diffusion rather than
+  vanishing.
+- [SOTA-275](record/practices.d/SOTA-275.md): the 1/√L rule's failure is one setup's, not Transformers'; the
+  claim that nobody had shown `k = 1` winning on a one-transformation
+  architecture was wrong (Tensor Programs VI, Figs. 10–11). Reviewed: the
+  status and `promote_when` stand.
+- [SOTA-143](record/practices.d/SOTA-143.md) names Depth-µP as the first depth extension of µP.
+- [THEORY-020](record/theory.d/THEORY-020.md): robustness to layer interventions grows in layers, not as a
+  share of depth, and the shape holds to 70B.
+- [SOTA-317](record/practices.d/SOTA-317.md) gains a second group's measurement at the unembedding;
+  [THEORY-063](record/theory.d/THEORY-063.md) counts four small-end results, not three.
+- [SOTA-007](record/practices.d/SOTA-007.md): a trained model's tokenizer can be replaced, at a cost; [SOTA-247](record/practices.d/SOTA-247.md)
+  notes that mean-of-pieces initialization is not uniformly bad.
+
+### Added
+
+- Seven of nucleation's anthology candidates, each with a Read note:
+  Shampoo ([LIT-924](record/literature.d/LIT-924.md)), K-FAC ([LIT-895](record/literature.d/LIT-895.md)), AdaGrad ([LIT-894](record/literature.d/LIT-894.md)),
+  the Byte Latent Transformer ([LIT-927](record/literature.d/LIT-927.md)), Multi-Token Prediction Done
+  Right ([LIT-886](record/literature.d/LIT-886.md)), Tokenization Is More Than Compression
+  ([LIT-909](record/literature.d/LIT-909.md)) and Vocabulary Curriculum ([LIT-915](record/literature.d/LIT-915.md)).
+- Lineage: [LIT-001](record/literature.d/LIT-001.md) (Adam) and Shampoo extend AdaGrad; SOAP ([LIT-157](record/literature.d/LIT-157.md)) and
+  Distributed Shampoo ([LIT-158](record/literature.d/LIT-158.md)) extend Shampoo; [LIT-768](record/literature.d/LIT-768.md) extends K-FAC;
+  [LIT-879](record/literature.d/LIT-879.md) extends BLT.
+
+### Changed
+
+- [LIT-476](record/literature.d/LIT-476.md), [NOTE-225](record/notes.d/NOTE-225.md), [SOTA-286](record/practices.d/SOTA-286.md) and [LIT-768](record/literature.d/LIT-768.md) said the local-volume paper
+  found K-FAC worked as a preconditioner. It tested Adam's second moment,
+  the Hessian diagonal and HesScale, not K-FAC. Corrected.
+- [SOTA-162](record/practices.d/SOTA-162.md) and [LIT-163](record/literature.d/LIT-163.md): "no training overhead" is scoped to parallel
+  heads; DeepSeek-style sequential heads cost 26% more matmul FLOPs at
+  1.2B. [SOTA-162](record/practices.d/SOTA-162.md) gains a second outside measurement.
+- [SOTA-418](record/practices.d/SOTA-418.md) gains a condition: BLT matches BPE at 8B with one stage, so the
+  two-stage instruction is H-Net's finding against its own one-stage arm.
+  [SOTA-007](record/practices.d/SOTA-007.md) names BLT as a second exception and says BPE is level with
+  Unigram and WordPiece at 350M.
+- [SOTA-470](record/practices.d/SOTA-470.md) is bounded to compression at fixed tokenizer construction.
+- [SOTA-468](record/practices.d/SOTA-468.md) lists BLT and Vocabulary Curriculum among comparisons
+  reported without the untrained baseline.
+- [SOTA-165](record/practices.d/SOTA-165.md) names AdaGrad and K-FAC as the class's origins; [SOTA-168](record/practices.d/SOTA-168.md) sets
+  Shampoo's unmeasured "almost no impact" against SOAP's measurement;
+  [THEORY-024](record/theory.d/THEORY-024.md) no longer says the record recommends Shampoo; [SOTA-001](record/practices.d/SOTA-001.md)
+  attributes "usable without per-problem tuning" to an argument, not a
+  measurement.
+
+### Added
+
+- Inan, Khosravi and Socher ([LIT-928](record/literature.d/LIT-928.md)), with a Read note: the
+  concurrent tied-embedding paper, with a two-by-two design crossing the
+  tie with a soft-target loss on PTB and WikiText-2.
+
+### Changed
+
+- [SOTA-469](record/practices.d/SOTA-469.md) takes [LIT-928](record/literature.d/LIT-928.md) as a source and as co-introducer,
+  adds its PTB and WikiText-2 pairs, and says why the tie works is not
+  settled: Press and Wolf's regularization reading and Inan et al.'s
+  shared-subspace derivation are compatible and untested.
+
+### Added
+
+- Seven papers on tying embeddings and sizing the vocabulary, each with a
+  Read note: Press and Wolf ([LIT-882](record/literature.d/LIT-882.md)), Chung et al. ([LIT-870](record/literature.d/LIT-870.md)),
+  MobileLLM ([LIT-876](record/literature.d/LIT-876.md)), Tao et al. ([LIT-875](record/literature.d/LIT-875.md)), Limisiewicz et al.
+  ([LIT-879](record/literature.d/LIT-879.md)), the Over-Tokenized Transformer ([LIT-872](record/literature.d/LIT-872.md)) and
+  Tokenizer Myths ([LIT-881](record/literature.d/LIT-881.md)).
+- Four `Proposed` practices:
+  - [SOTA-469](record/practices.d/SOTA-469.md): tie the output projection to the input embedding in a
+    small language model. Sourced to Press and Wolf, MobileLLM and
+    Narang et al.'s equal-parameter decoder rows.
+  - [SOTA-464](record/practices.d/SOTA-464.md): grow the vocabulary with the compute budget,
+    sub-linearly. Tao et al.; `contested` by [LIT-881](record/literature.d/LIT-881.md)'s reanalysis.
+  - [SOTA-470](record/practices.d/SOTA-470.md): do not push English tokenizer compression much past
+    four bytes per token. Limisiewicz et al.
+  - [SOTA-468](record/practices.d/SOTA-468.md): do not read a bits-per-byte difference across
+    tokenizers as a difference in model quality. Tokenizer Myths.
+
+### Changed
+
+- [LIT-711](record/literature.d/LIT-711.md)'s summary no longer lists "untied embeddings" as a gain without
+  saying which: Narang et al. untied the encoder from the decoder, and
+  keeping the decoder's own input and output tied was their best arm.
+  [NOTE-447](record/notes.d/NOTE-447.md) had read it as evidence against tying; corrected.
+- [SOTA-007](record/practices.d/SOTA-007.md) separates the input lookup's cost (memory) from the output
+  layer's (FLOPs), adds the compression optimum, and says H-Net's win over
+  BPE is on downstream average.
+- [SOTA-096](record/practices.d/SOTA-096.md) notes the 20:1 ratio is in tokens of its tokenizer; the
+  invariant [LIT-879](record/literature.d/LIT-879.md) finds is about 60 bytes per non-embedding
+  parameter.
+- [SOTA-418](record/practices.d/SOTA-418.md)'s consensus note no longer says the record has no other
+  byte-level model.
+- [SOTA-162](record/practices.d/SOTA-162.md), [SOTA-326](record/practices.d/SOTA-326.md), [SOTA-125](record/practices.d/SOTA-125.md), [SOTA-190](record/practices.d/SOTA-190.md) and [SOTA-293](record/practices.d/SOTA-293.md) take the new
+  measurements; [LIT-545](record/literature.d/LIT-545.md) and [NOTE-431](record/notes.d/NOTE-431.md) note OverEncoding is filed.
+
+### Added
+
+- Gemma 1 ([LIT-871](record/literature.d/LIT-871.md)), Gemma 2 ([LIT-883](record/literature.d/LIT-883.md)) and Gemma 3
+  ([LIT-868](record/literature.d/LIT-868.md)), each with a Read note. YOCO ([LIT-873](record/literature.d/LIT-873.md)) and
+  IndexCache ([LIT-866](record/literature.d/LIT-866.md)), each with a Read note.
+- Three `Proposed` practices:
+  - [SOTA-476](record/practices.d/SOTA-476.md): interleave sliding-window and global softmax layers.
+    Sourced to Gemma 3's ratio and window ablations, [LIT-208](record/literature.d/LIT-208.md)'s ratio
+    ablation, and [LIT-801](record/literature.d/LIT-801.md)'s measured long-context cost, which is small
+    alone and large with GQA.
+  - [SOTA-463](record/practices.d/SOTA-463.md): in a learned-indexer sparse attention, run the indexer
+    in a minority of layers and reuse its top-k in the rest (IndexCache).
+  - [SOTA-467](record/practices.d/SOTA-467.md): compute the global KV cache once from the middle of
+    the network and let the upper half cross-attend to it (YOCO).
+
+### Changed
+
+- [SOTA-473](record/practices.d/SOTA-473.md) now extends [SOTA-463](record/practices.d/SOTA-463.md) as well as [SOTA-462](record/practices.d/SOTA-462.md), and
+  names YOCO and IndexCache as filed.
+- [SOTA-138](record/practices.d/SOTA-138.md)'s sequence gains IndexCache. [LIT-877](record/literature.d/LIT-877.md) is described as the
+  first report to share the KV cache across layers in *sparse*
+  attention, no longer the first on the layer axis.
+- Gemma notes on [SOTA-109](record/practices.d/SOTA-109.md), [SOTA-179](record/practices.d/SOTA-179.md), [SOTA-190](record/practices.d/SOTA-190.md), [SOTA-192](record/practices.d/SOTA-192.md) and [SOTA-313](record/practices.d/SOTA-313.md), and
+  on [LIT-033](record/literature.d/LIT-033.md) (the sliding window survived as a layer type).
+
+### Added
+
+- Six papers from the sources of Sebastian Raschka's May 2026 architecture
+  survey and its CSA/HCA page, each with a Read note: Cross-Layer Attention
+  ([LIT-880](record/literature.d/LIT-880.md)), Compressed Convolutional Attention ([LIT-878](record/literature.d/LIT-878.md)),
+  ZAYA1-8B ([LIT-867](record/literature.d/LIT-867.md)), OpenELM ([LIT-865](record/literature.d/LIT-865.md)), the Gemma 4 technical
+  report ([LIT-864](record/literature.d/LIT-864.md)), and the QKV-variants study Gemma 4 cites for
+  reusing keys as values ([LIT-884](record/literature.d/LIT-884.md)).
+- Two `Proposed` practices for Gemma 4's KV-cache choices, each sourced to
+  the controlled study rather than to Gemma:
+  - [SOTA-462](record/practices.d/SOTA-462.md): share one KV cache between each pair of adjacent layers
+    (Cross-Layer Attention), with Gemma 4 E2B/E4B as implementations.
+  - [SOTA-478](record/practices.d/SOTA-478.md): tie values to keys, but only after cutting KV heads,
+    which the study measures as the cheaper axis.
+
+### Changed
+
+- [SOTA-473](record/practices.d/SOTA-473.md) now extends [SOTA-462](record/practices.d/SOTA-462.md) and no longer says Cross-Layer
+  Attention is missing from the record.
+- [SOTA-147](record/practices.d/SOTA-147.md) (v3) records that MLA shares one rotary key across heads, and
+  that its 42.5% training-cost figure compares a dense model with an MoE.
+- [SOTA-179](record/practices.d/SOTA-179.md) (v2) records Gemma 4 as its first adopter, from the same
+  organization and with a raised base, so it is not evidence.
+- Adoption notes on [SOTA-146](record/practices.d/SOTA-146.md), [SOTA-148](record/practices.d/SOTA-148.md) and [SOTA-149](record/practices.d/SOTA-149.md) (ZAYA1-8B), [SOTA-109](record/practices.d/SOTA-109.md)
+  (the QKV study) and [SOTA-081](record/practices.d/SOTA-081.md) (OpenELM's normalization timing).
+
+### Added
+
+- [LIT-869](record/literature.d/LIT-869.md), Engram (Cheng, Tian et al., DeepSeek-AI and Peking
+  University, arXiv 2601.07372), with a `Read` note, [NOTE-431](record/notes.d/NOTE-431.md). It is
+  the paper the record queued on 2026-09-22 as the primary source for
+  n-gram embedding memory.
+- [SOTA-471](record/practices.d/SOTA-471.md) (`Proposed`, `contested`): fund n-gram memory from the
+  expert budget, about 20–25% of the inactive parameters. Contested by
+  [LIT-152](record/literature.d/LIT-152.md).
+- [THEORY-136](record/theory.d/THEORY-136.md) (`Proposed`): the table takes over the early layers'
+  assembly of multi-token patterns, which acts like added depth. Filed
+  with the depth-matched control that would test it.
+
+### Changed
+
+- [SOTA-326](record/practices.d/SOTA-326.md) (v2) is now `contested` on its second instruction, not to fund
+  the table from experts. Engram made the same trade and found gains on all
+  27 benchmarks where Qwen found none. Its placement evidence, the
+  tokenizer-normalization disagreement and the optimizer split now cite
+  Engram. Instructions and status unchanged.
+- [LIT-152](record/literature.d/LIT-152.md) (v3) declares that it `extends` [LIT-869](record/literature.d/LIT-869.md). [LIT-545](record/literature.d/LIT-545.md) no longer
+  says none of the n-gram papers is in the record.
+
 ## 2026-11-30
 
 ### Added

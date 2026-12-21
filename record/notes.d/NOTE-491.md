@@ -16,7 +16,7 @@ summary: >-
   One healing run per point, values read from plots, no speed or memory
   measured. Read in full at arXiv v2, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-190, SOTA-322, SOTA-403, SOTA-411, SOTA-563, THEORY-082 — Proposed/Rejected; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-190, SOTA-322, SOTA-403, SOTA-411, SOTA-563, THEORY-082 — Proposed/Rejected; cited as related work, its status noted where it bears -->
 
 # NOTE-491: The Unreasonable Ineffectiveness of the Deeper Layers
 

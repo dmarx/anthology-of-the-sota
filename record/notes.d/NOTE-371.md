@@ -16,7 +16,7 @@ summary: >-
   improvement is the batch and the extra samples that masking pays for.
 ---
 
-<!-- inactive-ok-file: SOTA-429 — Proposed practice filed from this reading; named as what it produced -->
+<!-- pattern-ok-file: retired-citations SOTA-429 — Proposed practice filed from this reading; named as what it produced -->
 
 # NOTE-371: FLIP
 

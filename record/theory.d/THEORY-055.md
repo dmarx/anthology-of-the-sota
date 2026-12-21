@@ -34,11 +34,11 @@ summary: >-
   **which phase** was accelerated rather than on how much time was saved.
 ---
 
-<!-- inactive-ok-file: SOTA-303 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations SOTA-303 — Proposed, filed in this same
      contribution; this theory declares `explains:` on it, so the citation is
      the relation itself -->
 
-<!-- inactive-ok-file: THEORY-051 — Proposed, cited in "what this does not
+<!-- pattern-ok-file: retired-citations THEORY-051 — Proposed, cited in "what this does not
      say" precisely to record that the two accounts are rivals and neither is
      settled -->
 

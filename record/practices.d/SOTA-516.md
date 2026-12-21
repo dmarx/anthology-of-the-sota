@@ -51,7 +51,7 @@ summary: >-
   it, and say on what hardware, at what batch and how inputs were padded, and
   count the one-time cost of making the faster model.
 ---
-<!-- inactive-ok-file: LIT-940, SOTA-340, SOTA-470, SOTA-570 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations LIT-940, SOTA-340, SOTA-470, SOTA-570 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-516: Report an inference speedup as measured latency or throughput with its hardware, batch size and padding, and with one-time costs included; do not report a length ratio, a FLOP count or a parameter share as speed
 

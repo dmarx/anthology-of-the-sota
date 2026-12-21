@@ -17,13 +17,13 @@ summary: >-
   arXiv v2, appendix included.
 ---
 
-<!-- inactive-ok-file: LIT-006 — Rejected, named for the history it carries -->
-<!-- inactive-ok-file: SOTA-125 — Proposed, named as a practice this paper bears on -->
-<!-- inactive-ok-file: SOTA-190 — Proposed, named as a practice this paper bears on -->
-<!-- inactive-ok-file: SOTA-322 — Proposed, named as a practice this paper bears on -->
-<!-- inactive-ok-file: SOTA-408 — Proposed, named as a practice this paper bears on -->
-<!-- inactive-ok-file: SOTA-415 — Proposed, named as a practice this paper bears on -->
-<!-- inactive-ok-file: SOTA-419 — Proposed, named as a practice this paper bears on -->
+<!-- pattern-ok-file: retired-citations LIT-006 — Rejected, named for the history it carries -->
+<!-- pattern-ok-file: retired-citations SOTA-125 — Proposed, named as a practice this paper bears on -->
+<!-- pattern-ok-file: retired-citations SOTA-190 — Proposed, named as a practice this paper bears on -->
+<!-- pattern-ok-file: retired-citations SOTA-322 — Proposed, named as a practice this paper bears on -->
+<!-- pattern-ok-file: retired-citations SOTA-408 — Proposed, named as a practice this paper bears on -->
+<!-- pattern-ok-file: retired-citations SOTA-415 — Proposed, named as a practice this paper bears on -->
+<!-- pattern-ok-file: retired-citations SOTA-419 — Proposed, named as a practice this paper bears on -->
 # NOTE-429: OpenELM: An Efficient Language Model Family with Open Training and Inference Framework
 
 Read in full from the arXiv v2 PDF (2 May 2024) as extracted text: five

@@ -31,7 +31,7 @@ summary: >-
   removes the delta rule, so the attribution is inferred, not measured.
 ---
 
-<!-- inactive-ok-file: SOTA-177 — Proposed; named for the contrast with its
+<!-- pattern-ok-file: retired-citations SOTA-177 — Proposed; named for the contrast with its
      account of the delta rule, not relied on -->
 
 # THEORY-128: A delta-rule recurrence does not accumulate small per-step perturbations, because each write overwrites the state along the current key, so injected error plateaus and an impulse fades far faster than the forget gate implies

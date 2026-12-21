@@ -30,7 +30,7 @@ summary: >-
   it optimizes the loss on the screen.
 ---
 
-<!-- inactive-ok-file: SOTA-284 — Proposed, and the practice this account
+<!-- pattern-ok-file: retired-citations SOTA-284 — Proposed, and the practice this account
      explains; naming it in the `explains` table is the relation, not a claim
      that either is settled -->
 

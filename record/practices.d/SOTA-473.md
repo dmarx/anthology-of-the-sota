@@ -57,10 +57,10 @@ summary: >-
   errors as an uncharacterized failure boundary.
 ---
 
-<!-- inactive-ok-file: SOTA-463, SOTA-555 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- inactive-ok-file: SOTA-467 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- inactive-ok-file: SOTA-462 — Proposed, named as a practice this paper bears on -->
-<!-- inactive-ok-file: SOTA-479 — Proposed, the precision half of the same KV budget, filed from the same paper -->
+<!-- pattern-ok-file: retired-citations SOTA-463, SOTA-555 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- pattern-ok-file: retired-citations SOTA-467 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- pattern-ok-file: retired-citations SOTA-462 — Proposed, named as a practice this paper bears on -->
+<!-- pattern-ok-file: retired-citations SOTA-479 — Proposed, the precision half of the same KV budget, filed from the same paper -->
 
 # SOTA-473: Share the global KV cache across groups of layers in a sparse-attention model, and let some sharing layers re-select their own top-k
 

@@ -41,7 +41,7 @@ summary: >-
   fixes, none of them the same fix. "We ran GRPO" does not say which of these
   you ran.
 ---
-<!-- inactive-ok-file: SOTA-590 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-590 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-146: Correct the GRPO objective before running it — the published form has three independently identified defects
 

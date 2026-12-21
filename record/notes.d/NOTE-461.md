@@ -10,7 +10,7 @@ date: '2026-12-10'
 summary: >-
   Skimmed for one question. LLaVA-1.5-HD, added in the paper's v2, splits an image into crops at the encoder's resolution, encodes each separately and appends a downsampled whole image, which added 0.9 GQA, 71 MME and 3.2 MM-Vet over crops alone on a 7B model; v1 has no HD variant.
 ---
-<!-- inactive-ok-file: LIT-898, SOTA-566 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations LIT-898, SOTA-566 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-461: Improved Baselines with Visual Instruction Tuning
 

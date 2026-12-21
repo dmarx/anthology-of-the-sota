@@ -15,7 +15,7 @@ summary: >-
   the configurations confound the trade by also halving the MLP; the other
   half do not, and those are the result.
 ---
-<!-- inactive-ok-file: SOTA-190 THEORY-041 — both Proposed, and this
+<!-- pattern-ok-file: retired-citations SOTA-190, THEORY-041 — both Proposed, and this
      reading's Bearing section is about what each of them does and does not
      settle. Naming them is the subject, not a reliance. -->
 

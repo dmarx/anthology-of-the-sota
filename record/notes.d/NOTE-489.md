@@ -16,7 +16,7 @@ summary: >-
   protocol, loses at 7B and at 70B, 20%. One timing: 1.19× throughput for 9
   of 32 layers. Single runs. Read in full at arXiv v3, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-190, SOTA-403, SOTA-411, SOTA-563, THEORY-096 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-190, SOTA-403, SOTA-411, SOTA-563, THEORY-096 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-489: ShortGPT: Layers in Large Language Models are More Redundant Than You Expect
 

@@ -37,7 +37,7 @@ summary: >-
   **0.03** points.
 ---
 
-<!-- inactive-ok-file: SOTA-256 SOTA-304 — both Proposed, and
+<!-- pattern-ok-file: retired-citations SOTA-256, SOTA-304 — both Proposed, and
      both named to say what this practice is NOT — the two
      nearest documents in the corpus, distinguished rather than relied on. -->
 

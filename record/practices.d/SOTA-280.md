@@ -29,7 +29,7 @@ summary: >-
 compared_against:
 - SOTA-528
 ---
-<!-- inactive-ok-file: SOTA-487, SOTA-528 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-487, SOTA-528 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-280: Sample several reasoning paths and take the majority answer rather than decoding one greedily
 

@@ -39,7 +39,7 @@ summary: >-
 explained_by:
 - THEORY-032
 ---
-<!-- inactive-ok-file: SOTA-595 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-595 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-165: Precondition the gradient with matrices rather than entrywise scaling
 

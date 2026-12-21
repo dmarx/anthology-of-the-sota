@@ -33,8 +33,8 @@ summary: >-
 ---
 
 # SOTA-259: Hold Adam's second-moment half-life fixed in tokens when the batch size changes, not beta_2
-<!-- inactive-ok-file: SOTA-260 — Proposed, and filed in this same contribution as the practice this one is the safety condition for -->
-<!-- inactive-ok-file: SOTA-261 — Proposed, and filed in this same contribution as the same move on a different hyperparameter -->
+<!-- pattern-ok-file: retired-citations SOTA-260 — Proposed, and filed in this same contribution as the practice this one is the safety condition for -->
+<!-- pattern-ok-file: retired-citations SOTA-261 — Proposed, and filed in this same contribution as the same move on a different hyperparameter -->
 
 ## Source
 

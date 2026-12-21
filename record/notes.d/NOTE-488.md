@@ -17,7 +17,7 @@ summary: >-
   18 greedy steps in an integration without CUDA graphs. Read in full,
   appendix included.
 ---
-<!-- inactive-ok-file: SOTA-157, SOTA-229, SOTA-328 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-157, SOTA-229, SOTA-328 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-488: Accepted Prefixes Are Not All You Need: A Negative Result on PEFT-Based Block-Diffusion Drafting
 

@@ -15,7 +15,7 @@ summary: >-
   remaining appendix tables were skimmed.
 ---
 
-<!-- inactive-ok-file: SOTA-327 — Proposed, filed in this same contribution from this paper; new, not retired, and cited as the practice this document sources -->
+<!-- pattern-ok-file: retired-citations SOTA-327 — Proposed, filed in this same contribution from this paper; new, not retired, and cited as the practice this document sources -->
 
 # NOTE-291: Matryoshka Representation Learning
 

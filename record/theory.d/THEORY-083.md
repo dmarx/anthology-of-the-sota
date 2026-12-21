@@ -23,7 +23,7 @@ summary: >-
   (2019), LIT-840, proved the same bound independently.
 ---
 
-<!-- inactive-ok-file: SOTA-452 — Proposed, named as where the encodings that leave this account are recommended -->
+<!-- pattern-ok-file: retired-citations SOTA-452 — Proposed, named as where the encodings that leave this account are recommended -->
 
 # THEORY-083: A message-passing GNN can distinguish no more graphs than the 1-WL test, and reaches that limit only if its neighbor aggregation is injective on multisets, as a sum followed by an MLP is and a mean or max is not
 

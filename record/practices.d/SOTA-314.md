@@ -46,7 +46,7 @@ explained_by:
 - THEORY-059
 ---
 
-<!-- inactive-ok-file: THEORY-059 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations THEORY-059 — Proposed, filed in this same
      contribution. This practice declares `explained_by:` on it, so the
      citation is the relation itself, and the sentence citing it says the
      spectral premise is what remains unsettled. -->

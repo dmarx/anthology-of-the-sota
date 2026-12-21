@@ -55,7 +55,7 @@ summary: >-
   alternative. One measurement, single runs: shrink the tree as load grows,
   and find the crossover in your own engine.
 ---
-<!-- inactive-ok-file: SOTA-525, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-525, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-585: Shrink the draft tree as batch size or concurrency grows, and measure where a larger tree stops paying in the engine you serve with
 

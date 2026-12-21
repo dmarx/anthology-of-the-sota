@@ -45,6 +45,6 @@ This practice was correctly sourced all along, which is the reason worth
 recording: [LIT-015](../literature.d/LIT-015.md) carried the wrong author and the wrong takeaways until this
 contribution, but the paper the identifier names really does argue this, and
 SOTA-020 really does follow from it. The two practices beside it in the
-<!-- inactive-ok-block: SOTA-021, SOTA-022 — the two retired beside this one; naming them is the point of the paragraph -->
+<!-- pattern-ok-block: retired-citations SOTA-021, SOTA-022 — the two retired beside this one; naming them is the point of the paragraph -->
 cluster did not fare as well — [SOTA-021](SOTA-021.md) turns on a mechanism belonging to a
 different paper, and [SOTA-022](SOTA-022.md) duplicates [SOTA-004](SOTA-004.md).

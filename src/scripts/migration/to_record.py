@@ -338,7 +338,7 @@ def write_lit(paper: dict, code: str, tags: list[str], status: str,
         body += ["## Standing in the anthology", ""]
         # A supersession pointer cites a document that is, by construction,
         # not in force — and sometimes one that is itself retired, which is
-        # inactive-ok: LIT-031, LIT-041 — named because they are the case
+        # pattern-ok: retired-citations LIT-031, LIT-041 — named because they are the case
         # the LIT-031 → LIT-041 chain ADR-004 describes. That citation is the
         # whole content of the section, so it is vouched for here rather than
         # left on the report for someone to rediscover.

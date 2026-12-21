@@ -73,4 +73,4 @@ quality keeps rising with the number of seeds ranked by ipTM.
   confident prediction can still be wrong
 - **The head inherits the model's blind spots.** AF3's hallucinated
   regions are low-confidence, but not recognizably disordered
-<!-- inactive-ok-file: SOTA-354 — Proposed, filed alongside as a use of this practice -->
+<!-- pattern-ok-file: retired-citations SOTA-354 — Proposed, filed alongside as a use of this practice -->

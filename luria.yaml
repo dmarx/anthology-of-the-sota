@@ -7,7 +7,7 @@
 # decisions that were still Proposed. Since 2026-09-23 the only one left is
 # ADR-045, acknowledged block-wise where it is cited (LU-#278).
 #
-# inactive-ok-file: ADR-020, ADR-027, ADR-029 — Superseded, and named here AS history, in prose that says so: "ADR-027 added `analysis-and-evaluation`; ADR-026 then added ... superseding ADR-020", and the cut DP-005 made in ADR-029 that ADR-030 refined.
+# pattern-ok-file: retired-citations, ADR-027, ADR-029 — Superseded, and named here AS history, in prose that says so: "ADR-027 added `analysis-and-evaluation`; ADR-026 then added ... superseding ADR-020", and the cut DP-005 made in ADR-029 that ADR-030 refined.
 #
 # Scoped to the file rather than left per-site because every citation here is
 # the same kind of claim, and because the alternative is a directive per
@@ -49,7 +49,7 @@ vocabularies:
   #            "outside the topics", and two protein and RNA papers had been
   #            filed under the nearest wrong word; the axis follows the
   #            content, not the reverse
-  # inactive-ok-block: ADR-045 — Proposed, and it is the decision that added
+  # pattern-ok-block: retired-citations ADR-045 — Proposed, and it is the decision that added
   # the word; its status waits on a second case, not on the topic
   #   ADR-045  signal-structure (v3) -- a finding about language measured
   #            on people had been filed under the closest word and said so;
@@ -116,7 +116,7 @@ vocabularies:
       systems-optimization:
         label: Systems optimization
         blurb: hardware utilization, kernels, compilation, memory access patterns — how an operation is executed, not how many bits it is executed in
-      # inactive-ok-block: SOTA-160 SOTA-234 — Proposed, and named as the evidence for
+      # pattern-ok-block: retired-citations SOTA-160, SOTA-234 — Proposed, and named as the evidence for
       # one word rather than two, not cited as recommendations
       # Added by ADR-050. `systems-optimization` carried "numerical precision"
       # and `inference-optimization` carried "quantization", so the subject had
@@ -560,7 +560,6 @@ schemes:
   SOTA:
     dir: record/practices.d
     output: docs/practices
-    active: Active
     render: index
     allocate: merge
     # `source:` holds a LIST of LIT codes, and the relationship is declared
@@ -808,6 +807,16 @@ schemes:
       # written by `luria upgrade statuses`.
       status:
         vocabulary: sota-statuses
+        groups:
+          undecided:
+            tags:
+            - Proposed
+            - Deferred
+            blurb: not yet decided — what the pending report selects
+          citable:
+            tags:
+            - Active
+            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
       tags:
         vocabulary: topics
         many: true
@@ -827,7 +836,6 @@ schemes:
         # unnoticed because nothing read it — `tiny-models` was never added
         # (ADR-049).
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   # ── The explanation: one document per claim about why something works ────
   # A practice is an instruction; a theory is a finding. They were one scheme
@@ -844,7 +852,6 @@ schemes:
   THEORY:
     dir: record/theory.d
     output: docs/theory
-    active: Active
     render: index
     allocate: merge
     references:
@@ -970,6 +977,16 @@ schemes:
           - Deferred
       status:
         vocabulary: theory-statuses
+        groups:
+          undecided:
+            tags:
+            - Proposed
+            - Deferred
+            blurb: not yet decided — what the pending report selects
+          citable:
+            tags:
+            - Active
+            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
       primary_topic:
         derive: '{tags[0]}'
       # Read from the paper, like everywhere else (#119, LU-ADR-088). An
@@ -993,13 +1010,11 @@ schemes:
         # vocabulary at all and is not covered — see the decision.
         closed: true
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   # ── The evidence: one note per paper ─────────────────────────────────────
   LIT:
     dir: record/literature.d
     output: docs/literature
-    active: Active
     render: index
     allocate: merge
     # The identifier this anthology gave up, given back as a second spelling.
@@ -1031,7 +1046,7 @@ schemes:
         - url
         require: at-least-one
         # And no two notes may name the SAME source (LU-ADR-111, LU-#165).
-        # inactive-ok-block: LIT-006, LIT-029, LIT-090, LIT-105 — all four are Rejected, and that is exactly why they are named: this comment is the account of the duplicates the check exists for, so citing the live half instead would name the wrong documents.
+        # pattern-ok-block: retired-citations LIT-006, LIT-029, LIT-090, LIT-105 — all four are Rejected, and that is exactly why they are named: this comment is the account of the duplicates the check exists for, so citing the live half instead would name the wrong documents.
         # The record found this out three times the expensive way. LIT-006,
         # LIT-029 and LIT-105 each stop, in their own bodies, to say that two
         # documents could name one paper with the lint clean throughout —
@@ -1151,6 +1166,16 @@ schemes:
         derive: '{tags[0]}'
       status:
         vocabulary: lit-statuses
+        groups:
+          undecided:
+            tags:
+            - Proposed
+            - Deferred
+            blurb: not yet decided — what the pending report selects
+          citable:
+            tags:
+            - Active
+            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
       tags:
         vocabulary: topics
         many: true
@@ -1170,7 +1195,6 @@ schemes:
         # unnoticed because nothing read it — `tiny-models` was never added
         # (ADR-049).
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   # ── The reading: one document per paper someone actually opened ──────────
   # A LIT note says what a paper's STANDING is here. It never said what the
@@ -1189,7 +1213,7 @@ schemes:
     # force: citing one is acknowledged at the site, which is where the citing
     # document says which of its sections it rests on. A practice may source
     # a skimmed paper for what the skim read (ADR-071, amending ADR-025).
-    active: Read
+    # In force means the `citable` status group below, which holds `Read` alone.
     render: index
     allocate: merge
     # Every NOTE is `Read`, and that is the decision rather than an oversight
@@ -1233,6 +1257,11 @@ schemes:
       status:
         vocabulary: note-statuses
       # A reading is about one paper, so its date is that paper's (#119).
+        groups:
+          citable:
+            tags:
+            - Read
+            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
       published:
         derive: '{published}'
         from: paper
@@ -1261,25 +1290,32 @@ schemes:
         from: paper
         many: true
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   # ── This project reasoning about itself ──────────────────────────────────
   ADR:
     dir: record/decisions.d
     output: docs/decisions
-    active: Active
     render: index
     allocate: merge
     fields:
       status:
         vocabulary: adr-statuses
+        groups:
+          undecided:
+            tags:
+            - Proposed
+            - Deferred
+            blurb: not yet decided — what the pending report selects
+          citable:
+            tags:
+            - Active
+            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
       tags:
         vocabulary: adr-tags
         many: true
         required: true
         closed: false
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
     references:
       superseded_by:
@@ -1300,7 +1336,6 @@ schemes:
   DP:
     dir: record/principles.d
     output: docs/design-principles.md
-    active: Active
     render: document
     allocate: merge
     # A principle that names AdamW is a claim about AdamW, not a principle. The
@@ -1309,13 +1344,22 @@ schemes:
     fields:
       status:
         vocabulary: adr-statuses
+        groups:
+          undecided:
+            tags:
+            - Proposed
+            - Deferred
+            blurb: not yet decided — what the pending report selects
+          citable:
+            tags:
+            - Active
+            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
       tags:
         vocabulary: dp-tags
         many: true
         required: true
         closed: false
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
     references:
       superseded_by:
@@ -1343,12 +1387,6 @@ remotes:
     name: arXiv
     uid: (\d{4})[.:](\d{4,5})(v\d+)?
     url: https://arxiv.org/abs/{1}.{2}
-    uris:
-      # Where to ask what this identifier actually is, and how to read the answer
-      # (LU-#166). `luria remotes --resolve` fetches it; `luria lint` compares the
-      # recorded title offline against what was recorded here.
-      title: https://export.arxiv.org/api/query?id_list={1}.{2}
-    title_re: <entry>.*?<title>(.*?)</title>
   # DOIs the same way (ADR-009). The delimiter moves out of the way of the
   # dots and slash a DOI carries: `DOI:10.1145/3600006.3613165`.
   DOI:
@@ -1420,6 +1458,20 @@ site:
 # `unresolved-codes`, which would have caught the attic pointing at papers
 # not in the corpus — are reported on every run and promoted to failures in
 # phase 4, once the backlog they surface has been worked through.
+# The identifier check (LU-ADR-164): does an `arxiv:` name the paper its
+# document claims? It moved out of core into the `luria-sources` extension in
+# luria 2.1.0, so it is named here to run at all; installing the package turns
+# nothing on. Where to ask what an identifier is, and how to read the answer
+# (LU-#166): `luria-sources resolve` fetches it into `remotes.lock.json`, and
+# `luria lint` compares the recorded title offline. `source-mismatch` below is
+# this extension's class.
+extensions:
+  sources:
+    titles:
+      ARXIV:
+        url: https://export.arxiv.org/api/query?id_list={1}.{2}
+        pattern: <entry>.*?<title>(.*?)</title>
+
 lint:
   # The enforcement dial (LU-ADR-035). Empty since the record was built, which
   # meant every check was advice. `source-mismatch` is not advice: it is the
@@ -1615,3 +1667,13 @@ views:
   briefs-index:
     template: .claude/briefs/parts/index.md.j2
     output: docs/briefs/README.md
+pending: undecided
+roles:
+  scanned:
+    scanned: true
+    blurb: every file the reference scan reads, as the built-in citation check did
+patterns:
+  retired-citations:
+    match: (w:scanned)-[:CITES]->(r:SOTA|THEORY|LIT|NOTE|ADR|DP WHERE NOT r.status IN citable)
+    report: true
+    blurb: a citation of a document whose status is not `citable`, from any scanned file — the built-in check, as it was

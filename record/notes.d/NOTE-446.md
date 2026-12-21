@@ -18,7 +18,7 @@ summary: >-
   full at arXiv v3, appendices included.
 ---
 
-<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-294, SOTA-326, SOTA-417, SOTA-418, SOTA-421, THEORY-090, THEORY-108 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-125, SOTA-293, SOTA-294, SOTA-326, SOTA-417, SOTA-418, SOTA-421, THEORY-090, THEORY-108 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-446: Compute Optimal Tokenization
 
 Read in full from the arXiv v3 PDF (20 November 2026, the TMLR version)

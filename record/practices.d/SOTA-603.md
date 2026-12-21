@@ -56,7 +56,7 @@ summary: >-
   Pythia-70M, where integrated gradients did better. A method, not compared
   with another; the check is one scatter plot on 30 inputs.
 ---
-<!-- inactive-ok-file: SOTA-548, SOTA-560, SOTA-562 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-548, SOTA-560, SOTA-562 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-603: Find a circuit by patching backwards from the output along paths into chosen receivers, and check any linear approximation of the patching against exact patching
 

@@ -31,7 +31,7 @@ summary: >-
   query-key contributes little.
 ---
 
-<!-- inactive-ok-file: THEORY-032, THEORY-024, THEORY-033, THEORY-081 — all Proposed.
+<!-- pattern-ok-file: retired-citations THEORY-032, THEORY-024, THEORY-033, THEORY-081 — all Proposed.
      The first three are named as the record's existing accounts of spectral
      updates, to say how this one differs from each; nothing here rests on any
      being settled, and THEORY-032's being open is what the comparison is

@@ -40,7 +40,7 @@ summary: >-
   is buying somewhere to hide the exchange.
 ---
 
-<!-- inactive-ok-file: SOTA-155, SOTA-216 — both Proposed, and named as the
+<!-- pattern-ok-file: retired-citations SOTA-155, SOTA-216 — both Proposed, and named as the
      two practices in the same family that trade accuracy for bandwidth,
      which this one is claimed not to do. A contrast, not support. -->
 

@@ -46,11 +46,11 @@ summary: >-
   direction.
 ---
 
-<!-- inactive-ok-file: THEORY-055 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations THEORY-055 — Proposed, filed in this same
      contribution and declared as this practice's `explained_by:`; the
      citation is the relation -->
 
-<!-- inactive-ok-file: SOTA-298 — Proposed, cited in Related to say what this
+<!-- pattern-ok-file: retired-citations SOTA-298 — Proposed, cited in Related to say what this
      practice is NOT evidence for and to state that neither supports the
      other. A comparison between two open claims does not wait on either -->
 

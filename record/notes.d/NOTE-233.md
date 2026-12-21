@@ -14,10 +14,10 @@ summary: >-
   language — established by holding the architecture and shrinking the corpus.
 ---
 
-<!-- inactive-ok-file: SOTA-124 — Proposed, named as an adjacent move in the
+<!-- pattern-ok-file: retired-citations SOTA-124 — Proposed, named as an adjacent move in the
      Connections list, not relied on -->
 
-<!-- inactive-ok-file: SOTA-125 — Proposed, and cited to record that this
+<!-- pattern-ok-file: retired-citations SOTA-125 — Proposed, and cited to record that this
      reading does not satisfy its promotion condition and why; the citation
      asserts a non-match, which its status cannot undermine -->
 

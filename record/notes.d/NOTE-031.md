@@ -19,7 +19,7 @@ summary: >-
 
 # NOTE-031: Data Selection for Language Models via Importance Resampling
 
-<!-- inactive-ok-file: SOTA-242, SOTA-241 — the practices this
+<!-- pattern-ok-file: retired-citations SOTA-242, SOTA-241 — the practices this
      reading's R2 and R1 became. Cited from the
      Bearing section to say where each recommendation went; Proposed is the ruling, not
      an oversight. -->
@@ -100,7 +100,7 @@ the same space.
 
 ## Connections
 
-<!-- inactive-ok-block: SOTA-166 — Proposed, named as the record's adjacent data practice rather than relied on -->
+<!-- pattern-ok-block: retired-citations SOTA-166 — Proposed, named as the record's adjacent data practice rather than relied on -->
 Directly adjacent to `SOTA-166` (set the pretraining data proportions by fitting
 a mixing law on small runs, not by argument). Both replace argument with
 measurement; they differ in cost, and that is the interesting comparison. A
@@ -130,7 +130,7 @@ The paragraphs below are this reading's original assessment, kept as written;
 what changed is the ruling, not the reading.
 
 The reading puts a cheaper instrument next to one the record already carries.
-<!-- inactive-ok-block: SOTA-166 — Proposed, named as the record's adjacent data practice rather than relied on -->
+<!-- pattern-ok-block: retired-citations SOTA-166 — Proposed, named as the record's adjacent data practice rather than relied on -->
 `SOTA-166` says to fit a mixing law on small runs rather than arguing about
 proportions — right, and it costs a set of training runs. **C2 says a hashed
 n-gram KL reduction predicts downstream performance well enough to rank

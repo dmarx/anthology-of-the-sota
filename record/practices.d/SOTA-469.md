@@ -55,7 +55,7 @@ extended_by:
 - SOTA-606
 ---
 
-<!-- inactive-ok-file: SOTA-293, SOTA-488, SOTA-571, SOTA-575, SOTA-606 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-293, SOTA-488, SOTA-571, SOTA-575, SOTA-606 — Proposed; cited as related work, its status noted where it bears -->
 # SOTA-469: Tie the output projection to the input embedding in a small language model
 
 ## Source

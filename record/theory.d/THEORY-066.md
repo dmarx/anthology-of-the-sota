@@ -32,11 +32,11 @@ summary: >-
   proportion to their Lipschitz constant. **Layer normalization cannot help at
   all**, because it is a right multiplication.
 ---
-<!-- inactive-ok-file: SOTA-010 — Superseded, named only as the code whose
+<!-- pattern-ok-file: retired-citations SOTA-010 — Superseded, named only as the code whose
      claim moved to THEORY-011 when it was retired as a practice; the sentence
      citing it is about that move, not about taking its advice. -->
 
-<!-- inactive-ok-file: THEORY-064 — Proposed, named under "what it does not
+<!-- pattern-ok-file: retired-citations THEORY-064 — Proposed, named under "what it does not
      say" to record a tension neither source frames as one. The use requires
      it to be unsettled. -->
 

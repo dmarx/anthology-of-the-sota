@@ -50,7 +50,7 @@ summary: >-
   is enough.
 ---
 
-<!-- inactive-ok-file: SOTA-444, SOTA-392 — Proposed, and declared in `explains:`; this account underwrites the coupling practice and says why reflow helps a one-step student. Explaining a practice not yet in force is the normal case. -->
+<!-- pattern-ok-file: retired-citations SOTA-444, SOTA-392 — Proposed, and declared in `explains:`; this account underwrites the coupling practice and says why reflow helps a one-step student. Explaining a practice not yet in force is the normal case. -->
 
 # THEORY-123: A flow's sampling ODE curves because the noise-data pairs it was trained on cross and the learned velocity averages them, so a coupling whose straight paths do not cross gives a straight flow
 

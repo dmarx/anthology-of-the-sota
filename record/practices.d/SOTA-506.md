@@ -51,7 +51,7 @@ summary: >-
   from sources that had seen up to 2.4T ([LIT-765](../literature.d/LIT-765.md)). Say which question the number
   answers.
 ---
-<!-- inactive-ok-file: SOTA-209, SOTA-438, SOTA-592 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-209, SOTA-438, SOTA-592 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-506: When quoting a training saving from starting at a pretrained checkpoint, charge the checkpoint's own pretraining, or say the saving is only for reusing a checkpoint that already exists
 

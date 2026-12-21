@@ -40,7 +40,7 @@ summary: >-
   between a plan that looks good and one that survives execution.
 ---
 
-<!-- inactive-ok-file: THEORY-053 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations THEORY-053 — Proposed, filed in this same
      contribution, and the sentence citing it says so and says the practice
      does not rest on it: the empirical failure of the other ordering is
      direct, the proofs are the account of why -->

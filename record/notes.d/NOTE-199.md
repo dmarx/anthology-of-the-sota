@@ -32,7 +32,7 @@ summary: >-
 ---
 
 # NOTE-199: How do language models learn facts?
-<!-- inactive-ok-file: SOTA-130 — Proposed, and named among the task-stage curricula this reading distinguishes itself from -->
+<!-- pattern-ok-file: retired-citations SOTA-130 — Proposed, and named among the task-stage curricula this reading distinguishes itself from -->
 
 ## Contribution
 

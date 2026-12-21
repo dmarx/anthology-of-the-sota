@@ -1,6 +1,6 @@
 ---
 number: 70
-# inactive-ok: LIT-092 — Rejected, and this document is the reading that says why the paper is in the attic and what survives it
+# pattern-ok: retired-citations LIT-092 — Rejected, and this document is the reading that says why the paper is in the attic and what survives it
 paper: LIT-092
 status: Read
 formerly:
@@ -93,7 +93,7 @@ A, is the same genre from the other direction: there a proof was *wrong*, here a
 whole class of proofs is *insufficient*. Both are cases of a formal result not
 settling the empirical question, and both are worth carrying for that.
 
-<!-- inactive-ok-block: LIT-057, LIT-044 — Rejected, and named as a paper this one argues with; each has its own reading saying why it is in the attic -->
+<!-- pattern-ok-block: retired-citations LIT-057, LIT-044 — Rejected, and named as a paper this one argues with; each has its own reading saying why it is in the attic -->
 `LIT-057` and `LIT-044`, read in the same batch, are exactly the kind of work
 this paper's argument bears on — both reason about augmentation design and the
 contrastive objective, and this says that reasoning cannot by itself predict the

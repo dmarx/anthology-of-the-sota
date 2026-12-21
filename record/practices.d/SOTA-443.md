@@ -50,7 +50,7 @@ explained_by:
 - THEORY-118
 ---
 
-<!-- inactive-ok-file: THEORY-118 — Proposed, and the account declared in `explained_by:`; cited in Conditions for the gradient-shape relation it states, not as a settled result -->
+<!-- pattern-ok-file: retired-citations THEORY-118 — Proposed, and the account declared in `explained_by:`; cited in Conditions for the gradient-shape relation it states, not as a settled result -->
 
 # SOTA-443: Down-weight large residuals in consistency and MeanFlow training: use a Pseudo-Huber loss or an adaptive inverse-error weight, not plain squared L2
 

@@ -46,7 +46,7 @@ summary: >-
   permits.
 ---
 
-<!-- inactive-ok-file: SOTA-190, SOTA-497, SOTA-570 — Proposed, named as the claim this practice's
+<!-- pattern-ok-file: retired-citations SOTA-190, SOTA-497, SOTA-570 — Proposed, named as the claim this practice's
      source bounds at small budget without refuting -->
 
 # SOTA-419: Under a fixed compute budget, change the architecture only where it cuts step time at constant parameter count

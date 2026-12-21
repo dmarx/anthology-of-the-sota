@@ -14,7 +14,7 @@ summary: >-
   (about 2.824 to 2.932, read from Figure 1), staying below AdamW's about
   2.943 throughout; SOAP's worsens much more slowly (about 2.820 to 2.869).
 ---
-<!-- inactive-ok-file: SOTA-168, SOTA-595 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-168, SOTA-595 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-490: SOAP: Improving and Stabilizing Shampoo using Adam
 

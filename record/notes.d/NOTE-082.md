@@ -111,7 +111,7 @@ disqualifying rather than merely unfortunate. Lineage is on the LIT.
 
 ## Recommendations
 
-<!-- inactive-ok-block: SOTA-213 — Proposed, filed from this reading in this same change -->
+<!-- pattern-ok-block: retired-citations SOTA-213 — Proposed, filed from this reading in this same change -->
 - **R1** — Control the drift that accumulates after the target task
   converges. *Topic:* post-training. *Strength:* strong on this paper's own
   data. **This reading first drew the recommendation as "stop when the target
@@ -145,7 +145,7 @@ most coordinates move a little, few matter. The horizons differ too, and that
 is probably the substance: [LIT-230](../literature.d/LIT-230.md) evaluates at a single-task horizon and
 finds no broad forgetting, while this trains 2.5× past convergence.
 
-<!-- inactive-ok-block: THEORY-006 — Proposed, named as the account whose
+<!-- pattern-ok-block: retired-citations THEORY-006 — Proposed, named as the account whose
      scale boundary this paper's models sit under -->
 **Its models are at 1.5B and below**, which now makes three papers in this
 line whose negative results sit at or under [THEORY-006](../theory.d/THEORY-006.md)'s boundary, with no

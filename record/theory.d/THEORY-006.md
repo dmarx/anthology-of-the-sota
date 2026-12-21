@@ -94,7 +94,7 @@ untrained initialization, the property is absent and the methods that depend
 on it should fail. That prediction is testable and the paper tests one side
 of it.
 
-<!-- inactive-ok-block: SOTA-212 — Proposed, filed from the same paper
+<!-- pattern-ok-block: retired-citations SOTA-212 — Proposed, filed from the same paper
      in this same change; this paragraph is about how far the two should be
      held together, which is what the citation is for -->
 For [SOTA-212](../practices.d/SOTA-212.md) the relation is tighter, because the practice is the
@@ -197,7 +197,7 @@ in the same sentence it reaches for this account, on the ground that larger
 models contain more effective sparse structures. That is a real convergence
 and it does not change the paragraph below.
 
-<!-- inactive-ok-block: THEORY-002 — Proposed, and this paragraph exists to
+<!-- pattern-ok-block: retired-citations THEORY-002 — Proposed, and this paragraph exists to
      refuse a link between the two accounts; naming it is the point -->
 **It does not reach the lottery-ticket line, in either direction.**
 [THEORY-002](THEORY-002.md) is about random initialization, where good subnetworks are rare.

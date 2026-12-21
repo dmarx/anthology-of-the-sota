@@ -32,7 +32,7 @@ summary: >-
 ---
 
 # THEORY-028: The plateau before factual recall is the formation of the attention circuit that recall needs
-<!-- inactive-ok-file: SOTA-267 — Proposed, and filed in this same contribution as the practice this explains; also named in `explains:` -->
+<!-- pattern-ok-file: retired-citations SOTA-267 — Proposed, and filed in this same contribution as the practice this explains; also named in `explains:` -->
 
 ## Source
 

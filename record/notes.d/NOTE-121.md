@@ -90,7 +90,7 @@ acceleration are distinct regimes.
 - Goldt et al. 2020 — hidden manifold model ([LIT-340](../literature.d/LIT-340.md)) — Modern
   extension of this framework to ReLU activations and structured (manifold)
   data; directly applicable to our experiments.
-<!-- inactive-ok: LIT-364 — Deferred; the reading filed under that id was not of that paper -->
+<!-- pattern-ok: retired-citations LIT-364 — Deferred; the reading filed under that id was not of that paper -->
 - Refinetti et al. 2021 ([LIT-364](../literature.d/LIT-364.md)) — Applies same ODE methods to
   classification and the interpolation threshold.
 

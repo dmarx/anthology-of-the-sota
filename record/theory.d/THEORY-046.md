@@ -21,7 +21,7 @@ summary: >-
   discrete diffusion. So it is one. Masked diffusion has no such preimage.
 ---
 
-<!-- inactive-ok-file: SOTA-289 — Proposed, and the practice this account
+<!-- pattern-ok-file: retired-citations SOTA-289 — Proposed, and the practice this account
      explains; the document's own point is that a sound explanation does not
      promote the practice, so its unsettled status is what is being said -->
 

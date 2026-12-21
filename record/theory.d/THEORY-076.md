@@ -25,7 +25,7 @@ extended_by:
 - THEORY-037
 ---
 
-<!-- inactive-ok-file: THEORY-024 — Proposed, named as the rival frame this account does not depend on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-024 — Proposed, named as the rival frame this account does not depend on, not leaned on -->
 
 # THEORY-076: Under the standard parametrization a learning rate that stays stable as width grows leaves the network training as a kernel, and µP is the parametrization that escapes this by updating every layer maximally
 

@@ -32,7 +32,7 @@ summary: >-
   named-entity tokens only. The authors call it their hypothesis.
 ---
 
-<!-- inactive-ok-file: SOTA-326, SOTA-471 — Proposed, the two practices this account would explain -->
+<!-- pattern-ok-file: retired-citations SOTA-326, SOTA-471 — Proposed, the two practices this account would explain -->
 
 # THEORY-136: N-gram memory works by taking over the early layers' assembly of multi-token patterns, which frees depth the way adding layers would
 

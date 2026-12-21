@@ -147,7 +147,7 @@ method it argues is insufficient.
 
 ## Bearing on the record
 
-<!-- inactive-ok-block: SOTA-010 — Superseded, and
+<!-- pattern-ok-block: retired-citations SOTA-010 — Superseded, and
      this paragraph records that one of the three moved scheme -->
 **All three claims sourced to this note are confirmed.** One of them was a
 practice until [ADR-034](../decisions.d/ADR-034.md) moved it to the theory scheme, which is why the
@@ -168,7 +168,7 @@ is **`|λ_min/λ_max|`** — smallest over largest, and its interest is that
 conditioning. Stated the other way up it reads like a condition number, which
 is a different diagnostic.
 
-<!-- inactive-ok-block: SOTA-021 — Rejected; named as the contrast that explains why SOTA-011 survived and it did not -->
+<!-- pattern-ok-block: retired-citations SOTA-021 — Rejected; named as the contrast that explains why SOTA-011 survived and it did not -->
 `SOTA-011` also gains the reason it is affordable: **Lanczos over
 Hessian-vector products**, no explicit Hessian. The record kept this practice
 while retiring `SOTA-021` on the grounds that the eigenvalue ratio is at

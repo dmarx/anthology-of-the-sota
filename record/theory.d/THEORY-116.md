@@ -37,7 +37,7 @@ summary: >-
   networks — not to ReLU networks.
 ---
 
-<!-- inactive-ok-file: THEORY-072, THEORY-041, THEORY-045 — Proposed; named to say how this account bears on them, not cited as support -->
+<!-- pattern-ok-file: retired-citations THEORY-072, THEORY-041, THEORY-045 — Proposed; named to say how this account bears on them, not cited as support -->
 
 # THEORY-116: Gradient descent on a factorized model is biased toward low rank, not small norm: there are problems where it sends every norm to infinity to lower the rank
 

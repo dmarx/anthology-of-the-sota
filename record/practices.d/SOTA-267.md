@@ -65,7 +65,7 @@ explained_by:
 ---
 
 # SOTA-267: Warm up on a subset of the entities before training on all of them, rather than holding one distribution fixed throughout
-<!-- inactive-ok-file: SOTA-130 — Proposed, and named as one of the task-stage curricula this is not -->
+<!-- pattern-ok-file: retired-citations SOTA-130 — Proposed, and named as one of the task-stage curricula this is not -->
 
 ## Source
 

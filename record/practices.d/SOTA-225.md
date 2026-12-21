@@ -31,7 +31,7 @@ extended_by:
 - SOTA-226
 ---
 
-<!-- inactive-ok-file: SOTA-223, SOTA-222 — both Proposed, and
+<!-- pattern-ok-file: retired-citations SOTA-223, SOTA-222 — both Proposed, and
      both named as open questions this practice leaves to other documents:
      which topology to use, and whether the overlap it assumes is filed
      elsewhere. Neither is support. -->

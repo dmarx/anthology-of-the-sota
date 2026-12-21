@@ -57,7 +57,7 @@ summary: >-
   A post-training result reported at pass@1 alone cannot distinguish a model
   that learned something from one that stopped trying anything else.
 ---
-<!-- inactive-ok-file: SOTA-501, SOTA-528 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-501, SOTA-528 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-210: Report pass@k as well as pass@1 after post-training: reinforcement learning raises one and lowers the other
 

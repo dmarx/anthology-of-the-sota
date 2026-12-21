@@ -45,7 +45,7 @@ summary: >-
 extended_by:
 - SOTA-485
 ---
-<!-- inactive-ok-file: SOTA-485, SOTA-529 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-485, SOTA-529 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-604: For a high-dimensional sparse linear model trained online, give each coordinate its own step size from its accumulated squared gradients
 

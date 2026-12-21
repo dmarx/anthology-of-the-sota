@@ -38,7 +38,7 @@ summary: >-
 
 # SOTA-232: Convert an autoregressive model into a diffusion model by continual pretraining rather than training one from scratch
 
-<!-- inactive-ok-file: SOTA-157 — Proposed, and this practice's counterpart; naming it is how the record holds the choice -->
+<!-- pattern-ok-file: retired-citations SOTA-157 — Proposed, and this practice's counterpart; naming it is how the record holds the choice -->
 
 ## Source
 

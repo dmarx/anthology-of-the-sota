@@ -18,7 +18,7 @@ summary: >-
 
 # NOTE-288: The transition the posterior makes and the transition SGD makes are not the same transition
 
-<!-- inactive-ok-file: THEORY-070, THEORY-071, THEORY-072 — all Proposed, and named here as the three rival grokking mechanisms, every one of them a claim about a trajectory. That they are Proposed is the point being made when they are cited. -->
+<!-- pattern-ok-file: retired-citations THEORY-070, THEORY-071, THEORY-072 — all Proposed, and named here as the three rival grokking mechanisms, every one of them a claim about a trajectory. That they are Proposed is the point being made when they are cited. -->
 
 ## Contribution
 

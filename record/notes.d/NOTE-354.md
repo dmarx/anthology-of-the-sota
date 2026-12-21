@@ -11,7 +11,7 @@ summary: >-
   The paper presents a simulator of about 10k LLM-driven agents in a realistic urban, social and economic environment. It claims that the simulator's outcomes on polarization, inflammatory-message spread, UBI, hurricane mobility shocks and urban sustainability qualitatively match real-world empirical findings, which would make it usable as a testbed for social science.
 ---
 
-<!-- inactive-ok-file: LIT-697 — Deferred: this is the seeded skim of the paper, filed with it on 2026-09-25 -->
+<!-- pattern-ok-file: retired-citations LIT-697 — Deferred: this is the seeded skim of the paper, filed with it on 2026-09-25 -->
 
 # NOTE-354: AgentSociety
 

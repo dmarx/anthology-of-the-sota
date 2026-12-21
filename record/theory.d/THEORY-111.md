@@ -41,9 +41,9 @@ summary: >-
   interaction to the knob being swept, and there is no way to tell from the curve.
 ---
 
-<!-- inactive-ok-file: SOTA-415, SOTA-408 — Proposed, and named as the settings where this account's promote_when could be tested plus, for SOTA-415, a justification this account bears on. Neither is cited as support for the claim. -->
+<!-- pattern-ok-file: retired-citations SOTA-415, SOTA-408 — Proposed, and named as the settings where this account's promote_when could be tested plus, for SOTA-415, a justification this account bears on. Neither is cited as support for the claim. -->
 
-<!-- inactive-ok-file: SOTA-428, SOTA-432, LIT-720 — this account is Superseded as redundant: its claim is a SOTA-428 Conditions bullet. It cites SOTA-428 as its replacement and the other two retired documents of the same duplicate unit. -->
+<!-- pattern-ok-file: retired-citations SOTA-428, SOTA-432, LIT-720 — this account is Superseded as redundant: its claim is a SOTA-428 Conditions bullet. It cites SOTA-428 as its replacement and the other two retired documents of the same duplicate unit. -->
 
 # THEORY-111: A hyperparameter can look important because it is entangled with an averaging length you froze, so sensitivity attributed to one knob may belong to the pair
 

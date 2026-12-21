@@ -36,8 +36,8 @@ summary: >-
 
 # THEORY-074: A phase transition of the Bayesian posterior and a transition in the training trajectory are different events, and only the first is well defined
 
-<!-- inactive-ok-file: THEORY-070, THEORY-071, THEORY-072 — all Proposed, and named here as the three rival grokking mechanisms, every one of them a claim about a trajectory. That they are Proposed is the point being made when they are cited. -->
-<!-- inactive-ok-file: THEORY-073 — Proposed, filed in this same contribution as the stagewise account this one cautions; new, not retired. -->
+<!-- pattern-ok-file: retired-citations THEORY-070, THEORY-071, THEORY-072 — all Proposed, and named here as the three rival grokking mechanisms, every one of them a claim about a trajectory. That they are Proposed is the point being made when they are cited. -->
+<!-- pattern-ok-file: retired-citations THEORY-073 — Proposed, filed in this same contribution as the stagewise account this one cautions; new, not retired. -->
 
 ## Source
 

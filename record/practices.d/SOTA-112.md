@@ -82,7 +82,7 @@ all-pairs comparison that some tasks need — retrieval from a long context,
 precise copying — while the majority of layers pay the cheaper cost.
 
 This is the same shape as the hybrid attention/state-space designs elsewhere
-<!-- inactive-ok-block: SOTA-176 — Proposed, cited as the in-layer hybrid whose ratio is measured where this one's is not -->
+<!-- pattern-ok-block: retired-citations SOTA-176 — Proposed, cited as the in-layer hybrid whose ratio is measured where this one's is not -->
 in the record ([SOTA-132](SOTA-132.md)'s line, [SOTA-176](SOTA-176.md)'s in-layer version): the argument for
 mixing two mechanisms is not that either is better, it is that their failure
 modes are complementary and the ratio is a dial.

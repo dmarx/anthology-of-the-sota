@@ -39,7 +39,7 @@ explained_by:
 - THEORY-043
 ---
 
-<!-- inactive-ok-file: THEORY-043 — Proposed, and the account this practice
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed, and the account this practice
      declares as its explanation. Both are Proposed on the same single
      theoretical source, which is the state being recorded -->
 

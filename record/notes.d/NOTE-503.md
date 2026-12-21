@@ -10,7 +10,7 @@ date: '2026-12-10'
 summary: >-
   Skimmed for one question. Its closing recommendation is to report every available cost indicator and narrow efficiency claims to the setup measured; it does not ask for a timing, a batch size, the padding or one-time costs, so it is a broader rule than [SOTA-516](../practices.d/SOTA-516.md)'s.
 ---
-<!-- inactive-ok-file: LIT-940, SOTA-516 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations LIT-940, SOTA-516 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-503: The Efficiency Misnomer
 

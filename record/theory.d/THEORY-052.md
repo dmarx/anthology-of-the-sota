@@ -32,7 +32,7 @@ summary: >-
   their instances, which is the shape this account predicts.
 ---
 
-<!-- inactive-ok-file: SOTA-299 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations SOTA-299 — Proposed, filed in this same
      contribution; this theory declares `explains:` on it, so the citation is
      the relation itself and cannot wait on the practice being settled -->
 

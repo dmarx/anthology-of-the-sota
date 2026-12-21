@@ -102,4 +102,4 @@ hyperparameter rather than a principle.
 
 -
 
-<!-- inactive-ok-file: LIT-609 — Superseded as a duplicate of LIT-603; named where the record says so -->
+<!-- pattern-ok-file: retired-citations LIT-609 — Superseded as a duplicate of LIT-603; named where the record says so -->

@@ -41,7 +41,7 @@ summary: >-
   not quality.
 ---
 
-<!-- inactive-ok-file: SOTA-386 SOTA-390 — Proposed; named here as the neighbouring practice this one must be read against, not as support -->
+<!-- pattern-ok-file: retired-citations SOTA-386, SOTA-390 — Proposed; named here as the neighbouring practice this one must be read against, not as support -->
 
 # SOTA-393: Freeze the image model's spatial layers when adding time if checkpoint compatibility matters; do not expect a quality gain from it
 

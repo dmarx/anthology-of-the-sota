@@ -276,7 +276,7 @@ the sparse stage (943.7B tokens, k = 2,048, detached indexer) and say the
 anthology draws on the paper only for the attention, which this reading
 widens: §3–4 are on topics the LIT note does not carry.
 
-<!-- inactive-ok-block: SOTA-146 — Proposed, and named because this paper does not settle it -->
+<!-- pattern-ok-block: retired-citations SOTA-146 — Proposed, and named because this paper does not settle it -->
 [SOTA-145](../practices.d/SOTA-145.md) gains an adopter, not evidence: V3.2 keeps the group baseline.
 [SOTA-146](../practices.d/SOTA-146.md) names a frontier recipe that says which correction it runs as one
 way to settle it. This paper names its objective but none of the three

@@ -39,7 +39,7 @@ summary: >-
   rollout with a chunk that compresses to under 5% of its size, whatever
   the verifier says. No flag rate, ablation or effect is reported.
 ---
-<!-- inactive-ok-file: SOTA-549 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-549 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-543: In RL, zero the reward of any rollout containing a chunk of token IDs that compresses below about 0.05 of its size under windowed zlib
 

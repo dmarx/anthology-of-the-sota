@@ -48,7 +48,7 @@ summary: >-
   Deferred: that study is registered from its abstract, and ZAYA1-8B has no
   arm without the traces.
 ---
-<!-- inactive-ok-file: LIT-906, SOTA-483, SOTA-597 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations LIT-906, SOTA-483, SOTA-597 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-547: Mix long chain-of-thought traces into every pretraining phase, rising to most of the midtraining mix
 

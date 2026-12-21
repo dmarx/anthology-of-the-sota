@@ -44,7 +44,7 @@ summary: >-
   well (79.0). Multilingually, 11 of 23 dropped lost question answering.
   Single runs.
 ---
-<!-- inactive-ok-file: SOTA-510 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-510 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-509: To add pre-training capacity to an encoder that is discarded before fine-tuning, pre-train a few extra top layers and drop them
 

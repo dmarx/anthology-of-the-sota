@@ -36,7 +36,7 @@ summary: >-
   expressive gap is what makes hybrids better language models.
 ---
 
-<!-- inactive-ok-file: THEORY-126, SOTA-178 — Proposed, named as the
+<!-- pattern-ok-file: retired-citations THEORY-126, SOTA-178 — Proposed, named as the
      separate scaling account and the neighbouring practice, not relied on -->
 
 # THEORY-129: Interleaving attention with a negative-eigenvalue delta-rule recurrence expresses problems neither layer type can express alone, because state tracking and recall come from different layers and one alternation composes them

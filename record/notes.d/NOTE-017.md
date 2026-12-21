@@ -19,7 +19,7 @@ summary: >-
 ---
 
 # NOTE-017: Scaling Laws for Neural Language Models
-<!-- inactive-ok-file: SOTA-097 — Superseded since this reading was filed; the verdict here is about what Kaplan says, which is unchanged, and ADR-025 keeps a reading's findings distinct from the record's position -->
+<!-- pattern-ok-file: retired-citations SOTA-097 — Superseded since this reading was filed; the verdict here is about what Kaplan says, which is unchanged, and ADR-025 keeps a reading's findings distinct from the record's position -->
 
 ## Contribution
 
@@ -150,13 +150,13 @@ approximating by hand.
 **One confirmed, one inverted, one already corrected.**
 
 | practice | disposition |
-<!-- inactive-ok-block: SOTA-041 — Rejected in this same change; the table and the paragraphs below are the record of why -->
+<!-- pattern-ok-block: retired-citations SOTA-041 — Rejected in this same change; the table and the paragraphs below are the record of why -->
 |---|---|
 | [SOTA-040](../practices.d/SOTA-040.md) larger models are more sample efficient | confirmed — C3, and its body already flags the Chinchilla correction |
 | [SOTA-041](../practices.d/SOTA-041.md) lr tuning less important for larger models | **inverted** |
 | [SOTA-097](../practices.d/SOTA-097.md) optimal batch size scales as `C^(1/4)` | confirmed — Eq. 1.7, `α_C/α_B = 0.050/0.21 = 0.24`; re-sourced here from Chinchilla in [#113](https://github.com/dmarx/anthology-of-the-sota/issues/113) |
 
-<!-- inactive-ok-block: SOTA-041 — Rejected in this same change; this paragraph is the evidence -->
+<!-- pattern-ok-block: retired-citations SOTA-041 — Rejected in this same change; this paragraph is the evidence -->
 **`SOTA-041` states the opposite of its source.** Kaplan says *"larger models
 require a smaller learning rate to prevent divergence, while smaller models
 can tolerate a larger learning rate"*, and carries an explicit size-dependent

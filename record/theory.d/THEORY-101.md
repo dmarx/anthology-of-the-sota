@@ -22,7 +22,7 @@ summary: >-
   should move there — was tested and holds.
 ---
 
-<!-- inactive-ok-file: THEORY-100 — Proposed, named in a section whose whole point is that these
+<!-- pattern-ok-file: retired-citations THEORY-100 — Proposed, named in a section whose whole point is that these
      two accounts should NOT be read as corroborating each other: different
      modality, quantity, cause and remedy, and no comparison anyone ran
      (ADR-011). Its status is not load-bearing here. -->

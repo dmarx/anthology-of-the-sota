@@ -17,7 +17,7 @@ summary: >-
   diffusion LMs and did not help the one drafter trained for one step that
   could take more. Read in full at arXiv v1, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-504: Speculative Diffusion is a Tale of Two Tradeoffs
 

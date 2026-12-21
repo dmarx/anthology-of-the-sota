@@ -89,7 +89,7 @@ neither paper makes.
 
 ## Where it sits among the record's other answers to "the corpus is finite"
 
-<!-- inactive-ok-block: SOTA-124 — Proposed, named as one of the three
+<!-- pattern-ok-block: retired-citations SOTA-124 — Proposed, named as one of the three
      answers to the same underlying problem -->
 Three practices now answer that question from different directions, and none
 of their sources cites the others. [SOTA-124](SOTA-124.md) asks when high-quality data may

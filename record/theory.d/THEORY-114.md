@@ -33,8 +33,8 @@ summary: >-
   order (the DeepLIFT ablation does).
 ---
 
-<!-- inactive-ok-file: SOTA-430 — Proposed, and declared in `explains:`; this account underwrites one family in that practice's verdict table and says explicitly which rows it does not reach. An account explaining a not-yet-in-force practice is the normal case. -->
-<!-- inactive-ok-file: THEORY-113 — Proposed, and cited only to draw the boundary between the two accounts: they cover disjoint method families and neither rests on the other. -->
+<!-- pattern-ok-file: retired-citations SOTA-430 — Proposed, and declared in `explains:`; this account underwrites one family in that practice's verdict table and says explicitly which rows it does not reach. An account explaining a not-yet-in-force practice is the normal case. -->
+<!-- pattern-ok-file: retired-citations THEORY-113 — Proposed, and cited only to draw the boundary between the two accounts: they cover disjoint method families and neither rests on the other. -->
 
 # THEORY-114: A modified-backpropagation rule that keeps only non-negative relevance produces a matrix chain that converges to rank 1, so the later layers can only flip the map's sign
 

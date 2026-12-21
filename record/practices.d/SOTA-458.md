@@ -20,9 +20,9 @@ source:
 - LIT-859
 ---
 
-<!-- inactive-ok-file: LIT-859 — Deferred: filed in this contribution from its abstract; cited for what the abstract states, as the nearest established analogue -->
-<!-- inactive-ok-file: LIT-846 — Deferred; cited as related unread reading, not as support -->
-<!-- inactive-ok-file: LIT-847 — Deferred; cited as related unread reading, not as support -->
+<!-- pattern-ok-file: retired-citations LIT-859 — Deferred: filed in this contribution from its abstract; cited for what the abstract states, as the nearest established analogue -->
+<!-- pattern-ok-file: retired-citations LIT-846 — Deferred; cited as related unread reading, not as support -->
+<!-- pattern-ok-file: retired-citations LIT-847 — Deferred; cited as related unread reading, not as support -->
 
 # SOTA-458: When outcome labels are few and strongly clustered by batch, train and evaluate a text scorer on comparisons within a batch, not on per-item labels pooled across batches
 

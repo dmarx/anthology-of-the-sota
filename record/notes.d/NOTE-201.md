@@ -16,8 +16,8 @@ summary: >-
 ---
 
 # NOTE-201: Data Mixing Can Induce Phase Transitions in Knowledge Acquisition
-<!-- inactive-ok-file: THEORY-025 — Proposed, and the single-claimant case this reading bounds -->
-<!-- inactive-ok-file: SOTA-166 — Proposed, and one of the two practices this reading contests -->
+<!-- pattern-ok-file: retired-citations THEORY-025 — Proposed, and the single-claimant case this reading bounds -->
+<!-- pattern-ok-file: retired-citations SOTA-166 — Proposed, and one of the two practices this reading contests -->
 
 ## Contribution
 

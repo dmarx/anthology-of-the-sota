@@ -38,12 +38,12 @@ summary: >-
   weight's largest singular value can grow. ViT-B, ViT-L, GPT-S, Swin-S and
   Swin-B all train **without any warmup** and match or beat warmed-up AdamW.
 ---
-<!-- inactive-ok-file: THEORY-062 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations THEORY-062 — Proposed, filed in this same
      contribution; this practice declares `explained_by:` on it and the
      sentence citing it says the account is one group's correction of
      another's. -->
 
-<!-- inactive-ok-file: SOTA-319 — Proposed, named as one of three
+<!-- pattern-ok-file: retired-citations SOTA-319 — Proposed, named as one of three
      alternative remedies this paper does not compare against. -->
 
 # SOTA-320: Bound the learning rate by the ratio of the update's spectral norm to the weight's, and drop warmup

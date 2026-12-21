@@ -43,7 +43,7 @@ summary: >-
   "crucial". The one run, a 90M Delta Net at 29.4 test perplexity, changes
   training and evaluation together, so it does not test the instruction.
 ---
-<!-- inactive-ok-file: LIT-897, SOTA-490 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations LIT-897, SOTA-490 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-553: If a recurrent layer's state will be carried across segments at inference, carry it across segments in training too
 

@@ -32,7 +32,7 @@ summary: >-
   it is the explanation.
 ---
 
-<!-- inactive-ok-file: SOTA-286, SOTA-548, SOTA-556 — Proposed, cited as one of the two existing
+<!-- pattern-ok-file: retired-citations SOTA-286, SOTA-548, SOTA-556 — Proposed, cited as one of the two existing
      practices this one completes a set with. The citation is about what the
      three are severally about, which does not wait on any of them being
      settled -->

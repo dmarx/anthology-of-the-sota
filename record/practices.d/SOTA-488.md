@@ -46,7 +46,7 @@ summary: >-
   too. Alone, without the tie, it did little and was worse on text8. One
   model size, one λ, single runs, and no comparison with dropout.
 ---
-<!-- inactive-ok-file: SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-488: In a small tied-embedding language model trained without dropout, insert an L2-penalized square projection before the output embedding
 

@@ -4,7 +4,7 @@ status: Active
 title: 'Put the layer normalization inside the residual block, before the sublayer'
 version: 5
 history:
-# inactive-ok: LIT-029 — the retired duplicate, named as what this practice used to cite
+# pattern-ok: retired-citations LIT-029 — the retired duplicate, named as what this practice used to cite
 - version: 1
   date: '2026-08-24'
   note: >-
@@ -13,7 +13,7 @@ history:
     attributed RMSNorm to Xiong et al. The practice inherited that
     conflation: it recommended two independent choices and cited a paper
     that supports one of them.
-# inactive-ok: LIT-029 — the retired duplicate, named as what the split repointed away from
+# pattern-ok: retired-citations LIT-029 — the retired duplicate, named as what the split repointed away from
 - version: 2
   date: '2026-09-08'
   note: >-
@@ -95,7 +95,7 @@ explained_by:
 - THEORY-011
 - THEORY-096
 ---
-<!-- inactive-ok-file: THEORY-096 — Proposed, filed in this same contribution as the account under SOTA-032's cost. The practice declares explained_by on it, so the citation is the relation itself; the practice stands without the account and the account is the weaker of the two, which is why their statuses differ -->
+<!-- pattern-ok-file: retired-citations THEORY-096 — Proposed, filed in this same contribution as the account under SOTA-032's cost. The practice declares explained_by on it, so the citation is the relation itself; the practice stands without the account and the account is the weaker of the two, which is why their statuses differ -->
 
 # SOTA-032: Put the layer normalization inside the residual block, before the sublayer
 
@@ -105,7 +105,7 @@ Xiong et al. (2020), [LIT-114](../literature.d/LIT-114.md) — [ARXIV-2002.04745
 analysis. Nguyen and Salazar (2019), [LIT-651](../literature.d/LIT-651.md), the first systematic
 evaluation, four months earlier.
 
-<!-- inactive-ok-block: ADR-029 — Superseded by ADR-030, cited beside it
+<!-- pattern-ok-block: retired-citations ADR-029 — Superseded by ADR-030, cited beside it
      because the pair is what defines the field this paragraph is about:
      ADR-029 drew the origin/evidence distinction, ADR-030 refined it, and
      ADR-053 (Active) is the one being exercised here. -->

@@ -42,7 +42,7 @@ summary: >-
   at each context length. The paper reports no comparison with dropping or
   end-truncation, only that it "did not observe obvious artifacts".
 ---
-<!-- inactive-ok-file: SOTA-152, SOTA-547 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-152, SOTA-547 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-483: When a reasoning trace is longer than the training context, cut the tail of the reasoning and keep the answer, rather than dropping the sample or truncating the end
 

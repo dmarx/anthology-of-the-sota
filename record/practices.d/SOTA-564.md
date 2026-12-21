@@ -48,7 +48,7 @@ summary: >-
   unablated. Filed so the record has a place for the evidence when it
   comes.
 ---
-<!-- inactive-ok-file: LIT-919, SOTA-158 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations LIT-919, SOTA-158 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-564: Bound the attention logits and the final output logits with a tanh soft-cap
 

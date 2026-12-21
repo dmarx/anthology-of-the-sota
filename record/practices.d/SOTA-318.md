@@ -42,7 +42,7 @@ summary: >-
   matrix instead of globally is **~6.4×** better in perplexity than uniform
   reduction at 30% on LLaMA-2 7B and **~47×** at 40% on 13B.
 ---
-<!-- inactive-ok-file: SOTA-563 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-563 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-318: Choose the rank per matrix when you compress a transformer, because low-rank structure varies by component and by depth
 

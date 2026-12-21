@@ -60,7 +60,7 @@ summary: >-
   EAGLE-3 trained on the same data by 1.2–1.6×. Single runs, two targets,
   and every comparison is from the method's authors.
 ---
-<!-- inactive-ok-file: SOTA-511, SOTA-539, SOTA-546, SOTA-550, SOTA-567, SOTA-568, SOTA-576 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-511, SOTA-539, SOTA-546, SOTA-550, SOTA-567, SOTA-568, SOTA-576 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-577: Draft the whole block in one pass with a small diffusion drafter conditioned on the target
 

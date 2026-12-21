@@ -46,7 +46,7 @@ summary: >-
   load in roughly 300 steps, the linear router in roughly 1,000 (read from
   a plot). Deferred until a quality comparison is published.
 ---
-<!-- inactive-ok-file: LIT-904, SOTA-148 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations LIT-904, SOTA-148 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-515: For top-1 expert routing without a shared expert, route with a small MLP over a down-projected state mixed with the previous layer's router state, not a linear router
 

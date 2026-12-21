@@ -17,7 +17,7 @@ summary: >-
   repeat-count table. Read in full at arXiv v2, appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-125, SOTA-190, SOTA-293, SOTA-294, SOTA-322, SOTA-326, SOTA-403, SOTA-417, SOTA-419, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-125, SOTA-190, SOTA-293, SOTA-294, SOTA-322, SOTA-326, SOTA-403, SOTA-417, SOTA-419, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-441: MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases
 
 Read in full from the arXiv v2 PDF (27 June 2024, the ICML 2024 version) as

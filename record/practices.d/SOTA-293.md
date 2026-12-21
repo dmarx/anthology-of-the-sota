@@ -77,7 +77,7 @@ SimpleStories model suite: it is where the TinyStories-33M figure and the
 convention from the documented misreading — it cites Pearce and Song (2024)
 for one such case — rather than from any experiment.
 
-<!-- inactive-ok-block: SOTA-125 — Proposed, and cited for the fact that it
+<!-- pattern-ok-block: retired-citations SOTA-125 — Proposed, and cited for the fact that it
      states a parameter budget at a tiny scale, which is true of the document
      whatever its standing; nothing here depends on the trade it recommends
      being right -->

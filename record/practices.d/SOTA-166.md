@@ -48,7 +48,7 @@ summary: >-
 ---
 
 # SOTA-166: Set the pretraining data proportions by fitting a mixing law on small runs, not by argument
-<!-- inactive-ok-file: SOTA-268 — Proposed, and filed in this same contribution as the practice drawn from the contesting paper -->
+<!-- pattern-ok-file: retired-citations SOTA-268 — Proposed, and filed in this same contribution as the practice drawn from the contesting paper -->
 
 ## Source
 

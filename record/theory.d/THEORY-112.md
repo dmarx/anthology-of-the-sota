@@ -32,7 +32,7 @@ summary: >-
   degrade the two models *incompatibly* and guidance stops helping at any weight.
 ---
 
-<!-- inactive-ok-file: SOTA-433, THEORY-104, THEORY-109 — SOTA-433 is the practice this account explains, THEORY-104 is cited to be distinguished from it (a consequence of a large scale, not a reason guidance helps), and THEORY-109 as the record's holding on the question this account does not address. Their Proposed status is the point in two of the three cases. -->
+<!-- pattern-ok-file: retired-citations SOTA-433, THEORY-104, THEORY-109 — SOTA-433 is the practice this account explains, THEORY-104 is cited to be distinguished from it (a consequence of a large scale, not a reason guidance helps), and THEORY-109 as the record's holding on the question this account does not address. Their Proposed status is the point in two of the three cases. -->
 
 # THEORY-112: Classifier-free guidance improves image quality because its unconditional reference model is worse, not because it emphasizes the class, so guidance is adaptive truncation toward the better-fit density
 

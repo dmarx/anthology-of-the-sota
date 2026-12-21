@@ -17,7 +17,7 @@ summary: >-
   acceptance rule unstated, batch above 1 only simulated. Read in full at
   arXiv v3, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-157, SOTA-229, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-157, SOTA-229, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-452: Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads
 

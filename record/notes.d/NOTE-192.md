@@ -15,9 +15,9 @@ summary: >-
 ---
 
 # NOTE-192: Diffusion Beats AR in Data-Constrained Settings
-<!-- inactive-ok-file: SOTA-124 — Proposed, and named to say this result does NOT bear on it -->
-<!-- inactive-ok-file: SOTA-157 — Proposed, and the practice this reading should produce a specialization of -->
-<!-- inactive-ok-file: SOTA-173 — Proposed, and the practice this reading tests from outside its own source -->
+<!-- pattern-ok-file: retired-citations SOTA-124 — Proposed, and named to say this result does NOT bear on it -->
+<!-- pattern-ok-file: retired-citations SOTA-157 — Proposed, and the practice this reading should produce a specialization of -->
+<!-- pattern-ok-file: retired-citations SOTA-173 — Proposed, and the practice this reading tests from outside its own source -->
 
 ## Contribution
 

@@ -11,8 +11,8 @@ consensus_note: >-
 title: 'Measure the gradient noise scale instead of sweeping batch size, and expect it to grow during the run'
 version: 2
 history:
-# inactive-ok: SOTA-097 — Superseded in this same change; this entry says so
-# inactive-ok: THEORY-026 — Proposed, and filed in this same contribution as the account of the correction
+# pattern-ok: retired-citations SOTA-097 — Superseded in this same change; this entry says so
+# pattern-ok: retired-citations THEORY-026 — Proposed, and filed in this same contribution as the account of the correction
 - version: 2
   date: '2026-09-20'
   note: >-
@@ -37,12 +37,12 @@ implementations:
 - MT-NLG
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Rejected, and cited as what this
+<!-- pattern-ok-file: retired-citations THEORY-013 — Rejected, and cited as what this
      practice does NOT rest on: the other thing called a noise scale, and
      why the record does not hold it. -->
 
 # SOTA-198: Measure the gradient noise scale instead of sweeping batch size, and expect it to grow during the run
-<!-- inactive-ok-file: THEORY-026 — Proposed, and filed in this same contribution as the account of why the exponent this practice was set against was wrong -->
+<!-- pattern-ok-file: retired-citations THEORY-026 — Proposed, and filed in this same contribution as the account of why the exponent this practice was set against was wrong -->
 
 ## Source
 
@@ -102,7 +102,7 @@ first.
 
 ## Relation to the scaling-law exponent
 
-<!-- inactive-ok-block: SOTA-097 — Superseded in this same change; this section exists to say what replaced it and why the instrument survives -->
+<!-- pattern-ok-block: retired-citations SOTA-097 — Superseded in this same change; this section exists to say what replaced it and why the instrument survives -->
 [SOTA-097](SOTA-097.md) gave `B ∝ C^0.24` from Kaplan's equation 1.7 — a **prediction** from
 compute budget, against this practice's **measurement** from the run in front
 of you. It is now `Superseded`, and by the better outcome: the disagreement

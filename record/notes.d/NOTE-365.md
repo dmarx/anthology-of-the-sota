@@ -35,8 +35,8 @@ summary: >-
   these cases apart, and that is the paper's point.
 ---
 
-<!-- inactive-ok-file: SOTA-430 — Proposed; the practice filed from this reading's R1 -->
-<!-- inactive-ok-file: THEORY-113 — Proposed, and filed from the critique this document pointed at; named to say where the mechanism behind its own headline failure is now written down. -->
+<!-- pattern-ok-file: retired-citations SOTA-430 — Proposed; the practice filed from this reading's R1 -->
+<!-- pattern-ok-file: retired-citations THEORY-113 — Proposed, and filed from the critique this document pointed at; named to say where the mechanism behind its own headline failure is now written down. -->
 
 # NOTE-365: Sanity Checks for Saliency Maps
 

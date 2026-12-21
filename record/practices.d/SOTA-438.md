@@ -50,7 +50,7 @@ summary: >-
   already exists, not training a small model in order to clone it.
 ---
 
-<!-- inactive-ok-file: SOTA-209, SOTA-506, SOTA-592 — Proposed; named as the neighbouring practice on another axis, not cited as support -->
+<!-- pattern-ok-file: retired-citations SOTA-209, SOTA-506, SOTA-592 — Proposed; named as the neighbouring practice on another axis, not cited as support -->
 
 # SOTA-438: To pretrain a wider language model when a smaller pretrained one of the same depth exists, initialize it by function-preserving symmetric width expansion rather than at random
 

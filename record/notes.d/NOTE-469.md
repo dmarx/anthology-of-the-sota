@@ -15,7 +15,7 @@ summary: >-
   dimensions at 1,024 to 8,192 moves accuracy by about 0.2 points (Table 5).
   Run counts for those two tables are not stated.
 ---
-<!-- inactive-ok-file: SOTA-578, SOTA-595 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-578, SOTA-595 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-469: A Distributed Data-Parallel PyTorch Implementation of the Distributed Shampoo Optimizer for Training Neural Networks At-Scale
 

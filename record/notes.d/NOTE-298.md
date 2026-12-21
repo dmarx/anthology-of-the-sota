@@ -15,7 +15,7 @@ summary: >-
   appendix proofs and time-series results were not read.
 ---
 
-<!-- inactive-ok-file: SOTA-333 — Proposed, filed in this same contribution from this paper -->
+<!-- pattern-ok-file: retired-citations SOTA-333 — Proposed, filed in this same contribution from this paper -->
 
 # NOTE-298: Diffusion Forcing
 

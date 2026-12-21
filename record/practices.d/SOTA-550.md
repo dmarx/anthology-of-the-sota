@@ -48,7 +48,7 @@ summary: >-
   0.1. Read from one plot, single runs, batch 1, verifier overhead
   asserted.
 ---
-<!-- inactive-ok-file: SOTA-577, SOTA-585 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-577, SOTA-585 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-550: With a drafter that gives per-position marginals in one pass, sample several drafts and let the target pick the one it expects to accept furthest before verifying, tuning the drafter's temperature with the number of drafts
 

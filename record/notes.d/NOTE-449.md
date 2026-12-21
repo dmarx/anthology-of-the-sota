@@ -17,7 +17,7 @@ summary: >-
   at arXiv v1, appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-293, SOTA-326, SOTA-418, SOTA-464, SOTA-468, SOTA-469, SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-293, SOTA-326, SOTA-418, SOTA-464, SOTA-468, SOTA-469, SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-449: Byte Latent Transformer: Patches Scale Better Than Tokens
 
 Read in full from the arXiv v1 PDF (13 December 2024) as extracted text:

@@ -14,7 +14,7 @@ summary: >-
   the symptom and spectral energy concentration in the query-key product the
   cause, and it makes a warmup-free optimizer fall out.
 ---
-<!-- inactive-ok-file: THEORY-061 THEORY-062 — both Proposed and
+<!-- pattern-ok-file: retired-citations THEORY-061 — both Proposed and
      both filed in this contribution. This reading is about the disagreement
      between them, so naming them is the subject rather than a reliance. -->
 

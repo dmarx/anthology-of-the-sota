@@ -17,7 +17,7 @@ summary: >-
 
 # NOTE-178: Studying Large Language Model Generalization with Influence Functions
 
-<!-- inactive-ok-file: SOTA-245 — the practice this reading files, Proposed on its
+<!-- pattern-ok-file: retired-citations SOTA-245 — the practice this reading files, Proposed on its
      evidence. -->
 
 ## Contribution

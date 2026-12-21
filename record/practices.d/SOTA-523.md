@@ -44,7 +44,7 @@ summary: >-
   features. Superseded by [SOTA-229](SOTA-229.md): the same group found the regression
   target was what stopped the drafter improving with more data.
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-568, SOTA-583 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-229, SOTA-568, SOTA-583 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-523: Train the draft head to regress the target's next hidden feature, with a token loss beside it, and read tokens off the predicted feature
 

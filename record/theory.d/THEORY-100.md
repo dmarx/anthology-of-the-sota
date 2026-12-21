@@ -32,7 +32,7 @@ summary: >-
   discontinuity is in the recipe, not the parameter count.**
 ---
 
-<!-- inactive-ok-file: SOTA-399 — Proposed, filed in this same contribution as the practice this
+<!-- pattern-ok-file: retired-citations SOTA-399 — Proposed, filed in this same contribution as the practice this
      account explains; the relation is declared, so the citation is the
      relation. Both rest on the same single study, which is the state being
      recorded rather than a problem. -->

@@ -52,7 +52,7 @@ summary: >-
   under 2 points of TextVQA. Single evaluations; the token cost is not
   reported.
 ---
-<!-- inactive-ok-file: LIT-898, NOTE-461, SOTA-398, SOTA-514 — Deferred/Proposed/Skimmed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations LIT-898, NOTE-461, SOTA-398, SOTA-514 — Deferred/Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # SOTA-566: When a fixed-resolution vision encoder must read text in non-square or high-resolution images, cut each image into equal crops at inference and encode every crop
 

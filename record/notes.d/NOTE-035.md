@@ -1,6 +1,6 @@
 ---
 number: 35
-# inactive-ok: LIT-094 — Rejected, and this document is the reading that says why the paper is in the attic and what survives it
+# pattern-ok: retired-citations LIT-094 — Rejected, and this document is the reading that says why the paper is in the attic and what survives it
 paper: LIT-094
 status: Read
 formerly:

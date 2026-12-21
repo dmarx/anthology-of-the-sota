@@ -14,11 +14,11 @@ summary: >-
   of a few is worse than replicating a few. All three are reported.
 ---
 
-<!-- inactive-ok-file: SOTA-285 — Proposed, named in Connections as one of the
+<!-- pattern-ok-file: retired-citations SOTA-285 — Proposed, named in Connections as one of the
      record's two dropout practices because dropout is a baseline here that loses
      to doing nothing; nothing in this reading rests on it -->
 
-<!-- inactive-ok-file: THEORY-045 — Proposed, and the connection to it is stated
+<!-- pattern-ok-file: retired-citations THEORY-045 — Proposed, and the connection to it is stated
      in the text as a reading rather than a result, which is why its unsettled
      status is not a problem for the sentence that names it -->
 

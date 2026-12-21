@@ -4,7 +4,7 @@ status: 'Active'
 title: 'Use largest batch that maintains >80% sample efficiency'
 version: 3
 history:
-# inactive-ok-block: SOTA-062 — Superseded in this same change; named here
+# pattern-ok-block: retired-citations SOTA-062 — Superseded in this same change; named here
 # because it carried the identical mis-tag from the identical source
 - version: 2
   date: '2026-09-20'
@@ -99,7 +99,7 @@ smooth, and the one point on it the paper singles out, `B_crit`, is at 50% —
 so 80% is a line drawn across that curve so that a decision can be made
 without re-deriving the curve each time.
 
-<!-- inactive-ok-block: SOTA-062 — Superseded, named as the other answer to the same question -->
+<!-- pattern-ok-block: retired-citations SOTA-062 — Superseded, named as the other answer to the same question -->
 [SOTA-062](SOTA-062.md) answered the same question, how large a batch, from a different
 input: scale it with model size, sub-linearly. This practice reads the answer
 off measured sample efficiency instead, which is closer to the quantity that
@@ -123,6 +123,6 @@ tokens over `E` experts, and notes that expert parameters see an `E`-times
 smaller batch than the dense ones, rescaling their gradients by `1/√E` to
 match. So a larger batch also gives each expert more tokens per step, and the
 batch interacts with load balance
-<!-- inactive-ok-block: SOTA-148 — Proposed, cited as the load-balance interaction a sparse model adds to this trade -->
+<!-- pattern-ok-block: retired-citations SOTA-148 — Proposed, cited as the load-balance interaction a sparse model adds to this trade -->
 ([SOTA-148](SOTA-148.md)) rather than only with gradient noise. That is a reason the answer
 for a sparse model is not the answer for a dense one of the same size.

@@ -55,7 +55,7 @@ summary: >-
   scored worse than BPE in bits per byte at every budget in [LIT-879](../literature.d/LIT-879.md), but
   also compresses more. Weak, and the dissent is credible.
 ---
-<!-- inactive-ok-file: LIT-931, SOTA-418, SOTA-468, SOTA-470 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations LIT-931, SOTA-418, SOTA-468, SOTA-470 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-559: Keep word-boundary pre-tokenization: do not let a subword tokenizer's tokens cross spaces
 

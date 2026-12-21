@@ -17,7 +17,7 @@ summary: >-
   full at arXiv v2, appendix included, with the main figures read from
   the rendered PDF.
 ---
-<!-- inactive-ok-file: SOTA-157, SOTA-229, SOTA-232 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-157, SOTA-229, SOTA-232 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-455: SpecDiff-2: Scaling Diffusion Drafter Alignment For Faster Speculative Decoding
 

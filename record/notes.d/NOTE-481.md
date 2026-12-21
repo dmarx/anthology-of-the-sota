@@ -15,7 +15,7 @@ summary: >-
   lone key better at 2K–8K tokens, which the paper itself calls decay
   hurting retention.
 ---
-<!-- inactive-ok-file: SOTA-490, SOTA-526 — Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-490, SOTA-526 — Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # NOTE-481: Gated Delta Networks: Improving Mamba2 with Delta Rule
 

@@ -15,7 +15,7 @@ summary: >-
   matrix's eigenvalues. The parallel algorithm and the scale results were
   not read.
 ---
-<!-- inactive-ok-file: SOTA-490 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-490 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-459: Parallelizing Linear Transformers with the Delta Rule over Sequence Length
 

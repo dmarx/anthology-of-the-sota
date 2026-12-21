@@ -115,7 +115,7 @@ thing at three altitudes.
 `Superseded` before the reading — by GQA, which is the right disposition and
 is unaffected.
 
-<!-- inactive-ok-block: SOTA-023, SOTA-024 — both Superseded by GQA before this reading; confirmed against the source, and the status is unchanged -->
+<!-- pattern-ok-block: retired-citations SOTA-023, SOTA-024 — both Superseded by GQA before this reading; confirmed against the source, and the status is unchanged -->
 | practice | disposition |
 |---|---|
 | [SOTA-023](../practices.d/SOTA-023.md) use MQA to reduce memory bandwidth | confirmed — C1 and C4; `Superseded` stands |

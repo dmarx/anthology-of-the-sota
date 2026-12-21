@@ -48,7 +48,7 @@ summary: >-
   the paper is registered from its abstract, and both adoptions are by the
   same lab with no ablation.
 ---
-<!-- inactive-ok-file: LIT-899 — Deferred; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations LIT-899 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-541: In RLHF, merge policies in weight space: anchor the KL to a moving average of the policy, merge independently trained policies, and interpolate the merge back toward the initialization
 

@@ -15,7 +15,7 @@ summary: >-
   consistent", by the authors' own conclusion.
 ---
 
-<!-- inactive-ok-file: THEORY-006 — Proposed, and named in Connections to say
+<!-- pattern-ok-file: retired-citations THEORY-006 — Proposed, and named in Connections to say
      this measurement is NOT the one its promotion condition asks for; the
      distinction is the point being made, not a claim resting on it -->
 

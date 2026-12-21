@@ -16,7 +16,7 @@ summary: >-
   seeds, by the paper's own table.
 ---
 
-<!-- inactive-ok-file: SOTA-304 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations SOTA-304 — Proposed, filed in this same
      contribution; the Recommendations section names it as where R1 went,
      which is the note's job rather than a claim that it is settled -->
 

@@ -15,7 +15,7 @@ summary: >-
   objective was built to avoid.
 ---
 
-<!-- inactive-ok-file: SOTA-309 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations SOTA-309 — Proposed, filed in this same
      contribution; the Recommendations section names it as where R1 went and
      Bearing names what would move it, which is the note's job -->
 

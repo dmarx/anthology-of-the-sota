@@ -31,7 +31,7 @@ explained_by:
 - THEORY-045
 ---
 
-<!-- inactive-ok-file: THEORY-045 — Proposed, and the account this practice
+<!-- pattern-ok-file: retired-citations THEORY-045 — Proposed, and the account this practice
      declares as its explanation. Both rest on one source whose estimator the
      source itself does not claim to have validated -->
 

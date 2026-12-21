@@ -41,7 +41,7 @@ summary: >-
   argument assumes hardware built for the format, and only the memory saving
   is measured on machines that exist.
 ---
-<!-- inactive-ok-file: SOTA-504 — Deferred; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-504 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-234: Train in the target low-bit format from scratch rather than quantizing a finished model
 
@@ -106,7 +106,7 @@ record should not yet be telling anyone to plan a pretraining run around it.
 [LIT-186](../literature.d/LIT-186.md) reports post-training quantization damage **rising with the number
 of training tokens** — far enough that extra pretraining data becomes harmful
 for a model that will be quantized later.
-<!-- inactive-ok: SOTA-160 — Proposed, and the practice this one is the alternative resolution to; citing a live practice instead would name the wrong document -->
+<!-- pattern-ok: retired-citations SOTA-160 — Proposed, and the practice this one is the alternative resolution to; citing a live practice instead would name the wrong document -->
 [SOTA-160](SOTA-160.md) already tells a reader to
 treat the token budget and the quantization plan as one decision.
 

@@ -196,7 +196,7 @@ the LIT.
 
 ## Bearing on the record
 
-<!-- inactive-ok-block: THEORY-006, SOTA-212 — both Proposed, both
+<!-- pattern-ok-block: retired-citations THEORY-006, SOTA-212 — both Proposed, both
      filed from this reading in this same change; this paragraph is the
      record of that filing, not a reliance on either -->
 **Two documents filed from this reading.** [THEORY-006](../theory.d/THEORY-006.md) carries the
@@ -224,7 +224,7 @@ still favours the baseline and the six added tasks are still six added tasks —
 but `promote_when` excluded "further results from the same group", and an
 overlapping group is nearer to that than to what it asked for.
 
-<!-- inactive-ok-block: THEORY-006 — both Proposed; the
+<!-- pattern-ok-block: retired-citations THEORY-006 — both Proposed; the
      paragraph says the explanation this reading files is the one that
      practice lacked, which is a claim about both documents' standing -->
 **It supplies the explanation [SOTA-154](../practices.d/SOTA-154.md) never had.** Nothing in the record

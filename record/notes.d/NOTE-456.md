@@ -17,7 +17,7 @@ summary: >-
   sampling, which is never run. Read in full at arXiv v1, appendix
   included.
 ---
-<!-- inactive-ok-file: SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-456: DiffuSpec: Unlocking Diffusion Language Models for Speculative Decoding
 

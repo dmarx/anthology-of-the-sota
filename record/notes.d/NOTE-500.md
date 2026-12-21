@@ -18,7 +18,7 @@ summary: >-
   concept-bottleneck probe beats it until the head is retrained. Read in
   full at arXiv v3, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-342, SOTA-344, SOTA-430, SOTA-461, THEORY-113 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-342, SOTA-344, SOTA-430, SOTA-461, THEORY-113 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-500: Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models
 

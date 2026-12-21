@@ -14,11 +14,11 @@ summary: >-
   and by depth. The comparison against a uniform rank at matched compression
   was run and the margins are large.
 ---
-<!-- inactive-ok-file: THEORY-059 — Proposed, and this reading is the
+<!-- pattern-ok-file: retired-citations THEORY-059 — Proposed, and this reading is the
      load-bearing answer to its open question. Naming the account being tested
      is the point of the section. -->
 
-<!-- inactive-ok-file: SOTA-274 — Proposed, named once in a DP-009 counting
+<!-- pattern-ok-file: retired-citations SOTA-274 — Proposed, named once in a DP-009 counting
      paragraph as the same shape one floor over, and explicitly not promoted
      to a principle. -->
 

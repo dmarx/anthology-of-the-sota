@@ -79,7 +79,7 @@ features. Render differentiably. Articulate the shells to pose.
 
 Built on the Gaussian primitives of `LIT-108`, read in the same batch, and it is
 the clearest demonstration in this pass of that paper's downstream effect. The
-<!-- inactive-ok-block: LIT-094 — Superseded, named as a parallel economy; it has its own reading saying what survives -->
+<!-- pattern-ok-block: retired-citations LIT-094 — Superseded, named as a parallel economy; it has its own reading saying what survives -->
 template-prior move is the same economy as `LIT-094`'s shared implicit function
 with per-object latents: **put the common structure in the representation, vary a
 code.**

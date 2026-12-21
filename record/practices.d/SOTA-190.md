@@ -9,7 +9,7 @@ promote_when: >-
   source states its own limit as a hardware limit, so a result that does not
   report throughput under parallelism cannot settle it.
 consensus: unreplicated
-# inactive-ok-block: SOTA-125 — Proposed; cited as the corroborating measurement,
+# pattern-ok-block: retired-citations SOTA-125 — Proposed; cited as the corroborating measurement,
 # and its status is why this one stays Proposed too
 consensus_note: >-
   One group, on T5 configurations up to XXL, with a vision check in the same
@@ -61,7 +61,7 @@ summary: >-
   Tay et al. (2021), [LIT-052](../literature.d/LIT-052.md) — the DeepNarrow strategy. Small 16L matches T5-Base downstream at 60% of the parameters, 63% of the FLOPs and 40% faster; the limit is parallelism rather than quality.
 ---
 
-<!-- inactive-ok-file: SOTA-419, SOTA-563 — Proposed, named as the practice for the
+<!-- pattern-ok-file: retired-citations SOTA-419, SOTA-563 — Proposed, named as the practice for the
      small-budget regime this section bounds off; its status is not relied on -->
 
 # SOTA-190: Increase depth before any other dimension when scaling a transformer
@@ -110,7 +110,7 @@ where the trade bites.
 
 ## Where it sits against the rest of the record
 
-<!-- inactive-ok-block: SOTA-125 — Proposed; this paragraph is about what it does and does not corroborate -->
+<!-- pattern-ok-block: retired-citations SOTA-125 — Proposed; this paragraph is about what it does and does not corroborate -->
 [SOTA-125](SOTA-125.md) reaches the same conclusion from the other end — a 90M hybrid
 Mamba/attention model where the 27-layer configuration beat the shallow one,
 and the 50-layer one gained further on MMLU but cost 2× in throughput and was

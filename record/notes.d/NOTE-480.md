@@ -18,7 +18,7 @@ summary: >-
   never reported.
 ---
 
-<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-326, SOTA-378, SOTA-420, SOTA-464, SOTA-469, THEORY-090, THEORY-105 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-125, SOTA-293, SOTA-326, SOTA-378, SOTA-420, SOTA-464, SOTA-469, THEORY-090, THEORY-105 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-480: Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling
 
 Read in full from the arXiv v3 PDF (11 March 2017, the ICLR 2017 version)

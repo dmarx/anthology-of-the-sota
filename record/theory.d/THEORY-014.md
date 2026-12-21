@@ -34,7 +34,7 @@ summary: >-
   It is bought, and the outer optimizer is what pays for it.
 ---
 
-<!-- inactive-ok-file: SOTA-155, SOTA-216 — both Proposed, and both cited
+<!-- pattern-ok-file: retired-citations SOTA-155, SOTA-216 — both Proposed, and both cited
      here as what this account explains rather than as evidence for it.
      The evidence is LIT-212, LIT-373 and LIT-362; the two practices are
      the documents whose apparent disagreement it resolves, which is the

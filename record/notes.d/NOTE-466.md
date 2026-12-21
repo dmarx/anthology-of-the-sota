@@ -18,7 +18,7 @@ summary: >-
   full at arXiv v4, appendix included.
 ---
 
-<!-- inactive-ok-file: THEORY-023, SOTA-411, SOTA-403, SOTA-190, SOTA-125 — Proposed; each is named to say what this paper does or does not bear on, not relied on -->
+<!-- pattern-ok-file: retired-citations THEORY-023, SOTA-411, SOTA-403, SOTA-190, SOTA-125 — Proposed; each is named to say what this paper does or does not bear on, not relied on -->
 
 # NOTE-466: Transformer Layers as Painters
 

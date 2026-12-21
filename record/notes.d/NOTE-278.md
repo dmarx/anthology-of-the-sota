@@ -19,8 +19,8 @@ summary: >-
 
 # NOTE-278: Linear in Newton steps, exponential in gradient steps: a rate is what separates the rivals
 
-<!-- inactive-ok-file: THEORY-068 — Rejected, and cited as the rejected account itself: this document is part of the evidence that retired it, not a recommendation resting on it. -->
-<!-- inactive-ok-file: SOTA-324 — Proposed, the sibling practice filed in this same contribution and named as its counterpart; it is new, not retired. -->
+<!-- pattern-ok-file: retired-citations THEORY-068 — Rejected, and cited as the rejected account itself: this document is part of the evidence that retired it, not a recommendation resting on it. -->
+<!-- pattern-ok-file: retired-citations SOTA-324 — Proposed, the sibling practice filed in this same contribution and named as its counterpart; it is new, not retired. -->
 
 ## Contribution
 

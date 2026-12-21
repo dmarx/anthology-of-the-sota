@@ -16,7 +16,7 @@ summary: >-
   dataset.
 ---
 
-<!-- inactive-ok-file: THEORY-060 SOTA-102 — both named
+<!-- pattern-ok-file: retired-citations THEORY-060, SOTA-102 — both named
      rather than relied on. THEORY-060 is Proposed and filed in this same
      contribution as the account under this unit's practice, and this document
      says in as many words that it is the weaker of the two. SOTA-102 is Superseded and named ONLY as a false positive —

@@ -32,7 +32,7 @@ summary: >-
   method rather than as sampling with a nudge.
 ---
 
-<!-- inactive-ok-file: SOTA-301 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations SOTA-301 — Proposed, filed in this same
      contribution; this theory declares `explains:` on it, so the citation is
      the relation itself and cannot wait on the practice being settled -->
 

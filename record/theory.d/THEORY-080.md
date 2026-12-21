@@ -42,7 +42,7 @@ summary: >-
   measured.
 ---
 
-<!-- inactive-ok-file: ADR-045 — Proposed, and named in the history as the decision that added the topic appended here -->
+<!-- pattern-ok-file: retired-citations ADR-045 — Proposed, and named in the history as the decision that added the topic appended here -->
 
 # THEORY-080: A diffusion process needs noise to keep its intermediate states on the data manifold, and blur helps only while noise still dominates the bands it removes
 
@@ -54,7 +54,7 @@ the evidence is Bansal et al. (2022), [LIT-553](../literature.d/LIT-553.md). Fil
 
 ## The account
 
-It replaces [THEORY-079](THEORY-079.md), which read Cold Diffusion as showing <!-- inactive-ok: THEORY-079 — Rejected, and the account this one corrects; the citation is the correction's explanation -->
+It replaces [THEORY-079](THEORY-079.md), which read Cold Diffusion as showing <!-- pattern-ok: retired-citations THEORY-079 — Rejected, and the account this one corrects; the citation is the correction's explanation -->
 that noise is incidental and any degradation, iterated, generates. This
 account keeps the restore-and-redegrade procedure and gives noise the job
 that one denied it: keeping the reverse process where the forward process

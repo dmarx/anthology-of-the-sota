@@ -1,7 +1,7 @@
 ---
 number: 66
 status: Rejected
-# inactive-ok-block: SOTA-064 — Rejected for the same reason and named as the pair
+# pattern-ok-block: retired-citations SOTA-064 — Rejected for the same reason and named as the pair
 status_note: >-
   The same gap as SOTA-064, restated as a width claim. The cited paper
   contains no discussion of warmup at all
@@ -39,11 +39,11 @@ Tay et al. (2021), [LIT-052](../literature.d/LIT-052.md) — [ARXIV-2109.10686](
 
 ## Why this is rejected
 
-<!-- inactive-ok: SOTA-064 — Rejected for exactly this reason, and named as the pair -->
+<!-- pattern-ok: retired-citations SOTA-064 — Rejected for exactly this reason, and named as the pair -->
 The reason is written out under [SOTA-064](SOTA-064.md): the source discusses model shape,
 not optimisation schedules, and the string "warmup" does not appear in it.
 
-<!-- inactive-ok-block: SOTA-064 — Rejected alongside this one; the paragraph is about the pair -->
+<!-- pattern-ok-block: retired-citations SOTA-064 — Rejected alongside this one; the paragraph is about the pair -->
 This one is worth keeping visible separately because of what it does to the
 first. [SOTA-064](SOTA-064.md) says warmup scales sub-linearly with *size*; this says it
 shortens with *width*. Read together they were the record's only statement

@@ -44,6 +44,6 @@ The bias term in the preceding linear layer also becomes redundant, since
 normalisation removes any constant offset before the learned shift restores
 one. Omitting it costs nothing and is the usual convention.
 
-<!-- inactive-ok: SOTA-022 — Superseded by this practice, and named as the duplicate it is -->
+<!-- pattern-ok: retired-citations SOTA-022 — Superseded by this practice, and named as the duplicate it is -->
 [SOTA-022](SOTA-022.md) states this same rule from a different source and is superseded by
 this practice.

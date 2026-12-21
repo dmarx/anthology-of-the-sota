@@ -55,7 +55,7 @@ summary: >-
   En-De by more than 0.05 BLEU, though separating the encoder's embedding
   raised SuperGLUE by 3.2 points. Single runs.
 ---
-<!-- inactive-ok-file: SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-575: In an encoder-decoder translation model with a joint subword vocabulary, share one embedding matrix across the encoder input, the decoder input and the decoder output
 

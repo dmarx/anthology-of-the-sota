@@ -18,7 +18,7 @@ source:
 # the schedules it ran, while restarts won only on anytime performance. Bag of
 # Tricks (He et al. 2018, 1812.01187, not held) later recommends the
 # single-cycle "simplified version" outright and credits it to SGDR.
-# inactive-ok: LIT-042 — the origin, Superseded; the chain it opens is why it is kept
+# pattern-ok: retired-citations LIT-042 — the origin, Superseded; the chain it opens is why it is kept
 introduced_by:
 - LIT-042
 summary: >-
@@ -33,7 +33,7 @@ Brown et al. (2020), [LIT-035](../literature.d/LIT-035.md) — [ARXIV-2005.14165
 
 ## Why this is superseded
 
-<!-- inactive-ok: LIT-042 — the retired warm-restarts paper this practice itself retired -->
+<!-- pattern-ok: retired-citations LIT-042 — the retired warm-restarts paper this practice itself retired -->
 A single cosine cycle retired warm restarts ([LIT-042](../literature.d/LIT-042.md)) by showing they were not
 needed at scale, and was the default from GPT-3 through 2023. It ties the
 result to a token budget fixed in advance, so every duration is its own run
@@ -51,7 +51,7 @@ against it, so the paper's evidence for "sufficient" is that the one cycle
 trained every size; that it showed warm restarts unnecessary is the record's
 reading, not a result in the paper.
 
-<!-- inactive-ok: LIT-042 — the origin of the single cycle, Superseded as a recommendation of restarts -->
+<!-- pattern-ok: retired-citations LIT-042 — the origin of the single cycle, Superseded as a recommendation of restarts -->
 The single cycle comes from the paper it is usually set against. [LIT-042](../literature.d/LIT-042.md)
 introduced cosine annealing as the schedule inside each restart cycle, and
 on WRN-28-10 for CIFAR-10 and CIFAR-100 it also ran the case with no restart

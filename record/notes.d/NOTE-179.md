@@ -17,7 +17,7 @@ summary: >-
 
 # NOTE-179: If Influence Functions are the Answer, Then What is the Question?
 
-<!-- inactive-ok-file: THEORY-017, SOTA-246 — the account this paper corrects
+<!-- pattern-ok-file: retired-citations THEORY-017, SOTA-246 — the account this paper corrects
      (Rejected, and correctly so) and the practice that survives the correction. -->
 
 ## Contribution

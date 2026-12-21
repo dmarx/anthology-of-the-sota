@@ -59,7 +59,7 @@ extended_by:
 - SOTA-583
 - SOTA-594
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-498, SOTA-507, SOTA-511, SOTA-523, SOTA-525, SOTA-530, SOTA-539, SOTA-546, SOTA-550, SOTA-551, SOTA-558, SOTA-576, SOTA-577, SOTA-583, SOTA-585, SOTA-594 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-229, SOTA-498, SOTA-507, SOTA-511, SOTA-523, SOTA-525, SOTA-530, SOTA-539, SOTA-546, SOTA-550, SOTA-551, SOTA-558, SOTA-576, SOTA-577, SOTA-583, SOTA-585, SOTA-594 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-227: Decode with a draft model and an accept-reject rule, which is exactly lossless
 

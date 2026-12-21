@@ -16,7 +16,7 @@ summary: >-
   of a multi-layer branch go lazy. Read in full at arXiv v2, appendix
   included.
 ---
-<!-- inactive-ok-file: SOTA-144, SOTA-190, SOTA-275, SOTA-276 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-144, SOTA-190, SOTA-275, SOTA-276 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-470: Depthwise Hyperparameter Transfer in Residual Networks: Dynamics and Scaling Limit
 

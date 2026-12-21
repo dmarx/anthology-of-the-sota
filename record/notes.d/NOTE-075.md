@@ -147,7 +147,7 @@ projection onto a subspace of dimension `k` behaves very differently from its
 projection onto a line. Two papers, four months apart, measuring the same
 geometry and drawing opposite conclusions from it.
 
-<!-- inactive-ok-block: THEORY-006 — Proposed, and this section is the
+<!-- pattern-ok-block: retired-citations THEORY-006 — Proposed, and this section is the
      record's own reconciliation; naming the account is the point -->
 And the scale reading stands: every model here is at 1.5B or below, which is
 where [THEORY-006](../theory.d/THEORY-006.md) says the density of task-improving perturbations has

@@ -16,7 +16,7 @@ summary: >-
   WECHSEL and of the original vocabulary. No arm copies the overlap and
   fills the rest naively. Read in full at arXiv v2, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-247, SOTA-294, SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-462: FOCUS: Effective Embedding Initialization for Monolingual Specialization of Multilingual Models
 

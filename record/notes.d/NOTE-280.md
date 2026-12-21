@@ -19,7 +19,7 @@ summary: >-
 
 # NOTE-280: The construction is exact, and the trained model it describes is one layer deep
 
-<!-- inactive-ok-file: THEORY-068 — Rejected, and cited as the rejected account itself: this document is part of the evidence that retired it, not a recommendation resting on it. -->
+<!-- pattern-ok-file: retired-citations THEORY-068 — Rejected, and cited as the rejected account itself: this document is part of the evidence that retired it, not a recommendation resting on it. -->
 
 ## Contribution
 

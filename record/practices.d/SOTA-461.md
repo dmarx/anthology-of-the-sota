@@ -36,7 +36,7 @@ summary: >-
   dictionary with the Hungarian algorithm and report whether that latent is
   shared.
 ---
-<!-- inactive-ok-file: SOTA-556 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-556 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-461: Before resting a claim on a particular sparse-autoencoder latent, train a second seed and check that the latent recurs
 

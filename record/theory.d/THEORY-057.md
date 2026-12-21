@@ -43,7 +43,7 @@ summary: >-
   with downstream performance.
 ---
 
-<!-- inactive-ok-file: SOTA-172 SOTA-295 THEORY-051 SOTA-298 — all Proposed.
+<!-- pattern-ok-file: retired-citations SOTA-172, SOTA-295, THEORY-051 — all Proposed.
      The first two are declared `explains:` on this theory, so the citation is
      the relation itself. THEORY-051 and SOTA-298 are named in "A second
      narrowing, and why this document does not claim it is the same one",

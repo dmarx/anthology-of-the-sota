@@ -105,4 +105,4 @@ denoising step. [LIT-606](../literature.d/LIT-606.md)'s account of linear repres
 takes directions as given and asks what they mean. This account says why
 they exist in word vectors at all.
 
-<!-- inactive-ok-file: THEORY-089, THEORY-090 — Proposed; the account this extends and a neighbouring account, named to place this one -->
+<!-- pattern-ok-file: retired-citations THEORY-089, THEORY-090 — Proposed; the account this extends and a neighbouring account, named to place this one -->

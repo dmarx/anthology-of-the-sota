@@ -35,7 +35,7 @@ summary: >-
   single run, evaluation length and data not stated.
 ---
 
-<!-- inactive-ok-file: SOTA-476 — Proposed, the layout this practice extends, filed in the same contribution -->
+<!-- pattern-ok-file: retired-citations SOTA-476 — Proposed, the layout this practice extends, filed in the same contribution -->
 
 # SOTA-472: Serve an interleaved sliding-window model with a narrower window than it was trained with, if you need the memory
 

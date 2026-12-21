@@ -42,7 +42,7 @@ summary: >-
   relative to the previous byte. Described and illustrated, never
   measured.
 ---
-<!-- inactive-ok-file: SOTA-418, SOTA-565 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-418, SOTA-565 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-484: When patching by next-byte entropy, reset the entropy model's context at each newline and cut on entropy jumps rather than a global threshold
 

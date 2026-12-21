@@ -44,7 +44,7 @@ summary: >-
   time made training metrics oscillate; waiting for a whole group stalled
   on long-tail samples. Both reported in words.
 ---
-<!-- inactive-ok-file: SOTA-540 — Deferred; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-540 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-569: In asynchronous RL with group baselines, dispatch the next prompt whenever a group's worth of samples has completed, from any groups, not per batch or per finished group
 

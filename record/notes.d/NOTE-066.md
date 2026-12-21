@@ -1,6 +1,6 @@
 ---
 number: 66
-# inactive-ok: LIT-044 — Rejected, and this document is the reading that says why the paper is in the attic and what survives it
+# pattern-ok: retired-citations LIT-044 — Rejected, and this document is the reading that says why the paper is in the attic and what survives it
 paper: LIT-044
 status: Read
 formerly:
@@ -88,14 +88,14 @@ strength.
 
 ## Connections
 
-<!-- inactive-ok-block: LIT-057, LIT-092 — Rejected, and named as a paper this one argues with; each has its own reading saying why it is in the attic -->
+<!-- pattern-ok-block: retired-citations LIT-057, LIT-092 — Rejected, and named as a paper this one argues with; each has its own reading saying why it is in the attic -->
 `LIT-057`, in the same batch, manipulates the **views**; this manipulates the
 **negatives**; and both hit the same wall — without labels you cannot guarantee
 what you are preserving or excluding. `LIT-092`, also here, argues that reasoning
 of this kind cannot predict downstream performance anyway, because the function
 class and optimiser are missing from it.
 
-<!-- inactive-ok-block: SOTA-124 — Proposed, named as a parallel shape of reasoning rather than relied on -->
+<!-- pattern-ok-block: retired-citations SOTA-124 — Proposed, named as a parallel shape of reasoning rather than relied on -->
 C3 is the same shape as the record's data-repetition reasoning in `SOTA-124`:
 a resource helps up to the point where its downside dominates, and the practice
 is about locating that point rather than about the direction.
@@ -140,7 +140,7 @@ compare mining strategies.
 - The false-negative correction is approximate by construction, and its residual
   is what limits the method.
 - Class-prior estimation is assumed.
-<!-- inactive-ok-block: LIT-092 — Rejected, and named as a paper this one argues with; each has its own reading saying why it is in the attic -->
+<!-- pattern-ok-block: retired-citations LIT-092 — Rejected, and named as a paper this one argues with; each has its own reading saying why it is in the attic -->
 - `LIT-092` argues the whole augmentation-and-objective framing is insufficient.
 
 ## Open questions

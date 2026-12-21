@@ -10,7 +10,7 @@ date: '2026-12-10'
 summary: >-
   Skimmed for one question. CQIL feeds a middle layer the input of a layer some distance earlier so that the two run concurrently on separate GPUs, without looping, and times it on 8 A100s with latency averaged over batch sizes 1 to 256.
 ---
-<!-- inactive-ok-file: LIT-891, SOTA-502, SOTA-516, SOTA-563 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations LIT-891, SOTA-502, SOTA-516, SOTA-563 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-450: CQIL: Inference Latency Optimization with Concurrent Computation of Quasi-Independent Layers
 

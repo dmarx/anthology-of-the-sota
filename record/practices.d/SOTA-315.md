@@ -45,7 +45,7 @@ explained_by:
 - THEORY-060
 ---
 
-<!-- inactive-ok-file: THEORY-060 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations THEORY-060 — Proposed, filed in this same
      contribution. This practice declares `explained_by:` on it, so the
      citation is the relation itself; the practice stands without the account
      and the account is the weaker of the two, which is why their statuses

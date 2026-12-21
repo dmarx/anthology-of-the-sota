@@ -39,7 +39,7 @@ summary: >-
   Li et al. (2017), [LIT-014](../literature.d/LIT-014.md) — [ARXIV-1712.09913](https://arxiv.org/abs/1712.09913).
 ---
 
-<!-- inactive-ok-file: SOTA-010 — Superseded; the sibling link is kept
+<!-- pattern-ok-file: retired-citations SOTA-010 — Superseded; the sibling link is kept
      deliberately and the frontmatter says why (ADR-034). -->
 
 # SOTA-011: Map the Hessian ratio |lambda_min / lambda_max| to find where the loss surface is non-convex
@@ -97,7 +97,7 @@ per step.
 
 Hence "over training" in the title should be read as *at intervals*, and the
 practice is a study one runs deliberately rather than a signal on a dashboard.
-<!-- inactive-ok: SOTA-021 — Rejected, and named as the contrast that explains why this practice survived and that one did not -->
+<!-- pattern-ok: retired-citations SOTA-021 — Rejected, and named as the contrast that explains why this practice survived and that one did not -->
 That is the distinction [SOTA-021](SOTA-021.md) failed to make and was retired for; this one
 survives because the quantity is at least computable and the paper actually
 uses it.

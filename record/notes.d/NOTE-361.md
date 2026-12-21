@@ -17,8 +17,8 @@ summary: >-
   mentions speculative decoding or a draft model.
 ---
 
-<!-- inactive-ok-file: SOTA-148 — Proposed; V4's load-balancing settings are named against it in Bearing on the record -->
-<!-- inactive-ok-file: SOTA-229 — Proposed; named in Bearing on the record as a practice this report does not bear on -->
+<!-- pattern-ok-file: retired-citations SOTA-148 — Proposed; V4's load-balancing settings are named against it in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations SOTA-229 — Proposed; named in Bearing on the record as a practice this report does not bear on -->
 
 # NOTE-361: DeepSeek-V4
 

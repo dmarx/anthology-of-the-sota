@@ -40,7 +40,7 @@ summary: >-
   measured, FID 267 at matched depth. The universality half is a sketch.
 ---
 
-<!-- inactive-ok-file: THEORY-120 — Proposed; named to separate its account of TarFlow's noise requirement from this one, not as a settled result -->
+<!-- pattern-ok-file: retired-citations THEORY-120 — Proposed; named to separate its account of TarFlow's noise requirement from this one, not as a settled result -->
 
 # THEORY-125: One affine autoregressive flow block makes every conditional a single Gaussian and cannot approximate an arbitrary density, while two blocks in opposite orders make every conditional but the last a Gaussian mixture and three make all of them one
 

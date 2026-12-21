@@ -45,7 +45,7 @@ summary: >-
   FLOPs, one run each. The constants are contested by [LIT-881](../literature.d/LIT-881.md).
 ---
 
-<!-- inactive-ok-file: SOTA-293, SOTA-468, SOTA-469, SOTA-470, SOTA-552, SOTA-584 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-293, SOTA-468, SOTA-469, SOTA-470, SOTA-552, SOTA-584 — Proposed; cited as related work, its status noted where it bears -->
 # SOTA-464: Grow the vocabulary with the compute budget, sub-linearly
 
 ## Source

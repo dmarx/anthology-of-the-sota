@@ -130,14 +130,14 @@ GEMM-decomposable structure does.
 **Two of three practices confirmed; one is the opposite of what the paper
 does.**
 
-<!-- inactive-ok-block: SOTA-112 — Rejected in this same change; the table is the record of why -->
+<!-- pattern-ok-block: retired-citations SOTA-112 — Rejected in this same change; the table is the record of why -->
 | practice | disposition |
 |---|---|
 | [SOTA-110](../practices.d/SOTA-110.md) consider M2 in place of attention for very long sequences | confirmed |
 | [SOTA-111](../practices.d/SOTA-111.md) use M2 where attention's quadratic cost bottlenecks | confirmed, and **understated** |
 | [SOTA-112](../practices.d/SOTA-112.md) combine M2 layers with standard attention rather than replacing all | `Rejected` |
 
-<!-- inactive-ok-block: SOTA-112 — Rejected in this same change; the paragraph is the record of why -->
+<!-- pattern-ok-block: retired-citations SOTA-112 — Rejected in this same change; the paragraph is the record of why -->
 **`SOTA-112` inverts the paper.** M2 is **attention-free**. The string
 `hybrid` occurs **zero times**; what the paper does is *replace* attention —
 "attention-free models by replacing attention layers", "M2-ViT ... replaces

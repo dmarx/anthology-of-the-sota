@@ -29,7 +29,7 @@ extended_by:
 ---
 
 
-<!-- inactive-ok-file: SOTA-248, SOTA-495 — Proposed, filed in this same change,
+<!-- pattern-ok-file: retired-citations SOTA-248, SOTA-495 — Proposed, filed in this same change,
      and named here as one of the two remedies the source paper tested. Its
      own status says why it is not asserted: the evidence is at 109M and the
      phenomenon intensifies with scale. -->

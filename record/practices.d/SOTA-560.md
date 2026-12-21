@@ -53,7 +53,7 @@ summary: >-
   because the two groups that do this chose different ones and every circuit
   score depends on it. Argued, not compared.
 ---
-<!-- inactive-ok-file: SOTA-342, SOTA-548 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-342, SOTA-548 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-560: When knocking out a model component to score a circuit, replace it with its mean over a reference distribution you name beside every score, not with zero
 

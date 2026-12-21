@@ -15,7 +15,7 @@ summary: >-
   rate and weight decay, and does not have to be.
 ---
 
-<!-- inactive-ok-file: SOTA-122 — Proposed, cited in Connections as the other
+<!-- pattern-ok-file: retired-citations SOTA-122 — Proposed, cited in Connections as the other
      unreplicated arrival at this diagnosis; the reading's observation is that
      two groups reached it independently, which needs both to be unsettled -->
 

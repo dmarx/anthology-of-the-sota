@@ -159,7 +159,7 @@ line [SOTA-154](../practices.d/SOTA-154.md) heads, and it is deliberately **not*
 variant, so it is evidence about the line rather than about the
 recommendation.
 
-<!-- inactive-ok-block: SOTA-211 — Proposed, filed in this same change
+<!-- pattern-ok-block: retired-citations SOTA-211 — Proposed, filed in this same change
      and named as the practice that contradicts this paper's implementation
      choice; that contradiction is the citation's point -->
 Its antithetic implementation is what [SOTA-211](../practices.d/SOTA-211.md) argues against, and

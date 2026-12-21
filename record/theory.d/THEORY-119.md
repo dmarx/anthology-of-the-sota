@@ -42,8 +42,8 @@ summary: >-
   by a wide margin.
 ---
 
-<!-- inactive-ok-file: SOTA-448 — Proposed; named to say this account does not explain its ranking of MeanFlow over the other from-scratch objectives -->
-<!-- inactive-ok-file: THEORY-124 — Proposed, filed in the same contribution; named for what it says about the stop-gradient form of the Eulerian identity -->
+<!-- pattern-ok-file: retired-citations SOTA-448 — Proposed; named to say this account does not explain its ranking of MeanFlow over the other from-scratch objectives -->
+<!-- pattern-ok-file: retired-citations THEORY-124 — Proposed, filed in the same contribution; named for what it says about the stop-gradient form of the Eulerian identity -->
 
 # THEORY-119: Consistency, shortcut, MeanFlow and progressive-distillation models all estimate the two-time flow map of the probability-flow ODE, and differ in which identity of that map they train on
 

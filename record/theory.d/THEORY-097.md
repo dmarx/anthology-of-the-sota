@@ -31,7 +31,7 @@ summary: >-
   reasons. Trained QK-norm heads learn β ∈ [10, 25], inside the range SDM's
   optimality criteria span.
 ---
-<!-- inactive-ok-file: THEORY-081 — Proposed, and named as this account's
+<!-- pattern-ok-file: retired-citations THEORY-081 — Proposed, and named as this account's
      nearest neighbour in order to say it is better evidenced than this one.
      Both are Proposed; that is the point of the comparison. -->
 
@@ -111,7 +111,7 @@ SDM frame fixes in advance, measured somewhere nobody chose for the purpose.
 
 ## Where it sits
 
-<!-- inactive-ok-block: THEORY-065, THEORY-066, THEORY-061, THEORY-062 — all
+<!-- pattern-ok-block: retired-citations THEORY-065, THEORY-066, THEORY-061, THEORY-062 — all
      Proposed, and named as a census of the neighbourhood this account joins.
      What the paragraph claims is that all five are about dynamics or
      geometry, which is true of them whatever their standing. -->

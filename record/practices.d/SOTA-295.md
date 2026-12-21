@@ -43,7 +43,7 @@ explained_by:
 - THEORY-057
 ---
 
-<!-- inactive-ok-file: SOTA-172 — Proposed, and the whole Conditions passage
+<!-- pattern-ok-file: retired-citations SOTA-172 — Proposed, and the whole Conditions passage
      citing it is about where the two practices apply and where they agree.
      Its unsettled status is load-bearing in the right direction: this
      practice does not rest on it, it is bounded against it, and the boundary

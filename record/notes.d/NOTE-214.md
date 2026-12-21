@@ -14,7 +14,7 @@ summary: >-
   encoder/decoder separation, and a provable benefit of chain of thought.
 ---
 
-<!-- inactive-ok-file: SOTA-125 SOTA-277 — SOTA-125 is Proposed and is named as the independently-reached tiny-model counterpart, not as support for this result; SOTA-277 is Proposed and filed here from this reading -->
+<!-- pattern-ok-file: retired-citations SOTA-125, SOTA-277 — SOTA-125 is Proposed and is named as the independently-reached tiny-model counterpart, not as support for this result; SOTA-277 is Proposed and filed here from this reading -->
 # NOTE-214: Limitations of multi-layer Transformers
 
 ## Contribution

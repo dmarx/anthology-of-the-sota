@@ -47,7 +47,7 @@ summary: >-
   ([LIT-864](../literature.d/LIT-864.md)) ships it again. The memory arithmetic is sound; the quality
   claim has never been measured in public.
 ---
-<!-- inactive-ok-file: SOTA-293, SOTA-326 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-293, SOTA-326 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-508: For on-device models, add a token-keyed embedding table for every layer and hold it off the accelerator
 

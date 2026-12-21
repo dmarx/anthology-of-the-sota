@@ -31,7 +31,7 @@ explained_by:
 - THEORY-041
 ---
 
-<!-- inactive-ok-file: SOTA-122 — Proposed and unreplicated, exactly as this
+<!-- pattern-ok-file: retired-citations SOTA-122 — Proposed and unreplicated, exactly as this
      practice is, and named as the sibling remedy rather than as support. The
      section citing it says so in its own first sentence -->
 

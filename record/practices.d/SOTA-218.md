@@ -47,7 +47,7 @@ explained_by:
 - THEORY-012
 ---
 
-<!-- inactive-ok-file: SOTA-582, THEORY-012 — Proposed, and cited here AS the
+<!-- pattern-ok-file: retired-citations SOTA-582, THEORY-012 — Proposed, and cited here AS the
      Proposed account: a synthesis neither of its two papers states, whose
      `promote_when` names the experiment that would settle it. This practice
      does not rest on it — the retuning rule stands on LIT-058 alone — it

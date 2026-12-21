@@ -32,7 +32,7 @@ summary: >-
   repeated eigenvalues, is not tested on any graph task.
 ---
 
-<!-- inactive-ok-file: SOTA-452 — Proposed, filed in this same contribution as the practice this account explains -->
+<!-- pattern-ok-file: retired-citations SOTA-452 — Proposed, filed in this same contribution as the practice this account explains -->
 
 # THEORY-133: Raw Laplacian eigenvector encodings underperform because the network must learn invariance to an arbitrary sign on every eigenvector, and building that invariance into the encoder recovers most of what they carry
 

@@ -48,7 +48,7 @@ summary: >-
   HellaSwag and −0.89 on ARC-Easy, against −0.81 and −0.37 for the full
   code length. One suite, harness scores, one group.
 ---
-<!-- inactive-ok-file: SOTA-468 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-468 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-542: To track multiple-choice accuracy smoothly across tokenizers, score the log loss renormalized over the options, not the code length of the correct answer
 

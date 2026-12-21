@@ -95,7 +95,7 @@ from the method's side.
 ## Conditions
 
 **Twenty-eight `data-pipeline` practices and none of them is about what is
-inside a document.** <!-- inactive-ok-block: SOTA-239 — Proposed, and cited for the axis distinction this practice
+inside a document.** <!-- pattern-ok-block: retired-citations SOTA-239 — Proposed, and cited for the axis distinction this practice
      turns on: document order versus clause order. The distinction holds whatever status that
      practice settles at. -->
 They govern what to include, in what proportion

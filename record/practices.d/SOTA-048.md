@@ -54,6 +54,6 @@ therefore a dial between two failures — too small and the collectives are
 latency-bound, too large and the overlap collapses — and there is no setting
 that is right for every fabric and model.
 
-<!-- inactive-ok: SOTA-049 — Rejected, named as the practice whose fusion-buffer half landed here -->
+<!-- pattern-ok: retired-citations SOTA-049 — Rejected, named as the practice whose fusion-buffer half landed here -->
 That is a better statement of what [SOTA-049](SOTA-049.md) is reaching for than the
 bandwidth-delay product it currently names.

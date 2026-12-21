@@ -16,8 +16,8 @@ summary: >-
   every table.
 ---
 
-<!-- inactive-ok-file: SOTA-157 — Proposed, and named as the practice this reading adds a corroborating source to, for one comparison only -->
-<!-- inactive-ok-file: SOTA-254 — Proposed, and named for the inference-cost figure this paper reports, not as a practice it sources -->
+<!-- pattern-ok-file: retired-citations SOTA-157 — Proposed, and named as the practice this reading adds a corroborating source to, for one comparison only -->
+<!-- pattern-ok-file: retired-citations SOTA-254 — Proposed, and named for the inference-cost figure this paper reports, not as a practice it sources -->
 
 # NOTE-357: SEDD
 

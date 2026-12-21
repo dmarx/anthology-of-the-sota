@@ -36,10 +36,10 @@ summary: >-
 ---
 
 # SOTA-260: Use the smallest batch size that still saturates the device, and do not gradient-accumulate to avoid it
-<!-- inactive-ok-file: SOTA-097 — Superseded in this same change; named as one of the practices whose shared assumption this one disputes -->
-<!-- inactive-ok-file: SOTA-062 — Superseded in this same change; named in the same list -->
-<!-- inactive-ok-file: SOTA-259 — Proposed, and filed in this same contribution as this practice's safety condition -->
-<!-- inactive-ok-file: SOTA-261 — Proposed, and filed in this same contribution; named for the unexamined interaction with weight decay -->
+<!-- pattern-ok-file: retired-citations SOTA-097 — Superseded in this same change; named as one of the practices whose shared assumption this one disputes -->
+<!-- pattern-ok-file: retired-citations SOTA-062 — Superseded in this same change; named in the same list -->
+<!-- pattern-ok-file: retired-citations SOTA-259 — Proposed, and filed in this same contribution as this practice's safety condition -->
+<!-- pattern-ok-file: retired-citations SOTA-261 — Proposed, and filed in this same contribution; named for the unexamined interaction with weight decay -->
 
 ## Source
 

@@ -91,12 +91,12 @@ training starts, since the decay can be launched from any stable-stage
 checkpoint; scaling laws can be fitted from one run's checkpoints instead
 of a run per duration; continued pretraining is a matter of resuming the
 stable stage; and high-quality or SFT-style data can be concentrated in
-the decay ([LIT-144](../literature.d/LIT-144.md)), which is where [LIT-119](../literature.d/LIT-119.md)'s recipes put theirs. That data move is filed as its own practice, [SOTA-597](SOTA-597.md), with MiniCPM's and OLMo 2's comparisons as its evidence. <!-- inactive-ok: SOTA-597 — Proposed; cited as a newer alternative, its status noted where it bears -->
+the decay ([LIT-144](../literature.d/LIT-144.md)), which is where [LIT-119](../literature.d/LIT-119.md)'s recipes put theirs. That data move is filed as its own practice, [SOTA-597](SOTA-597.md), with MiniCPM's and OLMo 2's comparisons as its evidence. <!-- pattern-ok: retired-citations SOTA-597 — Proposed; cited as a newer alternative, its status noted where it bears -->
 
 Conditions: the peak learning rate must be tuned for the constant stage —
 a value tuned for cosine is too high to hold. [LIT-146](../literature.d/LIT-146.md) ([SOTA-142](SOTA-142.md)) is one
 way to set it. How far the decay goes is its own question: [LIT-147](../literature.d/LIT-147.md)
-<!-- inactive-ok: SOTA-141 — a Proposed refinement of the decay, named as part of the schedule chain -->
+<!-- pattern-ok: retired-citations SOTA-141 — a Proposed refinement of the decay, named as part of the schedule chain -->
 ([SOTA-141](SOTA-141.md)) argues for all the way to zero; production recipes in the record
 decay to a floor (Falcon-H1-Tiny: ×64 exponential over 100 GT of 800 GT).
 
@@ -122,7 +122,7 @@ on the result. Three things stop that from settling the question:
 - **Decay depth is held fixed, and it is a live variable here.** K3 compares
   "under a fixed minimum learning rate", while the WSD [LIT-145](../literature.d/LIT-145.md) recommends
   decays to zero with a 1-sqrt shape — the question
-  <!-- inactive-ok: SOTA-141 — the Proposed practice this disagreement turns on -->
+  <!-- pattern-ok: retired-citations SOTA-141 — the Proposed practice this disagreement turns on -->
   [SOTA-141](SOTA-141.md) is Proposed about. A WSD arm stopped at a floor is not the
   WSD this practice's own evidence endorses, and K3 does not say which shape
   or depth its arm used.
@@ -144,14 +144,13 @@ V4's cooldown shape, and only the first contests this practice.
 
 ## Sequence
 
-<!-- inactive-ok: LIT-042 — the retired warm-restarts paper, named as the start of the schedule chain -->
 Warm restarts ([LIT-042](../literature.d/LIT-042.md), retired) → a single cosine cycle ([LIT-035](../literature.d/LIT-035.md),
-<!-- inactive-ok: SOTA-039 — the retired cosine practice, named as the predecessor in the chain -->
+<!-- pattern-ok: retired-citations SOTA-039 — the retired cosine practice, named as the predecessor in the chain -->
 [SOTA-039](SOTA-039.md), retired by this) → WSD, with its decay shape and depth still
-<!-- inactive-ok: SOTA-141 — a Proposed refinement of the decay, named as part of the schedule chain -->
+<!-- pattern-ok: retired-citations SOTA-141 — a Proposed refinement of the decay, named as part of the schedule chain -->
 being settled ([SOTA-141](SOTA-141.md)) and its peak set by scaling law ([SOTA-142](SOTA-142.md)).
 
-<!-- inactive-ok-block: SOTA-156 — Proposed, and it is named here as the
+<!-- pattern-ok-block: retired-citations SOTA-156 — Proposed, and it is named here as the
      rival that is not yet asserted, which is what Proposed is for -->
 
 There is a third answer, filed as [SOTA-156](SOTA-156.md) and `Proposed`.

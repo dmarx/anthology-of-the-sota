@@ -32,7 +32,7 @@ summary: >-
   regime changes.
 ---
 
-<!-- inactive-ok-file: SOTA-477, SOTA-475 — Proposed, listed as practices that answer this analysis in regimes it does not cover -->
+<!-- pattern-ok-file: retired-citations SOTA-477, SOTA-475 — Proposed, listed as practices that answer this analysis in regimes it does not cover -->
 
 # SOTA-228: Pick the inference partitioning from where the bottleneck is, and expect it to move between prefill and decode
 

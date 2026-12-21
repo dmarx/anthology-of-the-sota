@@ -17,7 +17,7 @@ summary: >-
   checked only by eye and in Inception feature space.
 ---
 
-<!-- inactive-ok-file: THEORY-109 — Proposed, and named here as the open question this paper's method is the subject of: this reading supplies evidence bearing on it and relies on no settled account from it. -->
+<!-- pattern-ok-file: retired-citations THEORY-109 — Proposed, and named here as the open question this paper's method is the subject of: this reading supplies evidence bearing on it and relies on no settled account from it. -->
 
 # NOTE-358: Diffusion Models Beat GANs
 

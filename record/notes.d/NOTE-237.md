@@ -15,7 +15,7 @@ summary: >-
   part of the gap.
 ---
 
-<!-- inactive-ok-file: THEORY-052 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations THEORY-052 — Proposed, filed in this same
      contribution, and the sentence citing it says the authors flag the
      account as a hypothesis and that no experiment isolates it. Its
      unsettledness is the content of the citation -->

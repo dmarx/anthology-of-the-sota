@@ -15,7 +15,7 @@ summary: >-
   implementation, which is the only place the mechanism is fully specified.
 ---
 
-<!-- inactive-ok-file: SOTA-326 — Proposed, filed in this same contribution from this paper's own ablations; new, not retired, and cited as the practice this document feeds -->
+<!-- pattern-ok-file: retired-citations SOTA-326 — Proposed, filed in this same contribution from this paper's own ablations; new, not retired, and cited as the practice this document feeds -->
 
 # NOTE-293: Gemma 3n
 

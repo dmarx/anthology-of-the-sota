@@ -35,7 +35,7 @@ summary: >-
   effective guidance.
 ---
 
-<!-- inactive-ok-file: SOTA-422 — Proposed; named as the change that motivates this one -->
+<!-- pattern-ok-file: retired-citations SOTA-422 — Proposed; named as the change that motivates this one -->
 
 # SOTA-423: When classifier-free guidance over-exposes a latent diffusion model, rescale the guided prediction toward the conditional prediction's standard deviation
 

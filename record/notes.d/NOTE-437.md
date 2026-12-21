@@ -17,9 +17,9 @@ summary: >-
   throughout. Each layer keeps its own KV cache.
 ---
 
-<!-- inactive-ok-file: SOTA-462 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- inactive-ok-file: SOTA-465 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- inactive-ok-file: SOTA-473 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- pattern-ok-file: retired-citations SOTA-462 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- pattern-ok-file: retired-citations SOTA-465 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- pattern-ok-file: retired-citations SOTA-473 — Proposed, named as a practice this document bears on or sits beside -->
 # NOTE-437: IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse
 
 Read in full from the arXiv v1 PDF text (12 March 2026): six sections,

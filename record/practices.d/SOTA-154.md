@@ -4,7 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpex7d9
 consensus: contested
-# inactive-ok-block: THEORY-006 — Proposed, and the account that
+# pattern-ok-block: retired-citations THEORY-006 — Proposed, and the account that
 # predicts where the dissent's evidence sits; the note is the reconciliation
 consensus_note: >-
   Four groups sharing no author with LIT-211 report evolution strategies at or
@@ -177,7 +177,7 @@ architecture, and Sun et al. ([LIT-240](../literature.d/LIT-240.md)) at matched 
 stays `Active` on those; it would not have been promoted on [LIT-233](../literature.d/LIT-233.md) alone
 had the authorship been checked.
 
-<!-- inactive-ok-block: THEORY-006 — Proposed, and named as the account
+<!-- pattern-ok-block: retired-citations THEORY-006 — Proposed, and named as the account
      this practice acquired rather than as evidence for the recommendation -->
 The practice also acquired something the condition did not ask for: an
 account of why it works, in [THEORY-006](../theory.d/THEORY-006.md).
@@ -200,7 +200,7 @@ reproduction.** The ES baseline in their table is CMA-ES over LoRA, not
 full-parameter ES at the scale [LIT-211](../literature.d/LIT-211.md) reports. Nobody has run the thing
 this practice recommends and reported that it did not work.
 
-<!-- inactive-ok-block: THEORY-006 — Proposed, and this paragraph is the
+<!-- pattern-ok-block: retired-citations THEORY-006 — Proposed, and this paragraph is the
      record's own reconciliation of the dispute; it rests on that account
      being what predicts the dissent's scale, which is the citation's point -->
 **Every model they test is at 1.5B or below** — and [THEORY-006](../theory.d/THEORY-006.md) says
@@ -253,7 +253,7 @@ set out to find:
 | ES ahead on pass@k | ≤7B | [LIT-230](../literature.d/LIT-230.md) |
 | ES ahead on pass@k | 7B–32B | [LIT-234](../literature.d/LIT-234.md) |
 
-<!-- inactive-ok-block: THEORY-006 — Proposed, and this section is the record’s own cross-paper reading of that account -->
+<!-- pattern-ok-block: retired-citations THEORY-006 — Proposed, and this section is the record’s own cross-paper reading of that account -->
 **Every negative result is at 1.5B or below. Every positive is at 1.5B or
 above.** No paper reports a negative above that line and none reports a clear
 positive below it. That is the boundary [THEORY-006](../theory.d/THEORY-006.md) predicts from the density
@@ -302,7 +302,7 @@ prior tasks individually rather than averaged and finds the degradation is
 largely **transient** — HellaSwag falls 8% over 300 iterations and returns to
 baseline by the end — that GRPO forgets too on the right target task, and that
 the whole effect is controllable.
-<!-- inactive-ok-block: SOTA-213 — both Proposed, filed
+<!-- pattern-ok-block: retired-citations SOTA-213 — both Proposed, filed
      in this same change and named as the account of this drift and the
      condition it puts on running this practice -->
 [THEORY-008](../theory.d/THEORY-008.md) says why the drift is mostly invisible to the training
@@ -317,7 +317,7 @@ and the two axes disagreeing is the arrangement they exist for.
 
 [SOTA-129](SOTA-129.md) makes reinforcement learning with verifiable rewards the third stage
 of the reasoning recipe, [SOTA-145](SOTA-145.md) recommends the group baseline inside it,
-<!-- inactive-ok: SOTA-146 — Proposed, and named as one of the three practices that assume the paradigm -->
+<!-- pattern-ok: retired-citations SOTA-146 — Proposed, and named as one of the three practices that assume the paradigm -->
 and [SOTA-146](SOTA-146.md) corrects the objective. All three assume the paradigm; this is a
 different paradigm reaching the same goal.
 
@@ -339,7 +339,7 @@ single result.
 - [LIT-229](../literature.d/LIT-229.md) (EGGROLL) makes the search affordable — rank-`r`
   perturbations per worker, a high-rank population average, a hundredfold
   throughput gain at billion scale.
-<!-- inactive-ok-block: SOTA-211 — Proposed, filed in this same change
+<!-- pattern-ok-block: retired-citations SOTA-211 — Proposed, filed in this same change
      and named as an implementation decision inside this practice -->
 - [LIT-232](../literature.d/LIT-232.md) (EGGROLL, Unrolled) says what that low-rank update
   converges to, finds it need not be the gradient of anything away from the
@@ -351,7 +351,7 @@ single result.
 - [LIT-234](../literature.d/LIT-234.md) carries the comparison to 32B and to solution coverage.
 - [LIT-231](../literature.d/LIT-231.md) (Hyper-ES) is the dissent above.
 
-<!-- inactive-ok-block: SOTA-212 — Proposed, and named as the practice
+<!-- pattern-ok-block: retired-citations SOTA-212 — Proposed, and named as the practice
      that extends this one; the lineage is what the citation is for -->
 [SOTA-212](SOTA-212.md) is the degenerate case — one round instead of many, with an
 ensemble on the end — and `extends:` this practice for that reason.

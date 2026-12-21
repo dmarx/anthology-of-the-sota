@@ -28,7 +28,7 @@ summary: >-
 extends:
 - SOTA-150
 ---
-<!-- inactive-ok-file: SOTA-506 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-506 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-209: Initialize a mixture-of-experts model from a dense checkpoint rather than training it from scratch
 
@@ -57,7 +57,7 @@ upcycling: the dense checkpoint's feed-forward weights seed the experts. It
 ran the comparison on T5 Base, Large and XL evaluated on SuperGLUE and on ViT
 Base and Large evaluated on ImageNet.
 
-<!-- inactive-ok-block: THEORY-005 — Proposed, and cited as the reason
+<!-- pattern-ok-block: retired-citations THEORY-005 — Proposed, and cited as the reason
      to EXPECT this rather than as evidence for it; the evidence is the
      comparison above, and this practice would stand without the account. -->
 The reason to expect it is [THEORY-005](../theory.d/THEORY-005.md): the dense checkpoint already

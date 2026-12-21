@@ -34,11 +34,11 @@ summary: >-
 corrected_by:
 - THEORY-062
 ---
-<!-- inactive-ok-file: THEORY-062 — Proposed, and the account that
+<!-- pattern-ok-file: retired-citations THEORY-062 — Proposed, and the account that
      corrects this one. Naming the objection that keeps this document
      `Proposed` requires it to be unsettled. -->
 
-<!-- inactive-ok-file: SOTA-319 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations SOTA-319 — Proposed, filed in this same
      contribution and named in the `explains` table, which is the relation
      itself. -->
 

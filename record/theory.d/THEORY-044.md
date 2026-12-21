@@ -29,7 +29,7 @@ summary: >-
   being a regularizer.
 ---
 
-<!-- inactive-ok-file: SOTA-285 — Proposed, and the practice this account
+<!-- pattern-ok-file: retired-citations SOTA-285 — Proposed, and the practice this account
      explains; naming it in the `explains` table is the relation, not a claim that
      either is settled -->
 

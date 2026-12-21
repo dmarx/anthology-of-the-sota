@@ -39,7 +39,7 @@ summary: >-
 explained_by:
 - THEORY-024
 ---
-<!-- inactive-ok-file: NOTE-490, SOTA-595 — Proposed/Skimmed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations NOTE-490, SOTA-595 — Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # SOTA-168: Run Adam in Shampoo's eigenbasis (SOAP) instead of Shampoo itself
 

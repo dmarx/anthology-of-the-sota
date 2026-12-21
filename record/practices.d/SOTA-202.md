@@ -90,7 +90,7 @@ The record already holds this instrument twice, in two other places:
 
 - [SOTA-035](SOTA-035.md) and [SOTA-071](SOTA-071.md) clip the **gradient**, because an optimizer accumulates
   its own updates.
-<!-- inactive-ok-block: SOTA-158 — Proposed, named as a parallel instance of the same instrument rather than relied on -->
+<!-- pattern-ok-block: retired-citations SOTA-158 — Proposed, named as a parallel instance of the same instrument rather than relied on -->
 - [SOTA-158](SOTA-158.md) bounds the **activation range** in low precision, because error
   accumulates through a network's depth.
 

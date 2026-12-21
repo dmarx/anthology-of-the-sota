@@ -47,7 +47,7 @@ summary: >-
   1/8 of V4-Flash's, of which removing sliding-window KV is about half. The
   quality cost is asserted, not shown, and the authors list it as untested.
 ---
-<!-- inactive-ok-file: SOTA-473, SOTA-479 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-473, SOTA-479 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-587: Do not persist sliding-window KV in the prefix cache; on a hit, rebuild it approximately by replaying only the last window of tokens
 

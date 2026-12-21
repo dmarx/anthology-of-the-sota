@@ -29,7 +29,7 @@ summary: >-
   falls through training as the model's description grows.
 ---
 
-<!-- inactive-ok-file: SOTA-286 — Proposed, and the practice this account
+<!-- pattern-ok-file: retired-citations SOTA-286 — Proposed, and the practice this account
      explains; naming it in the `explains` table is the relation, not a claim
      that either is settled -->
 

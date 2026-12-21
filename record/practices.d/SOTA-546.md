@@ -51,7 +51,7 @@ summary: >-
   verifiers. One group, single runs, read from plots, and the head-to-head
   comparison was distilled on its own evaluation prompts.
 ---
-<!-- inactive-ok-file: SOTA-550, SOTA-558, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-550, SOTA-558, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-546: When aligning a one-pass diffusion drafter to its target, train it to maximize the expected accepted streak over the whole draft window, not per-token agreement
 

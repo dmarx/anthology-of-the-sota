@@ -86,7 +86,7 @@ So the practice is genuinely conditional, and the title now says on what.
 [SOTA-110](SOTA-110.md) states the other face of the same condition: the regime where it is
 met by default.
 
-<!-- inactive-ok-block: SOTA-112 — Rejected in #114; named here because this paragraph used to point at it as live guidance -->
+<!-- pattern-ok-block: retired-citations SOTA-112 — Rejected in #114; named here because this paragraph used to point at it as live guidance -->
 The third sibling, [SOTA-112](SOTA-112.md), used to be named here as "what to do when the
 condition is met only in part" — interleave M2 with attention. It is retired:
 [LIT-115](../literature.d/LIT-115.md) is an attention-free architecture and argues for replacement, so

@@ -76,7 +76,7 @@ match to it.
 
 ## What this has to do with the lottery ticket
 
-<!-- inactive-ok-block: THEORY-002 — Proposed, and cited here for the
+<!-- pattern-ok-block: retired-citations THEORY-002 — Proposed, and cited here for the
      shape it shares with this account rather than as a settled claim. -->
 It rhymes with [THEORY-002](THEORY-002.md) and [THEORY-004](THEORY-004.md), and the ways it does not
 are worth stating, because the analogy is easy to take too far.
@@ -92,7 +92,7 @@ turns on rewinding it to its original values. This is *conditional,
 activation-level* sparsity in a trained network: nothing is removed, the
 subnetwork is different for every input, and no rewind is involved.
 
-<!-- inactive-ok-block: SOTA-148 — Proposed, and named for what its
+<!-- pattern-ok-block: retired-citations SOTA-148 — Proposed, and named for what its
      existence demonstrates rather than as a settled recommendation: a
      mechanism that keeps every expert loaded is evidence that no expert is
      meant to go unused. -->

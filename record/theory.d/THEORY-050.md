@@ -32,7 +32,7 @@ summary: >-
   call a conjecture.
 ---
 
-<!-- inactive-ok-file: SOTA-297 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations SOTA-297 — Proposed, filed in this same
      contribution; this theory declares `explains:` on it, so the citation is
      the relation itself and cannot wait on the practice being settled -->
 

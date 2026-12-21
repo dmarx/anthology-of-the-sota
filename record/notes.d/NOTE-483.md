@@ -10,7 +10,7 @@ date: '2026-12-10'
 summary: >-
   Skimmed for its definition of approximate memorization. It scores extraction two ways, exact match and BLEU above 0.75 against the true continuation (edit similarity as a second measure), finds significantly more approximate than exact memorization across GPT-Neo and GPT-3 sizes, and warns the BLEU threshold can both over- and under-count.
 ---
-<!-- inactive-ok-file: LIT-930, SOTA-500 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations LIT-930, SOTA-500 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-483: Preventing Verbatim Memorization in Language Models Gives a False Sense of Privacy
 

@@ -51,7 +51,7 @@ explained_by:
 - THEORY-123
 ---
 
-<!-- inactive-ok-file: SOTA-392 — Proposed; named to say this coupling is not an alternative to its one-step students, not cited as settled advice -->
+<!-- pattern-ok-file: retired-citations SOTA-392 — Proposed; named to say this coupling is not an alternative to its one-step students, not cited as settled advice -->
 
 # SOTA-444: When a flow will be sampled with a coarse ODE solver, pair noise and data within each minibatch by exact optimal transport
 

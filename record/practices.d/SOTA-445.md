@@ -44,7 +44,7 @@ summary: >-
   number, there is one run per setting, and no one else has repeated it.
 ---
 
-<!-- inactive-ok-file: SOTA-449 — Proposed, filed in the same contribution; named as the online counterpart from the same line of work, not as settled advice -->
+<!-- pattern-ok-file: retired-citations SOTA-449 — Proposed, filed in the same contribution; named as the online counterpart from the same line of work, not as settled advice -->
 
 # SOTA-445: When the base text-to-image diffusion model is better than the models that generated the preference pairs, train on the pairs with Diffusion-DPO rather than fine-tuning on the preferred images
 

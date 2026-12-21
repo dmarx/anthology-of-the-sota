@@ -65,4 +65,4 @@ configurations chosen to represent them.
 - **R1** — use prediction-based vectors over count-based ones. *Filed as
   retired*: [SOTA-380](../practices.d/SOTA-380.md), `Rejected` on [LIT-607](../literature.d/LIT-607.md)'s evidence.
 
-<!-- inactive-ok-file: SOTA-380 — Rejected, and named as the retired recommendation; this citation records its retirement -->
+<!-- pattern-ok-file: retired-citations SOTA-380 — Rejected, and named as the retired recommendation; this citation records its retirement -->

@@ -3,7 +3,7 @@ number: 61
 status: Read
 formerly:
 - NOTE-tmpqvwzr
-# inactive-ok: LIT-031 — Superseded — this document is the reading that says what survives the supersession
+# pattern-ok: retired-citations LIT-031 — Superseded — this document is the reading that says what survives the supersession
 paper: LIT-031
 title: 'Pruned Neural Networks are Surprisingly Modular'
 version: 1

@@ -42,7 +42,7 @@ summary: >-
   8-bit, no measured quality cost up to 175B.
 ---
 
-<!-- inactive-ok-file: SOTA-399, THEORY-100 — both Proposed, filed in this same contribution and
+<!-- pattern-ok-file: retired-citations SOTA-399, THEORY-100 — both Proposed, filed in this same contribution and
      named in a condition that says this practice's framing is CONTESTED by
      them. The condition depends on their being unsettled: if they were
      Active this section would be a supersession rather than a caveat, and

@@ -61,7 +61,7 @@ compared_against:
 extended_by:
 - SOTA-600
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-546, SOTA-577, SOTA-600 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-229, SOTA-546, SOTA-577, SOTA-600 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-558: Distil a separate drafter on the target's logits over generated text, not a fixed dataset; the drafter's own samples are the cheap source
 

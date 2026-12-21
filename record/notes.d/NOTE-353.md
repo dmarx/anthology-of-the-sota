@@ -42,11 +42,11 @@ summary: >-
   gustatory cortex (≈0.82).
 ---
 
-<!-- inactive-ok-file: SOTA-342 — Proposed; named as tangential in Bearing on the record -->
-<!-- inactive-ok-file: SOTA-344 — Proposed; named as tangential in Bearing on the record -->
-<!-- inactive-ok-file: THEORY-034 — Proposed; this reading qualifies it — its half-space exists for almost any grouping -->
-<!-- inactive-ok-file: THEORY-063 — Proposed; named as weakly consistent with this reading -->
-<!-- inactive-ok-file: THEORY-090 — Proposed; this reading supports its caution about fitted probes -->
+<!-- pattern-ok-file: retired-citations SOTA-342 — Proposed; named as tangential in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations SOTA-344 — Proposed; named as tangential in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-034 — Proposed; this reading qualifies it — its half-space exists for almost any grouping -->
+<!-- pattern-ok-file: retired-citations THEORY-063 — Proposed; named as weakly consistent with this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-090 — Proposed; this reading supports its caution about fitted probes -->
 
 # NOTE-353: Rarely categorical, highly separable representations along the cortical hierarchy
 

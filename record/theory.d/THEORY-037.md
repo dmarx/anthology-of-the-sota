@@ -24,7 +24,7 @@ summary: >-
   weight.
 ---
 
-<!-- inactive-ok-file: SOTA-144 SOTA-275 SOTA-276 THEORY-024 — the three practices this account explains, all Proposed, two of them filed in this same contribution; THEORY-024 is Proposed and is distinguished from rather than leaned on -->
+<!-- pattern-ok-file: retired-citations SOTA-144, SOTA-275, SOTA-276, THEORY-024 — the three practices this account explains, all Proposed, two of them filed in this same contribution; THEORY-024 is Proposed and is distinguished from rather than leaned on -->
 # THEORY-037: Residual-branch depth sets the depth scaling rule, because a branch with two transformations has a second-order update term that a branch with one does not
 
 ## Source

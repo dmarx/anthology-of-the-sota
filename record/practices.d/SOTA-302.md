@@ -59,11 +59,11 @@ summary: >-
   KL term is intractable in weight space and tractable in noise space.
 ---
 
-<!-- inactive-ok-file: SOTA-301 — Proposed, and named as the opposite side of
+<!-- pattern-ok-file: retired-citations SOTA-301 — Proposed, and named as the opposite side of
      the same decision, with its cost profile quoted rather than its authority
      borrowed -->
 
-<!-- inactive-ok-file: THEORY-054 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations THEORY-054 — Proposed, filed in this same
      contribution, and the sentence citing it says it is why the penalty is
      the right one rather than merely convenient; the practice rests on the
      measured fine-tuning failure, not on the proof -->

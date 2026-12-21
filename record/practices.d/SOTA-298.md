@@ -40,7 +40,7 @@ summary: >-
   predicted it weakly or negatively.
 ---
 
-<!-- inactive-ok-file: THEORY-051 — Proposed, filed in this same
+<!-- pattern-ok-file: retired-citations THEORY-051 — Proposed, filed in this same
      contribution, and the sentence citing it says so and says the practice
      does not depend on it: all three candidate mechanisms imply the same
      recommendation -->

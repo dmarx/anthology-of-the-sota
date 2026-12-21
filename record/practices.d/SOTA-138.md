@@ -43,7 +43,7 @@ extended_by:
 - SOTA-555
 ---
 
-<!-- inactive-ok-file: SOTA-463, SOTA-555 — Proposed, named as a practice this document bears on or sits beside -->
+<!-- pattern-ok-file: retired-citations SOTA-463, SOTA-555 — Proposed, named as a practice this document bears on or sits beside -->
 # SOTA-138: Train sparse attention natively with a learned top-k indexer, warmed up under dense attention
 
 ## Source
@@ -81,7 +81,7 @@ stages", for 45T tokens "with no instability". No warmed-up comparison is
 reported, so this shows a from-scratch run can succeed without the
 warm-up, not that the warm-up buys nothing. NSA has no separate indexer
 (its selection reuses the compression branch's attention scores) and no
-dense warm-up either. <!-- inactive-ok: SOTA-465 — Proposed, the from-scratch counterpart filed beside this practice -->[SOTA-465](SOTA-465.md) files the from-scratch case. V3.2
+dense warm-up either. <!-- pattern-ok: retired-citations SOTA-465 — Proposed, the from-scratch counterpart filed beside this practice -->[SOTA-465](SOTA-465.md) files the from-scratch case. V3.2
 was evaluated up to 128K and V4 ([LIT-139](../literature.d/LIT-139.md)) to 1M. At short context V3.2
 does not run DSA for prefill at all, but simulates it with masked MHA
 because that is faster. [LIT-142](../literature.d/LIT-142.md)'s evidence that DSA matches dense
@@ -92,7 +92,7 @@ continued-training tokens.
 
 ## Sequence
 
-<!-- inactive-ok-block: SOTA-208 — Superseded by this practice, and named here as the first step of the line it supersedes -->
+<!-- pattern-ok-block: retired-citations SOTA-208 — Superseded by this practice, and named here as the first step of the line it supersedes -->
 
 Child et al. ([LIT-225](../literature.d/LIT-225.md), April 2019): the pattern FIXED in the architecture
 and chosen by inspecting the data — a local window plus a strided or block-

@@ -15,10 +15,10 @@ summary: >-
   further later, which ablating makes them slower.
 ---
 
-<!-- inactive-ok-file: THEORY-024 — Proposed since the Kaon control (LIT-456); named as the adjacent account this reading is not, which stands either way -->
+<!-- pattern-ok-file: retired-citations THEORY-024 — Proposed since the Kaon control (LIT-456); named as the adjacent account this reading is not, which stands either way -->
 # NOTE-203: Central Flows
-<!-- inactive-ok-file: SOTA-255 — Proposed, and named as one of the two explicit curvature-affecting knobs this reading says has no joint account with the implicit one -->
-<!-- inactive-ok-file: SOTA-261 — Proposed, and named in the same sentence and for the same reason -->
+<!-- pattern-ok-file: retired-citations SOTA-255 — Proposed, and named as one of the two explicit curvature-affecting knobs this reading says has no joint account with the implicit one -->
+<!-- pattern-ok-file: retired-citations SOTA-261 — Proposed, and named in the same sentence and for the same reason -->
 
 ## Contribution
 

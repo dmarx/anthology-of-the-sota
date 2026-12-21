@@ -37,7 +37,7 @@ explained_by:
 - THEORY-014
 ---
 
-<!-- inactive-ok-file: SOTA-155, THEORY-014 — both Proposed, and both
+<!-- pattern-ok-file: retired-citations SOTA-155, THEORY-014 — both Proposed, and both
      cited here as the other side of a reconciliation rather than as support.
      This practice rests on LIT-362 and LIT-361; what SOTA-155 and the
      account over it supply is why its `H` is small, which is a fact about

@@ -15,7 +15,7 @@ summary: >-
   the layer-wise product off by up to **220%** at 24 layers.
 ---
 
-<!-- inactive-ok-file: SOTA-136 SOTA-169 — both Proposed, and both named
+<!-- pattern-ok-file: retired-citations SOTA-136, SOTA-169 — both Proposed, and both named
      as the practices this paper lands in rather than relied on as settled.
      SOTA-136 is the branch it repairs and whose promotion condition it does
      NOT meet, which this document says in as many words; SOTA-169 is the

@@ -24,7 +24,7 @@ summary: >-
   "MMLU +3.4" is the MMLU-Redux margin; MMLU is +3.0.
 ---
 
-<!-- inactive-ok-file: SOTA-326, SOTA-471, SOTA-512, SOTA-557, SOTA-591, THEORY-136 — Proposed. Named in Bearing on the record as the practice this reading contests and the two it files -->
+<!-- pattern-ok-file: retired-citations SOTA-326, SOTA-471, SOTA-512, SOTA-557, SOTA-591, THEORY-136 — Proposed. Named in Bearing on the record as the practice this reading contests and the two it files -->
 
 # NOTE-431: Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models
 

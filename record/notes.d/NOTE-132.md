@@ -27,7 +27,7 @@ summary: >-
   where LARS alone fails.
 ---
 
-<!-- inactive-ok-file: THEORY-012 — Proposed, and cited in the bearing
+<!-- pattern-ok-file: retired-citations THEORY-012 — Proposed, and cited in the bearing
      section as the account that replaced this note's claim of an
      unresolvable contradiction. -->
 # NOTE-132: Large Batch Optimization for Deep Learning: Training BERT in 76 minutes

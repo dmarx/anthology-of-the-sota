@@ -40,7 +40,7 @@ summary: >-
   Report latency or throughput when the variants differ in arithmetic. An
   argument, sound, with no experiment behind it.
 ---
-<!-- inactive-ok-file: SOTA-419, SOTA-516 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-419, SOTA-516 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-570: Compare attention variants that do different amounts of arithmetic by measured latency, not by achieved TFLOP/s
 

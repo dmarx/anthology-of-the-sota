@@ -16,7 +16,7 @@ summary: >-
   avoids the cost, but adds only about 0.2 top-1 on ImageNet by itself.
 ---
 
-<!-- inactive-ok-file: SOTA-427 — Proposed; the practice this reading sources, filed with it -->
+<!-- pattern-ok-file: retired-citations SOTA-427 — Proposed; the practice this reading sources, filed with it -->
 
 # NOTE-364: Dropout and BN variance shift
 

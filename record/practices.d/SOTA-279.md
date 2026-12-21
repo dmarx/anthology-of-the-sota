@@ -51,7 +51,7 @@ extended_by:
 - SOTA-281
 ---
 
-<!-- inactive-ok-file: SOTA-130 — Proposed, and named as a practice that assumes this one, not as a source for it -->
+<!-- pattern-ok-file: retired-citations SOTA-130 — Proposed, and named as a practice that assumes this one, not as a source for it -->
 # SOTA-279: Put worked reasoning steps in the few-shot exemplars when the task needs more than one step, and only once the model is large enough
 
 ## Source

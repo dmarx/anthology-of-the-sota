@@ -17,7 +17,7 @@ summary: >-
   singular value costs more loss than random truncation. Interventions only,
   no training. Read in full at v2, appendices included.
 ---
-<!-- inactive-ok-file: SOTA-293, SOTA-342, SOTA-378, SOTA-469, THEORY-059, THEORY-063, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-293, SOTA-342, SOTA-378, SOTA-469, THEORY-059, THEORY-063, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-492: The Smallest Singular Directions of the Unembedding Matter Disproportionately for Next-Token Prediction
 

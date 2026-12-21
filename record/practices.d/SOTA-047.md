@@ -61,5 +61,5 @@ reports near-linear scalability on 256 GPUs with them.
 The overlap is what makes the *bucket size* a tuning parameter: reduce too
 eagerly and each collective is too small to reach peak bandwidth; too lazily
 and there is nothing left to hide the last one behind. That trade is the real
-<!-- inactive-ok: SOTA-049 — Rejected, named as the practice whose content this one absorbs -->
+<!-- pattern-ok: retired-citations SOTA-049 — Rejected, named as the practice whose content this one absorbs -->
 content of [SOTA-048](SOTA-048.md) and [SOTA-049](SOTA-049.md).

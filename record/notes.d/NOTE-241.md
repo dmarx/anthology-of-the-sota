@@ -16,7 +16,7 @@ summary: >-
   properties of the tool you can identify before deploying it.
 ---
 
-<!-- inactive-ok-file: THEORY-051 — Proposed, cited twice for the same
+<!-- pattern-ok-file: retired-citations THEORY-051 — Proposed, cited twice for the same
      reason: this reading exists because that theory named a rival
      explanation it could not account for, and its unsettledness is the
      point of the citation rather than a problem with it -->

@@ -36,7 +36,7 @@ summary: >-
   merging and expansion. F1 **0.9867** over 55 model pairs, using no data and
   no queries.
 ---
-<!-- inactive-ok-file: SOTA-319 — Proposed, named in a condition
+<!-- pattern-ok-file: retired-citations SOTA-319 — Proposed, named in a condition
      flagging an unexamined interaction. The condition depends on it being
      untested. -->
 

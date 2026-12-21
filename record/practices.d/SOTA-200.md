@@ -62,7 +62,7 @@ explained_by:
 - THEORY-040
 - THEORY-069
 ---
-<!-- inactive-ok-file: SOTA-542 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-542 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-200: Check whether an emergent capability is a metric artefact before believing it
 

@@ -14,7 +14,7 @@ summary: >-
   correlates with flatness, and moves during a grokking plateau. The fourth
   is the one this record has an existing use for.
 ---
-<!-- inactive-ok-file: THEORY-041 — Proposed, named alongside THEORY-035 and
+<!-- pattern-ok-file: retired-citations THEORY-041 — Proposed, named alongside THEORY-035 and
      SOTA-012 as the record's existing accounts, to say what this measure adds
      that they do not. -->
 

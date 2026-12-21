@@ -88,7 +88,7 @@ stated as a benchmark score hides what it cost
 "Once the model is large enough to be compute-bound" is doing real work in the
 title.
 
-<!-- inactive-ok-block: SOTA-125 — Proposed, named as the opposite trade at
+<!-- pattern-ok-block: retired-citations SOTA-125 — Proposed, named as the opposite trade at
      the other end of the scale range -->
 
 [SOTA-125](SOTA-125.md) is the record recommending the opposite at the other
@@ -125,7 +125,7 @@ is a reason to say it *once*, clearly, rather than to leave it as the
 unexamined premise of a dozen downstream recommendations — which is what it
 had become.
 
-<!-- inactive-ok-block: SOTA-146 — Proposed, and the point is that its caveat
+<!-- pattern-ok-block: retired-citations SOTA-146 — Proposed, and the point is that its caveat
      had no architecture behind it -->
 
 [SOTA-146](SOTA-146.md) already carries a caveat about RL being unstable on
@@ -175,7 +175,7 @@ says many small ones and take more of them. Three answers to how finely the
 router should choose, and the record recommends the third
 ([SOTA-149](SOTA-149.md)).
 
-<!-- inactive-ok-block: SOTA-148 — Proposed, named as the far end of the
+<!-- pattern-ok-block: retired-citations SOTA-148 — Proposed, named as the far end of the
      load-balancing argument this line opens -->
 
 The same span covers load balancing.

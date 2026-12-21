@@ -68,8 +68,8 @@ summary: >-
   counted.
 ---
 
-<!-- inactive-ok-file: SOTA-459, SOTA-501, SOTA-518 — Deferred; named only as a neighbour whose small-N condition the reward-model result bears on, not for its claim -->
-<!-- inactive-ok-file: SOTA-284 — Proposed; named only as the practice whose sense of "coverage" differs from this one's -->
+<!-- pattern-ok-file: retired-citations SOTA-459, SOTA-501, SOTA-518 — Deferred; named only as a neighbour whose small-N condition the reward-model result bears on, not for its claim -->
+<!-- pattern-ok-file: retired-citations SOTA-284 — Proposed; named only as the practice whose sense of "coverage" differs from this one's -->
 
 # SOTA-528: Where a checker the deployed system has can judge each answer, draw many independent samples and keep one that passes, and set the budget from the coverage curve
 

@@ -17,7 +17,7 @@ summary: >-
 ---
 
 # NOTE-202: The Limiting Dynamics of SGD
-<!-- inactive-ok-file: THEORY-013 — Rejected, and named three times on purpose: the shared SDE machinery makes guilt-by-association the available mistake, and saying so is what these passages are for -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Rejected, and named three times on purpose: the shared SDE machinery makes guilt-by-association the available mistake, and saying so is what these passages are for -->
 
 ## Contribution
 

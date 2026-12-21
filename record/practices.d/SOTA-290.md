@@ -32,7 +32,7 @@ explained_by:
 - THEORY-047
 ---
 
-<!-- inactive-ok-file: THEORY-047 — Proposed, and the account this practice
+<!-- pattern-ok-file: retired-citations THEORY-047 — Proposed, and the account this practice
      declares as its explanation. Both rest on one six-week audit of one platform,
      which is the state being recorded -->
 

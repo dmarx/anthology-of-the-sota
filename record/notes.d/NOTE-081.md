@@ -134,7 +134,7 @@ Lineage is on the LIT.
 
 ## Recommendations
 
-<!-- inactive-ok-block: SOTA-213 — Proposed, filed from this reading in
+<!-- pattern-ok-block: retired-citations SOTA-213 — Proposed, filed from this reading in
      this same change; naming it is the point -->
 - **R1** — Control ES drift with population size or an anchor penalty; do not
   stop training early. *Topic:* post-training. *Status:* experimental.
@@ -151,7 +151,7 @@ Lineage is on the LIT.
 
 ## Bearing on the record
 
-<!-- inactive-ok-block: SOTA-213 — Proposed, filed in this same change
+<!-- pattern-ok-block: retired-citations SOTA-213 — Proposed, filed in this same change
      and rewritten because of this reading; naming it is the point -->
 **It rewrote [SOTA-213](../practices.d/SOTA-213.md) before that practice was merged.** The practice was
 drafted from [LIT-237](../literature.d/LIT-237.md) as a stopping rule — stop when the target task

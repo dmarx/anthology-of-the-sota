@@ -14,7 +14,7 @@ summary: >-
   that does it the other way round is the control.
 ---
 
-<!-- inactive-ok-file: SOTA-234 — Proposed, named in a list of the
+<!-- pattern-ok-file: retired-citations SOTA-234 — Proposed, named in a list of the
      quantization practices this paper's error bound maps, to say what each
      one acts on. A survey of neighbours, not a recommendation relied on. -->
 

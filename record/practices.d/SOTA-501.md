@@ -56,7 +56,7 @@ summary: >-
   repeatedly on known-correct solutions, the third only by reading passes.
   The defects are measured; what auditing changes in a result is not.
 ---
-<!-- inactive-ok-file: SOTA-528 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-528 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-501: Before using a test suite as a grader or a selector, run it repeatedly on known-correct solutions to find flaky and wrong tests, and hand-check a sample of passing solutions
 

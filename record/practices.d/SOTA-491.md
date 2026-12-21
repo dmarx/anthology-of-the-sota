@@ -41,7 +41,7 @@ summary: >-
   Fisher-vector product and is what K-FAC's momentum is built on. One
   iterate, one problem, one group.
 ---
-<!-- inactive-ok-file: SOTA-168, SOTA-517, SOTA-520 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-168, SOTA-517, SOTA-520 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-491: Rescale a Kronecker-factored curvature step with a quadratic model under the exact mini-batch Fisher rather than taking it raw
 

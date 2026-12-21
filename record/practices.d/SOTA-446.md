@@ -51,8 +51,8 @@ explained_by:
 - THEORY-124
 ---
 
-<!-- inactive-ok-file: SOTA-443 — Proposed, filed in the same contribution; named as one of iCT's other stabilizing changes, not as settled advice -->
-<!-- inactive-ok-file: THEORY-124 — Proposed, and the account declared in `explained_by:`; cited for its untested prediction about Shortcut Models, as the test that would settle a condition -->
+<!-- pattern-ok-file: retired-citations SOTA-443 — Proposed, filed in the same contribution; named as one of iCT's other stabilizing changes, not as settled advice -->
+<!-- pattern-ok-file: retired-citations THEORY-124 — Proposed, and the account declared in `explained_by:`; cited for its untested prediction about Shortcut Models, as the test that would settle a condition -->
 
 # SOTA-446: In consistency training, take the target from the current weights under stop-gradient, not from an EMA teacher
 

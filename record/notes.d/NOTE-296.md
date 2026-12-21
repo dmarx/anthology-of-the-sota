@@ -16,7 +16,7 @@ summary: >-
   appendices were not read.
 ---
 
-<!-- inactive-ok-file: THEORY-064 — Proposed, named as a separate account built on the same NTK spectral bias, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-064 — Proposed, named as a separate account built on the same NTK spectral bias, not leaned on -->
 
 # NOTE-296: Fourier features
 

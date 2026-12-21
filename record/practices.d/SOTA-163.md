@@ -96,7 +96,7 @@ precision decisions look like implementation details rather than choices.
 
 ## The decision this does not make for you
 
-<!-- inactive-ok-block: SOTA-160 — Proposed, and named as the other half
+<!-- pattern-ok-block: retired-citations SOTA-160 — Proposed, and named as the other half
      of the same decision -->
 Which width goes *where in the pipeline* is a separate question, and
 [SOTA-160](SOTA-160.md) is the practice about it: quantization damage grows with how

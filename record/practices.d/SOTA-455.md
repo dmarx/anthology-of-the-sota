@@ -44,7 +44,7 @@ explained_by:
 - THEORY-132
 ---
 
-<!-- inactive-ok-file: SOTA-457 — a Proposed sibling practice, named as an alternative not compared -->
+<!-- pattern-ok-file: retired-citations SOTA-457 — a Proposed sibling practice, named as an alternative not compared -->
 
 # SOTA-455: On a graph-level task that depends on interactions between distant nodes, make the last message-passing layer fully adjacent before reaching for a wider model
 

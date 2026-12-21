@@ -15,9 +15,9 @@ summary: >-
 ---
 
 # NOTE-193: Power Lines
-<!-- inactive-ok-file: SOTA-097 — Superseded in this same change, and this reading is the evidence -->
-<!-- inactive-ok-file: SOTA-062 — Superseded in this same change, and named as contradicted by implication -->
-<!-- inactive-ok-file: SOTA-255 — Proposed, and named because this reading says why the two do NOT compose -->
+<!-- pattern-ok-file: retired-citations SOTA-097 — Superseded in this same change, and this reading is the evidence -->
+<!-- pattern-ok-file: retired-citations SOTA-062 — Superseded in this same change, and named as contradicted by implication -->
+<!-- pattern-ok-file: retired-citations SOTA-255 — Proposed, and named because this reading says why the two do NOT compose -->
 
 ## Contribution
 

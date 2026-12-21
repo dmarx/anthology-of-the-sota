@@ -21,7 +21,7 @@ summary: >-
   grows with depth, so it is not a small-model artifact.
 ---
 
-<!-- inactive-ok-file: SOTA-563, THEORY-023 — Proposed, and named here precisely
+<!-- pattern-ok-file: retired-citations SOTA-563, THEORY-023 — Proposed, and named here precisely
      to say the framework is weaker than this measurement. That is the
      reason the two are separate documents. -->
 

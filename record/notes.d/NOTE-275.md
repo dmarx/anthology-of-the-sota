@@ -17,7 +17,7 @@ summary: >-
 
 # NOTE-275: The trunk states the condition its successors were refuted for dropping
 
-<!-- inactive-ok-file: THEORY-058 — Proposed, cited as the account this record filed from the downstream dispute, whose objection this paper is shown to have anticipated; it is the live reading of that dispute, not a retired one. -->
+<!-- pattern-ok-file: retired-citations THEORY-058 — Proposed, cited as the account this record filed from the downstream dispute, whose objection this paper is shown to have anticipated; it is the live reading of that dispute, not a retired one. -->
 
 ## Contribution
 

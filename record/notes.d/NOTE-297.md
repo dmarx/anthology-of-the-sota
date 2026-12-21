@@ -15,7 +15,7 @@ summary: >-
   that noise keeps samples on the manifold. Read in full (8 pages).
 ---
 
-<!-- inactive-ok-file: THEORY-079 THEORY-080 — the Rejected account this paper corrects and the Proposed account it supports, both filed in this same contribution -->
+<!-- pattern-ok-file: retired-citations THEORY-079, THEORY-080 — the Rejected account this paper corrects and the Proposed account it supports, both filed in this same contribution -->
 
 # NOTE-297: Warm Diffusion
 

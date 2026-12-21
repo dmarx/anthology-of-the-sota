@@ -93,7 +93,7 @@ marginal is part of the evidence for the account, not an argument against it.
 
 ## What it joins
 
-<!-- inactive-ok-block: THEORY-061, THEORY-062 — both Proposed, and cited to
+<!-- pattern-ok-block: retired-citations THEORY-061, THEORY-062 — both Proposed, and cited to
      say this account bounds the same quantity from the opposite side. The
      paragraph's claim is about which variable each one ranges over, which
      holds whatever their standing. -->

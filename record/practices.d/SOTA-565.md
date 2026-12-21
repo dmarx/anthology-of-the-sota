@@ -49,7 +49,7 @@ summary: >-
   took 0.866 to 0.844. Single runs at 1B, bits per byte only, table
   parameters uncounted.
 ---
-<!-- inactive-ok-file: SOTA-418, SOTA-484 — Deferred/Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-418, SOTA-484 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-565: In a patch-based byte model, feed hashed byte n-gram embeddings to a one-layer local encoder, give the local decoder the depth, and connect both to the patches by cross-attention
 

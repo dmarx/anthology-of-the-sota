@@ -45,7 +45,7 @@ summary: >-
   at zero SNR divides by zero.
 ---
 
-<!-- inactive-ok-file: SOTA-423 — Proposed; named as the companion fix the source motivates -->
+<!-- pattern-ok-file: retired-citations SOTA-423 — Proposed; named as the companion fix the source motivates -->
 
 # SOTA-422: Rescale the noise schedule so the last timestep is pure noise, and train with v-prediction so the model can learn there
 

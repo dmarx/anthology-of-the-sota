@@ -11,7 +11,7 @@ summary: >-
   Defining algorithmic injustice as allocative unfairness is a product of computer science's status and funding, not of the harms themselves. Redefining it as domination, following Iris Marion Young, widens the remedies from code fixes to law, participation, resistance and bans.
 ---
 
-<!-- inactive-ok-file: LIT-718 — Deferred: this is the seeded skim of the paper, filed with it on 2026-09-25 -->
+<!-- pattern-ok-file: retired-citations LIT-718 — Deferred: this is the seeded skim of the paper, filed with it on 2026-09-25 -->
 
 # NOTE-375: Burrell: automated decision-making as domination
 

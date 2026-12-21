@@ -24,8 +24,8 @@ summary: >-
   instance of `DP-010`.
 ---
 
-<!-- inactive-ok-file: SOTA-486, SOTA-597 — Proposed; named in Bearing on the record as the practice Table 14 sources and the one §4 is an older form of -->
-<!-- inactive-ok-file: SOTA-309 — Proposed, and named only as one item in
+<!-- pattern-ok-file: retired-citations SOTA-486, SOTA-597 — Proposed; named in Bearing on the record as the practice Table 14 sources and the one §4 is an older form of -->
+<!-- pattern-ok-file: retired-citations SOTA-309 — Proposed, and named only as one item in
      the tally of five measurement-sensitivity practices this document
      declines to join. Citing a practice in order to say the count does NOT
      extend to it is not citing it as settled. -->

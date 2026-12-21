@@ -90,4 +90,4 @@ co-occurrence statistics. This account is about which of those statistics
 are noise: the rare-context cells that PMI inflates. The two are compatible
 and neither depends on the other.
 
-<!-- inactive-ok-file: SOTA-375, THEORY-089 — Proposed; the practice this account explains and a neighbouring account -->
+<!-- pattern-ok-file: retired-citations SOTA-375, THEORY-089 — Proposed; the practice this account explains and a neighbouring account -->

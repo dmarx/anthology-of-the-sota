@@ -67,7 +67,7 @@ summary: >-
   multiplier's structure, the *global* variant becomes parameter-sensitive too.
 ---
 
-<!-- inactive-ok-file: SOTA-430 — Proposed, and declared in `explains:`; the practice this account underwrites, cited to say which of its cautions survive. An account explaining a not-yet-in-force practice is the normal case, not a defect. -->
+<!-- pattern-ok-file: retired-citations SOTA-430 — Proposed, and declared in `explains:`; the practice this account underwrites, cited to say which of its cautions survive. An account explaining a not-yet-in-force practice is the normal case, not a defect. -->
 
 # THEORY-113: A gradient attribution survives weight randomization because of its input multiplier, not because the attribution is insensitive to the weights
 

@@ -14,7 +14,7 @@ summary: >-
   the same model makes it worse, and worse the more steps you sample.
 ---
 
-<!-- inactive-ok-file: SOTA-301 — Proposed, and cited throughout as the other
+<!-- pattern-ok-file: retired-citations SOTA-301 — Proposed, and cited throughout as the other
      side of a trade rather than as support: it is the inference-time route,
      this is the amortized one, and the comparison is between their cost
      profiles. A contrast does not wait on the contrasted document being

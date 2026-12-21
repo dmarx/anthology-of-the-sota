@@ -11,7 +11,7 @@ summary: >-
   Stochastic, black-box ML can still yield rigorous results in mathematics and physics along two routes. The first is conjecture generation followed by human proof, or RL searches whose outputs can be checked exactly; this is how an RL/Bayesian-optimized ribbon verifier ruled out over 800 candidate counterexamples to the smooth 4D Poincaré conjecture. The second is importing ML theory, such as NNGP/NN-field-theory and gradient-descent metric flows that include Perelman's Ricci flow.
 ---
 
-<!-- inactive-ok-file: LIT-694 — Deferred: this is the seeded skim of the paper, filed with it on 2026-09-25 -->
+<!-- pattern-ok-file: retired-citations LIT-694 — Deferred: this is the seeded skim of the paper, filed with it on 2026-09-25 -->
 
 # NOTE-356: Rigor with Machine Learning from Field Theory to the Poincaré Conjecture
 

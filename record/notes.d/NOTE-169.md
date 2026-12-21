@@ -17,7 +17,7 @@ summary: >-
 
 # NOTE-169: Training Language Models to Self-Correct via Reinforcement Learning
 
-<!-- inactive-ok-file: SOTA-130 — Proposed, and named throughout as the practice this one rhymes with; the comparison IS the content, so every mention here is deliberate -->
+<!-- pattern-ok-file: retired-citations SOTA-130 — Proposed, and named throughout as the practice this one rhymes with; the comparison IS the content, so every mention here is deliberate -->
 Read from [LIT-383](../literature.d/LIT-383.md) — [ARXIV-2409.12917](https://arxiv.org/abs/2409.12917).
 
 ## The setup it inherits

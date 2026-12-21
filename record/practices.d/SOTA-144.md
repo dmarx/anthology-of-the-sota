@@ -52,7 +52,7 @@ explained_by:
 extended_by:
 - SOTA-275
 ---
-<!-- inactive-ok-file: SOTA-503 — Proposed; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-503 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-144: Extend µP's transfer to depth with CompleteP so one sweep serves deeper models too
 
@@ -85,7 +85,7 @@ claims, by an unrelated mechanism (pinning weight-matrix norms rather than
 a depth exponent). Two routes to one property is evidence the property is
 reachable, not evidence that this route works.
 The question it answers — how deep to go at a fixed budget — is the one
-<!-- inactive-ok: SOTA-125 — a Proposed practice, named as the ablation this would replace -->
+<!-- pattern-ok: retired-citations SOTA-125 — a Proposed practice, named as the ablation this would replace -->
 [LIT-119](../literature.d/LIT-119.md) settled by ablation ([SOTA-125](SOTA-125.md)), and the reason to want it is to
 stop ablating.
 

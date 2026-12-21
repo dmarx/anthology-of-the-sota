@@ -63,7 +63,7 @@ extended_by:
 - SOTA-561
 ---
 
-<!-- inactive-ok-file: SOTA-471, SOTA-493, SOTA-508, SOTA-512, SOTA-557, SOTA-561, SOTA-565 — Proposed, filed from Engram as the opposite of this practice's second instruction; cited as the contesting practice -->
+<!-- pattern-ok-file: retired-citations SOTA-471, SOTA-493, SOTA-508, SOTA-512, SOTA-557, SOTA-561, SOTA-565 — Proposed, filed from Engram as the opposite of this practice's second instruction; cited as the contesting practice -->
 
 # SOTA-326: Add n-gram embedding memory as one table read early in the network, on top of the expert budget rather than in place of experts
 

@@ -550,6 +550,22 @@ paths:
   decisions: record/decisions.d
   reports: docs/reports
   design_principles: docs/design-principles.md
+# Fields declared once and taken by schemes with `use:` (#423). A scheme's
+# own `fields.status` sets its vocabulary and replaces any key it names, so
+# NOTE, whose statuses are reading depths, declares its groups itself.
+fields:
+  status:
+    groups:
+      undecided:
+        tags:
+        - Proposed
+        - Deferred
+        blurb: not yet decided — what the pending report selects
+      retired:
+        tags: [Superseded, Rejected]
+        label: Retired
+        blurb: no longer held — a citation of one is reported unless it also cites the successor
+
 schemes:
   # ── The product: one document per recommendation ─────────────────────────
   # `requires` is the rule that this anthology is about *justified* practice:
@@ -557,6 +573,7 @@ schemes:
   # until someone supplies the citation.
   SOTA:
     dir: record/practices.d
+    use: [status]
     output: docs/practices
     render: index
     allocate: merge
@@ -805,16 +822,6 @@ schemes:
       # written by `luria upgrade statuses`.
       status:
         vocabulary: sota-statuses
-        groups:
-          undecided:
-            tags:
-            - Proposed
-            - Deferred
-            blurb: not yet decided — what the pending report selects
-          retired:
-            tags: [Superseded, Rejected]
-            label: Retired
-            blurb: no longer held — a citation of one is reported unless it also cites the successor
       tags:
         vocabulary: topics
         many: true
@@ -849,6 +856,7 @@ schemes:
   # papers that had nothing to do with it.
   THEORY:
     dir: record/theory.d
+    use: [status]
     output: docs/theory
     render: index
     allocate: merge
@@ -975,16 +983,6 @@ schemes:
           - Deferred
       status:
         vocabulary: theory-statuses
-        groups:
-          undecided:
-            tags:
-            - Proposed
-            - Deferred
-            blurb: not yet decided — what the pending report selects
-          retired:
-            tags: [Superseded, Rejected]
-            label: Retired
-            blurb: no longer held — a citation of one is reported unless it also cites the successor
       primary_topic:
         derive: '{tags[0]}'
       # Read from the paper, like everywhere else (#119, LU-ADR-088). An
@@ -1012,6 +1010,7 @@ schemes:
   # ── The evidence: one note per paper ─────────────────────────────────────
   LIT:
     dir: record/literature.d
+    use: [status]
     output: docs/literature
     render: index
     allocate: merge
@@ -1164,16 +1163,6 @@ schemes:
         derive: '{tags[0]}'
       status:
         vocabulary: lit-statuses
-        groups:
-          undecided:
-            tags:
-            - Proposed
-            - Deferred
-            blurb: not yet decided — what the pending report selects
-          retired:
-            tags: [Superseded, Rejected]
-            label: Retired
-            blurb: no longer held — a citation of one is reported unless it also cites the successor
       tags:
         vocabulary: topics
         many: true
@@ -1290,22 +1279,13 @@ schemes:
   # ── This project reasoning about itself ──────────────────────────────────
   ADR:
     dir: record/decisions.d
+    use: [status]
     output: docs/decisions
     render: index
     allocate: merge
     fields:
       status:
         vocabulary: adr-statuses
-        groups:
-          undecided:
-            tags:
-            - Proposed
-            - Deferred
-            blurb: not yet decided — what the pending report selects
-          retired:
-            tags: [Superseded, Rejected]
-            label: Retired
-            blurb: no longer held — a citation of one is reported unless it also cites the successor
       tags:
         vocabulary: adr-tags
         many: true
@@ -1331,6 +1311,7 @@ schemes:
     influence: influenced_by
   DP:
     dir: record/principles.d
+    use: [status]
     output: docs/design-principles.md
     render: document
     allocate: merge
@@ -1340,16 +1321,6 @@ schemes:
     fields:
       status:
         vocabulary: adr-statuses
-        groups:
-          undecided:
-            tags:
-            - Proposed
-            - Deferred
-            blurb: not yet decided — what the pending report selects
-          retired:
-            tags: [Superseded, Rejected]
-            label: Retired
-            blurb: no longer held — a citation of one is reported unless it also cites the successor
       tags:
         vocabulary: dp-tags
         many: true

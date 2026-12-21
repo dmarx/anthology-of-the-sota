@@ -17,7 +17,6 @@ summary: >-
 
 # NOTE-175: DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining
 
-<!-- pattern-ok-file: retired-citations SOTA-166 — Proposed, the practice this one is measured against here -->
 
 Read from [LIT-391](../literature.d/LIT-391.md) — [ARXIV-2305.10429](https://arxiv.org/abs/2305.10429).
 

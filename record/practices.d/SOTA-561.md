@@ -48,7 +48,6 @@ summary: >-
   reason, that decoupled decay keeps shrinking rows no batch reads, is the
   record's conjecture and is unmeasured.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-326, SOTA-493 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-561: Exempt an n-gram embedding table from weight decay, even when the rest of the model is decayed
 

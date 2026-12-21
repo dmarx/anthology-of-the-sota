@@ -59,7 +59,6 @@ summary: >-
   draft length or speedup anywhere. Deferred: a shipped design with no
   measurement.
 ---
-<!-- pattern-ok-file: retired-citations LIT-913, NOTE-505, SOTA-229 — Deferred/Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # SOTA-507: Let the drafter cross-attend to the target's KV cache instead of prefilling a cache of its own
 

@@ -7,7 +7,6 @@ ship reads as a leaderboard unless the page says otherwise, and it is not one
 what is good. `unbound-lineage.md` is the model: say what a row usually means
 where the reader will hit it, not in a decision nobody opens.
 """
-# pattern-ok-file: retired-citations ADR-058 — Proposed, and it is the decision this module
 # implements rather than one it relies on.
 
 

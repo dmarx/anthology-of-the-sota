@@ -18,7 +18,6 @@ summary: >-
   appendix included.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-247, SOTA-469, SOTA-294, SOTA-438, SOTA-209 — Proposed; each named as a practice this reading bears on, with what it does and does not show -->
 
 # NOTE-472: WECHSEL: Effective initialization of subword embeddings for cross-lingual transfer of monolingual language models
 

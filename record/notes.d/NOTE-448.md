@@ -18,11 +18,6 @@ summary: >-
   and 1.64. Read in full at arXiv v3, references and author list included.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-173, SOTA-486, SOTA-500 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- pattern-ok-file: retired-citations SOTA-190 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- pattern-ok-file: retired-citations SOTA-257 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- pattern-ok-file: retired-citations SOTA-322 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- pattern-ok-file: retired-citations SOTA-420 — Proposed, named as a practice this document bears on or sits beside -->
 # NOTE-448: Gemma 2: Improving Open Language Models at a Practical Size
 
 Read in full from the arXiv v3 PDF (2 October 2024) as extracted text:

@@ -17,7 +17,6 @@ rather than leaving it to be noticed.
 Roughly a third of these notes produced no practice at all. They are here
 because they are worth reading.
 
-<!-- pattern-ok-file: retired-citations ADR-020 — Superseded by ADR-026, which carries its decision forward; every mention here names it as the superseded document, deliberately -->
 
 For about two dozen of them — the diffusion and radiance-field corpus, tagged
 `generative-modeling` and `vision-and-graphics` — the reason used to be a

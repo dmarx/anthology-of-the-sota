@@ -47,11 +47,6 @@ explained_by:
 - THEORY-012
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-582, THEORY-012 — Proposed, and cited here AS the
-     Proposed account: a synthesis neither of its two papers states, whose
-     `promote_when` names the experiment that would settle it. This practice
-     does not rest on it — the retuning rule stands on LIT-058 alone — it
-     rests on it only for why SOTA-221 is not a contradiction. -->
 
 # SOTA-218: Retune the learning rate, momentum and schedule at every batch size you compare, never by a scaling heuristic
 

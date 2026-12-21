@@ -32,7 +32,6 @@ summary: >-
 
 # SOTA-233: Train self-correction with multi-turn online RL on the model's own traces, rather than prompting for it
 
-<!-- pattern-ok-file: retired-citations SOTA-130 — Proposed, and named throughout as the practice this one rhymes with; the comparison IS the content, so every mention here is deliberate -->
 ## Source
 
 Kumar et al. (2024), [LIT-383](../literature.d/LIT-383.md) — [ARXIV-2409.12917](https://arxiv.org/abs/2409.12917).

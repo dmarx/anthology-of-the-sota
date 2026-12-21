@@ -65,7 +65,6 @@ summary: >-
   the first layer removed ([SOTA-607](SOTA-607.md)). Single runs, and nothing compares
   the result with a smaller model trained or distilled to that size.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-190, SOTA-322, SOTA-403, SOTA-411, SOTA-502, SOTA-545 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-563: To cut depth from a trained LLM used for short-answer tasks, remove one contiguous block from the deep half, keep the first and last layers, and heal with a short low-rank fine-tune
 

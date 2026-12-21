@@ -55,7 +55,6 @@ summary: >-
 extended_by:
 - SOTA-605
 ---
-<!-- pattern-ok-file: retired-citations SOTA-247, SOTA-516 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-533: When a trained model must take a new tokenizer with little or no further training, predict the new embeddings with a hypernetwork trained for that model, not with a mean-of-pieces or similarity heuristic
 

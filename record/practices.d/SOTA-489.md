@@ -43,7 +43,6 @@ summary: >-
   instance, which the authors say could have been found without the
   circuit, and the circuit did not fully account for it.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-548 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-489: Test a circuit by predicting from it inputs that should break the behaviour, and run them beside a control that differs only in the predicted cause
 

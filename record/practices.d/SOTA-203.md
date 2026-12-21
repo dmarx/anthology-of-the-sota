@@ -55,8 +55,6 @@ summary: >-
 
 # SOTA-203: Sample a diffusion model with a higher-order ODE solver on the weights you already trained
 
-<!-- pattern-ok-file: retired-citations THEORY-104 — Proposed, and cited as the account of why this practice's recommendation inverts under guidance.
-     The bound on the practice rests on the measured table, not on the account being settled. -->
 
 ## Source
 

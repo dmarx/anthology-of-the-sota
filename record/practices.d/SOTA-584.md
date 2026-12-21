@@ -42,7 +42,6 @@ summary: >-
   for a from-scratch run of equal iterations, 6% lower. One run per cell,
   one small model, no downstream score, no BPE baseline.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-247, SOTA-468, SOTA-559 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-584: Grow the vocabulary during pre-training by merging runs the model already predicts at low entropy, rather than fixing it at step 0
 

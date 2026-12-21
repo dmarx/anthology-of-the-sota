@@ -54,7 +54,6 @@ rather than a sweep over per-parameter-group learning rates. Nothing here says
 how much smaller, or that a separate rate beats a single global one at all.
 
 What large runs actually do is the excluded-from-weight-decay convention
-<!-- pattern-ok-block: retired-citations SOTA-144, SOTA-159 — Proposed, cited as the µP line whose per-group scaling is better evidenced than this practice's -->
 above, and — under µP ([SOTA-144](SOTA-144.md), [SOTA-159](SOTA-159.md)) — a principled per-group scaling
 that falls out of the parameterisation rather than being tuned. Both are
 better-evidenced than this practice, and both are elsewhere in the record.

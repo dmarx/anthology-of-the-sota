@@ -17,9 +17,6 @@ summary: >-
   attention. Read in full at arXiv v1, appendix included, figures inspected.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-176, SOTA-500, SOTA-504 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- pattern-ok-file: retired-citations SOTA-179 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- pattern-ok-file: retired-citations SOTA-420 — Proposed, named as a practice this document bears on or sits beside -->
 # NOTE-442: Gemma 3 Technical Report
 
 Read in full from the arXiv v1 PDF (25 March 2025) as extracted text, with

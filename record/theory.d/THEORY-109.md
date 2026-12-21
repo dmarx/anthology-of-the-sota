@@ -163,7 +163,6 @@ real in the sense that matters — classifier-free guidance reproduces it with n
 classifier anywhere. What is open is the *magnitude* attributable to the
 classifier gradient, and neither paper measured it.
 
-<!-- pattern-ok: retired-citations SOTA-301 — Proposed, and cited to be excluded: it is named as the neighbouring practice this account does *not* bear on, so its standing is irrelevant to the exclusion. -->
 **Not a general claim about gradient-based guidance.** [SOTA-301](../practices.d/SOTA-301.md) recommends
 applying an objective gradient before the denoiser when steering diffusion toward
 a task objective; nothing here bears on that, because the objective there is not

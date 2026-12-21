@@ -53,7 +53,6 @@ summary: >-
   softmax mass went. Two groups saw the premise, in figures and without
   counts; nobody has compared the two readings against a causal test.
 ---
-<!-- pattern-ok-file: retired-citations LIT-935, NOTE-482, THEORY-117 — Deferred/Proposed/Skimmed; cited as related work, its status noted where it bears -->
 
 # SOTA-495: Read an attention pattern weighted by the norm of each source position's value vector, so positions a head parks on do not look like attention to their content
 

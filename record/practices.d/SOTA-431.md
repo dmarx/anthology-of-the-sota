@@ -36,7 +36,6 @@ summary: >-
   One architecture family; untested on transformers.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-282 — Proposed; named as the transformer-side sibling this practice has never been compared against, not as support -->
 
 # SOTA-431: Make every layer of a diffusion denoiser preserve activation magnitude, and force each weight vector back to fixed norm after every step
 

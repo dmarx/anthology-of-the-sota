@@ -69,7 +69,6 @@ models have *less* headroom before divergence, not more.
 
 The idea below — that hyperparameter transfer across scale is what makes
 large-model practice tractable — is real, and the record holds it properly
-<!-- pattern-ok-block: retired-citations SOTA-144, SOTA-159 — Proposed, cited as where the transfer claim actually lives with a source -->
 sourced elsewhere: µP ([SOTA-144](SOTA-144.md), [SOTA-159](SOTA-159.md)) makes transfer a property of the
 parameterisation rather than a hoped-for flatness. `LR(N)` is the hand-fitted
 ancestor of that, and the honest lineage runs from this paper's rule of thumb
@@ -87,7 +86,6 @@ worth less on a large one.
 
 This is the observation that made large-model hyperparameter practice
 tractable at all, and it is the empirical ancestor of a stronger idea the
-<!-- pattern-ok-block: retired-citations SOTA-144, SOTA-159 — Proposed, cited as the µP line this observation is the empirical ancestor of -->
 record holds elsewhere: µP ([SOTA-144](SOTA-144.md), [SOTA-159](SOTA-159.md)) makes transfer a property of
 the parameterisation rather than a lucky flatness, so the rate is measured on
 a small proxy and carried over by construction.

@@ -52,7 +52,6 @@ summary: >-
   procedure on one model each; nobody has measured how often skipping a
   step misleads.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-505, SOTA-574, SOTA-603 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-562: Treat a head's attention pattern as a hypothesis: test it on inputs only the proposed mechanism can handle, find the heads that set it, and establish its role in each task separately
 

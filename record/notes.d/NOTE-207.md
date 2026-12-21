@@ -16,7 +16,6 @@ summary: >-
 ---
 
 # NOTE-207: Contextures: The Mechanism of Representation Learning
-<!-- pattern-ok-file: retired-citations SOTA-256 — Proposed, and named as the record's other account of where scaling stops paying -->
 
 ## What was read, and what was not
 

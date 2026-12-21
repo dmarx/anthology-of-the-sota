@@ -33,7 +33,6 @@ summary: >-
   has been seen**, which is the assumption a frequency-merge tokenizer makes.
 ---
 
-<!-- pattern-ok-file: retired-citations ADR-045 — Proposed, and named in the history as the decision this theory is filed under and that added its primary topic -->
 
 
 # THEORY-022: A phrase placed in a word slot is read as a lemma, and the reading comes from the construction rather than the phrase's frequency

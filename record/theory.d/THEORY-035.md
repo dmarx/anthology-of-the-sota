@@ -28,7 +28,7 @@ summary: >-
   under SGD the sharpness settles nowhere predictable.
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-030, THEORY-013 — THEORY-030 is Proposed and is cited for the premise its promote_when names; THEORY-013 is Rejected, and is named for exactly what it was rejected for, which is the misreading this section warns against -->
+<!-- pattern-ok-file: retired-citations, THEORY-013 — THEORY-030 is Proposed and is cited for the premise its promote_when names; THEORY-013 is Rejected, and is named for exactly what it was rejected for, which is the misreading this section warns against -->
 # THEORY-035: Gradient descent drives the sharpness up to the largest value its own step size tolerates, and then trains there
 
 ## Source
@@ -51,7 +51,7 @@ will tolerate. A practitioner who halves the learning rate does not get the
 same landscape traversed more carefully — they get a different, sharper
 landscape, traversed at the new threshold.
 
-Both halves of [SOTA-272](../practices.d/SOTA-272.md) follow from this. Its prohibition on <!-- pattern-ok: retired-citations SOTA-272 — Proposed, and the practice this account explains; the citation is the relation's explanation -->
+Both halves of [SOTA-272](../practices.d/SOTA-272.md) follow from this. Its prohibition on
 setting the step size from a curvature bound is the direction of causation:
 a rule that anneals `eta` to the measured sharpness is chasing a quantity
 the step size is producing. Its instruction to tolerate a loss that bounces

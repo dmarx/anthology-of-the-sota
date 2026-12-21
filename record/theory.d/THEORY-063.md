@@ -30,8 +30,6 @@ summary: >-
   both ends of one spectrum, depending on whether the representation is
   contextual.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-034 — Proposed, named under "what it does not
-     say" to record that this account does not contradict it. -->
 
 # THEORY-063: Contextual concept directions sit in the low-variance tail of the unembedding spectrum while vocabulary contrasts sit at the top
 

@@ -46,7 +46,6 @@ summary: >-
   distilling a teacher.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-443 — Proposed, filed in the same contribution; named for the loss weighting MeanFlow uses, not as settled advice -->
 
 # SOTA-448: Without a pretrained teacher, train a one-step generator as a MeanFlow average-velocity model rather than by consistency training or a shortcut model
 

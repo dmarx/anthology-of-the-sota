@@ -49,9 +49,6 @@ summary: >-
 ---
 
 # SOTA-254: Train the language model as a masked diffusion model when the corpus is fixed and the compute is not
-<!-- pattern-ok-file: retired-citations SOTA-124 — Proposed, and named as one of the three positions this practice is placed among -->
-<!-- pattern-ok-file: retired-citations SOTA-157 — Proposed, and the practice this one specializes; the pairing is declared in `extends:` -->
-<!-- pattern-ok-file: retired-citations SOTA-173 — Proposed, and the practice whose remedy this one parts company with -->
 
 ## Source
 

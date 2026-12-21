@@ -16,7 +16,6 @@ summary: >-
   tasks, mean of 3 runs, no variance. The size saving is a parameter count
   and the speedup's measurement is not described.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-247, SOTA-293, SOTA-294, SOTA-420, SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-498: Fast Vocabulary Transfer for Language Model Compression
 

@@ -51,7 +51,6 @@ summary: >-
   barely above it, and about 24 times exact: exact counts understate by an
   amount that one rate does not predict. One lab, one protocol.
 ---
-<!-- pattern-ok-file: retired-citations LIT-930 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-500: Audit a language model's memorization of its training data with approximate matches as well as exact ones, and report both rates
 

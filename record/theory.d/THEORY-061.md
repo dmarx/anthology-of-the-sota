@@ -34,13 +34,7 @@ summary: >-
 corrected_by:
 - THEORY-062
 ---
-<!-- pattern-ok-file: retired-citations THEORY-062 — Proposed, and the account that
-     corrects this one. Naming the objection that keeps this document
-     `Proposed` requires it to be unsettled. -->
 
-<!-- pattern-ok-file: retired-citations SOTA-319 — Proposed, filed in this same
-     contribution and named in the `explains` table, which is the relation
-     itself. -->
 
 # THEORY-061: Attention entropy is bounded below by a quantity falling exponentially in the spectral norm of the query-key product
 

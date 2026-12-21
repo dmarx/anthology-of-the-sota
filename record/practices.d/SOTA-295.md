@@ -43,12 +43,6 @@ explained_by:
 - THEORY-057
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-172 — Proposed, and the whole Conditions passage
-     citing it is about where the two practices apply and where they agree.
-     Its unsettled status is load-bearing in the right direction: this
-     practice does not rest on it, it is bounded against it, and the boundary
-     is drawn from the measurement `SOTA-172` reports rather than from its
-     standing -->
 
 # SOTA-295: Parameterize the generating prompt above the word list, and constrain how each sample opens
 

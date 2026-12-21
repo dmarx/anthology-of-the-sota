@@ -37,9 +37,6 @@ summary: >-
   **0.03** points.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-256, SOTA-304 — both Proposed, and
-     both named to say what this practice is NOT — the two
-     nearest documents in the corpus, distinguished rather than relied on. -->
 
 # SOTA-311: Evaluate a search on tasks held out of its own fitness function, and report the gap against the tasks it selected on
 

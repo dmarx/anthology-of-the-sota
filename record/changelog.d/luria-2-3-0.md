@@ -1,10 +1,11 @@
 ### Changed
 
 - The record runs luria 2.3.0, up from 2.0.0, in every CI job ([ADR-tmpy9xyv](record/decisions.d/ADR-tmpy9xyv.md)).
-  The identifier check is the `luria-sources` extension now, named under
-  `extensions.sources` and installed in CI from luria's `2.3.0` tag. Status
-  meanings luria used to build in are declared in `luria.yaml`, as luria
-  supplied them: `citable` and `undecided` status groups, `pending:
-  undecided`, and a `retired-citations` pattern. Every `inactive-ok:` is now
-  `pattern-ok: retired-citations`. The lint reports the same 7 citations
-  and 464 pending decisions as before.
+  The identifier check is the `luria-sources` extension now, installed in CI
+  from luria's `2.3.0` tag.
+- The citation check reports only citations of retired documents
+  (`Superseded` or `Rejected`, and `Superseded` alone on NOTE) from a file
+  that does not also cite the successor. Citing `Proposed` or `Deferred`
+  work, or a `Skimmed` note, needs no acknowledgement any more. 1,461
+  directives that answered for nothing were removed; 2 citations remain
+  reported ([ADR-tmpy9xyv](record/decisions.d/ADR-tmpy9xyv.md)).

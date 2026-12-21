@@ -25,7 +25,6 @@ source:
 introduced_by:
 - LIT-389
 ---
-<!-- pattern-ok-file: retired-citations SOTA-528 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-459: To steer generation with a learned critic, rerank several candidate outputs and veto on outcome signals the critic was not trained on, rather than optimizing the generator against the critic
 

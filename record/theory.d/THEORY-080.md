@@ -42,7 +42,6 @@ summary: >-
   measured.
 ---
 
-<!-- pattern-ok-file: retired-citations ADR-045 — Proposed, and named in the history as the decision that added the topic appended here -->
 
 # THEORY-080: A diffusion process needs noise to keep its intermediate states on the data manifold, and blur helps only while noise still dominates the bands it removes
 

@@ -64,8 +64,6 @@ this document is the one it follows for wide two-layer networks.
 
 It also explains why permutation symmetry is not a nuisance to be engineered
 around but the reason the coordinates mislead — which is the connection to
-<!-- pattern-ok-block: retired-citations THEORY-010 — Proposed, and this paragraph is
-     about the relationship between the two accounts -->
 [THEORY-010](THEORY-010.md) and, through it, to averaging weights across workers.
 
 ## Why it is `Active`

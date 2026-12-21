@@ -157,8 +157,6 @@ papers in this line and absent until now. The record held nine descendants, a
 practice recommending the technique, and two theory documents explaining why
 it works.
 
-<!-- pattern-ok-block: retired-citations THEORY-007 — Proposed, and this paragraph is about
-     that account's precedence, which is what the citation is for -->
 **§3.2 states [THEORY-007](../theory.d/THEORY-007.md)'s claim in 2017.** That the ambient parameter count
 is not what governs ES, that intrinsic dimension is, and that larger networks
 do better rather than worse — all three are here, with an argument and an
@@ -168,8 +166,6 @@ the link to rise-then-decay. Those are real additions. But the record filed
 that account without knowing its central claim was nine years old, which is
 the sweep's second finding and is now written into both documents.
 
-<!-- pattern-ok-block: retired-citations SOTA-211 — Proposed, and named as the practice that
-     argues against a convention this paper introduced -->
 **It is also where [SOTA-211](../practices.d/SOTA-211.md)'s target comes from.** Antithetic sampling enters
 the line here, as variance reduction, on control tasks where the paired
 evaluations share their randomness. The argument against it is specific to
@@ -195,8 +191,6 @@ without being characterized.
 - **Does virtual batch normalization still matter?** It was necessary here and
   no paper in the LLM line mentions it. Either the finding did not transfer or
   nobody checked.
-<!-- pattern-ok-block: retired-citations THEORY-007 — Proposed, and named as the account whose
-     promotion condition still asks for what this paper left open -->
 - **What is the intrinsic dimension, concretely?** §3.2 is an argument for the
   distinction mattering, not a measurement — and [THEORY-007](../theory.d/THEORY-007.md)'s promotion
   condition still asks for the same thing nine years on.

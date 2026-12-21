@@ -13,9 +13,6 @@ summary: >-
   section was read and the theory that derives the stability bound was not,
   which is stated rather than implied.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-041 — Proposed, named as an adjacent account
-     that this reading says is NOT the same claim. A use that requires it to
-     be unsettled rather than one that leans on it. -->
 
 # NOTE-261: The singular distribution stops moving long before the weights do
 

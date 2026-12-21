@@ -23,7 +23,6 @@ explained_by:
 - THEORY-051
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-051 — Proposed; cited as the explanation this Deferred practice rests on, and named as Proposed in the body -->
 
 # SOTA-460: Retrain a deployed text-quality scorer on fresh outcomes, and monitor the prevalence of the features it rewards, because steering toward a predictive feature can erase its predictive value
 

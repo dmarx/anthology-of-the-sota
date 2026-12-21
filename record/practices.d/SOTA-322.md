@@ -38,10 +38,6 @@ summary: >-
   at **29–53% fewer parameters** — TNT-B goes 65.4M → 30.9M at identical
   Top-1.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-190, SOTA-563 — Proposed, and the practice this one pulls
-     against. The consensus_note and the Why-Proposed section both say the
-     two point opposite ways with no experiment between them, which requires
-     it to be unsettled. -->
 
 # SOTA-322: Trade attention heads for depth: more heads conditions the attention block, and the layers you drop cost nothing
 

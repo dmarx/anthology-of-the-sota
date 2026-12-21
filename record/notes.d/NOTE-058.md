@@ -117,7 +117,6 @@ isolated before/after.
 dimension. QK-norm is what you do when that is no longer sufficient because
 the *weights* have grown, not the dimension.
 
-<!-- pattern-ok-block: retired-citations SOTA-191 — Proposed, and this paragraph is about that status specifically -->
 On normalization: ViT-22B removes **bias and centering** while keeping the
 gain — which is RMSNorm, `SOTA-182`, and is the **opposite half** from the one
 `SOTA-191` says is expendable. It therefore corroborates `SOTA-191`'s
@@ -146,7 +145,6 @@ QK-norm as the alternative route to the same invariant; nothing in the record
 reads a source for that alternative. This note is now that reading, and a
 practice for QK-norm is a candidate for a session scoped to the registry.
 
-<!-- pattern-ok-block: retired-citations SOTA-191 — Proposed, and this paragraph is about that status specifically -->
 The reading also **tightens `SOTA-191` rather than promoting it.** A 22B model
 dropping LayerNorm bias and centering while keeping the gain is one more
 instance of the field taking the RMSNorm half — which is exactly what

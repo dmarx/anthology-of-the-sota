@@ -87,16 +87,12 @@ in a *different optimizer* is the strongest thing here.
 
 <!-- inactive-ok-block: SOTA-154 is Active; named as the practice this
      account underwrites -->
-<!-- pattern-ok-block: retired-citations THEORY-006 — Proposed, and named as the account this
-     one gives a different answer from -->
 **It is why [SOTA-154](../practices.d/SOTA-154.md) is possible at all**, and it is a different answer from
 [THEORY-006](THEORY-006.md)'s. That account says pretraining leaves the neighbourhood dense
 with task-improving perturbations, and the density grows with scale. This says
 the set of directions that matter is small and does not grow, so a fixed
 population keeps hitting it however large the model gets.
 
-<!-- pattern-ok-block: retired-citations SOTA-213 — Proposed, filed in this same change,
-     and named as the practice this account's interventions section informs -->
 **And it separates two stopping questions [SOTA-213](../practices.d/SOTA-213.md) had run
 together.** Rise-then-decay is degradation of the *target* reward under fixed
 hyperparameters, with a real peak worth stopping at. That is not the same as
@@ -122,7 +118,6 @@ claim it is.
 result it accounts for. The measurements are ones anyone could repeat; nobody
 outside that line has.
 
-<!-- pattern-ok-block: retired-citations THEORY-006 — Proposed, and this paragraph is the record of the disagreement between the two -->
 **And it does not settle the scale disagreement with [THEORY-006](THEORY-006.md).** That
 account reports the fraction of improving perturbations rising from 0% at 0.5B
 to 64% at 32B at a fixed `σ`; this reports accessibility flat from 0.5B to 7B

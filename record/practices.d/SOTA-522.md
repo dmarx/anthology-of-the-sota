@@ -42,7 +42,6 @@ summary: >-
   The same paper cannot say which 1.5T of its 1.8T tokens were trained on,
   which is the reproducibility cost the practice has to answer for.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-532 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-522: Filter and tokenize raw text during training rather than pre-tokenizing it, so the tokenizer can change without rebuilding the dataset
 

@@ -52,7 +52,6 @@ summary: >-
   at 8B the converted model scores 65.31 against Qwen3 8B's 68.09. One
   group, single runs.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-567: Without a separate drafter, convert the model by continual pretraining into a causal-and-diffusion hybrid that drafts and checks in one forward pass, if you can accept that the served model changes
 

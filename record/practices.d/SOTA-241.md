@@ -79,9 +79,6 @@ routinely bought when it was not the one required.
 
 ## What it is for
 
-<!-- pattern-ok-block: retired-citations SOTA-166 — Proposed, and named here for its COST rather than
-     relied on for its claim: the point is that fitting a mixing law spends runs, which
-     is true whether or not the record ends up endorsing it. -->
 Every other way the record has of choosing data costs training runs.
 `SOTA-166` fits a mixing law on a sample of mixtures; `SOTA-238` runs a proxy
 model to convergence to produce one weighting. Both are cheaper than

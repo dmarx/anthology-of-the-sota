@@ -15,13 +15,7 @@ summary: >-
   transition structure, not more.
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-056 — Proposed, filed in this same
-     contribution; the Recommendations and Open questions sections name it as
-     where R1 went and what would move it, which is the note's job -->
 
-<!-- pattern-ok-file: retired-citations SOTA-178 — Proposed, cited in "bearing on the record"
-     to distinguish expressivity from learnability. The distinction is the
-     point of the citation and does not depend on either being settled -->
 
 # NOTE-244: SQ hardness for semiautomata, and the regime it needs
 

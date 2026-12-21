@@ -31,9 +31,6 @@ explained_by:
 - THEORY-041
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-122 — Proposed and unreplicated, exactly as this
-     practice is, and named as the sibling remedy rather than as support. The
-     section citing it says so in its own first sentence -->
 
 # SOTA-282: Put every matrix and hidden state on the unit hypersphere, and make each block's residual step size a learned per-dimension parameter
 

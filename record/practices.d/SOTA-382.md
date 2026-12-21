@@ -97,7 +97,6 @@ is the test to run before assuming it transfers.
 
 -
 
-<!-- pattern-ok-file: retired-citations LIT-609 — Superseded as a duplicate of LIT-603; named where the record says so -->
 
 ## Why this is `Superseded` rather than deleted
 

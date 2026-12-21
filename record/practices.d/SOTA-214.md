@@ -72,8 +72,6 @@ no longer means what the correction assumes.
 That third case is the one that shows what the practice is really about. Error
 feedback is not a trick that makes compression work; it is the statement that
 the compressor must sit somewhere the residual is still meaningful. Where it
-<!-- pattern-ok-block: retired-citations SOTA-215 — Proposed, and named here as the
-     remedy for the one case this practice cannot cover -->
 does not, the fix is to move the compressor, which is [SOTA-215](SOTA-215.md).
 
 **It is cheap and it is local.** The residual is one buffer the size of the

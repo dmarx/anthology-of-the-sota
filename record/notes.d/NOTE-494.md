@@ -16,7 +16,6 @@ summary: >-
   capacity argument motivates the rule but does not explain the result.
   Read in full at arXiv v3, appendix included.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-167, SOTA-177, SOTA-178, THEORY-128, THEORY-129 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-494: Linear Transformers Are Secretly Fast Weight Programmers
 

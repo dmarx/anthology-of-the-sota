@@ -37,10 +37,6 @@ extended_by:
 - SOTA-602
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-309, SOTA-602 — Proposed, and named only as one item in
-     the tally of five measurement-sensitivity practices this document
-     declines to join. Citing a practice in order to say the count does NOT
-     extend to it is not citing it as settled. -->
 
 # SOTA-313: Treat the inference-time decision procedure as part of what you are comparing, and report the ordering under each one
 

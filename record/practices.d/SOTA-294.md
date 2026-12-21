@@ -36,7 +36,6 @@ summary: >-
   controlled comparison in a paper that is mostly about something else, and
   the effect is larger than the architecture change measured beside it.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-538 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-294: Fit the tokenizer to the corpus when the corpus is deliberately narrow
 

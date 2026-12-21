@@ -18,7 +18,6 @@ summary: >-
   Read in full at arXiv v2, appendix included.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-125, SOTA-293, SOTA-294, SOTA-326, SOTA-417, SOTA-464, SOTA-468, SOTA-470, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-495: Tokenization Is More Than Compression
 
 Read in full from the arXiv v2 PDF (7 October 2024, the EMNLP 2024

@@ -53,7 +53,6 @@ summary: >-
   agrees to KL 1.3 × 10⁻⁴. The claim that training was unstable without it
   has no number, and it is one run.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-590 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-519: In RL with a separate rollout engine, run the same small set of operations in FP32 in the engine and the trainer, and check their agreement with an engine-against-trainer probability plot
 

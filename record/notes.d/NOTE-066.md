@@ -95,7 +95,6 @@ what you are preserving or excluding. `LIT-092`, also here, argues that reasonin
 of this kind cannot predict downstream performance anyway, because the function
 class and optimiser are missing from it.
 
-<!-- pattern-ok-block: retired-citations SOTA-124 — Proposed, named as a parallel shape of reasoning rather than relied on -->
 C3 is the same shape as the record's data-repetition reasoning in `SOTA-124`:
 a resource helps up to the point where its downside dominates, and the practice
 is about locating that point rather than about the direction.

@@ -60,7 +60,6 @@ practice's justification for it does not.
 
 ## What has moved, and it is most of this
 
-<!-- pattern-ok-block: retired-citations SOTA-039 — Superseded, named as the default this practice describes and as what replaced it -->
 The record's own line has largely left this shape. [SOTA-039](SOTA-039.md) — a single cosine
 cycle, the default this practice describes — is Superseded by [SOTA-140](SOTA-140.md)'s
 warmup-stable-decay, and the reason is a property the cosine shape lacks:
@@ -69,7 +68,6 @@ endpoint is baked into its curve. Stable-then-decay leaves the budget open,
 so a run can be extended without invalidating the schedule it has been
 following.
 
-<!-- pattern-ok-block: retired-citations SOTA-141, SOTA-156 — Proposed, cited as how far past this shape the record's line has gone -->
 [SOTA-141](SOTA-141.md) goes further and decays linearly to exactly zero, and [SOTA-156](SOTA-156.md) argues
 the schedule can be dispensed with entirely by averaging iterates.
 

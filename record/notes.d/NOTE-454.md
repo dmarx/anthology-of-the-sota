@@ -15,7 +15,6 @@ summary: >-
   52.0 (Table 11, one run per mix). The rest of the paper, including the
   stability recipe it is filed for, was not read.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-597 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-454: 2 OLMo 2 Furious
 

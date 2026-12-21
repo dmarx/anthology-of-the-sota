@@ -55,7 +55,6 @@ summary: >-
   and Monte-Carlo identities still hold and the empirical-Fisher one does not.
   The second is the one the paper says catches scaling bugs.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-513, SOTA-574 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-439: Test a Kronecker-factored curvature implementation against the cases where KFAC is exact before trusting it
 

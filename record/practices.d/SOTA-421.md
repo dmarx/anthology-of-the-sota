@@ -35,8 +35,6 @@ summary: >-
   at about half the cost of a per-budget cosine.
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-108, SOTA-141 — Proposed; the account this protocol rests on,
-     and the decay practice the final model should still follow -->
 
 # SOTA-421: Before fitting a compute-optimal allocation law, tune learning rate, batch size and AdamW beta2 per model size and keep warmup short of the smallest run
 

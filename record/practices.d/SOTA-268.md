@@ -39,8 +39,6 @@ explained_by:
 ---
 
 # SOTA-268: Do not transfer a data mixing ratio across model scales; the threshold where a domain starts being learned moves with size
-<!-- pattern-ok-file: retired-citations SOTA-166 — Proposed, and one of the two practices this contests; the contest is declared on those practices -->
-<!-- pattern-ok-file: retired-citations THEORY-029 — Proposed, and filed in this same contribution as this practice's explanation -->
 
 ## Source
 

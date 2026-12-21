@@ -35,7 +35,6 @@ summary: >-
 
 # SOTA-324: Separate rival accounts of an internal algorithm by convergence rate and conditioning, not by how well each fits the output
 
-<!-- pattern-ok-file: retired-citations SOTA-323 — Proposed, the sibling practice filed in this same contribution and named as its counterpart; it is new, not retired. -->
 
 ## Source
 

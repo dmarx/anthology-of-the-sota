@@ -62,7 +62,7 @@ they can steer through, and it scores as well as a natural one.
 
 ## What it explains
 
-The practice is [SOTA-309](../practices.d/SOTA-309.md), and this account explains both of <!-- pattern-ok: retired-citations SOTA-309 — Proposed, and the practice this account explains; the citation is the relation's explanation -->
+The practice is [SOTA-309](../practices.d/SOTA-309.md), and this account explains both of
 its instructions: why the score ranks interfaces with no labels, and why the
 horizon `Δ` has to be chosen deliberately, since it sets which states the
 operator's input is being credited with determining.

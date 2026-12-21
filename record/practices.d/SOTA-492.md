@@ -39,7 +39,6 @@ summary: >-
   marginal effect. Run once, on one two-layer toy model; says nothing about
   Q- or K-composition.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-545, SOTA-574 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-492: To measure what virtual attention heads contribute, freeze the attention patterns and remove path orders by rerunning on recorded head outputs, reading each order's marginal loss
 

@@ -75,7 +75,6 @@ a successor: GQA stays the default for a model that is not paying MLA's
 implementation cost, which is most of them. The two are `compared_against`,
 and the record recommends both, for different situations.
 
-<!-- pattern-ok: retired-citations SOTA-581 — Proposed; cited as a newer alternative, its status noted where it bears -->
 A third answer, attending inside a compressed latent with key-value heads grouped as here, is [SOTA-581](SOTA-581.md). In its source's 1B comparison at a quarter of MHA's cache ([LIT-878](../literature.d/LIT-878.md), Table III) it beat GQA by 0.011 loss, one run per arm.
 
 ## Condition: long-context extension
@@ -102,7 +101,7 @@ it shows up in a short extension run early in pretraining.
 A controlled comparison on the entry-size axis agrees with the ordering
 here. [LIT-884](../literature.d/LIT-884.md) trains GQA-8, MQA and keys-as-values arms at 1.2B,
 single runs. Cutting key-value heads cost less perplexity per byte of
-cache saved than tying values to keys, and <!-- pattern-ok: retired-citations SOTA-478 — Proposed, filed beside this practice as the axis to take after it -->[SOTA-478](SOTA-478.md) therefore puts
+cache saved than tying values to keys, and [SOTA-478](SOTA-478.md) therefore puts
 the tying after head reduction.
 
 Two Gemma generations bear on it. Gemma 1 ([LIT-871](../literature.d/LIT-871.md)) shipped one KV

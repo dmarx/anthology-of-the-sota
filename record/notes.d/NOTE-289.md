@@ -15,7 +15,6 @@ summary: >-
   §1–5 and Appendices B, D.1, E.1 and F.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-328 — Proposed, filed in this same contribution from this paper; new, not retired, and cited as the practice this document sources -->
 
 # NOTE-289: MatFormer
 

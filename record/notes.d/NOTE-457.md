@@ -16,7 +16,6 @@ summary: >-
   movers costs only 5% because other heads compensate. One model, one
   templated task, no seeds. Read in full at arXiv v1, appendix included.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-342, SOTA-343, SOTA-378, THEORY-023, THEORY-073 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-457: Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small
 

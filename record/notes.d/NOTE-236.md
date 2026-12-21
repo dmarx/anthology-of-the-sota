@@ -15,15 +15,8 @@ summary: >-
   the appendix.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-172 — Proposed, cited in Connections to contrast
-     two causal paths to the same statistical place -->
 
-<!-- pattern-ok-file: retired-citations SOTA-295 — Proposed, cited alongside SOTA-172 for the
-     same contrast -->
 
-<!-- pattern-ok-file: retired-citations SOTA-292 — Proposed, and applied rather than relied on:
-     this reading runs its check against the present paper and reports the
-     result. A practice being unsettled does not stop it being usable -->
 
 # NOTE-236: AI on Change.org
 

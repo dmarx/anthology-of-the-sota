@@ -42,7 +42,6 @@ summary: >-
   small model can gain from the input side and lose from the output side.
   The weakest evidence of any practice filed from this paper.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-464 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-552: Do not enlarge a small model's output vocabulary on the strength of input-vocabulary gains
 

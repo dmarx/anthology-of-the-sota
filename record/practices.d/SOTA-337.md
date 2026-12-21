@@ -145,6 +145,5 @@ InceptionV3 feature space, which is the same problem again.
 
 So for guided sampling this practice is unmet, not satisfied: **nobody has run
 the CLIP or SwAV Fréchet distance on guided against unguided samples at matched
-<!-- pattern-ok: retired-citations THEORY-109 — Proposed, cited as the open question this practice's instrument would close rather than as a settled account; a promote_when naming this practice is what makes the pairing correct. -->
 FID.** [THEORY-109](../theory.d/THEORY-109.md) is the open question, and this practice already names the
 instrument that would close it

@@ -39,9 +39,6 @@ explained_by:
 - THEORY-043
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed, and the account this practice
-     declares as its explanation. Both are Proposed on the same single
-     theoretical source, which is the state being recorded -->
 
 # SOTA-284: Choose the checkpoint you post-train from by how much mass it puts on good rare responses, not by validation cross-entropy
 

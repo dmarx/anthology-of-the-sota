@@ -45,11 +45,6 @@ explained_by:
 - THEORY-060
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-060 — Proposed, filed in this same
-     contribution. This practice declares `explained_by:` on it, so the
-     citation is the relation itself; the practice stands without the account
-     and the account is the weaker of the two, which is why their statuses
-     differ. -->
 
 # SOTA-315: Early-stop and tune on validation loss after temperature scaling, then calibrate post hoc, instead of stopping on raw validation loss
 

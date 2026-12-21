@@ -52,7 +52,6 @@ explained_by:
 - THEORY-108
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-421 — Proposed; named as the companion protocol for the non-counting factors -->
 
 # SOTA-413: In a scaling-law study, count the output head in parameters and FLOPs, and fit loss against compute with an irreducible-loss offset
 

@@ -41,13 +41,7 @@ summary: >-
   and `P`× the training FLOPs.
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-050 — Proposed, filed in this same
-     contribution and named as `Proposed` in the sentence that cites it. The
-     practice rests on the measured asymmetry, not on the account of it -->
 
-<!-- pattern-ok-file: retired-citations SOTA-296 — Proposed, filed in this same
-     contribution; it is the mitigation for this practice's training cost and
-     is cited as such, which is a fact about what it recommends -->
 
 # SOTA-297: Scale parallel computation with learnable input transforms, not parameters, when inference memory is the binding constraint
 

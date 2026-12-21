@@ -156,7 +156,6 @@ default. Lineage is on the LIT.
 
 ## Recommendations
 
-<!-- pattern-ok-block: retired-citations SOTA-211 — Proposed, filed in this same change; named as the practice this paper's estimator argument supports -->
 - **R1** — Use one evaluation per direction with a leave-one-out baseline
   rather than antithetic pairs. *Topic:* post-training. *Status:*
   experimental. *Strength:* strong. Filed as [SOTA-211](../practices.d/SOTA-211.md).
@@ -170,7 +169,6 @@ default. Lineage is on the LIT.
 
 ## Bearing on the record
 
-<!-- pattern-ok-block: retired-citations SOTA-211 — Proposed, filed in this same change; named as the practice this paper's estimator argument supports -->
 Filed as [LIT-232](../literature.d/LIT-232.md), `corrects:` [LIT-229](../literature.d/LIT-229.md). It is the primary source
 for [SOTA-211](../practices.d/SOTA-211.md), where [LIT-230](../literature.d/LIT-230.md) corroborates from an entirely
 different argument: that paper found empirically that the antithetic second

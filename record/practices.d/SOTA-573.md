@@ -53,7 +53,6 @@ summary: >-
   reaches autoregression's 22.83. No sampling speed is measured, and every
   sample used one network call per token. Single runs.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-157, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-573: If a diffusion LM must generate variable-length output or reuse a KV cache, make it autoregressive over blocks with masked diffusion inside each, and expect likelihood to improve as blocks shrink without reaching autoregression
 

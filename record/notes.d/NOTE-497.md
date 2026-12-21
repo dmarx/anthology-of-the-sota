@@ -10,7 +10,6 @@ date: '2026-12-10'
 summary: >-
   Skimmed for one question. DLRM keeps its embedding tables out of data parallelism by placing whole tables on separate devices and exchanging looked-up vectors with a personalized all-to-all; it does not split a table by rows.
 ---
-<!-- pattern-ok-file: retired-citations LIT-902, SOTA-586 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-497: Deep Learning Recommendation Model for Personalization and Recommendation Systems
 

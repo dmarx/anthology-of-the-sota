@@ -31,12 +31,6 @@ summary: >-
   query-key contributes little.
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-032, THEORY-024, THEORY-033, THEORY-081 — all Proposed.
-     The first three are named as the record's existing accounts of spectral
-     updates, to say how this one differs from each; nothing here rests on any
-     being settled, and THEORY-032's being open is what the comparison is
-     about. THEORY-081 is named as the Proposed premise this account inherits,
-     which the document states as a reason for its own status. -->
 
 # THEORY-099: Muon's update matches the outer-product structure of associative memories, which is why it learns tail classes that Adam under-trains
 

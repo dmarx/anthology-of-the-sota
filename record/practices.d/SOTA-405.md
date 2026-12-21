@@ -44,8 +44,6 @@ summary: >-
 
 # SOTA-405: Scale the masked-language-modelling rate with model size rather than holding it at 15%
 
-<!-- pattern-ok-file: retired-citations THEORY-088 — Proposed, named as the account this practice's evidence corrects:
-     the rate moves with capacity while the signal is fixed. Open is the point. -->
 
 ## Source
 

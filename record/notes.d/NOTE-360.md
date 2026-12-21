@@ -15,8 +15,6 @@ summary: >-
   that as its limitation.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-157 — Proposed, and named as the practice this reading adds a corroborating source to, and corrects on what that source does and does not show -->
-<!-- pattern-ok-file: retired-citations SOTA-254 — Proposed, and named to say this reading does NOT source it -->
 
 # NOTE-360: MDLM
 

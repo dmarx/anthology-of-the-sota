@@ -16,7 +16,6 @@ summary: >-
   for a drafter that unmasks out of order. Read in full at arXiv v4,
   appendices included.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-476: Speculative Diffusion Decoding: Accelerating Language Generation through Diffusion
 

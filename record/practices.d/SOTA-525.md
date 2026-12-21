@@ -58,7 +58,6 @@ summary: >-
   tree grown on local confidence is no faster than the static one. One
   group, batch 1, exact only at temperature 0 as far as the record shows.
 ---
-<!-- pattern-ok-file: retired-citations LIT-913, LIT-938, SOTA-229, SOTA-577, SOTA-585 — Proposed; cited as related practices, not for their claims -->
 
 # SOTA-525: Shape a draft tree per context by the drafter's path confidence, not by a fixed template
 

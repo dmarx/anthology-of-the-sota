@@ -31,10 +31,6 @@ extended_by:
 - SOTA-226
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-223, SOTA-222 — both Proposed, and
-     both named as open questions this practice leaves to other documents:
-     which topology to use, and whether the overlap it assumes is filed
-     elsewhere. Neither is support. -->
 
 # SOTA-225: Drop the parameter server for gossip once the network is the bottleneck, and measure where that is rather than inheriting a threshold
 

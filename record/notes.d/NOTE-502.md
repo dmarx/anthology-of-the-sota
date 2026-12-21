@@ -16,7 +16,6 @@ summary: >-
   evidence is attention patterns on two inputs and an eigenvalue statistic,
   and the composition figure was later corrected for a bug.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-073 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-502: A Mathematical Framework for Transformer Circuits
 

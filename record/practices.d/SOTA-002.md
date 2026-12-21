@@ -21,7 +21,6 @@ introduced_by:
 summary: >-
   Kingma et al. (2014), [LIT-001](../literature.d/LIT-001.md) — [ARXIV-1412.6980](https://arxiv.org/abs/1412.6980).
 ---
-<!-- pattern-ok-file: retired-citations SOTA-529 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-002: Common hyperparameters: β₁=0.9, β₂=0.999, ε=1e-8
 
@@ -61,7 +60,6 @@ MT-NLG 530B trained with **β₂ = 0.95**, and [LIT-065](../literature.d/LIT-065
 That is not the batch-size argument above. It is a **stability** argument, about
 a parameter whose long-quiet second moment makes the next large gradient's step
 enormous. Both may be true and they are different claims;
-<!-- pattern-ok-block: retired-citations SOTA-193 — Proposed, and named as the stability practice this section distinguishes itself from -->
 [SOTA-193](SOTA-193.md) is the stability one.
 
 The consequence for this practice: **0.999 is Adam's default and not what large

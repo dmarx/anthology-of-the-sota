@@ -1,6 +1,5 @@
 ---
 number: 171
-# pattern-ok-file: retired-citations SOTA-124 — Proposed, and named throughout on purpose: it
 # is the position this practice disagrees with, and the disagreement is what
 # both documents are for.
 status: Active
@@ -48,7 +47,6 @@ summary: >-
 ---
 
 # SOTA-171: Repeat a data-constrained corpus for up to about four epochs; past that, added compute stops paying
-<!-- pattern-ok-file: retired-citations SOTA-255 — Proposed, and filed in this same contribution as the third lever this section names -->
 
 ## Source
 

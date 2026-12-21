@@ -49,10 +49,6 @@ explained_by:
 
 # SOTA-402: To teach a model to reason over facts it holds, spend added data on facts derived from other facts rather than on more atomic facts
 
-<!-- pattern-ok-file: retired-citations THEORY-071, THEORY-103 — Proposed, and both named as the explanations of
-     this practice rather than as evidence for it: one says why the ratio is the variable, the
-     other says why the practice cannot buy systematicity. That they are open is the point being
-     made where each is cited. -->
 
 ## Source
 

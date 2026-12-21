@@ -49,7 +49,6 @@ summary: >-
   acceptance, the speedup or the cost. Deferred: the arithmetic is sound
   and the outcome is unmeasured.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-568, SOTA-577 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-551: When a small drafter serves a large vocabulary, score token clusters and take the top few rather than projecting onto every token
 

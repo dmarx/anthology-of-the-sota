@@ -148,7 +148,6 @@ Gan and Isola together. Lineage is on the LIT.
 
 ## Recommendations
 
-<!-- pattern-ok-block: retired-citations SOTA-211 — Proposed, filed in this same change from this reading and named as where its recommendation landed -->
 - **R1** — Report pass@k as well as pass@1. *Topic:* evaluation. *Status:*
   standard. *Strength:* strong. Filed as [SOTA-210](../practices.d/SOTA-210.md).
 - **R2** — Use one fitness evaluation per ES direction on reasoning tasks.
@@ -163,12 +162,9 @@ Gan and Isola together. Lineage is on the LIT.
 
 ## Bearing on the record
 
-<!-- pattern-ok-block: retired-citations SOTA-211 — Proposed, filed in this same change from this reading and named as where its recommendation landed -->
 Filed as [LIT-230](../literature.d/LIT-230.md). It is the primary source for [SOTA-210](../practices.d/SOTA-210.md) and a
 corroborating source for [SOTA-211](../practices.d/SOTA-211.md).
 
-<!-- pattern-ok-block: retired-citations THEORY-006 — Proposed, and this paragraph is
-     precisely about what does and does not satisfy its promotion condition -->
 **It bears on [THEORY-006](../theory.d/THEORY-006.md) and does not promote it, which is worth being
 exact about.** Its population-scaling section reasons that larger models hold
 more performance-preserving subsets, "making task-improving perturbations

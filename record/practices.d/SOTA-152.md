@@ -31,7 +31,6 @@ summary: >-
   comprehension, +16.8% context following, +9.2% program synthesis, and up to
   58.3% less closed-domain hallucination.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-483 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-152: Pack training documents by best fit instead of concatenating and splitting
 

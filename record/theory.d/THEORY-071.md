@@ -59,8 +59,6 @@ rivals:
 
 # THEORY-071: A memorising and a generalising circuit compete on logits per unit norm, and which one wins flips when the data makes memorising more expensive
 
-<!-- pattern-ok-file: retired-citations THEORY-070 — Proposed, and named here as one of the three rival mechanisms this cluster holds; Proposed is the record's judgement on its scope, which is the point being made when it is cited. -->
-<!-- pattern-ok-file: retired-citations THEORY-032 — Proposed, and cited only for the shape of its v3 amendment: how its promotion condition failed, which is a fact about this record's editing rather than about the account. -->
 
 ## Source
 
@@ -117,7 +115,7 @@ whatever makes memorising dearer while leaving generalising alone — which is
 the training fraction in modular addition and the derived-fact ratio in a
 knowledge graph. Both are the same quantity seen through different data.
 
-This is the part of [SOTA-402](../practices.d/SOTA-402.md) the account explains: why added <!-- pattern-ok: retired-citations SOTA-402 — Proposed, and the practice this account explains; the citation is the relation's explanation -->
+This is the part of [SOTA-402](../practices.d/SOTA-402.md) the account explains: why added
 data should go to derived facts rather than to more atomic ones. Raising `φ`
 makes `C_mem` store more while `C_gen`'s burden stays bounded, so the crossover
 comes sooner; adding atomic and derived facts together at fixed `φ` scales both

@@ -40,7 +40,6 @@ summary: >-
   side. It needs only the weights. It has not been shown to detect a
   collapsed model.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-148 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-589: Check a trained MoE for expert redundancy by the within-layer overlap of its experts' weight subspaces, read against the random baseline and against other public MoEs
 

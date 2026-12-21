@@ -68,7 +68,6 @@ demonstration rather than by measurement. `LIT-080`'s attribution is itself
 unisolated — the paper describes the confound instead of testing it, which is
 the point and also its limit.
 
-<!-- pattern-ok-block: retired-citations SOTA-166 — Proposed, named as the record's adjacent data practice rather than relied on -->
 The record's data practices ([SOTA-166](SOTA-166.md), [SOTA-103](SOTA-103.md), [SOTA-170](SOTA-170.md)) are about *choosing*
 a mixture. This is about *reading* a result that a mixture produced, which is
 the other half.

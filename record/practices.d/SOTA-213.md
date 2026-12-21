@@ -147,8 +147,6 @@ So there are two curves and two different answers:
 The practical rule that satisfies both: **stop on the target reward's own
 peak, not on a prior-task decline.** Watch the curve you are optimizing.
 
-<!-- pattern-ok-block: retired-citations THEORY-007 — Proposed, filed in this same change
-     and named as the account behind this section -->
 [LIT-236](../literature.d/LIT-236.md) also confirms the population knob a third time and from a
 third direction — larger `N` raises the terminal plateau and suppresses the
 late decay — and proposes two interventions this practice does not yet carry
@@ -181,8 +179,6 @@ displacement is unconstrained by the target task, not how far the weights
 moved — so do not treat a small update norm as the goal or a large one as the
 problem.
 
-<!-- pattern-ok-block: retired-citations SOTA-212 — Proposed, and named as the practice this
-     failure mode cannot reach; that is what the citation is for -->
 **It does not apply to [SOTA-212](SOTA-212.md).** That practice's whole form is a single
 parallel round, so `T = 1` and there is no trajectory for a random walk to
 accumulate along.

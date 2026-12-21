@@ -17,7 +17,7 @@ summary: >-
 
 # NOTE-181: Understanding Black-box Predictions via Influence Functions
 
-<!-- pattern-ok-file: retired-citations SOTA-246, THEORY-017 — the practice and
+<!-- pattern-ok-file: retired-citations, THEORY-017 — the practice and
      the (Rejected) explanation this reading files. The Rejected theory is this paper's own
      account, so it is the correct target. -->
 

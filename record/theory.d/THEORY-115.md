@@ -24,8 +24,6 @@ summary: >-
   edge detector matches them.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-430 — Proposed, and declared in `explains:`; this account underwrites the last unexplained row of that practice's verdict table and also supplies the mechanism behind its do-not-validate-by-eye argument. Explaining a not-yet-in-force practice is the normal case. -->
-<!-- pattern-ok-file: retired-citations THEORY-113 — Proposed, and cited to draw the boundary between three accounts over disjoint method families; neither rests on the other. -->
 
 # THEORY-115: Guided backpropagation and DeconvNet do partial image recovery, not attribution: the backward ReLU plus a CNN's local connections reconstruct the input regardless of the class or the weights
 

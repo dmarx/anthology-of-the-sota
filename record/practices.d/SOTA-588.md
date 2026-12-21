@@ -45,7 +45,6 @@ summary: >-
   FlexAttention kernel up to about 5× faster than PyTorch's SDPA on the
   attention operation. One group's measurement; two others adopted it.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-573 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-588: Train a block-diffusion model in one forward pass over the noised and clean sequences concatenated under a block-causal mask, not in two passes or a loop over blocks
 

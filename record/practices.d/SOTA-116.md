@@ -19,7 +19,6 @@ extended_by:
 - SOTA-118
 - SOTA-119
 ---
-<!-- pattern-ok-file: retired-citations SOTA-586 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-116: Use FSDP over DDP when model size exceeds single GPU memory
 

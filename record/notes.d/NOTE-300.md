@@ -15,7 +15,6 @@ summary: >-
   representation analysis and the appendices were skimmed.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-335, SOTA-336 — Proposed, filed in this same contribution; the first from this paper, the second named because this paper qualifies it -->
 
 # NOTE-300: StyleGAN3
 

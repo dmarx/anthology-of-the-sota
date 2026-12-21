@@ -125,7 +125,6 @@ of 17. The 7.9B control matters: hard clipping is the obvious cheap fix, and
 a bounded-activation paper that skips it has not isolated its own
 contribution. At 124B the paper does not run it.
 
-<!-- pattern-ok-block: retired-citations SOTA-158 — Proposed, named as the practice the measurement compares against -->
 That measurement is the comparison [SOTA-158](SOTA-158.md), the bounded-activation practice
 drawn from [LIT-200](../literature.d/LIT-200.md), holds against this one. The stability evidence is FP8 loss curves in which SwiGLU spikes,
 SwiGLU-Clip delays the spike, and PowLU does not, with the bounded functions

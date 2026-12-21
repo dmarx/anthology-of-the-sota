@@ -41,9 +41,6 @@ summary: >-
   the same time.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-462 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- pattern-ok-file: retired-citations SOTA-473 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- pattern-ok-file: retired-citations SOTA-476 — Proposed, named as a practice this document bears on or sits beside -->
 # SOTA-467: Compute the global KV cache once, from the middle of the network, and let the upper half cross-attend to it; stop prefill there
 
 ## Source

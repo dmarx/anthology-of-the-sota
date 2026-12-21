@@ -103,7 +103,6 @@ than approximate attention made sparse.
 But the global-token idea survived the architecture. `SOTA-134`'s
 attention-sink neighbourhood is about positions that everything attends to
 arising *spontaneously* in a trained model; Longformer is the same structure
-<!-- pattern-ok-block: retired-citations SOTA-176 — Proposed, named as the record's neighbourhood for this question rather than relied on -->
 imposed deliberately. Sliding-window-plus-something is also exactly the shape
 of `SOTA-176` (long-term slots plus a sliding window under one softmax), where
 "something" is learned rather than designated.

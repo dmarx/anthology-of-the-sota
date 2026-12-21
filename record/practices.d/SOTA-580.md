@@ -53,7 +53,6 @@ summary: >-
   harmless ones. The average is carried by a tail: the median document's
   loss excess is −0.13 to 0.02 nats. One author, no method re-evaluated.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-342 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-580: Judge an intervention on the final hidden state by the prediction change it causes, per document and with its distribution, not by how far it moves the state or the logits
 

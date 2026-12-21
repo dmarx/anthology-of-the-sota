@@ -49,7 +49,6 @@ summary: >-
   the encoder models lose 9.2 to 19.3, and its OmniDocBench edit distance
   rises from 0.164 to 0.408. One model; nothing trained beside it.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-436 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-599: Replace a multimodal model's vision and audio encoders with linear projections of raw patches and frames only if documents will be read at a high image-token budget
 

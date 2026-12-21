@@ -25,7 +25,6 @@ summary: >-
   Encoder-only throughout. Read in full at arXiv v1, appendix included.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-125, SOTA-293, SOTA-326, SOTA-403, SOTA-509, SOTA-510, SOTA-571, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-428: Rethinking Embedding Coupling in Pre-trained Language Models
 
 Read in full from the arXiv v1 PDF (24 October 2020, "Preprint. Under

@@ -17,9 +17,6 @@ summary: >-
 
 # NOTE-176: Beyond neural scaling laws: beating power law scaling via data pruning
 
-<!-- pattern-ok-file: retired-citations SOTA-243, SOTA-241 — the practice this reading files, and
-     the adjacent proxy practice named in the Bearing section for where R4 would have gone.
-     Both Proposed; the reading is about what to file, so a Proposed target is the subject. -->
 
 ## Contribution
 

@@ -43,13 +43,6 @@ summary: >-
   with downstream performance.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-172, SOTA-295, THEORY-051 — all Proposed.
-     The first two are declared `explains:` on this theory, so the citation is
-     the relation itself. THEORY-051 and SOTA-298 are named in "A second
-     narrowing, and why this document does not claim it is the same one",
-     whose whole content is that the connection is NOT established — citing a
-     document in order to say the record has not joined them to this one is
-     the opposite of citing it as settled. -->
 
 # THEORY-057: A corpus a model generates is narrower than the distribution it imitates, and the narrowing shows up as n-gram over-concentration
 

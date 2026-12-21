@@ -42,7 +42,6 @@ summary: >-
   momentum is a two-dimensional solve under the exact Fisher, Shampoo's an
   ordinary average at 0.9. Training error, one curve per arm.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-491 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-520: Give a Kronecker-factored preconditioner momentum
 

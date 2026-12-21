@@ -46,7 +46,6 @@ choices, and their durability is the reason this is a practice at all:
 - **A fixed context window**, with documents packed and split to fill it.
 
 Everything downstream in this record modifies one of those four rather than
-<!-- pattern-ok-block: retired-citations SOTA-152, SOTA-157, SOTA-166, SOTA-172, SOTA-173 — Proposed, cited as the variations on this frame; that they are open is the paragraph's claim -->
 replacing the frame: the objective ([SOTA-157](SOTA-157.md)'s diffusion alternative), the
 packing ([SOTA-152](SOTA-152.md)), the data proportions ([SOTA-166](SOTA-166.md)), the context (staged
 extension), the corpus ([SOTA-172](SOTA-172.md), [SOTA-173](SOTA-173.md)).

@@ -127,7 +127,6 @@ optima, and this proposes proximity-aware evaluation.
 Retrieval-augmented pretraining is not a line the anthology tracks, and the
 record's inference practices are about serving a parametric model.
 
-<!-- pattern-ok-block: retired-citations SOTA-160 — Proposed, named as an allocation practice this bears on rather than relied on -->
 R1 is the finding worth recording. Every allocation practice in the record —
 the Chinchilla line, `SOTA-160`'s joint token-budget-and-quantization decision —
 assumes capability is fixed at the end of training and the only question is how

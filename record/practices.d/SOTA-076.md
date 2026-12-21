@@ -19,7 +19,6 @@ summary: >-
   Jiang et al. (2020), [LIT-051](../literature.d/LIT-051.md) — https://www.usenix.org/conference/osdi20/presentation/jiang.
 ---
 
-<!-- pattern-ok-file: retired-citations ADR-020 — Superseded by ADR-026, which carries its decision forward; every mention here names it as the superseded document, deliberately -->
 
 # SOTA-076: Place replicas to minimize cross-rack traffic
 

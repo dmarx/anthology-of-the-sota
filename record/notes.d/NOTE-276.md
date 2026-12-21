@@ -19,7 +19,6 @@ summary: >-
 # NOTE-276: Order-sensitivity refutes it, and the models everyone measured were trained for the task
 
 <!-- pattern-ok-file: retired-citations THEORY-068 — Rejected, and cited as the rejected account itself: this document is part of the evidence that retired it, not a recommendation resting on it. -->
-<!-- pattern-ok-file: retired-citations SOTA-323 — Proposed, the sibling practice filed in this same contribution and named as its counterpart; it is new, not retired. -->
 
 ## Contribution
 

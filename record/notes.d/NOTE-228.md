@@ -20,12 +20,7 @@ summary: >-
   wins below about 32, and the reason is architectural rather than tuned.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-157 — Proposed, and named to say this document does
-     NOT contest it: masked diffusion is ahead on likelihood in the source's own
-     tables, and the claim here is about a regime that practice does not cover -->
 
-<!-- pattern-ok-file: retired-citations SOTA-254 — Proposed, and named in the same sentence and for
-     the same reason as SOTA-157 -->
 
 # NOTE-228: The Diffusion Duality
 

@@ -15,10 +15,6 @@ summary: >-
   allocation the paper is named for.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-304 — Proposed, and named only as the first of a
-     pair of ablations that invert their own headline. The citation is a tally
-     entry that this note explicitly declines to promote, not a recommendation
-     being leaned on. -->
 
 # NOTE-256: Image-GS: the rate accounting GaussianToken skipped, and an ablation that inverts its own headline
 

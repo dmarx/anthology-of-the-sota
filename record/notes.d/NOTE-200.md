@@ -16,7 +16,6 @@ summary: >-
 ---
 
 # NOTE-200: Scaling Laws for Fact Memorization
-<!-- pattern-ok-file: retired-citations THEORY-025 — Proposed, and the account this reading corroborates in different units -->
 
 ## Contribution
 

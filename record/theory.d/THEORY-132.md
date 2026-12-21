@@ -27,7 +27,6 @@ summary: >-
   are mostly a few points or less.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-455 — the practice this account explains, Proposed on one group's evidence -->
 
 # THEORY-132: In a message-passing GNN, how much one node's output can depend on another node's input is bounded by the graph between them, so wider layers only rescale the bound, deeper ones trade it for vanishing gradients, and only changing the graph moves it
 

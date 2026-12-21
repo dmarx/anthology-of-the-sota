@@ -69,4 +69,3 @@ seeds of the baseline.
   errors come back as training labels
 - **One system, one plotted ablation.** The gain's size is not stated in
   text
-<!-- pattern-ok-file: retired-citations SOTA-353 — Proposed, filed alongside as the confidence filter this practice depends on -->

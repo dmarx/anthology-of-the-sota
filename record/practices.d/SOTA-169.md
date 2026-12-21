@@ -1,6 +1,5 @@
 ---
 number: 169
-# pattern-ok-file: retired-citations LIT-141 — the original hyper-connections paper, Superseded
 # by its own successor at the practice layer and named throughout this
 # document on purpose: it is the origin of the line this practice is the
 # trunk of, and the paper that established the width the three constraints
@@ -75,12 +74,9 @@ constraint.
 
 ## The trunk, and why it is filed separately from its branches
 
-<!-- pattern-ok-block: retired-citations SOTA-136 — Proposed, and named as the branch this
-     practice is the trunk of -->
 - [SOTA-136](SOTA-136.md) — constrain to the doubly-stochastic manifold (mHC). `Proposed`
   and `contested`: two groups attacked the constraint within a month, by
   different arguments and with opposite remedies.
-<!-- pattern-ok-block: retired-citations SOTA-137 — Superseded, and named as the branch it is -->
 - [SOTA-137](SOTA-137.md) — mix freely (the original). Superseded by the above.
 
 Filing the branches and not the trunk left the record in an odd position: the

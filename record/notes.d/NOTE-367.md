@@ -19,8 +19,6 @@ summary: >-
   winners transfer.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-403 — Proposed; named as a practice this paper bears on without settling, and its status is not relied on -->
-<!-- pattern-ok-file: retired-citations SOTA-190 — Proposed; named as a practice this paper bounds without confirming, and its status is not relied on -->
 
 # NOTE-367: Narang et al., transformer modifications
 

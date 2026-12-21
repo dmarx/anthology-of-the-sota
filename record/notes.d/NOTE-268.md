@@ -14,10 +14,6 @@ summary: >-
   cannot change — and the honest limit is that it is evidence of derivation,
   not proof against an adversary who has read the paper.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-061, THEORY-062, SOTA-321 — all
-     Proposed. The two theories are named to record a coincidence of subject
-     matter between unconnected literatures; the practice is the one this
-     reading yields and is filed in the same contribution. -->
 
 # NOTE-268: A data-free lineage check built on the products that survive permutation and scaling
 

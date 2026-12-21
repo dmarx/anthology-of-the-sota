@@ -80,8 +80,6 @@ that measured the problem it answers.
 
 ## Both ends of the pipeline, and the record uses both without saying so
 
-<!-- pattern-ok-block: retired-citations SOTA-124 — Proposed, named as the practice that leans
-     on rephrasing without pricing it -->
 - **Generation.** [SOTA-124](SOTA-124.md) and the recipes in [LIT-119](../literature.d/LIT-119.md) and [LIT-131](../literature.d/LIT-131.md) lean on
   *rephrasing* — Kimi K3 rephrases its knowledge and mathematics corpora with
   diverse prompting and verifies fidelity against the source. That is

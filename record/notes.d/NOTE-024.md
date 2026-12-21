@@ -23,7 +23,6 @@ summary: >-
 ---
 
 # NOTE-024: ReLoRA: High-Rank Training Through Low-Rank Updates
-<!-- pattern-ok-file: retired-citations SOTA-426 — Proposed, and named as where R1 was filed; its Proposed status is this reading's own verdict on the scope of Table 6 -->
 
 ## Contribution
 

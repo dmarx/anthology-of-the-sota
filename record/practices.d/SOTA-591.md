@@ -40,7 +40,6 @@ summary: >-
   matches the baseline's. In the paper the two comparisons agreed: Engram
   led at both. One model, single runs.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-468 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-591: When comparing architectures after a long-context extension, also start them from checkpoints matched on pre-training loss, not only on steps
 

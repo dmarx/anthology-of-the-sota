@@ -105,7 +105,6 @@ Monocular depth estimation is not a line the anthology tracks.
 R2 is the transferable one, and it now has two independent instances in this
 pass: `LIT-156` for optimizers, this for encoders. **A component that wins on
 one task is not thereby the right choice for another, and the only way to know
-<!-- pattern-ok-block: retired-citations SOTA-168 — Proposed, named as the record's adjacent optimizer practice rather than relied on -->
 is a fair sweep.** The record has `SOTA-168` and the optimizer neighbourhood
 carrying half of that; the general form is stated nowhere.
 

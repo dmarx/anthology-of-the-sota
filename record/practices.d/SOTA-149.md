@@ -39,8 +39,6 @@ explained_by:
 - THEORY-005
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-148, SOTA-515, SOTA-589 — Proposed, named as the third member of the
-     family this document is about -->
 
 # SOTA-149: Build the sparse layers from many small experts plus an always-on shared one, not a few large ones
 

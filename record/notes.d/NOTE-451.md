@@ -18,7 +18,6 @@ summary: >-
   arXiv v7, appendix included.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-286, SOTA-439, THEORY-045 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-451: Optimizing Neural Networks with Kronecker-factored Approximate Curvature
 
 Read in full from the arXiv v7 PDF (8 June 2020) as extracted text:

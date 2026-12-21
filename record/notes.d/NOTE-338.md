@@ -23,7 +23,6 @@ summary: >-
   the art" in the abstract is contradicted by the paper's own Table 9.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-333, SOTA-386, SOTA-389, SOTA-390 — Proposed, and cited here to weigh the evidence for them; this document is part of that evidence, not an endorsement -->
 
 # NOTE-338: Step-Video-T2V
 

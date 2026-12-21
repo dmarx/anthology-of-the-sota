@@ -49,7 +49,6 @@ extended_by:
 - SOTA-473
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-473, SOTA-582 — Proposed, the sparse-attention extension of this practice, filed from DeepSeek-V4.1-Flash -->
 
 # SOTA-462: Halve an MQA or GQA model's KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate
 

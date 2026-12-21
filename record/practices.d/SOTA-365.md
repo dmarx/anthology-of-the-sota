@@ -105,7 +105,6 @@ memory that carried it.
 ## Conditions
 
 - **Nothing here explains why it works**, and the two papers' explanations
-  <!-- pattern-ok: retired-citations THEORY-087 — Deferred by design: the question is open and this cluster is where the record says so. Citing it is the point, not an oversight. -->
   are incompatible. [THEORY-087](../theory.d/THEORY-087.md) is the dispute; treat the recipe as
   empirical and do not reason from the mechanism.
 - **The collapse failure is silent unless you look for it.** Loss goes

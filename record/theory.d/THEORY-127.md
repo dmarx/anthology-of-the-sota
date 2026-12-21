@@ -37,8 +37,6 @@ summary: >-
   the cleanest pair.
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-061, THEORY-097 — Proposed; named as the
-     neighbouring accounts of normalization, not relied on -->
 
 # THEORY-127: QK normalization costs long-context extension because bounding the logits raises attention entropy and removes the sink a head uses to discard mass
 

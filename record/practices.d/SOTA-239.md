@@ -36,7 +36,6 @@ summary: >-
 
 # SOTA-239: Order training data by skill prerequisite: teach the prerequisite and the dependent skill costs less data
 
-<!-- pattern-ok-file: retired-citations SOTA-166, SOTA-130 — Proposed or otherwise not in force, named in the axis distinction this practice turns on -->
 
 ## Source
 

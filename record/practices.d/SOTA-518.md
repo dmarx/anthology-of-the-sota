@@ -42,7 +42,6 @@ summary: >-
   registered from its abstract, and the record's other evidence is one
   adoption by the same lab.
 ---
-<!-- pattern-ok-file: retired-citations LIT-896, SOTA-528 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-518: Distil the best-of-N distribution into the policy during RLHF instead of sampling N responses at inference
 

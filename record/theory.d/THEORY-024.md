@@ -50,8 +50,6 @@ summary: >-
   construction shows muP and Shampoo are partial approximations of one map.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-168 — the three practices this account explains; SOTA-168 is Proposed and is cited as one of the two approximations, not as a settled recommendation -->
-<!-- pattern-ok-file: retired-citations THEORY-033, THEORY-032 — the two rival accounts, both Proposed, both named in the v2 section rather than leaned on -->
 
 # THEORY-024: Orthogonalising the update is dualising it, and muP and Shampoo are two partial approximations of the same duality map
 

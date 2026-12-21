@@ -87,4 +87,3 @@ methods are small and change sign from task to task.
 - **R4** — prefer many negatives for SGNS, and try w + c. *Left in the
   reading*: w + c changes sign across tasks.
 
-<!-- pattern-ok-file: retired-citations SOTA-375, THEORY-092 — Proposed; named as where this reading's recommendation R2 was folded -->

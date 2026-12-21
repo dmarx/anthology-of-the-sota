@@ -16,7 +16,6 @@ summary: >-
   phase and pretraining costs up to 8x less.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-251 — Proposed, and this note is the reading that sources it; the citation is to the practice filed from this paper, not a claim it is settled -->
 
 # NOTE-186: V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning
 

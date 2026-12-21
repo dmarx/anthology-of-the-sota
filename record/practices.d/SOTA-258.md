@@ -36,10 +36,8 @@ explained_by:
 ---
 
 # SOTA-258: Scale batch size with the token budget, not with compute or model size
-<!-- pattern-ok-file: retired-citations THEORY-026 — Proposed, and filed in this same contribution as the explanation of this practice -->
 <!-- pattern-ok-file: retired-citations SOTA-097 — Superseded by THIS practice; naming it is how the succession is legible -->
 <!-- pattern-ok-file: retired-citations SOTA-062 — Superseded by THIS practice, for the same reason -->
-<!-- pattern-ok-file: retired-citations SOTA-260 — Proposed, and filed in this same contribution as the argument from the other end of the range -->
 
 ## Source
 

@@ -38,7 +38,6 @@ summary: >-
   exposure-bias mechanism is inferred, not measured.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-333 — Proposed; named here as the neighbouring practice this one must be read against, not as support -->
 
 # SOTA-395: Post-train an autoregressive video generator on its own rollouts, and score the whole rollout
 

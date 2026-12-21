@@ -54,7 +54,6 @@ summary: >-
   and throughputs are measured. Stall time inside a training run is not.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-189 — Proposed; named only as SOTA-054's other half, not cited as support -->
 
 # SOTA-437: Store and move model checkpoints losslessly compressed: code the float exponent as its own stream with an entropy coder alone, and store successive checkpoints as deltas against a periodic full base
 

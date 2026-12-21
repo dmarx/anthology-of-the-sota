@@ -110,6 +110,4 @@ steering directions coincide. Their empirical support is the following.
 
 - `github.com/KihoPark/linear_rep_geometry` (the authors' code)
 
-<!-- pattern-ok-file: retired-citations THEORY-090 — Proposed, filed in this same contribution as this practice's account -->
 
-<!-- pattern-ok-file: retired-citations THEORY-063 — Proposed, named as the placement result whose bearing on whitening is unknown -->

@@ -41,7 +41,6 @@ summary: >-
 
 # SOTA-235: Update the weights at inference on the test instance when the task is structurally novel
 
-<!-- pattern-ok-file: retired-citations SOTA-167 — Proposed, named in the not-to-be-confused-with condition -->
 
 ## Source
 

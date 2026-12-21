@@ -16,7 +16,7 @@ summary: >-
   read.
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-079, THEORY-080 — the Rejected account this paper offered and the Proposed correction, both filed in this same contribution and named as such -->
+<!-- pattern-ok-file: retired-citations THEORY-079 — the Rejected account this paper offered and the Proposed correction, both filed in this same contribution and named as such -->
 
 # NOTE-299: Cold Diffusion
 

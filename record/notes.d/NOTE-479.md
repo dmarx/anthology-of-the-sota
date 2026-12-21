@@ -17,7 +17,6 @@ summary: >-
   AdaGrad is analysed and never run. Read in full, appendices included.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-286, THEORY-045 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-479: Adaptive Subgradient Methods for Online Learning and Stochastic Optimization
 
 Read in full from the JMLR PDF as extracted text: seven sections,

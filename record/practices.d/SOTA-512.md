@@ -50,7 +50,6 @@ summary: >-
   gain (Figure 5, single runs). The Qwen report tried it and found no
   consistent gain.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-326, SOTA-557 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-512: Before forming n-gram memory keys, collapse token ids that normalize to the same text
 

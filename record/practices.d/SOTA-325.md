@@ -35,7 +35,6 @@ summary: >-
 
 # SOTA-325: When the training loss has saturated and runs still differ, measure loss-landscape degeneracy rather than curvature
 
-<!-- pattern-ok-file: retired-citations THEORY-073 — Proposed, filed in this same contribution as the account of what the measure finds during training; new, not retired. -->
 
 ## Source
 

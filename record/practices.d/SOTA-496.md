@@ -48,7 +48,6 @@ summary: >-
   balanced labels. Random features did nothing. One dataset, single runs,
   and a keyword-concept probe beat it on Gemma before retraining.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-556 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-496: To remove a classifier's reliance on a signal that no labelled data separates from the label, ablate the SAE features in its circuit that a person judges irrelevant, then retrain the head
 

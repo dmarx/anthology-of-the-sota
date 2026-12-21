@@ -10,7 +10,6 @@ source:
 - LIT-056
 introduced_by:
 - LIT-056
-# pattern-ok-block: retired-citations SOTA-155 — Proposed, named only to record why the comparison edge was removed
 # `compared_against: [SOTA-155]` removed in the correction pass after #395.
 # SOTA-155 attacks the same problem (a slow interconnect) by reducing the
 # frequency of synchronisation rather than the volume of each one. That makes
@@ -52,7 +51,6 @@ move gradients fast enough that the overlap in [SOTA-047](SOTA-047.md) hides mos
 cost, and the compression's own compute and its interaction with the
 optimizer are then pure loss.
 
-<!-- pattern-ok: retired-citations SOTA-155 — Proposed; named as where the record's current answer sits, with its status the reason this one is not simply retired -->
 The record's more current answer for the genuinely-slow case is [SOTA-155](SOTA-155.md) —
 many local steps with an outer optimizer over the deltas — which attacks
 frequency rather than volume and composes better with everything else.

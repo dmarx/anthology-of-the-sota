@@ -36,7 +36,7 @@ summary: >-
   training — and the speedup rises with the data instead of flattening. Up to
   6.5x, about 1.4x over the previous version, on roughly 8x the data.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-523, SOTA-539, SOTA-558, SOTA-568, SOTA-577, SOTA-583 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-523, SOTA-539 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-229: Scale the draft model's training data, once nothing constrains it to predict the target's features
 

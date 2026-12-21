@@ -19,7 +19,6 @@ summary: >-
   arXiv v2, appendix included, with Figures 1, 2, 5 and 6 read from the
   rendered PDF.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-157, SOTA-229, SOTA-420, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-487: DistillSpec: Improving Speculative Decoding via Knowledge Distillation
 

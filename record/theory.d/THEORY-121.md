@@ -42,9 +42,6 @@ summary: >-
   backbone, and DMD's own authors give a different mechanism.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-447 — Proposed, and declared in `explains:`; the practice this account underwrites. Explaining a practice not yet in force is the normal case. -->
-<!-- pattern-ok-file: retired-citations SOTA-394 — Proposed; named for its diversity condition, which rests on the claim this account states, not as settled advice -->
-<!-- pattern-ok-file: retired-citations THEORY-110 — Proposed; cited for why an FID table cannot settle this account, not as support for it -->
 
 # THEORY-121: Distribution-matching distillation loses coverage because it descends a reverse divergence on the student's own samples, and a consistency term on teacher trajectories restores it
 

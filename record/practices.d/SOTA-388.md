@@ -47,9 +47,6 @@ summary: >-
   RandAugment at level 10 and Mixup at p = 0.2. **6h30 on a TPUv3-8** for the
   90-epoch run.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-026 — Proposed; cited in the limitations as the account under SOTA-258, and stated there as explicitly NOT evidence for the 1024 figure -->
-<!-- pattern-ok-file: retired-citations SOTA-260 — Proposed; cited in the limitations to say the batch-size reduction is unsurprising given what the record already holds, and stated there as explicitly NOT evidence for the 1024 figure -->
-<!-- pattern-ok-file: retired-citations SOTA-434 — Proposed, and unreplicated on purpose: it is named in the limitations as where the task-dependence of this recipe's position item is written down, and its being not-yet-in-force is part of why this row is flagged for re-measurement rather than changed. -->
 
 # SOTA-388: Train a plain ViT on ImageNet-1k with average pooling, fixed 2D sin-cos positions, a 1024 batch and light augmentation
 

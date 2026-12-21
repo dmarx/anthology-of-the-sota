@@ -49,7 +49,6 @@ summary: >-
   tokenizer and checkpoint treatment at once. Filed so the design has a
   record, not because it has been shown to help.
 ---
-<!-- pattern-ok-file: retired-citations LIT-943, SOTA-419 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-497: Vary head count and FFN width linearly with depth, narrow near the input and wide near the output
 

@@ -73,8 +73,6 @@ and derivation suggest, and the PBRF is therefore a better standard to
 evaluate them against than retraining is. [LIT-401](../literature.d/LIT-401.md) validates against the
 PBRF for exactly this reason.
 
-<!-- pattern-ok-block: retired-citations SOTA-246 — Proposed, and named here because this paragraph is
-     about which practice the reinterpretation spares. -->
 **And the use cases survive**, which the paper says in as many words: the PBRF
 supports finding influential or mislabelled examples, and carrying out
 data-poisoning analysis. That is why [SOTA-246](../practices.d/SOTA-246.md) is still a practice this

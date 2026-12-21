@@ -51,7 +51,6 @@ summary: >-
   better after about 20–30B tokens.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-257, SOTA-420 — Proposed, named as the neighbouring distillation practices this one is not -->
 # SOTA-466: Pretrain a small language model on a larger teacher's next-token distributions instead of the observed tokens when it will train far past compute-optimal
 
 ## Source

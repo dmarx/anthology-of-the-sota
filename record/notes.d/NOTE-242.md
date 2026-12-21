@@ -16,9 +16,6 @@ summary: >-
   seeds, by the paper's own table.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-304 — Proposed, filed in this same
-     contribution; the Recommendations section names it as where R1 went,
-     which is the note's job rather than a claim that it is settled -->
 
 # NOTE-242: Genesys and what survives its own controls
 

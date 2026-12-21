@@ -48,8 +48,6 @@ summary: >-
 ---
 
 # SOTA-255: Tune weight decay upward when pretraining over a repeated corpus, rather than inheriting the customary value
-<!-- pattern-ok-file: retired-citations SOTA-261 — Proposed, and filed in this same contribution as the law in the other regime -->
-<!-- pattern-ok-file: retired-citations SOTA-173 — Proposed, and named as one of the positions this practice says was measured at one setting of weight decay -->
 
 ## Source
 
@@ -97,8 +95,6 @@ The record's three positions on repetition — [SOTA-171](SOTA-171.md)'s four ep
 answers it with a hyperparameter, and the intervention costs one sweep rather
 than a change of objective or of architecture.
 
-<!-- pattern-ok-block: retired-citations SOTA-124 — Proposed, and named because it is one of
-     the three positions this variable is uncontrolled in -->
 It also says something uncomfortable about the dispute itself: [SOTA-124](SOTA-124.md),
 [SOTA-171](SOTA-171.md) and [SOTA-173](SOTA-173.md) between them report one setting of weight decay, and
 on this evidence the answer moves with it. None of those measurements is

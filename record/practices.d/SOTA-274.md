@@ -44,7 +44,6 @@ explained_by:
 - THEORY-032
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-032 — Proposed, and filed in this same contribution as the account of this measurement -->
 # SOTA-274: Before adopting a spectral optimizer, measure the stable rank of each block's incoming activations against its gradient's nuclear rank
 
 ## Source

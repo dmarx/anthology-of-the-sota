@@ -44,7 +44,6 @@ The number depends on batch size, on the schedule, and above all on the
 parameterisation. A transformer trained at the scales the rest of this
 registry describes does not use a rate picked from this range by inspection:
 
-<!-- pattern-ok-block: retired-citations SOTA-144, SOTA-159 — Proposed, cited as the µP line that makes the rate measured rather than chosen; the proposals are the point -->
 - under µP ([SOTA-144](SOTA-144.md), [SOTA-159](SOTA-159.md)), the whole point is that the rate transfers
   from a small proxy model, so it is *measured* rather than chosen;
 - with warmup and decay ([SOTA-008](SOTA-008.md), [SOTA-009](SOTA-009.md)), the quoted rate is a peak that

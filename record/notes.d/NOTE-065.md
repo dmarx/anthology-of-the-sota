@@ -93,12 +93,10 @@ attention-replacement paper since.
 Sits with `LIT-033` and the rest of the attention-replacement wave that lost to
 exact attention made fast (`SOTA-086`). Its precise question — *does mixing
 need to be conditioned on both positions or only one?* — is the question the
-<!-- pattern-ok-block: retired-citations SOTA-167, SOTA-177, SOTA-178 — Proposed, named as the record's neighbourhood for this question rather than relied on -->
 modern linear-attention and state-space line (`SOTA-167`, `SOTA-177`,
 `SOTA-178`) re-asks with different machinery: a recurrent state is also a way
 of mixing without a pairwise score.
 
-<!-- pattern-ok-block: retired-citations SOTA-167, SOTA-177, SOTA-178 — Proposed, named as the record's neighbourhood for this question rather than relied on -->
 `SOTA-178`'s framing — vector-valued gating and in-context learning rates so a
 recurrence can track state a softmax layer provably cannot — is the modern,
 sharper version of the same axis, running in the opposite direction.
@@ -119,7 +117,6 @@ sharper version of the same axis, running in the opposite direction.
 **Nothing is sourced to this paper and this reading files no practice.**
 
 The reading's value is that it dates a question the record treats as new. The
-<!-- pattern-ok-block: retired-citations SOTA-167, SOTA-177, SOTA-178 — Proposed, named as the record's neighbourhood for this question rather than relied on -->
 linear-attention and state-space practices (`SOTA-167`, `SOTA-177`, `SOTA-178`)
 are all, at bottom, about how much of attention's pairwise content-conditioning
 is actually load-bearing. This 2019 paper answers "for translation, none of

@@ -14,7 +14,6 @@ summary: >-
   small in transformers, and the gap grows with dimension.
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-024, THEORY-032, SOTA-274 — THEORY-024 is Proposed and is named as the account this one is not; the other two are Proposed and filed here from this reading -->
 # NOTE-209: When Spectral Updates Help
 
 ## Contribution

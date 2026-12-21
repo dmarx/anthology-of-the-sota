@@ -102,7 +102,6 @@ C1 is the same shape of claim as `LIT-099`'s inference-economics finding and as
 the Chinchilla allocation line: **the interesting result is where compute
 goes, not what the architecture is.**
 
-<!-- pattern-ok-block: retired-citations SOTA-158 — Proposed, named as a parallel instance of the same instrument rather than relied on -->
 C3 belongs next to `SOTA-035` (gradient clipping) and `SOTA-158` (bound the
 activation range in low precision) — three instances of the same instrument,
 bounding a quantity that would otherwise compound through repeated application.
@@ -124,7 +123,6 @@ bounding a quantity that would otherwise compound through repeated application.
 
 **Nothing is sourced to this paper and this reading files no practice.**
 
-<!-- pattern-ok-block: retired-citations SOTA-158 — Proposed, named as a parallel instance of the same instrument rather than relied on -->
 R2 is the finding worth keeping. The record has `SOTA-035` (clip gradients) and
 `SOTA-158` (bound activations in low precision) as separate practices, and this
 is a third instance of the same underlying idea in a different place — bound

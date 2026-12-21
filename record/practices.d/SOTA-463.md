@@ -41,7 +41,6 @@ extended_by:
 - SOTA-473
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-473 — Proposed, named as a practice this document bears on or sits beside -->
 # SOTA-463: In a learned-indexer sparse attention, run the indexer in a minority of layers and let the others reuse the nearest earlier top-k; train for it, or search for which layers keep one
 
 ## Source

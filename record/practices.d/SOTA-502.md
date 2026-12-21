@@ -52,7 +52,6 @@ summary: >-
   timed, and the deletion compared is not the one the depth-pruning papers
   recommend.
 ---
-<!-- pattern-ok-file: retired-citations LIT-891, SOTA-563 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-502: If a frozen decoder's sequential depth must be cut with no retraining, run a block of its middle layers in parallel and loop that block two or three times, rather than skipping the block
 

@@ -14,9 +14,6 @@ summary: >-
   correlates with flatness, and moves during a grokking plateau. The fourth
   is the one this record has an existing use for.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-041 — Proposed, named alongside THEORY-035 and
-     SOTA-012 as the record's existing accounts, to say what this measure adds
-     that they do not. -->
 
 # NOTE-271: One metric that separates transformers from every other architecture, and what it buys
 

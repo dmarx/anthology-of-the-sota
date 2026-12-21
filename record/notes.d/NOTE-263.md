@@ -15,13 +15,7 @@ summary: >-
   importance are ordered differently, and a method that peels the top and
   quantizes the rest is keeping exactly the part this paper says is fragile.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-059 — Proposed, and this reading is about what
-     its premise does and does not survive. The citations are the subject of
-     the note, not a recommendation resting on it. -->
 
-<!-- pattern-ok-file: retired-citations SOTA-274 — Proposed, named once in a DP-009 counting
-     paragraph as the same shape one floor over. Cited as a comparison, and
-     the sentence citing it says two is not several. -->
 
 # NOTE-263: An MP bulk plus outliers at both ends, and why magnitude order is not importance order
 

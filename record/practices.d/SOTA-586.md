@@ -48,7 +48,6 @@ summary: >-
   4.6% throughput on OLMoE-1.3B (32 A100s) and 8.3% on OLMoE-7B (64
   A100s). The FSDP figure is a sentence, not a table.
 ---
-<!-- pattern-ok-file: retired-citations LIT-902, SOTA-326 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-586: Shard a very large input embedding table by rows across data-parallel ranks and read it by all-to-all, rather than through FSDP
 

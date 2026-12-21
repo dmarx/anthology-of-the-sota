@@ -14,8 +14,6 @@ summary: >-
   where a matrix's magnitude sits. The paper's own headline — that you can
   initialize from that profile — is a negative result, reported as one.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-059 — Proposed, named as the question this
-     reading supplies the breadth leg of. -->
 
 # NOTE-262: Eleven checkpoints agree on where the spectrum concentrates, and imitating it does not help
 

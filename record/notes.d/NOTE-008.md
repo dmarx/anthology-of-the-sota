@@ -147,8 +147,6 @@ method it argues is insufficient.
 
 ## Bearing on the record
 
-<!-- pattern-ok-block: retired-citations SOTA-010 — Superseded, and
-     this paragraph records that one of the three moved scheme -->
 **All three claims sourced to this note are confirmed.** One of them was a
 practice until [ADR-034](../decisions.d/ADR-034.md) moved it to the theory scheme, which is why the
 table names a `THEORY` where it once named `SOTA-010`. The third such

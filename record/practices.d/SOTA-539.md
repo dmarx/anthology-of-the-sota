@@ -3,7 +3,6 @@ number: 539
 status: Superseded
 formerly:
 - SOTA-tmpdco7u
-# pattern-ok: retired-citations SOTA-229 — the successor, a Proposed practice; the retirement names it on purpose
 superseded_by: SOTA-229
 status_note: >-
   A drafter that also reads the token sampled at the previous position
@@ -68,7 +67,6 @@ summary: >-
 extended_by:
 - SOTA-544
 ---
-<!-- pattern-ok-file: retired-citations LIT-938, SOTA-229, SOTA-544, SOTA-577, SOTA-583 — Proposed; SOTA-229 is named as the successor and SOTA-577 as related work -->
 
 # SOTA-539: Draft with decoding heads trained on the frozen target's last hidden state, and verify a pruned tree of their guesses exactly
 

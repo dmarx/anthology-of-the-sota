@@ -30,9 +30,6 @@ summary: >-
   makes that an upper bound on the data-space divergence.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-302 — Proposed, filed in this same
-     contribution; this theory declares `explains:` on it, so the citation is
-     the relation itself -->
 
 # THEORY-054: The regularizer that is intractable in data space is tractable in noise space, and bounds the data-space divergence
 

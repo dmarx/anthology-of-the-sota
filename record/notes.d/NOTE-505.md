@@ -10,7 +10,6 @@ date: '2026-12-10'
 summary: >-
   Skimmed for one question. GliDe's drafter adds a cross-attention sub-layer that reads the frozen target's KV cache, but keeps its own self-attention over the sequence, so it reads the target's cache in addition to its own and does not remove the drafter's prefill.
 ---
-<!-- pattern-ok-file: retired-citations LIT-913, LIT-938, SOTA-507, SOTA-525 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-505: GliDe with a CaPE: A Low-Hassle Method to Accelerate Speculative Decoding
 

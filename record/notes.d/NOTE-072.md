@@ -120,7 +120,6 @@ and lands on **1:1** — the record therefore contains the full arc:
 Kaplan/this paper (sub-linear, 2020) → Chinchilla (1:1, 2022) → PaLM 2
 (1:1 confirmed independently at larger scale, 2023).
 
-<!-- pattern-ok-block: retired-citations SOTA-130 — Proposed, named as the neighbourhood this 2020 measurement bears on rather than relied on -->
 C4 also connects to the reasoning literature: "larger models do not extrapolate
 better once you control for in-distribution loss" is a 2020 statement of
 something the record's `SOTA-130` neighbourhood keeps re-encountering.

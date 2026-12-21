@@ -43,7 +43,6 @@ summary: >-
   metrics did not rank tokenizers; trained models did. Single runs, one
   group, confounded points.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-468, SOTA-470, SOTA-522, SOTA-534 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-532: Do not choose between tokenizers by corpus token count or Rényi efficiency; train models on them and compare downstream
 

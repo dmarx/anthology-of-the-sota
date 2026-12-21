@@ -45,7 +45,6 @@ summary: >-
   version, and the tutorial shows that only it stays tied to the GGN in a
   case where K-FAC is exact. Neither paper compares the two in training.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-439 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-513: Build a Kronecker-factored Fisher's output-gradient factor from targets sampled from the model, not from the training labels
 

@@ -14,13 +14,7 @@ summary: >-
   and by depth. The comparison against a uniform rank at matched compression
   was run and the margins are large.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-059 — Proposed, and this reading is the
-     load-bearing answer to its open question. Naming the account being tested
-     is the point of the section. -->
 
-<!-- pattern-ok-file: retired-citations SOTA-274 — Proposed, named once in a DP-009 counting
-     paragraph as the same shape one floor over, and explicitly not promoted
-     to a principle. -->
 
 # NOTE-264: Low-rank structure in a transformer is non-uniform, and a global rank is measurably the wrong choice
 

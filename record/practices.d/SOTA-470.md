@@ -39,7 +39,6 @@ extended_by:
 - SOTA-521
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-464, SOTA-468, SOTA-521, SOTA-532 — Proposed; cited as related work, its status noted where it bears -->
 # SOTA-470: Do not push English tokenizer compression much past four bytes per token
 
 ## Source

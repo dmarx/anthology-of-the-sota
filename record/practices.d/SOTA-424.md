@@ -66,7 +66,6 @@ summary: >-
   sacrifice, and never compare two models at different weights.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-428 — Proposed; named as where the EMA side of the guidance sweep is held, not as support for this practice -->
 # SOTA-424: Train one network for both conditional and unconditional scores by dropping the condition on 10% of examples, then pick the guidance weight by which metric you are willing to lose
 
 ## Source
@@ -136,9 +135,7 @@ constraint that makes the clamp available.
 **Conditional generation only — for *this* recipe, not for guidance.** There has
 to be a condition to drop, so nothing in the training change above applies to an
 unconditional model.
-<!-- pattern-ok: retired-citations SOTA-397, SOTA-433 — both Proposed, named as the two places a reader goes when this practice's precondition fails; a scope boundary is where a not-yet-in-force holding is the right thing to point at. -->
 [SOTA-397](SOTA-397.md) is the record's holding on conditioning a
-<!-- pattern-ok: retired-citations SOTA-433 — Proposed, and named as the guidance that needs no condition, i.e. the far side of this practice's own scope boundary; not support for its recommendation. -->
 model trained without one, and [SOTA-433](SOTA-433.md) is guidance that needs no condition at
 all — it reaches unconditional EDM2-S from FID 11.67 to 3.86, a regime this
 practice excludes.
@@ -176,7 +173,6 @@ What [LIT-721](../literature.d/LIT-721.md) adds is that the trade is **not a pro
 argues the quality gain comes from the unconditional reference model being a worse
 fit — a harder task on a smaller training budget — and the diversity loss from the
 class emphasis, and it separates them by swapping the reference for a degraded copy
-<!-- pattern-ok: retired-citations THEORY-112 — Proposed, cited as the account of why this practice's diversity cost belongs to the class emphasis rather than to guidance; its being an open account is why this practice's recommendation is unchanged. -->
 of the conditional model. [THEORY-112](../theory.d/THEORY-112.md) is the account. So the sentence to carry
 forward is not "guidance costs diversity" but "*this* reference model costs
 diversity".

@@ -78,7 +78,6 @@ single-datacenter, and all assume reliable, addressable, homogeneous workers on
 a known interconnect. Every one of those assumptions is what federated learning
 removes.
 
-<!-- pattern-ok-block: retired-citations SOTA-155 — Proposed, named as the record's one non-datacenter distributed practice rather than relied on -->
 `SOTA-155` (train across poorly connected islands: many inner steps per worker,
 an outer momentum optimizer over the deltas) is the record's one practice in the
 adjacent direction, and `LIT-212` (DiLoCo) is its source. **That is the bridge:
@@ -92,7 +91,6 @@ Federated learning is not a line this anthology tracks, and a 2019 survey of a
 different subfield is not going to become one.
 
 What the reading is worth is the observation that the record's distributed
-<!-- pattern-ok-block: retired-citations SOTA-155 — Proposed, named as the record's one non-datacenter distributed practice rather than relied on -->
 practices all quietly assume the datacenter, and that `SOTA-155` is the one
 that does not. The cross-device/cross-silo distinction is the vocabulary for
 saying which assumptions a distributed practice depends on, and the record has

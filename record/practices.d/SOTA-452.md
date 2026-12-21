@@ -45,7 +45,6 @@ explained_by:
 - THEORY-133
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-133 — Proposed, filed in this same contribution as the reason this practice gives -->
 
 # SOTA-452: Give a message-passing GNN random-walk positional encodings, or Laplacian eigenvectors through a sign-invariant encoder, rather than raw Laplacian eigenvectors with random sign flips
 

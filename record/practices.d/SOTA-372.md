@@ -38,7 +38,6 @@ extended_by:
 - SOTA-429
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-429 — Proposed; named in the history as the practice whose relation prompted the retag -->
 # SOTA-372: Run the encoder on visible tokens only and push the mask tokens into a small decoder you discard
 
 ## Source

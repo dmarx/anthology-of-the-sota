@@ -47,7 +47,6 @@ summary: >-
   English past that optimum and Hindi and Vietnamese well short of it.
   One budget, single runs, one group, no downstream score.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-521: Do not carry English's optimal compression to other languages: target more bytes per token where a language needs more bytes to say the same thing
 

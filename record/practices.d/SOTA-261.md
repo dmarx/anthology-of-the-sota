@@ -35,7 +35,6 @@ summary: >-
 ---
 
 # SOTA-261: Set AdamW's weight decay by targeting a timescale that follows a power law in tokens-per-parameter
-<!-- pattern-ok-file: retired-citations SOTA-255 — Proposed, and the practice whose stated gap this one does and does not close; the distinction is the section -->
 
 ## Source
 

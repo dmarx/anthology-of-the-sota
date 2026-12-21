@@ -35,7 +35,6 @@ summary: >-
   residual from dead latents: 7% dead at 16M latents, against up to 90%.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-461 — Proposed, cited as the check to run when a result depends on particular latents, not as an established practice -->
 
 # SOTA-344: Train sparse autoencoders with a TopK activation instead of an L1 penalty, and prevent dead latents with transposed-decoder initialization and an auxiliary loss
 

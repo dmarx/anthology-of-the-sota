@@ -46,7 +46,6 @@ summary: >-
   it was not. Without it the diffusion drafter barely beat the
   autoregressive one in three of four cells. One group, single runs.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-576: When a diffusion drafter is not aligned to the target, draft the opening of each generation with an autoregressive drafter and switch to the diffusion drafter after it
 

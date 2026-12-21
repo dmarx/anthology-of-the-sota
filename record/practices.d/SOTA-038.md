@@ -60,7 +60,6 @@ breadth and immediacy.
 
 The record's own line has moved past the dichotomy: parameter-efficient
 tuning ([SOTA-033](SOTA-033.md)'s territory) recovers most of the fine-tuning gain at a
-<!-- pattern-ok-block: retired-citations SOTA-130 — Proposed, cited as the post-training line that reaches past prompting; its status is the point -->
 fraction of the cost, and post-training with verifiable rewards ([SOTA-130](SOTA-130.md))
 produces capabilities prompting does not reach at all. Few-shot prompting is
 now the *baseline* you compare those against rather than the recommendation.

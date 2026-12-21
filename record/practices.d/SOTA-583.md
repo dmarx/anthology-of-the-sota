@@ -44,7 +44,6 @@ summary: >-
   and to about 2.0× against 1.5× at temperature 1 (Figure 8, read from
   the plot). One target, single runs.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-229, SOTA-539, SOTA-577 — Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-583: Give a draft head that reads the target's features the token actually sampled at the next position as well, not the feature alone
 

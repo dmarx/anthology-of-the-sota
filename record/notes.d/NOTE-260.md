@@ -88,7 +88,6 @@ with the learning-rate schedules this record recommends elsewhere
 
 ## Bearing on the record
 
-<!-- pattern-ok-block: retired-citations SOTA-155 — Proposed, named as a near-miss this practice is distinguished from -->
 **It sits in a hole between two practices.** [SOTA-184](../practices.d/SOTA-184.md) trains a low-rank
 update — cheap, and explicitly not full-parameter. [SOTA-155](../practices.d/SOTA-155.md) distributes
 across poorly connected workers — which assumes workers. Neither answers "every

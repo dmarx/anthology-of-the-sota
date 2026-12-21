@@ -40,8 +40,6 @@ summary: >-
   fixes on one ImageNet-512 setting.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-443 — Proposed, and declared in `explains:`; the practice this account underwrites for its continuous-time and MeanFlow half. Explaining a practice not yet in force is the normal case. -->
-<!-- pattern-ok-file: retired-citations THEORY-124 — Proposed, filed in the same contribution; named to draw the boundary between the two accounts of consistency-training instability -->
 
 # THEORY-118: Continuous-time consistency training is unstable through the time derivative in its tangent, and tangent normalization, which MeanFlow's adaptive loss weight already is, controls it
 

@@ -14,6 +14,5 @@ Four steps, one module each:
     corpus   index what the record already holds
     diff     new / gone / unmatched, against the last run's lockfile
 """
-# pattern-ok-file: retired-citations ADR-058 — Proposed, and it is the decision this module
 # implements rather than one it relies on.
 

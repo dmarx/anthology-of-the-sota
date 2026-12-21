@@ -7,7 +7,6 @@ each repository implements today; with it a run says what **changed**, and the
 `ADR-058` a disappearance means read this again, never lower the consensus —
 a library can narrow its scope without the field changing its mind.
 """
-# pattern-ok-file: retired-citations ADR-058 — Proposed, and it is the decision this module
 # implements rather than one it relies on.
 
 

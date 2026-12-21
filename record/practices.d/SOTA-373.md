@@ -17,7 +17,6 @@ consensus_note: >-
   2026-09.
 title: "Set the masking ratio by the signal's redundancy, not by the ratio that worked on text"
 version: 3
-# pattern-ok-block: retired-citations THEORY-088 — Proposed, and v3's note says so: the account lost a term to
 # LIT-672 while this recommendation did not change. Its being open is the point recorded here.
 history:
 - version: 2
@@ -125,7 +124,6 @@ number** is stronger advice once the inherited number is known to have been wron
 in its own modality. What this document no longer claims is that the gap between
 75% and 15% is fully explained by the signals. The account that tries to explain
 it is
-<!-- pattern-ok: retired-citations THEORY-088 — Proposed, and the sentence is that it has just lost a term. Open is the assertion. -->
 [THEORY-088](../theory.d/THEORY-088.md), and it has lost a term.
 
 ## How to set it for a signal nobody has done yet
@@ -155,7 +153,6 @@ single-block decoder already reaches 84.8% fine-tuned.
 
 - **Two modalities, one paper.** The 15%-versus-75% contrast is a comparison
   across two literatures, not a controlled experiment, and no third modality
-  <!-- pattern-ok: retired-citations THEORY-088 — Proposed by design: the account rests on two points from two literatures, and the practice it explains is Active regardless. Citing the open question is the point. -->
   is tested here. [THEORY-088](../theory.d/THEORY-088.md) is where the record keeps what would settle
   it.
 - **Redundancy is not one number.** Spatial redundancy in images, temporal

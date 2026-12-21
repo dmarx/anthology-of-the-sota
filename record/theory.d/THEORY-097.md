@@ -31,9 +31,6 @@ summary: >-
   reasons. Trained QK-norm heads learn β ∈ [10, 25], inside the range SDM's
   optimality criteria span.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-081 — Proposed, and named as this account's
-     nearest neighbour in order to say it is better evidenced than this one.
-     Both are Proposed; that is the point of the comparison. -->
 
 # THEORY-097: Attention is an approximation of Kanerva's sparse distributed memory, which is why it needs normalized vectors and a fitted temperature
 
@@ -111,10 +108,6 @@ SDM frame fixes in advance, measured somewhere nobody chose for the purpose.
 
 ## Where it sits
 
-<!-- pattern-ok-block: retired-citations THEORY-065, THEORY-066, THEORY-061, THEORY-062 — all
-     Proposed, and named as a census of the neighbourhood this account joins.
-     What the paragraph claims is that all five are about dynamics or
-     geometry, which is true of them whatever their standing. -->
 The record holds five accounts of what self-attention does — `THEORY-065` on
 clustering, `THEORY-066` on collapse, `THEORY-061` and `THEORY-062` on entropy
 and spectral concentration, `THEORY-028` on circuit formation — and all five

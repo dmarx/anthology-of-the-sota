@@ -26,9 +26,6 @@ implementations:
 - llama2
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-464, SOTA-470, SOTA-533, SOTA-534, SOTA-559, SOTA-572, SOTA-605 — Deferred/Proposed; cited as related work, its status noted where it bears -->
-<!-- pattern-ok-file: retired-citations SOTA-418 — Proposed; named as the controlled challenge to this
-     default, which is what its standing says about it -->
 
 # SOTA-007: BPE tokenization for open vocabulary tasks
 

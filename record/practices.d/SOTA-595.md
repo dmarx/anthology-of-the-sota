@@ -53,7 +53,6 @@ summary: >-
   steadily as the interval grows, to most of Shampoo's lead over AdamW at
   100 steps. Contested, and the two differ in task, scale and grafting.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-168 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-595: Recompute a Kronecker-factored preconditioner's inverse or root every few tens of steps, not every step
 

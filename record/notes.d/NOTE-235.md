@@ -15,19 +15,8 @@ summary: >-
   labels a conjecture.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-257 — Proposed, and cited in Connections as the
-     nearest neighbour whose cost profile is the opposite one. The comparison
-     is to its content, not its standing -->
 
-<!-- pattern-ok-file: retired-citations SOTA-256 — Proposed, and cited for the question it
-     poses — judge a monotone recipe by its asymptote — which this reading
-     then reports nobody has answered here. Citing an open question as open
-     is the correct use of an unsettled document -->
 
-<!-- pattern-ok-file: retired-citations THEORY-050 — Proposed, filed in this same
-     contribution, and the sentence citing it says it is a conjecture the
-     authors labelled as one. Its unsettledness is the content of the
-     citation -->
 
 # NOTE-235: ParScale
 

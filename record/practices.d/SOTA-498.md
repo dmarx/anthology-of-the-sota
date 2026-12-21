@@ -49,7 +49,6 @@ summary: >-
   does not hold for a drafter trained for one-step drafting. Plots only,
   one sample per problem, one H200.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-530, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-498: With a general-purpose diffusion LM as drafter, and only where a lossy decoder is acceptable, sweep its denoising steps and the acceptance leniency together and choose from the joint frontier in both latency and throughput
 

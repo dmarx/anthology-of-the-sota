@@ -18,7 +18,6 @@ summary: >-
   and every speedup is computed from sequence length. Read in full at
   arXiv v2, appendix included.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-247, SOTA-294, SOTA-464, SOTA-468, SOTA-469, SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-485: Zero-Shot Tokenizer Transfer
 

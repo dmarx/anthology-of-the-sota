@@ -49,7 +49,6 @@ summary: >-
   unmeasured term to its gap. OpenELM ([LIT-865](../literature.d/LIT-865.md)) is the instance in the
   record. One source for the effect size, no seeds.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-408, SOTA-415 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-602: Score every model in a comparison under the same checkpoint treatment, or report the final and the averaged checkpoint side by side
 

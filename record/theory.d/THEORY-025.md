@@ -42,9 +42,6 @@ summary: >-
 ---
 
 # THEORY-025: A transformer holds about 3.6 bits per parameter, and generalization begins where the data outgrows that budget
-<!-- pattern-ok-file: retired-citations THEORY-029 — Proposed, and filed in this same contribution as the account that bounds this one -->
-<!-- pattern-ok-file: retired-citations SOTA-124 — Proposed, and the practice whose linear-scaling conjecture this measurement half-checks -->
-<!-- pattern-ok-file: retired-citations SOTA-173 — Proposed, and named as one of the two positions this would bridge if the experiment were run -->
 
 ## Source
 

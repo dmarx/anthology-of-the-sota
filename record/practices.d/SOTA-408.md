@@ -61,12 +61,9 @@ summary: >-
   the data or the averaged model is broken rather than merely worse.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-428, SOTA-432 — SOTA-428 is Proposed and named for a cost structure this practice's objection does not reach, not relied on. SOTA-432 appears only in a v3 history note recording that v2 referenced a duplicate practice, retired the same day. -->
 
 # SOTA-408: Average the weights along the tail of training under a cyclical or high constant learning rate, then re-estimate the normalization statistics
 
-<!-- pattern-ok-file: retired-citations SOTA-217 — Proposed, and cited to say that this practice avoids the problem that one exists for, because a
-     shared trajectory has no permutation to undo. -->
 
 ## Source
 

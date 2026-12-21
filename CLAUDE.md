@@ -4,7 +4,6 @@
 in full.** They are short, they are specific to this project, and the rest of
 this file assumes you hold them.
 
-<!-- pattern-ok-file: retired-citations ADR-020 — Superseded by ADR-026, which carries its decision forward; every mention here names it as the superseded document, deliberately -->
 
 This is an anthology of current ML practice: what to do, and the published
 work that says why. Organized by the **kind of claim**, not by the domain a
@@ -172,7 +171,9 @@ grep when it ships.
 `luria lint` is warn-first: warnings are real findings, not noise, and the
 ones about retired citations are the check this project adopted the record to
 get. Since luria 2.3.0 they are the record's own `retired-citations` pattern
-(`patterns:` in `luria.yaml`, reading each scheme's `citable` status group).
+(`patterns:` in `luria.yaml`): a citation of a `Superseded` or `Rejected`
+document from a file that does not also cite its successor. Citing `Proposed`
+or `Deferred` work is not a finding; the pending report tracks those.
 Acknowledge a deliberate one with a `pattern-ok: retired-citations CODE`
 comment at the citing site — and write it **from the lint's own report, after
 running it**, never from memory of a document's status. A directive naming no

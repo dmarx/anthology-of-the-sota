@@ -51,7 +51,6 @@ summary: >-
 ---
 
 # SOTA-257: Spend surplus compute on an ensemble of independently seeded models and distil it, rather than on one larger model
-<!-- pattern-ok-file: retired-citations SOTA-255 — Proposed, and filed in this same contribution from this same source -->
 
 ## Source
 

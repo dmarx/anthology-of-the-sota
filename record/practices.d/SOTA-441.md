@@ -52,7 +52,6 @@ summary: >-
   cost is not counted.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-243, SOTA-246 — Proposed; named as neighbouring data practices in prose, not cited as support -->
 
 # SOTA-441: When a web-scraped pair corpus is noisy, filter it by self-consistency: keep only the pairs whose passage a model trained on the noisy set ranks near the top
 

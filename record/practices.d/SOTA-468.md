@@ -50,7 +50,6 @@ extended_by:
 - SOTA-542
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-418, SOTA-464, SOTA-470, SOTA-532, SOTA-542 — Proposed; cited as related work, its status noted where it bears -->
 # SOTA-468: Do not read a bits-per-byte difference across tokenizers as a difference in model quality
 
 ## Source

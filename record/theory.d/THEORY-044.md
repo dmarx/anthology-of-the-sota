@@ -29,9 +29,6 @@ summary: >-
   being a regularizer.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-285 — Proposed, and the practice this account
-     explains; naming it in the `explains` table is the relation, not a claim that
-     either is settled -->
 
 # THEORY-044: Dropout early in training buys a biased gradient estimate with much less directional variance, and the trade is favourable until it is not
 

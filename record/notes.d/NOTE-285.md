@@ -18,7 +18,6 @@ summary: >-
 
 # NOTE-285: A complexity measure that discriminates where the training loss is identically zero
 
-<!-- pattern-ok-file: retired-citations SOTA-325 — Proposed, filed in this same contribution as the practice this reading supports; new, not retired. -->
 
 ## Contribution
 

@@ -14,9 +14,6 @@ summary: >-
   the symptom and spectral energy concentration in the query-key product the
   cause, and it makes a warmup-free optimizer fall out.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-061 — both Proposed and
-     both filed in this contribution. This reading is about the disagreement
-     between them, so naming them is the subject rather than a reliance. -->
 
 # NOTE-266: Not all entropy collapse crashes a model, and the discriminator is low-rankness
 

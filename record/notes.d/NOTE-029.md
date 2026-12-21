@@ -101,7 +101,6 @@ parallelism as one leg of 3D parallelism — this is the work on making that leg
 cheaper. Complementary to `LIT-022`: tensor parallelism reduces what must be
 communicated by splitting the model; ZeRO++ reduces the cost of what remains.
 
-<!-- pattern-ok-block: retired-citations SOTA-158 — Proposed, named as a parallel argument rather than relied on -->
 The error-compounding argument in C3 is the same shape as the low-precision
 reasoning in `SOTA-158` (bound the activation range when training in low
 precision): both are about where in a computation a quantization error is
@@ -127,7 +126,6 @@ ZeRO++ is a systems optimization for a regime — low-bandwidth clusters, small
 per-GPU batches — that the record's practices do not currently address, and
 the record does not carry ZeRO itself either.
 
-<!-- pattern-ok-block: retired-citations SOTA-158, SOTA-159, SOTA-160 — all Proposed, named as the record's low-precision neighbourhood rather than relied on -->
 R2 is the one worth keeping visible. The record has low-precision practices
 (`SOTA-158`, `SOTA-159`, `SOTA-160`) that reason about bit width and range, and
 none that reasons about how many times a value is quantized on its way through

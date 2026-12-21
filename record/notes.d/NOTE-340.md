@@ -26,7 +26,6 @@ summary: >-
   matching is mixed, and the likelihood gains at ImageNet scale are 0.01 bpd.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-333, SOTA-386, SOTA-389, SOTA-390 — Proposed, and cited here to weigh the evidence for them; this document is part of that evidence, not an endorsement -->
 
 # NOTE-340: Flow Matching
 

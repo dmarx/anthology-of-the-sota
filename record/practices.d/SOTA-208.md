@@ -94,7 +94,6 @@ what a hand-chosen pattern risks — which is the argument for [SOTA-138](SOTA-1
 
 ## What did not get superseded
 
-<!-- pattern-ok-block: retired-citations SOTA-176 — Proposed, named as one instance among five of the pairing this paper requires, not relied on -->
 
 The window-plus-escape pairing. Every hybrid in this record is an instance of
 it, reached independently and with a different escape each time: designated

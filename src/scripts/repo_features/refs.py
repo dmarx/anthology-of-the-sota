@@ -11,7 +11,6 @@ is what made pinning look hard. It is not: `git ls-remote` is plain git over
 HTTPS and answers with the SHA directly, and `raw.githubusercontent.com`
 serves any ref including a full SHA.
 """
-# pattern-ok-file: retired-citations ADR-058 — Proposed, and it is the decision this module
 # implements rather than one it relies on.
 
 

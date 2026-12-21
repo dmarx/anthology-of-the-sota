@@ -31,8 +31,6 @@ summary: >-
 ---
 
 # THEORY-029: A model of bounded capacity allocates it across datasets like a knapsack, so the optimum jumps rather than sliding
-<!-- pattern-ok-file: retired-citations THEORY-025 — Proposed, and the single-claimant case this account generalises -->
-<!-- pattern-ok-file: retired-citations SOTA-268 — Proposed, and filed in this same contribution as the practice this explains; also named in `explains:` -->
 
 ## Source
 

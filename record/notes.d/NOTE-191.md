@@ -15,8 +15,6 @@ summary: >-
 ---
 
 # NOTE-191: Pre-training under infinite compute
-<!-- pattern-ok-file: retired-citations SOTA-124 — Proposed, and named among the positions this reading says are measured at one setting of a variable -->
-<!-- pattern-ok-file: retired-citations SOTA-173 — Proposed, and named as the position this reaches independently and fixes more cheaply -->
 
 ## Contribution
 

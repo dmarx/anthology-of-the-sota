@@ -77,11 +77,9 @@ its claim; [SOTA-307](../practices.d/SOTA-307.md) carries the underlying varianc
 Conditions: transfer is across *width*. Depth, batch size and training
 duration are not covered by the original result — [LIT-933](../literature.d/LIT-933.md) and
 [LIT-929](../literature.d/LIT-929.md) first extended it to depth in 2023 with a 1/√L branch
-<!-- pattern-ok: retired-citations SOTA-144 — a Proposed extension of µP transfer, named as part of the chain -->
 multiplier, and [LIT-150](../literature.d/LIT-150.md) ([SOTA-144](SOTA-144.md)) with the 1/L multiplier the record
 recommends for Transformers; [LIT-146](../literature.d/LIT-146.md) ([SOTA-142](SOTA-142.md)) handles tokens and batch size
 by a separate law. The multipliers µP fixes are what Learnable Multipliers
-<!-- pattern-ok: retired-citations SOTA-122 — a Proposed practice, named as the variation that learns the multipliers -->
 ([LIT-121](../literature.d/LIT-121.md), [SOTA-122](SOTA-122.md)) proposes to learn instead. In practice the transferred
 values are a starting point that production recipes then adjust: Falcon-H1
 tuned 35 multipliers and Falcon-H1-Tiny carried them to 90M through the
@@ -90,7 +88,6 @@ forward multipliers with learning rate and weight decay held fixed ([LIT-119](..
 ## Sequence and variations
 
 µP (this) → u-µP ([LIT-149](../literature.d/LIT-149.md)): add Unit Scaling so the sweep becomes
-<!-- pattern-ok: retired-citations SOTA-144 — a Proposed extension of µP transfer, named as part of the chain -->
 one-dimensional and FP8 works out of the box → CompleteP ([SOTA-144](SOTA-144.md)): the
 depth exponent that makes transfer hold across depth as well.
 

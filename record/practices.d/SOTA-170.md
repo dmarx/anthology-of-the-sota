@@ -89,8 +89,6 @@ neither paper makes.
 
 ## Where it sits among the record's other answers to "the corpus is finite"
 
-<!-- pattern-ok-block: retired-citations SOTA-124 — Proposed, named as one of the three
-     answers to the same underlying problem -->
 Three practices now answer that question from different directions, and none
 of their sources cites the others. [SOTA-124](SOTA-124.md) asks when high-quality data may
 be *repeated*. The four-epoch practice drawn from [LIT-166](../literature.d/LIT-166.md) prices repetition

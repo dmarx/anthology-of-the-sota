@@ -73,8 +73,6 @@ and without it the model would be different.* On a neural network that reading
 is unsupported, and it is the one every intuitive presentation of the method
 produces, including this one's.
 
-<!-- pattern-ok-block: retired-citations SOTA-246 — Proposed, named as the practice that outlives this
-     explanation. The pointer is the section's whole argument and holds at any status. -->
 There is a second reading that is safe and is easy to lose along with the
 first: **the ranking is still informative.** The practice built on this
 account — finding mislabelled data by self-influence, [SOTA-246](../practices.d/SOTA-246.md) —

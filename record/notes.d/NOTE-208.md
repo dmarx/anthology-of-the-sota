@@ -14,7 +14,6 @@ summary: >-
   that Muon's optimal step size is constant where Euclidean descent's is not.
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-024, THEORY-033 — THEORY-024 is Proposed as of this contribution and is what this reading demotes; THEORY-033 is Proposed and filed here from it -->
 # NOTE-208: Muon is Not That Special
 
 ## Contribution

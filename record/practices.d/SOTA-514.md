@@ -41,7 +41,6 @@ summary: >-
   language model sees the same number of tokens in every arm, so the gain
   is the encoder's resolution, not the sequence length. One run per arm.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-251, SOTA-398, SOTA-566 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-514: When the model must read text in images, use a vision encoder at higher input resolution, pooled to the same number of image tokens
 

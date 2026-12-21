@@ -49,7 +49,6 @@ summary: >-
   0.53× in the per-task one, at about 1% of wall-clock. One group, one
   target, and the 3-gram model is fitted on each task's training data.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-511: When an off-the-shelf diffusion LM drafts under greedy decoding, verify a left-to-right path searched through its per-position candidates with a causal scorer, not its per-position argmax
 

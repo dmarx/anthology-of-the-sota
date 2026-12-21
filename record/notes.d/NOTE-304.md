@@ -14,7 +14,6 @@ summary: >-
   same effect by accident. Read §1–5; the appendices were skimmed.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-338 — Proposed, filed in this same contribution; named because this paper contests it -->
 
 # NOTE-304: The Role of ImageNet Classes in FID
 

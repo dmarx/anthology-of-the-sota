@@ -3,7 +3,6 @@ number: 25
 status: Read
 formerly:
 - NOTE-tmpx9gty
-# pattern-ok: retired-citations LIT-101 — Proposed — a watch-list paper, and this document is the reading that says what would take it off the list
 paper: LIT-101
 title: 'AdaNorm: Adaptive Gradient Norm Correction based Optimizer for CNNs'
 version: 1
@@ -121,7 +120,6 @@ usually tuned less carefully than the baseline, and measured too early.
 
 **No practice is sourced to this paper, and this reading does not create one.**
 
-<!-- pattern-ok-block: retired-citations LIT-101 — Proposed, and this paragraph is about that document's own defects -->
 What it does do is correct the note. `LIT-101` carried four takeaways and two
 of them are false:
 

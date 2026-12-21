@@ -50,7 +50,6 @@ summary: >-
   So a small single-knockout effect is not evidence that a component does
   little. One model, one task, no seeds.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-548, SOTA-563 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-545: Do not call a component unimportant because knocking it out alone changes little: knock out what could stand in for it, together, and measure again
 

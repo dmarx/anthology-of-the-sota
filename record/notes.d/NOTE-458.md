@@ -10,7 +10,6 @@ date: '2026-12-10'
 summary: >-
   Skimmed for one question. Appendix A.2 bounds the pointer network's logits as C · tanh(u) to control the output distribution's entropy for exploration; the RL runs clip to [−10, 10] and the authors report marginal gains.
 ---
-<!-- pattern-ok-file: retired-citations LIT-919, SOTA-564 — Deferred; cited as related work, its status noted where it bears -->
 
 # NOTE-458: Neural Combinatorial Optimization with Reinforcement Learning
 

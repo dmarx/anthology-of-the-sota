@@ -17,8 +17,6 @@ summary: >-
   by 2% against 14% under guidance.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-428, SOTA-431 — Proposed practices filed from this reading; named as what it produced, not relied on -->
-<!-- pattern-ok-file: retired-citations SOTA-282, SOTA-156, SOTA-408 — Proposed; named in Connections and Bearing as neighbours this paper does not source -->
 
 # NOTE-370: EDM2
 

@@ -112,8 +112,6 @@ its efficiency framing from the ES-at-scale line. Lineage is on the LIT.
 
 Filed as [LIT-240](../literature.d/LIT-240.md), `extends:` [LIT-211](../literature.d/LIT-211.md).
 
-<!-- pattern-ok-block: retired-citations SOTA-211 — Proposed, and named
-     as the practice this paper's design points away from -->
 **Its most useful role here is as a counterweight to [SOTA-211](../practices.d/SOTA-211.md).** That
 practice says do not spend two evaluations on one direction, because the
 antithetic pair's second evaluation buys nothing when responses are
@@ -138,7 +136,6 @@ ask and the one thing that would settle C4 and C5.
 
 ## Open questions
 
-<!-- pattern-ok-block: retired-citations SOTA-211 — Proposed, and named as the practice this paper contrasts with rather than supports -->
 - **Does the same budget spent on more directions do as well?** The obvious
   control, and the one that connects this paper to [SOTA-211](../practices.d/SOTA-211.md).
 - **Are the resulting solutions actually flatter?** Measurable, and unmeasured.

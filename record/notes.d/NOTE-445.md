@@ -16,7 +16,6 @@ summary: >-
   inspected.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-340, SOTA-477, SOTA-579 — Proposed. The first is filed from this reading; the second is named as the practice this paper adds an offloading condition to -->
 
 # NOTE-445: FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU
 

@@ -19,7 +19,6 @@ summary: >-
   4–5).
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-061 — Proposed; named in Bearing on the record as the neighbouring account -->
 
 # NOTE-378: Talagrand Meets Talagrand
 

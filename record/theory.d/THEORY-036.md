@@ -33,7 +33,6 @@ summary: >-
 ---
 
 # THEORY-036: Representations converge across architectures, objectives and modalities, and the endpoint is a model of what generated the data
-<!-- pattern-ok-file: retired-citations SOTA-271 — Proposed, and filed in this same contribution as the practice this account underwrites; also named in `explains:` -->
 
 ## Source
 

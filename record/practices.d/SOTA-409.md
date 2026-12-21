@@ -37,8 +37,6 @@ summary: >-
 
 # SOTA-409: Average the fine-tuned models from your hyperparameter sweep instead of keeping only the best, adding each one in validation order and only if it helps
 
-<!-- pattern-ok-file: retired-citations SOTA-217, SOTA-408, SOTA-524, SOTA-541 — Proposed, both, and cited to route the reader to the neighbouring cases — the separately-trained
-     one this practice does not cover, and the along-one-trajectory one it shares a precondition with. -->
 
 ## Source
 

@@ -47,7 +47,6 @@ summary: >-
   halves the cache again for about 3% more. Gemma 4 ships it in global
   layers only, with p-RoPE, untested.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-482, SOTA-582 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-478: Once the KV heads are cut as far as they go, tie the values to the keys to halve the cache again, and cut the heads first
 

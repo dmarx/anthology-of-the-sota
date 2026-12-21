@@ -17,7 +17,6 @@ summary: >-
   v2, appendix included.
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-105 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-493: Multi-Token Prediction Done Right
 
 Read in full from the arXiv v2 PDF (23 November 2026) as extracted text:

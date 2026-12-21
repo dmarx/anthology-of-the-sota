@@ -43,7 +43,6 @@ summary: >-
   computation on a few heads would have disagreed. One incident; the
   instruction is what it teaches, not a tested practice.
 ---
-<!-- pattern-ok-file: retired-citations SOTA-439, SOTA-603 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-574: Check every shortcut identity in the code that computes an interpretability statistic against the direct computation before reading its result
 

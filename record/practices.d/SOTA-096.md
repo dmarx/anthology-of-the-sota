@@ -84,7 +84,6 @@ violating this finding. They are optimising a different objective.
 
 The ratio also assumes the data is there to spend. Past the point where a
 corpus must be repeated, the trade changes
-<!-- pattern-ok: retired-citations SOTA-124 — Proposed; named as the open question this law's regime assumes away -->
 ([SOTA-124](SOTA-124.md)'s question), and the
 scaling law was fit in a regime where fresh tokens were assumed.
 

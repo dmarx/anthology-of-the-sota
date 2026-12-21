@@ -32,7 +32,6 @@ extended_by:
 
 # THEORY-075: Neural networks are singular, so effective complexity is how the volume of near-optimal parameters scales, not how curved the optimum is
 
-<!-- pattern-ok-file: retired-citations THEORY-074 — Proposed, filed in this same contribution as the caution that extends this account; new, not retired. -->
 
 ## The account
 
@@ -70,7 +69,7 @@ coefficient** — is the quantity that does the work:
 and the second derivatives live entirely in `c`. They do not enter `λ`, they do
 not enter the criterion, and they do not enter the generalisation rate.
 
-That is the whole of what [SOTA-325](../practices.d/SOTA-325.md) turns on. It says to measure <!-- pattern-ok: retired-citations SOTA-325 — Proposed, and the practice this account explains; the citation is the relation's explanation -->
+That is the whole of what [SOTA-325](../practices.d/SOTA-325.md) turns on. It says to measure
 the local learning coefficient rather than curvature once training loss has
 saturated; this account is why the choice is between an exponent and its
 prefactor rather than between two estimates of one thing, and why `λ` can

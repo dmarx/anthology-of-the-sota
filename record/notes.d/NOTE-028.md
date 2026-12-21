@@ -101,7 +101,6 @@ Train on short sequences; evaluate on long ones.
 ## Connections
 
 Directly upstream of the long-context practice line, and the alternative to
-<!-- pattern-ok-block: retired-citations SOTA-179 — Proposed, named as the record's neighbourhood for this question rather than relied on -->
 RoPE that lost. `SOTA-179` (truncate the rotary encoding's low frequencies
 rather than rescaling its base) is the same problem — position representations
 that do not survive length changes — approached from the RoPE side.

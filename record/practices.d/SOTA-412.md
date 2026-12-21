@@ -39,8 +39,6 @@ summary: >-
   multivariate schedule both match VDM.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-264 — Proposed; named as the rival for the same objective
-     in the other regime, which is what the comparison says about it -->
 
 # SOTA-412: When the target is likelihood, learn a per-dimension noise schedule conditioned on a learned latent; a scalar or unconditioned one buys nothing
 

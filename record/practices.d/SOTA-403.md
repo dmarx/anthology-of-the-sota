@@ -80,9 +80,6 @@ summary: >-
 
 # SOTA-403: Share the attention parameters across layers if you need to cut parameters; do not share the feed-forward ones
 
-<!-- pattern-ok-file: retired-citations SOTA-527, THEORY-103 — Proposed, and cited to say that its premise would supply a
-     mechanism for this asymmetry and that no document claims it yet. Open is exactly what is being
-     asserted about it. -->
 
 ## Source
 

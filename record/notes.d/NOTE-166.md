@@ -17,7 +17,6 @@ summary: >-
 
 # NOTE-166: Scaling Diffusion Language Models via Adaptation from Autoregressive Models
 
-<!-- pattern-ok-file: retired-citations SOTA-157 — Proposed, the other branch of this decision; deliberate throughout -->
 
 Read from [LIT-381](../literature.d/LIT-381.md) — [ARXIV-2410.17891](https://arxiv.org/abs/2410.17891).
 

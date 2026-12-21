@@ -14,10 +14,6 @@ summary: >-
   remedy. The accuracy numbers are nearly flat; what changes is how many
   hyperparameters have to be right.
 ---
-<!-- pattern-ok-file: retired-citations, SOTA-122, SOTA-282 — all Proposed.
-     The two practices are named as the nearest antecedents in a paragraph
-     saying nobody has compared them; the theory is this reading's own
-     account, filed in the same contribution. -->
 
 # NOTE-265: A proved bound under the entropy-collapse observation, and a reparameterization that removes four crutches
 

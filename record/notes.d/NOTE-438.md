@@ -18,9 +18,6 @@ summary: >-
   at arXiv v1, appendices included.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-146, SOTA-515 — Proposed, named as a practice this paper bears on -->
-<!-- pattern-ok-file: retired-citations SOTA-148 — Proposed, named as a practice this paper bears on -->
-<!-- pattern-ok-file: retired-citations SOTA-152 — Proposed, named as a practice this paper bears on -->
 # NOTE-438: ZAYA1-8B Technical Report
 
 Read in full from the arXiv v1 PDF (6 May 2026) as extracted text: seven

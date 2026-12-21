@@ -15,7 +15,6 @@ summary: >-
   Read §1–4.2 and supplement §1; the later experiments were skimmed.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-332, THEORY-078 — both Proposed, filed in this same contribution from this paper; new, not retired -->
 
 # NOTE-295: SIREN
 

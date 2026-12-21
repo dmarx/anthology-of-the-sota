@@ -50,7 +50,6 @@ summary: >-
   tightening engine–trainer agreement to KL 1.3 × 10⁻⁴; the stability claim
   itself has no number, and it is one run.
 ---
-<!-- pattern-ok-file: retired-citations LIT-941, SOTA-146, SOTA-519 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-590: In RL on a mixture-of-experts model whose rollouts come from a separate inference engine, replay the engine's expert choices in the trainer
 

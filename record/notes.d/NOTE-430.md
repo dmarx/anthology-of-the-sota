@@ -17,7 +17,6 @@ summary: >-
   extrapolation. Read in full at arXiv v3, appendix and checklist included.
 ---
 
-<!-- pattern-ok-file: retired-citations SOTA-293, SOTA-294, SOTA-326, SOTA-418, THEORY-090, THEORY-108 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-430: Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies
 
 Read in full from the arXiv v3 PDF (1 November 2024, the NeurIPS 2024

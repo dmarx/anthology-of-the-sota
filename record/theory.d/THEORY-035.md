@@ -28,7 +28,7 @@ summary: >-
   under SGD the sharpness settles nowhere predictable.
 ---
 
-<!-- pattern-ok-file: retired-citations, THEORY-013 — THEORY-030 is Proposed and is cited for the premise its promote_when names; THEORY-013 is Rejected, and is named for exactly what it was rejected for, which is the misreading this section warns against -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — THEORY-030 is Proposed and is cited for the premise its promote_when names; THEORY-013 is Rejected, and is named for exactly what it was rejected for, which is the misreading this section warns against -->
 # THEORY-035: Gradient descent drives the sharpness up to the largest value its own step size tolerates, and then trains there
 
 ## Source

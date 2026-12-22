@@ -40,7 +40,7 @@ summary: >-
 extended_by:
 - SOTA-177
 ---
-<!-- pattern-ok-file: retired-citations, SOTA-526 — Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-526 — Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-135: Give linear-attention layers a gated delta rule: a decay gate for erasure plus a delta update for targeted writes
 

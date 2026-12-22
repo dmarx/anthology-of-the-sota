@@ -49,7 +49,7 @@ compared_against:
 extended_by:
 - SOTA-480
 ---
-<!-- pattern-ok-file: retired-citations, SOTA-539 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-539 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-162: Train with auxiliary multi-token-prediction heads alongside next-token prediction
 

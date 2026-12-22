@@ -7,7 +7,7 @@
 # decisions that were still Proposed. Since 2026-09-23 the only one left is
 # ADR-045, acknowledged block-wise where it is cited (LU-#278).
 #
-# pattern-ok-file: retired-citations, ADR-027 — Superseded, and named here AS history, in prose that says so: "ADR-027 added `analysis-and-evaluation`; ADR-026 then added ... superseding ADR-020", and the cut DP-005 made in ADR-029 that ADR-030 refined.
+# pattern-ok-file: retired-citations ADR-027 — Superseded, and named here AS history, in prose that says so: "ADR-027 added `analysis-and-evaluation`; ADR-026 then added ... superseding ADR-020", and the cut DP-005 made in ADR-029 that ADR-030 refined.
 #
 # Scoped to the file rather than left per-site because every citation here is
 # the same kind of claim, and because the alternative is a directive per
@@ -561,7 +561,7 @@ relations:
     field: compared_against
     converse: compared_against
     many: true
-    explain: cited
+    explain: cited  # ADR-063
     required: false
     label: Measured against
     between:
@@ -570,7 +570,7 @@ relations:
   contested_by:
     field: contested_by
     many: true
-    explain: cited
+    explain: cited  # ADR-063
     required: false
     label: Contested by
     between:

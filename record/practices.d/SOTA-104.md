@@ -66,7 +66,7 @@ So the useful practice is "set an exploration floor so no domain is starved",
 which is a claim about the algorithm's configuration. As written, this asks
 someone to watch a number that the method is deliberately moving.
 
-<!-- pattern-ok-block: retired-citations, SOTA-101 — Superseded and Rejected in this same change; the paragraph is the cluster's disposition -->
+<!-- pattern-ok-block: retired-citations SOTA-101 — Superseded and Rejected in this same change; the paragraph is the cluster's disposition -->
 The cluster is resolved as of [#114](https://github.com/dmarx/anthology-of-the-sota/issues/114). [SOTA-103](SOTA-103.md) survives, restated as what ODM
 actually does; [SOTA-102](SOTA-102.md) is superseded into it; [SOTA-101](SOTA-101.md) and this one are
 retired. Four practices, one method, and none of the four described it.

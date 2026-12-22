@@ -42,7 +42,7 @@ summary: >-
 ---
 
 
-<!-- pattern-ok-file: retired-citations, LIT-720 — this account is Superseded as redundant: its claim is a SOTA-428 Conditions bullet. It cites SOTA-428 as its replacement and the other two retired documents of the same duplicate unit. -->
+<!-- pattern-ok-file: retired-citations LIT-720 — this account is Superseded as redundant: its claim is a SOTA-428 Conditions bullet. It cites SOTA-428 as its replacement and the other two retired documents of the same duplicate unit. -->
 
 # THEORY-111: A hyperparameter can look important because it is entangled with an averaging length you froze, so sensitivity attributed to one knob may belong to the pair
 

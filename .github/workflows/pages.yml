@@ -1,10 +1,13 @@
-# Publish the record as a browsable site on GitHub Pages (LU-ADR-042).
+# Publish the record as a browsable site on GitHub Pages, built by mantle
+# (dmarx/mantle's action, mantle's ADR-018).
 #
-# `luria site` stages every page the record publishes — the decisions, the
-# principles document, the devlog books, the reports — with paths preserved,
-# so the relative links `luria link --fix` already wrote keep resolving. The
-# composite action builds that vault with a pinned Quartz, which gives the
-# citations a graph and backlinks without anyone maintaining either.
+# mantle exports the record with luria and builds a static site that
+# queries it in the browser: a list view per scheme as `views.yaml`
+# declares, document pages, the lines of practice, work and explanation,
+# a page per tag, and search by meaning or keyword. It replaces the Quartz
+# vault `luria site` built.
+#
+# mantle is pinned by commit; move the pin to a tag once mantle cuts one.
 #
 # Before the first deploy succeeds, set Settings → Pages → Source to
 # "GitHub Actions". That is a repository setting; no file in the repository
@@ -41,8 +44,8 @@
 # refuses a branch on its own terms instead of by trusting the event name.
 #
 # Delete this file if you would rather not publish. Nothing else depends on
-# it — `luria site` is a build step, and the record it reads is the record
-# every other command reads.
+# it: the site is a build step, and the record it reads is the record every
+# other command reads.
 name: Pages
 
 on:
@@ -69,14 +72,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - id: site
-        uses: dmarx/luria/actions/site@2.3.0
+      - uses: actions/setup-node@v4
         with:
-          # Was taking the action's default `pip-spec` — bare `luria` — so the
-          # site alone floated to whatever release was newest while every other
-          # job was pinned. Pinned here so the published site is built by the
-          # version the rest of CI verified.
-          pip-spec: luria==2.3.0
+          node-version: "22"
+      # mantle installs the luria its own pyproject pins (2.3.0, as here).
+      - id: site
+        uses: dmarx/mantle@aba55fca9f63620442b52c498e15c2345f75ca1f
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.site.outputs.path }}

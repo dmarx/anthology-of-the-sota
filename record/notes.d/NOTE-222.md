@@ -14,8 +14,6 @@ summary: >-
   only reason the method fits in the memory budget that motivated it.
 ---
 
-<!-- inactive-ok-file: THEORY-006 — Proposed, and named as the misuse this reading
-     declines rather than as support; see that account's promote_when -->
 
 # NOTE-222: Quantized Evolution Strategies
 

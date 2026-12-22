@@ -46,13 +46,7 @@ summary: >-
   direction.
 ---
 
-<!-- inactive-ok-file: THEORY-055 — Proposed, filed in this same
-     contribution and declared as this practice's `explained_by:`; the
-     citation is the relation -->
 
-<!-- inactive-ok-file: SOTA-298 — Proposed, cited in Related to say what this
-     practice is NOT evidence for and to state that neither supports the
-     other. A comparison between two open claims does not wait on either -->
 
 # SOTA-303: Name the phase a time-saving tool accelerates before predicting what it will do to the quality of what people produce with it
 

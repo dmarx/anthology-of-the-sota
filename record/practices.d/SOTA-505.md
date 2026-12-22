@@ -44,7 +44,6 @@ summary: >-
   because matrices with all positive eigenvalues can still lower a token's
   own logit. One toy model, no comparison of readings.
 ---
-<!-- inactive-ok-file: SOTA-562, SOTA-574, SOTA-589 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-505: Read a weight-based head statistic, such as a composition score or the sign balance of OV eigenvalues, against its value for random matrices of the same shapes, and confirm it by inspecting the weights
 

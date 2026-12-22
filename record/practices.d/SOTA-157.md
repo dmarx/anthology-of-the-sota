@@ -68,10 +68,8 @@ summary: >-
 extended_by:
 - SOTA-254
 ---
-<!-- inactive-ok-file: SOTA-573, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-157: Train the language model as a masked diffusion model rather than autoregressively
-<!-- inactive-ok-file: SOTA-254 — Proposed, and filed in this same contribution as the conditional form of this practice -->
 
 ## Source
 

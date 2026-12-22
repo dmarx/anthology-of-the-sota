@@ -10,7 +10,6 @@ date: '2026-12-10'
 summary: >-
   Skimmed for its architecture section only. §IV-A is where the ZAYA1 router (down-projection, Exponential Depth Averaging, three-layer MLP, top-1, no residual expert) and residual scaling first appear, both credited with gains in loss per parameter and with parameter- and FLOP-matched wins that the section reports without a single number.
 ---
-<!-- inactive-ok-file: LIT-904, SOTA-515, SOTA-535 — Deferred; cited as related work, its status noted where it bears -->
 
 # NOTE-501: Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design
 

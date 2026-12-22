@@ -134,17 +134,16 @@ RMSNorm's.
 ## Bearing on the record
 
 **Contradicted all three practices that cited it.** [SOTA-025](../practices.d/SOTA-025.md), [SOTA-026](../practices.d/SOTA-026.md) and
-<!-- inactive-ok-block: SOTA-027 — Rejected in #114; this paragraph is the record of why -->
+<!-- pattern-ok-block: retired-citations SOTA-027 — Rejected in #114; this paragraph is the record of why -->
 [SOTA-027](../practices.d/SOTA-027.md) each recommend how to *set* the bias and gain — a 0.97–1.0
 initialisation range, a zero bias, a reduced learning rate for both. C3 and
 C4 are an argument for deleting those parameters. The paper contains the
 string `0.97` **zero times** and `smaller learning rate` **zero times**.
 
-<!-- inactive-ok-block: SOTA-027 — Rejected in #114; named as where the third practice went -->
+<!-- pattern-ok-block: retired-citations SOTA-027 — Rejected in #114; named as where the third practice went -->
 `SOTA-025` and `SOTA-026` moved to [LIT-005](../literature.d/LIT-005.md), where the parameters are defined,
 and `SOTA-027` is `Rejected`.
 
-<!-- inactive-ok-block: SOTA-191 — Proposed; the practice this reading produced, and its status is the point -->
 **Produces [SOTA-191](../practices.d/SOTA-191.md)** from R2 — `Proposed`, `contested_by: LIT-023`.
 The contest is C4 against RMSNorm's opposite simplification.
 
@@ -170,7 +169,6 @@ is worth its cost.
 
 ## Open questions
 
-<!-- inactive-ok-block: SOTA-191 — Proposed; named as the practice this open question would promote -->
 - Does C3 hold at scale, where overfitting is not the constraint? A gain-free
   decoder-only model at contemporary size would settle it, and is
   [SOTA-191](../practices.d/SOTA-191.md)'s promotion condition.

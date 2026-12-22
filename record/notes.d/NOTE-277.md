@@ -18,7 +18,7 @@ summary: >-
 
 # NOTE-277: The algorithm changes with depth, and the one it lands on is Bayes-optimal ridge
 
-<!-- inactive-ok-file: THEORY-068 — Rejected, and cited as the rejected account itself: this document is part of the evidence that retired it, not a recommendation resting on it. -->
+<!-- pattern-ok-file: retired-citations THEORY-068 — Rejected, and cited as the rejected account itself: this document is part of the evidence that retired it, not a recommendation resting on it. -->
 
 ## Contribution
 

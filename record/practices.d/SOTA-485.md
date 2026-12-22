@@ -42,7 +42,6 @@ summary: >-
   non-adaptive version on MNIST and census. One table for the comparison
   that names the instruction; linear models, one pass.
 ---
-<!-- inactive-ok-file: SOTA-529, SOTA-604 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-485: For a sparse online linear model, apply the ℓ1 penalty inside adaptive dual averaging (AdaGrad-RDA), not adaptive mirror descent
 

@@ -41,9 +41,6 @@ summary: >-
   the same time.
 ---
 
-<!-- inactive-ok-file: SOTA-462 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- inactive-ok-file: SOTA-473 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- inactive-ok-file: SOTA-476 — Proposed, named as a practice this document bears on or sits beside -->
 # SOTA-467: Compute the global KV cache once, from the middle of the network, and let the upper half cross-attend to it; stop prefill there
 
 ## Source

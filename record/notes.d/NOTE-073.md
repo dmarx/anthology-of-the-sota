@@ -92,7 +92,6 @@ changes; the cost is one extra buffer and an elementwise max.
 
 ## Connections
 
-<!-- inactive-ok-block: LIT-101 — Proposed, and named as one of the wave this paper licensed, not as evidence -->
 Sits between Adagrad/RMSProp and the 2018–2022 wave of Adam variants — RAdam,
 AdaBelief, AdaBound, Yogi, and `LIT-101` — nearly all of which cite this paper
 as their licence to modify Adam. `LIT-156` is the retrospective on that whole

@@ -38,7 +38,7 @@ explained_by:
 ---
 
 # SOTA-096: `num_tokens ~ 20 * num_params`
-<!-- inactive-ok-file: SOTA-097 — Superseded, and named here only to record where the mis-sourced batch claim went; the sentence is history -->
+<!-- pattern-ok-file: retired-citations SOTA-097 — Superseded, and named here only to record where the mis-sourced batch claim went; the sentence is history -->
 
 ## Source
 
@@ -84,7 +84,6 @@ violating this finding. They are optimising a different objective.
 
 The ratio also assumes the data is there to spend. Past the point where a
 corpus must be repeated, the trade changes
-<!-- inactive-ok: SOTA-124 — Proposed; named as the open question this law's regime assumes away -->
 ([SOTA-124](SOTA-124.md)'s question), and the
 scaling law was fit in a regime where fresh tokens were assumed.
 

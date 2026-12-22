@@ -45,7 +45,6 @@ summary: >-
   compute this beats square fixed-resolution ViT pretraining, and matches
   the best ViT with 4x less compute. Most of the gain is throughput.
 ---
-<!-- inactive-ok-file: SOTA-152, SOTA-251, SOTA-514, SOTA-566 — Proposed neighbours this practice is set against; named to place it, not to rest on them -->
 
 
 # SOTA-398: Pretrain a vision transformer on packed, aspect-preserved images at sampled resolutions, not on fixed square crops

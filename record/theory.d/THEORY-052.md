@@ -32,9 +32,6 @@ summary: >-
   their instances, which is the shape this account predicts.
 ---
 
-<!-- inactive-ok-file: SOTA-299 — Proposed, filed in this same
-     contribution; this theory declares `explains:` on it, so the citation is
-     the relation itself and cannot wait on the practice being settled -->
 
 # THEORY-052: Synthesis requires equivariant representations and discriminative pretraining rewards invariant ones, which is why a generative prior groups objects it was never shown
 

@@ -126,7 +126,6 @@ Lineage is on the LIT.
 
 ## Recommendations
 
-<!-- inactive-ok-block: SOTA-213 — Proposed, filed from this reading in this same change -->
 - **R1** — Control the iteration budget; drift is linear in steps and the
   paper's own continual result is conditioned on it. *Topic:* post-training.
   *Strength:* strong. Filed as [SOTA-213](../practices.d/SOTA-213.md).
@@ -142,8 +141,6 @@ Lineage is on the LIT.
 
 ## Bearing on the record
 
-<!-- inactive-ok-block: SOTA-213 — Proposed, filed from this reading
-     in this same change; naming it is the point -->
 Filed as [LIT-235](../literature.d/LIT-235.md), and it is the source of [THEORY-008](../theory.d/THEORY-008.md) and the
 primary source of [SOTA-213](../practices.d/SOTA-213.md).
 

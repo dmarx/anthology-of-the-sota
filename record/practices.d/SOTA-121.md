@@ -60,12 +60,6 @@ extended_by:
 - SOTA-601
 ---
 
-<!-- inactive-ok-file: SOTA-493, SOTA-601, THEORY-099 — Proposed, filed in this same
-     contribution as the account under this practice's newly recorded scope
-     finding. The practice declares explained_by on it, so the citation is the
-     relation; the recommendation stands without the account, and the section
-     citing it says in its own text that the evidence is one group at small
-     scale. -->
 
 # SOTA-121: Use Muon with decoupled weight decay and AdamW-matched update RMS in place of AdamW
 
@@ -131,7 +125,6 @@ constant decoupled weight decay fixing the equilibrium weight norm, and
 recovers 20–30% by pinning the norms instead. If that holds up outside its
 authors' group it changes this section again.
 
-<!-- inactive-ok-block: SOTA-168 — Proposed, named as the other side of the comparison -->
 The same study is also the comparison with SOAP ([SOTA-168](SOTA-168.md)), the other
 matrix preconditioner in the record. Tuning both separately, [LIT-156](../literature.d/LIT-156.md) found
 Muon best at 1–4× the Chinchilla data-to-model ratio, but overtaken by SOAP

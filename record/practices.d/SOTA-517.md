@@ -39,7 +39,6 @@ summary: >-
   better than the exact version" for reasons "still somewhat mysterious",
   and shows no figure for either half.
 ---
-<!-- inactive-ok-file: SOTA-491 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-517: Damp each Kronecker factor separately, weighted by the ratio of their mean eigenvalues, with a strength adapted apart from the trust-region λ
 

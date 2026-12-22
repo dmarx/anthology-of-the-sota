@@ -37,7 +37,6 @@ explained_by:
 - THEORY-038
 ---
 
-<!-- inactive-ok-file: SOTA-125 SOTA-144 SOTA-275 — SOTA-125 is Proposed and is the tiny-model neighbour this is compared with rather than derived from; SOTA-144 and SOTA-275 are Proposed and are named to say that the cost of depth is an open question, which is a caveat rather than a claim -->
 # SOTA-277: For a task that is a sequential composition, buy depth rather than width
 
 ## Source

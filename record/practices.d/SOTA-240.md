@@ -82,12 +82,7 @@ extended_by:
 - SOTA-427
 ---
 
-<!-- inactive-ok-file: SOTA-285 — Proposed, and named as the boundary case
-     this practice's condition does not cover. Its unsettled status is part of
-     what is said about it: the evidence for the boundary is vision only -->
 
-<!-- inactive-ok-file: THEORY-044 — Proposed, named once as the account of
-     that boundary case and not relied on by anything here -->
 
 # SOTA-240: Apply dropout where the model can memorize what it is shown, and not where it cannot
 

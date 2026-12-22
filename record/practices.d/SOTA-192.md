@@ -17,7 +17,6 @@ history:
     Adds `attention-techniques`. The practice normalizes queries and keys before the dot product; its relation to SOTA-131 joins two interventions on the same matrices (ADR-049).
 - version: 3
   date: '2026-09-18'
-  # inactive-ok-block: SOTA-168 — Proposed, and named only as a member of
   # the line this tag binds; nothing here rests on its standing
   note: >-
     Adds `training-optimization`. Normalizing queries and keys is a training-dynamics intervention, and it is the value shared by the line running through SOTA-121, SOTA-165 and SOTA-168 (ADR-049).
@@ -111,10 +110,6 @@ explained_by:
 - THEORY-097
 - THEORY-127
 ---
-<!-- inactive-ok-file: SOTA-564, THEORY-062 — Proposed, filed in this same
-     contribution and named in a condition that says it is one group's
-     unadjudicated counterexample. The condition depends on it being
-     unsettled. -->
 
 # SOTA-192: Normalize the queries and keys before the attention dot product
 
@@ -129,10 +124,6 @@ rather than only fixed, and the demonstration this document is built on.
 ## Two papers, one recommendation, three years apart
 
 This practice was filed naming `LIT-088` as both its source and its origin.
-<!-- inactive-ok-block: ADR-029 — Superseded by ADR-030, which is cited beside
-     it. The pair is the point: ADR-029 drew the origin/evidence distinction
-     and ADR-030 refined it, so naming only the successor would hide where the
-     rule this correction applies came from. -->
 The origin was wrong, and `LIT-088`'s own body said so — it records that
 nothing in the record read a source establishing QK-norm, and calls itself
 *one of the earliest at scale*. That is an adoption claim, correctly hedged;

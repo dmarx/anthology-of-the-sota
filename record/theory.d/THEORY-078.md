@@ -30,7 +30,6 @@ summary: >-
   "failed to robustly outperform" before, is not tested.
 ---
 
-<!-- inactive-ok-file: SOTA-332 — Proposed, filed in this same contribution as the practice this account explains -->
 
 # THEORY-078: Deep sine networks train when initialization holds every pre-activation near a standard normal, which keeps each layer arcsine-distributed and frequency growth slow; that initialization is what earlier periodic networks lacked
 

@@ -11,7 +11,6 @@ summary: >-
   A 366M-parameter transformer pretrained on full-resolution (4096²) multi-instrument SDO imagery to forecast the next frame, then rollout-tuned, forecasts solar dynamics zero-shot. With LoRA fine-tuning it beats task-specific baselines on four downstream heliophysics tasks.
 ---
 
-<!-- inactive-ok-file: LIT-715 — Deferred: this is the seeded skim of the paper, filed with it on 2026-09-25 -->
 
 # NOTE-376: Surya: heliophysics foundation model
 

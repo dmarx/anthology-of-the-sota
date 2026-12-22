@@ -140,7 +140,7 @@ partition it optimises over.
 `filter`, `temperature`, `domain coverage` and `validation performance`
 **zero times each**.
 
-<!-- inactive-ok-block: SOTA-101, SOTA-102, SOTA-104 — retired in #114; this table is the record of why -->
+<!-- pattern-ok-block: retired-citations SOTA-101, SOTA-104 — retired in #114; this table is the record of why -->
 | practice | disposition |
 |---|---|
 | [SOTA-101](../practices.d/SOTA-101.md) perplexity-based filtering | `Rejected` — ODM does no filtering; it reweights, and filtering has the opposite failure mode |
@@ -148,7 +148,6 @@ partition it optimises over.
 | [SOTA-103](../practices.d/SOTA-103.md) adjust ratios from validation performance | **survives, restated** from R1 and R2 |
 | [SOTA-104](../practices.d/SOTA-104.md) monitor domain coverage | `Rejected` — no signal, no action, and in tension with the method |
 
-<!-- inactive-ok-block: SOTA-102 — Superseded in this same change; the paragraph is about why it superseded rather than retired -->
 **`SOTA-102` is the interesting disposition and it corrects an earlier
 reading of mine.** Its body, written for [#107](https://github.com/dmarx/anthology-of-the-sota/issues/107) without the paper open, said a
 temperature and a bandit are different things — "a temperature reshapes a

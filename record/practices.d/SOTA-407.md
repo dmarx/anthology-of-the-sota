@@ -54,8 +54,6 @@ summary: >-
 
 # SOTA-407: Interpolate the zero-shot and fine-tuned weights at about half way rather than shipping the fine-tuned model
 
-<!-- inactive-ok-file: SOTA-217 THEORY-010, SOTA-541 — Proposed, both, and cited to route the reader to the separately-trained case this practice does
-     NOT cover, with the account of why it is harder. Their being open is the point. -->
 
 ## Source
 

@@ -85,7 +85,7 @@ The counterpart to `LIT-108` (3D Gaussian Splatting) in this batch: both replace
 both get real-time rendering from it. `LIT-086` (K-Planes) is the third, using
 planar factorisation rather than a hash.
 
-<!-- inactive-ok-block: LIT-044 — Rejected, named as a parallel argument; it has its own reading saying why it is in the attic -->
+<!-- pattern-ok-block: retired-citations LIT-044 — Rejected, named as a parallel argument; it has its own reading saying why it is in the attic -->
 C2's shape — accept an approximation and let training absorb it — is the same
 argument `LIT-102` makes about quantizing once rather than at every hop, and the
 same one `LIT-044` makes about approximate false-negative correction. In each

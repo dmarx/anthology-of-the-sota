@@ -15,7 +15,6 @@ summary: >-
   `1/L` residual multiplier.
 ---
 
-<!-- inactive-ok-file: SOTA-144 SOTA-275 SOTA-276 THEORY-024 — SOTA-144 is Proposed and this reading is the assessment of its promote_when; the two SOTA-tmp practices are Proposed and filed here from this reading; THEORY-024 is Proposed and is named as an adjacent frame this derivation does not need -->
 # NOTE-211: Spectral muP under Width-Depth Scaling
 
 ## Contribution

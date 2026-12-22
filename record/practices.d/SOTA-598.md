@@ -40,7 +40,6 @@ summary: >-
   vocabulary was nearer 40k. Nobody measured whether the model was worse for
   it. An observation, not an experiment.
 ---
-<!-- inactive-ok-file: SOTA-294 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-598: When training a SentencePiece vocabulary on noisy web text, set character coverage below 100% so rare single characters do not take thousands of entries
 

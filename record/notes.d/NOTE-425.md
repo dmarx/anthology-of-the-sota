@@ -16,10 +16,6 @@ summary: >-
   use are untested. Read in full at arXiv v3, appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-023 — Superseded, named as the predecessor this paper is measured against -->
-<!-- inactive-ok-file: SOTA-024 — Superseded, named as the predecessor this paper is measured against -->
-<!-- inactive-ok-file: SOTA-179 — Proposed, named as a practice this paper bears on -->
-<!-- inactive-ok-file: SOTA-462 — Proposed, named as a practice this paper bears on -->
 # NOTE-425: Do Transformers Need Three Projections? Systematic Study of QKV Variants
 
 Read in full from the arXiv v3 PDF (12 August 2026) as extracted text:

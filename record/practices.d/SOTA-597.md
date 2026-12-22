@@ -54,7 +54,6 @@ summary: >-
   then fine-tuning on it. Single runs; nobody has tested concentrating the
   data late against spreading the same data evenly.
 ---
-<!-- inactive-ok-file: SOTA-251 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-597: Raise the share of high-quality data in the final learning-rate decay of pretraining, rather than holding it back for fine-tuning
 

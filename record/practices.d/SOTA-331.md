@@ -36,7 +36,6 @@ explained_by:
 - THEORY-077
 ---
 
-<!-- inactive-ok-file: SOTA-179 — Proposed, named as a practice this paper is not evidence for -->
 
 # SOTA-331: Pass low-dimensional coordinate inputs through sinusoids of sampled frequencies before an MLP, and tune the frequency scale rather than the distribution
 

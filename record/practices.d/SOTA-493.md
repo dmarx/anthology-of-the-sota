@@ -49,7 +49,6 @@ summary: >-
   unit RMS (11 steps), and scale the learning rate as Muon does. One
   buffer, and the paper says it beat Adam, without a number.
 ---
-<!-- inactive-ok-file: SOTA-326 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-493: Update the token embedding, output head and n-gram tables with a Sinkhorn-balanced momentum update instead of Adam, keeping one optimizer buffer instead of two
 

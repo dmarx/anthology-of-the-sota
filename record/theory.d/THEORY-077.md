@@ -22,7 +22,6 @@ summary: >-
   account of an input encoding, not of feature learning.
 ---
 
-<!-- inactive-ok-file: SOTA-179 — Proposed, named as a practice this account deliberately does not explain -->
 
 # THEORY-077: A coordinate MLP learns high frequencies slowly because its tangent kernel's spectrum falls off fast, and a sinusoidal input mapping works by making that kernel stationary with a bandwidth you choose
 

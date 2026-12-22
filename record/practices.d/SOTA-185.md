@@ -62,7 +62,6 @@ distribution unlike the serving distribution is a real failure mode.
 Error-compensating one-shot PTQ with a calibration set is what converged; the specific search
 and ordering have been improved on repeatedly since. The record's other
 quantization entries sit at different altitudes —
-<!-- inactive-ok: SOTA-160 — Proposed, named as the other altitude this practice is distinguished from -->
 [SOTA-160](SOTA-160.md) treats the
 quantization plan and the pretraining budget as one decision, and [SOTA-163](SOTA-163.md) is
 about the number format rather than the rounding procedure.

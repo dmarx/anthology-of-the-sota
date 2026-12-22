@@ -38,7 +38,7 @@ shape maps onto the hardware's tiles and the original does not.
 Which boundary. It differs by operation and device — the tensor-core tile,
 the vector width, the cache line — and the numbers that circulate (8, 64,
 128) come from specific hardware generations rather than from a principle.
-<!-- inactive-ok-block: SOTA-107 — Rejected in #114 for exactly this, which sharpens rather than weakens the comparison -->
+<!-- pattern-ok-block: retired-citations SOTA-107 — Rejected in #114 for exactly this, which sharpens rather than weakens the comparison -->
 This is the same gap as [SOTA-107](SOTA-107.md)'s "multiple of 128", which was retired in
 [#114](https://github.com/dmarx/anthology-of-the-sota/issues/114) once its source was read: a real effect, a constant that belongs to an
 implementation, and a record stating it as though it were general. That one

@@ -114,7 +114,6 @@ process that had no prior about either.
 
 ## Bearing on the record
 
-<!-- inactive-ok-block: SOTA-144, SOTA-159 — both Proposed, and named as the record's alternative rather than relied on -->
 **Nothing is sourced to this paper and this reading files no practice.** PBT's
 economics do not survive the move to frontier scale: a population of 20–40 runs
 is the reason. The record's answer to the same problem is µP (`SOTA-144`,

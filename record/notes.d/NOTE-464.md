@@ -17,7 +17,6 @@ summary: >-
   13,268 tokens, mostly 13B, NLL only. Attention to BoS is never measured
   after an intervention. Read in full at arXiv v1, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-343, SOTA-378, THEORY-063, THEORY-090, THEORY-117, THEORY-127 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-464: Spectral Filters, Dark Signals, and Attention Sinks
 

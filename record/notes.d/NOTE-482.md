@@ -10,7 +10,6 @@ date: '2026-12-10'
 summary: >-
   Skimmed through the BERT analysis. Reading an attention head by ‖α f(x)‖, with f the value and output projections, shows that the large weights BERT puts on [SEP], [CLS] and punctuation go with small transformed vectors (Spearman −0.69 between α and ‖f(x)‖ on [SEP]), so the most-attended tokens contribute little.
 ---
-<!-- inactive-ok-file: LIT-935, SOTA-495 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-482: Attention is Not Only a Weight: Analyzing Transformers with Vector Norms
 

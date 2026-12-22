@@ -48,7 +48,6 @@ summary: >-
   −0.14 to +0.05 on four models. Joint training without the recipe cost
   6.17 → 5.925 in one run. The served model is a fine-tune.
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-539 — Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-544: When you may change the served model, train the draft heads jointly with the backbone: heads first, a lower learning rate for the backbone, its own loss kept, and on self-generated data a KL to the original model
 

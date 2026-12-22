@@ -28,7 +28,6 @@ summary: >-
   from baselines denied the same pooling or selection. Use logistic
   regression on activations, and hold any SAE method to it.
 ---
-<!-- inactive-ok-file: SOTA-496, SOTA-556 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-345: Probe language-model activations with logistic regression on the raw activations, and credit sparse-autoencoder probes only against that baseline under validation-based selection
 

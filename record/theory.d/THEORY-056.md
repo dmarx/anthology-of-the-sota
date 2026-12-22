@@ -38,9 +38,6 @@ summary: >-
   length**, so more data of this kind is less evidence, not more.
 ---
 
-<!-- inactive-ok-file: SOTA-178 — Proposed, cited in "what this does not say"
-     to keep an expressivity claim and a learnability claim apart. That is a
-     statement about what the two are about, not a reliance on either -->
 
 # THEORY-056: Distinct state machines agree at chance on long random inputs, so a learner that reads only statistics loses the signal as the sequences get longer
 

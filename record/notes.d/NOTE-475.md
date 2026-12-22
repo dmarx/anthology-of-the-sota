@@ -17,7 +17,6 @@ summary: >-
   comparisons are copied numbers. Read in full at arXiv v3, appendix
   included.
 ---
-<!-- inactive-ok-file: SOTA-157, SOTA-229, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-475: EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty
 

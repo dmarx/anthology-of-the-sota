@@ -163,8 +163,6 @@ and K3 runs no such control. The condition anticipated something like this
 comparison is not the missing evidence" — and K3 does more than ship while
 still not being what was asked for.
 
-<!-- inactive-ok-block: SOTA-122, SOTA-124, SOTA-125, SOTA-144 — all
-     Proposed, and that they are Proposed is precisely what is being cited -->
 
 The record's `unreplicated` practices are all `Proposed`
 ([SOTA-122](SOTA-122.md), [SOTA-124](SOTA-124.md),
@@ -181,7 +179,6 @@ Three practices' worth, and this is the first of them filed:
 - [LIT-180](../literature.d/LIT-180.md) — the RL objective is unstable on mixture-of-experts
   specifically.
 
-<!-- inactive-ok-block: SOTA-146 — Proposed, named as the caveat it carries -->
 
 That last one is already in the registry: [SOTA-146](SOTA-146.md) carries the
 instability as a caveat on an architecture the record has never recommended.

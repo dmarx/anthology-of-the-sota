@@ -15,14 +15,7 @@ summary: >-
   counts lower bounds by construction.
 ---
 
-<!-- inactive-ok-file: SOTA-309 — Proposed, named in a tally of five
-     documents filed the same day. The citation counts it; it does not rely
-     on it, and the tally's own point is that no principle is being drawn -->
 
-<!-- inactive-ok-file: SOTA-286 — Proposed, cited as one of the two existing
-     practices this one completes a set with. The citation is about what the
-     three are severally about, which does not wait on any of them being
-     settled -->
 
 # NOTE-251: Non-identifiability of mechanistic explanations
 

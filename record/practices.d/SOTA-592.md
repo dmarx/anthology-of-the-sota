@@ -56,7 +56,6 @@ summary: >-
   on 16 MiB: perplexity 78 against 281). The English pretraining is not
   charged. Base size, one pretraining run per arm, one group.
 ---
-<!-- inactive-ok-file: SOTA-209, SOTA-438, SOTA-506 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-592: To build a base-size model for a language with little text, start from a pretrained model in another language with a new tokenizer and its inner weights copied, rather than training from scratch
 

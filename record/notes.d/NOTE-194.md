@@ -15,8 +15,8 @@ summary: >-
 ---
 
 # NOTE-194: Small Batch Size Training for Language Models
-<!-- inactive-ok-file: SOTA-097 — Superseded in this same change; named among the practices that assume a large batch is the target -->
-<!-- inactive-ok-file: SOTA-062 — Superseded in this same change; named in the same list -->
+<!-- pattern-ok-file: retired-citations SOTA-097 — Superseded in this same change; named among the practices that assume a large batch is the target -->
+<!-- pattern-ok-file: retired-citations SOTA-062 — Superseded in this same change; named in the same list -->
 
 ## Contribution
 

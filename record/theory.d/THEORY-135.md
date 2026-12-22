@@ -33,7 +33,6 @@ summary: >-
   for token identity.
 ---
 
-<!-- inactive-ok-file: SOTA-475 — Proposed, the practice this account would explain, filed from the same paper -->
 
 # THEORY-135: Expert routing can be predicted a layer ahead because the paths tokens take through an MoE are concentrated, even when every expert's load is balanced
 

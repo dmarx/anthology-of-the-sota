@@ -15,7 +15,6 @@ summary: >-
   §4.2 onward and the appendices were skimmed.
 ---
 
-<!-- inactive-ok-file: SOTA-336 SOTA-334 — both Proposed, filed in this same contribution from this paper -->
 
 # NOTE-301: StyleGAN2
 

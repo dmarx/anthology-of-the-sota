@@ -54,7 +54,6 @@ summary: >-
   ([LIT-929](../literature.d/LIT-929.md)) report the opposite on vision: the optimum is visible
   after a few epochs. One setup each, by eye.
 ---
-<!-- inactive-ok-file: SOTA-144, SOTA-275 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-503: Judge a learning-rate transfer rule by the loss at the end of training, not at an early or mid-run checkpoint
 

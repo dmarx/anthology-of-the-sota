@@ -26,11 +26,6 @@ summary: >-
 ---
 
 
-<!-- inactive-ok-file: SOTA-247, THEORY-023 — both Proposed and
-     both filed in this same change. The practice is named as what this
-     account makes possible, with its own status saying why it is not
-     asserted; the four-stage framework is named as the WEAKER framing
-     that this evidence supports one stage of and does not promote. -->
 
 # THEORY-021: A model builds a latent vocabulary in its early layers whose units are not the tokenizer's
 

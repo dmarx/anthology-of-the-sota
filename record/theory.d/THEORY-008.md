@@ -76,8 +76,6 @@ looking at the off-manifold walk: it is genuinely enormous, it genuinely
 carries almost no task information, and whether it is harmful is a question
 about *what else* you were measuring, not about the drift.
 
-<!-- inactive-ok-block: SOTA-213 — Proposed, filed from this account in
-     this same change; naming it is the point -->
 **And it makes the drift controllable**, which no previous document in this
 line could. `T` and `N` are knobs a practitioner sets. Drift accumulates with
 steps and falls with population size, so the same task accuracy bought with a
@@ -86,7 +84,6 @@ that instruction, and [LIT-235](../literature.d/LIT-235.md)'s own continual-lear
 "remains competitive sequentially when its iteration budget is controlled" —
 is the first evidence it works.
 
-<!-- inactive-ok-block: THEORY-006 — Proposed, named as the adjacent account this one sits beside rather than relies on -->
 **On [SOTA-154](../practices.d/SOTA-154.md)** it supplies something the practice had been missing in a
 different place from [THEORY-006](THEORY-006.md). That account says why there is anything
 worth finding near the pretrained weights; this says what the search does with

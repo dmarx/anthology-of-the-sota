@@ -80,7 +80,7 @@ budget than influence functions or representer points.
 
 ## The explanation under it was replaced and the practice was not
 
-<!-- inactive-ok-block: THEORY-017 — Rejected on purpose, and this paragraph is about
+<!-- pattern-ok-block: retired-citations THEORY-017 — Rejected on purpose, and this paragraph is about
      the rejection. Citing the successor alone would lose the fact that something moved. -->
 `THEORY-017` — the account this method was derived from, that an
 influence estimate approximates what would happen if you removed the point and

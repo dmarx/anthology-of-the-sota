@@ -40,14 +40,7 @@ summary: >-
   weight decay and LARS in place of Adam. Spectral normalization without the
   scalar gets **69.81%**.
 ---
-<!-- inactive-ok-file: THEORY-061 THEORY-062 — both Proposed, filed
-     in this same contribution. This practice declares `explained_by:` on the
-     first and the section citing both says the mechanism is disputed, which
-     requires them to be unsettled rather than leaning on them. -->
 
-<!-- inactive-ok-file: SOTA-122 SOTA-282 — both Proposed, named as the two
-     practices this one overlaps without being either, in a paragraph that
-     says nobody has compared the three. -->
 
 # SOTA-319: Reparameterize every linear layer by its spectral norm with a learned scalar
 

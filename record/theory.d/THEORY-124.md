@@ -41,8 +41,6 @@ summary: >-
   CIFAR-10 curve.
 ---
 
-<!-- inactive-ok-file: SOTA-446 — Proposed, and declared in `explains:`; the practice this account underwrites. Explaining a practice not yet in force is the normal case. -->
-<!-- inactive-ok-file: THEORY-118 — Proposed, filed in the same contribution; named to draw the boundary between the two accounts of consistency-training instability -->
 
 # THEORY-124: Consistency training is a bootstrapped fixed-point iteration, not descent on a loss, so a target that lags the student swamps a data signal that enters only at the order of the step
 

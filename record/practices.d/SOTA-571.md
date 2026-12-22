@@ -46,7 +46,6 @@ summary: >-
   sides instead of the input alone costs far more (56.6). Single
   pre-training runs.
 ---
-<!-- inactive-ok-file: SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-571: In an encoder pre-trained for transfer, untie the embeddings, narrow only the input table, and spend what it saves on depth if you can pay for the compute
 

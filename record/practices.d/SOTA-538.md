@@ -49,7 +49,6 @@ summary: >-
   and −3.3 on news NER. Three tasks, means of three runs, and speedups whose
   measurement is not described.
 ---
-<!-- inactive-ok-file: SOTA-293, SOTA-294, SOTA-516 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-538: To shrink a BERT-size encoder for one specialized domain, fit a smaller tokenizer to the domain text, transfer the embeddings by the mean of the pieces, retrain briefly, and choose the vocabulary size on validation
 

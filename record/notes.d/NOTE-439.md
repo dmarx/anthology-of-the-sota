@@ -17,7 +17,6 @@ summary: >-
   in word2vec. Vocabulary size is never varied.
 ---
 
-<!-- inactive-ok-file: SOTA-125, SOTA-293, SOTA-326, SOTA-378, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-439: Using the Output Embedding to Improve Language Models
 
 Read in full from the arXiv v3 PDF (21 February 2017) as extracted text: the

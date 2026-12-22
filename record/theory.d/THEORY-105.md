@@ -30,7 +30,6 @@ summary: >-
   regularizer.
 ---
 
-<!-- inactive-ok-file: SOTA-420 — Proposed; the practice this account would explain -->
 
 # THEORY-105: Soft targets transfer the teacher's similarity structure over wrong classes, which carries more information per example than a hard label
 

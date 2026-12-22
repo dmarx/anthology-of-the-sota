@@ -50,7 +50,6 @@ summary: >-
   order scored higher than the immediate repeat; the immediate one was
   chosen for cache locality, which is argued, not measured.
 ---
-<!-- inactive-ok-file: SOTA-403, SOTA-411, SOTA-419 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-527: When weight memory binds on device and compute does not, run each transformer block twice in a row with shared weights
 

@@ -32,7 +32,6 @@ summary: >-
 ---
 
 # THEORY-026: Critical batch size is set by how much data has been seen, not by how large the model is
-<!-- inactive-ok-file: SOTA-260 — Proposed, and named to say this account does NOT bear on where to operate below the ceiling -->
 
 ## Source
 

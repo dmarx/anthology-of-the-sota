@@ -39,7 +39,6 @@ explained_by:
 ---
 
 # SOTA-271: Train on a second modality even when the target is single-modality
-<!-- inactive-ok-file: THEORY-036 — Proposed, and filed in this same contribution as this practice's account; its Proposed status is why this one is too -->
 
 ## Source
 

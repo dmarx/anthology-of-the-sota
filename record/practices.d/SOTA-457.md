@@ -43,7 +43,6 @@ summary: >-
   it as a cheap option to validate, not a default.
 ---
 
-<!-- inactive-ok-file: SOTA-455 — a Proposed sibling practice, named as an alternative not compared -->
 
 # SOTA-457: In a message-passing GNN for graph-level prediction, try a virtual node connected to every node, and keep it only if validation favors it
 

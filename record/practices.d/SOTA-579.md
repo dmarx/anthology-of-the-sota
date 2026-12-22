@@ -50,7 +50,6 @@ summary: >-
   copies only once decoding dominates, and that crossover is inferred, not
   measured; the copies were not run.
 ---
-<!-- inactive-ok-file: SOTA-477 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-579: To scale offloaded batch generation across machines, split the layers across them by pipeline parallelism, when the outputs are long enough for decoding to dominate
 

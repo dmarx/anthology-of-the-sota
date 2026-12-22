@@ -28,7 +28,7 @@ summary: >-
 
 ## Source
 
-<!-- inactive-ok-block: THEORY-001 — Rejected, and named here as the
+<!-- pattern-ok-block: retired-citations THEORY-001 — Rejected, and named here as the
      account this one replaces; that is what the citation is for. -->
 Santurkar, Tsipras, Ilyas and Madry (2018), [LIT-223](../literature.d/LIT-223.md). The account it replaces
 is [THEORY-001](THEORY-001.md), published with the technique itself in [LIT-002](../literature.d/LIT-002.md).

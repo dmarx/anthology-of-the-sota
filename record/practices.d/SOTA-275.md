@@ -41,7 +41,6 @@ explained_by:
 - THEORY-037
 ---
 
-<!-- inactive-ok-file: SOTA-144 — Proposed, and the practice this one extends: it says use CompleteP, this says which architectures need it -->
 # SOTA-275: Pick the depth parameterization from the residual branch: a Transformer branch has more than one transformation, so it needs the stricter rule
 
 ## Source

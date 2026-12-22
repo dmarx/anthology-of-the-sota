@@ -54,7 +54,6 @@ summary: >-
   swap places between 10⁻³ and 1.5 × 10⁻³. The arms' optima differed by up
   to 3.3×. One run per point, read from plots.
 ---
-<!-- inactive-ok-file: SOTA-346, SOTA-453, SOTA-462, SOTA-478 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-582: When comparing attention variants of a language model, sweep the learning rate for each arm, because at one shared rate their ordering can reverse
 

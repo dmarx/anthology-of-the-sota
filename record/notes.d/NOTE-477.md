@@ -15,7 +15,6 @@ summary: >-
   small, so the head makes a near no-op update. ViT-S/16 shows the same
   pattern on background patches. Figures were described, not measured.
 ---
-<!-- inactive-ok-file: SOTA-495, THEORY-117 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-477: Quantizable Transformers: Removing Outliers by Helping Attention Heads Do Nothing
 

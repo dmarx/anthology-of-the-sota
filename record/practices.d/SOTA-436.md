@@ -51,7 +51,6 @@ summary: >-
   not accuracy, and the cost advantage is argued from complexity, not
   measured against a baseline.
 ---
-<!-- inactive-ok-file: SOTA-599 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-436: Route a very large or non-grid input through cross-attention into a small learned latent array, so that depth no longer scales with input size
 

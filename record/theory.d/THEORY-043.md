@@ -30,9 +30,6 @@ summary: >-
   it optimizes the loss on the screen.
 ---
 
-<!-- inactive-ok-file: SOTA-284 — Proposed, and the practice this account
-     explains; naming it in the `explains` table is the relation, not a claim
-     that either is settled -->
 
 # THEORY-043: Cross-entropy pays an unbounded price for mass a learner never had, and that price grows with sequence length — which is why it drifts from what post-training needs
 

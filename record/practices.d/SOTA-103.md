@@ -6,7 +6,7 @@ version: 2
 history:
 - version: 2
   date: '2026-09-09'
-  # inactive-ok-block: SOTA-102 — Superseded into this practice by this same
+  # pattern-ok-block: retired-citations SOTA-102 — Superseded into this practice by this same
   # change; naming it is the point of the note
   note: >-
     Retitled from "Adjust mixing ratios based on validation performance"
@@ -42,7 +42,7 @@ with a uniform distribution for exploration:
 
     πₜ(Dᵢ) = (1 − K·ℰₜ) · exp(ℰₜ₋₁·R̂ᵢ) / Σⱼ exp(ℰₜ₋₁·R̂ⱼ)  +  ℰₜ
 
-<!-- inactive-ok-block: SOTA-102 — Superseded, named as the policy this one is set beside -->
+<!-- pattern-ok-block: retired-citations SOTA-102 — Superseded, named as the policy this one is set beside -->
 Set beside this policy, [SOTA-102](SOTA-102.md)'s "dynamic temperature scaling for mixing" is
 one term of it: the exploration rate `ℰₜ` multiplies the reward inside the
 exponent, so it acts as an inverse temperature that changes over training.

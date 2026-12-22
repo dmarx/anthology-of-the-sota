@@ -37,7 +37,6 @@ summary: >-
 ---
 
 # SOTA-269: Keep a knowledge base outside the weights; parameters are an expensive and lossy place to memorise facts
-<!-- inactive-ok-file: THEORY-025 — Proposed, and named as the corroborating measurement in different units -->
 
 ## Source
 

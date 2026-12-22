@@ -48,7 +48,6 @@ summary: >-
   only its input embeddings were replaced. One seed, and the speedup is a FLOP
   count. Deferred until someone times it.
 ---
-<!-- inactive-ok-file: SOTA-516, SOTA-533 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-605: To shorten inputs whose text is known in advance, merge frequent adjacent subwords per batch up to word boundaries and embed the merged tokens with a hypernetwork; on a frozen decoder replace only the input embeddings
 

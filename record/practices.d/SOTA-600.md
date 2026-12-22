@@ -44,7 +44,6 @@ summary: >-
   GSM8K it cost about four points that exact speculative decoding of the
   large model did not. One group, single runs.
 ---
-<!-- inactive-ok-file: SOTA-558 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-600: To trade quality for latency, serve a smaller model distilled from the target, speculate on it with a distilled drafter, and measure the quality lost at the temperature you serve
 

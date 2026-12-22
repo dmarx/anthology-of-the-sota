@@ -102,8 +102,6 @@ obvious candidate and nothing here tests it.
 Cheap at CIFAR scale; not obviously cheap anywhere this record's practices
 operate.
 
-<!-- inactive-ok-block: SOTA-243 — Proposed, and cited only to say where the upper-cutoff
-     correction was filed. The pointer is right whatever that practice's status becomes. -->
 **The highest scorers are the mislabelled ones.** Keeping only the top of the
 ranking is not optimal even on clean data, and the exclusion widens with label
 corruption. That correction is filed with the practice it corrects,

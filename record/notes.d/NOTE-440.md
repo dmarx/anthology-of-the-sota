@@ -18,7 +18,7 @@ summary: >-
   metric is fully tokenizer-agnostic. Read in full, appendices included.
 ---
 
-<!-- inactive-ok-file: SOTA-208, SOTA-293, SOTA-294, SOTA-417, SOTA-418, THEORY-090, THEORY-126 — Proposed/Superseded; cited as related work, its status noted where it bears -->
+<!-- pattern-ok-file: retired-citations SOTA-208 — Proposed/Superseded; cited as related work, its status noted where it bears -->
 # NOTE-440: Tokenizer Myths and Where To Find Them
 
 Read in full from the arXiv v1 PDF (3 November 2026) as extracted text: six

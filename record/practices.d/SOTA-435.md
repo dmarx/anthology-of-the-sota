@@ -50,7 +50,6 @@ summary: >-
   Both cautions are free to follow: report the pair, and name the perturbation.
 ---
 
-<!-- inactive-ok-file: SOTA-430 — Proposed, and declared in `extends:`; this practice is the same warning one level down, about the faithfulness metrics rather than the similarity metrics. Extending a not-yet-in-force practice is the normal case: what is Proposed there is the randomization recommendation, not the metric caution this builds on. -->
 
 # SOTA-435: Never rank attribution methods by a single faithfulness or stability score, and report the perturbation distribution when you report infidelity
 

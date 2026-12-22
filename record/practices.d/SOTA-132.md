@@ -193,7 +193,6 @@ been run.
 The other hybrid layout in the record is Falcon-H1's ([LIT-120](../literature.d/LIT-120.md)): SSM heads
 and attention heads in parallel within every block, with the split a
 per-block channel allocation rather than a layer schedule. [LIT-119](../literature.d/LIT-119.md)'s tiny
-<!-- inactive-ok: SOTA-125 — a Proposed practice, named as the other layout's finding -->
 ablations ([SOTA-125](SOTA-125.md)) found SSM capacity worth more than MLP width under that
 layout; no source in the record compares the two layouts against each
 other.

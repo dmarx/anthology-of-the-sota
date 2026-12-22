@@ -18,7 +18,6 @@ summary: >-
   at arXiv v1.
 ---
 
-<!-- inactive-ok-file: SOTA-125, SOTA-239, SOTA-247, SOTA-293, SOTA-326, SOTA-418, SOTA-464, SOTA-468, SOTA-469, SOTA-470, THEORY-090 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-484: Scaling LLM Pre-training with Vocabulary Curriculum
 
 Read in full from the arXiv v1 PDF (25 February 2025) as extracted text:

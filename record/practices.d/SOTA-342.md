@@ -32,7 +32,6 @@ summary: >-
   Their 16M-latent GPT-4 SAE scores 98.2% on it, and equals a GPT-4 trained
   on 10% of the compute.
 ---
-<!-- inactive-ok-file: SOTA-560, SOTA-580 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-342: Report a sparse autoencoder's fidelity as downstream loss in compute-equivalent terms, not as fraction of loss recovered against zero ablation
 

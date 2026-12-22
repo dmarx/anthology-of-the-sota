@@ -7,7 +7,7 @@
 # decisions that were still Proposed. Since 2026-09-23 the only one left is
 # ADR-045, acknowledged block-wise where it is cited (LU-#278).
 #
-# inactive-ok-file: ADR-020, ADR-027, ADR-029 — Superseded, and named here AS history, in prose that says so: "ADR-027 added `analysis-and-evaluation`; ADR-026 then added ... superseding ADR-020", and the cut DP-005 made in ADR-029 that ADR-030 refined.
+# pattern-ok-file: retired-citations ADR-027 — Superseded, and named here AS history, in prose that says so: "ADR-027 added `analysis-and-evaluation`; ADR-026 then added ... superseding ADR-020", and the cut DP-005 made in ADR-029 that ADR-030 refined.
 #
 # Scoped to the file rather than left per-site because every citation here is
 # the same kind of claim, and because the alternative is a directive per
@@ -49,7 +49,6 @@ vocabularies:
   #            "outside the topics", and two protein and RNA papers had been
   #            filed under the nearest wrong word; the axis follows the
   #            content, not the reverse
-  # inactive-ok-block: ADR-045 — Proposed, and it is the decision that added
   # the word; its status waits on a second case, not on the topic
   #   ADR-045  signal-structure (v3) -- a finding about language measured
   #            on people had been filed under the closest word and said so;
@@ -116,7 +115,6 @@ vocabularies:
       systems-optimization:
         label: Systems optimization
         blurb: hardware utilization, kernels, compilation, memory access patterns — how an operation is executed, not how many bits it is executed in
-      # inactive-ok-block: SOTA-160 SOTA-234 — Proposed, and named as the evidence for
       # one word rather than two, not cited as recommendations
       # Added by ADR-050. `systems-optimization` carried "numerical precision"
       # and `inference-optimization` carried "quantization", so the subject had
@@ -552,6 +550,140 @@ paths:
   decisions: record/decisions.d
   reports: docs/reports
   design_principles: docs/design-principles.md
+# Relations and fields declared once and taken by the schemes that share them
+# (#423), written by `luria upgrade relation-registry`. A relation names its
+# schemes under `between:`; a field is taken with a scheme's `use:`. A
+# scheme's own declaration of the same name is laid over the shared one key by
+# key: that is where each scheme's `superseded_by` conditions, its status
+# vocabulary, and NOTE's own status groups live.
+relations:
+  compared_against:
+    field: compared_against
+    converse: compared_against
+    many: true
+    explain: cited  # ADR-063
+    required: false
+    label: Measured against
+    between:
+      LIT: LIT
+      SOTA: SOTA
+  contested_by:
+    field: contested_by
+    many: true
+    explain: cited  # ADR-063
+    required: false
+    label: Contested by
+    between:
+      SOTA: LIT
+      THEORY: LIT
+  influenced_by:
+    field: influenced_by
+    many: true
+    required: false
+    between:
+      ADR: ADR
+      DP: ADR
+  superseded_by:
+    field: superseded_by
+    many: true
+    required: false
+    between:
+      ADR: ADR
+      DP: DP
+      LIT:
+      - LIT
+      - ARXIV
+      NOTE: NOTE
+      SOTA:
+      - SOTA
+      - THEORY
+      THEORY: SOTA
+fields:
+  # The primary topic, named rather than merely constrained. The tag group
+  # below guarantees that exactly one tag comes from the vocabulary; this says
+  # WHICH tag that is, by reading the first one. Two things follow that the
+  # group alone could not give: the topic can be compared across documents (the
+  # chains' `invariant` below), and it can be read as a value rather than
+  # inferred by intersecting a list against a vocabulary.
+  #
+  # Derived, so it is stored nowhere and cannot drift: retagging a practice
+  # retags its primary topic in the same edit. The cost is a convention nothing
+  # checks — the primary tag must be listed FIRST — which holds in all 188
+  # practices and all 218 notes today and is a silent error the day it does
+  # not. LU-#229 asks luria for the guard.
+  #
+  # The same derivation on the reading list, over the wider vocabulary below.
+  primary_topic:
+    derive: '{tags[0]}'
+  # A provisional practice must say what would settle it (ADR-014). Required
+  # only at the statuses where something is actually pending: an Active
+  # practice has nothing to be waiting for, and a Superseded one's successor
+  # already answers the question. The condition is prose on purpose — a
+  # machine-checkable one would have to be a COUNT of evidence, and counting
+  # is the error that produced the decision.
+  #
+  # The same rule as the practice registry's (ADR-014), and if anything a
+  # sharper one here: what distinguishes an explanation from a story is
+  # being able to say what would show it wrong.
+  promote_when:
+    required_when:
+      status:
+      - Proposed
+      - Deferred
+  # The publication date of the work this rests on, read from the paper rather
+  # than copied onto the practice (#119, LU-ADR-088).
+  #
+  # `source[0]` is the PRIMARY source: ADR-010 makes the list ordered and
+  # ADR-017 makes the first entry the one that would force a rewrite if it were
+  # retracted. That was already the convention -- 175 of the 183 practices that
+  # carried the field by hand used exactly this -- but it was never written
+  # down, so eight practices drifted to the date of a source they no longer
+  # cited. Nothing could see it: concretize rewrites references, not values.
+  #
+  # Read from the paper, like everywhere else (#119, LU-ADR-088). An
+  # explanation is dated by the work that first published it, which is
+  # `source[0]` by the same ordering rule ADR-010 gives the practices.
+  published:
+    derive: '{published}'
+    from: source[0]
+  # `status:` declared as the controlled vocabulary it is (#181),
+  # written by `luria upgrade statuses`.
+  status:
+    groups:
+      retired:
+        blurb: no longer held — a citation of one is reported unless it also cites the successor
+        label: Retired
+        tags:
+        - Superseded
+        - Rejected
+      undecided:
+        blurb: not yet decided — what the pending report selects
+        tags:
+        - Proposed
+        - Deferred
+    vocabulary: adr-statuses
+  # The same thirteen, for the reason ADR-026 gives: the schemes differ in
+  # what a document IS, not in what it may be ABOUT. A third scheme with a
+  # fourth copy of the list is how the glosses drifted the last time; the
+  # WORDS are one table in `vocabularies.topics` and only the rule is here.
+  # Tag ORDER is load-bearing: `primary_topic` derives `{tags[0]}`, so the
+  # first topic listed is the primary one and every chain invariant compares
+  # against it. A reordering is a silent retag; LU-#229 asks luria for the
+  # guard. A `groups.primary_topic` block used to sit here listing thirteen
+  # of the fourteen topics. ADR-035 relaxed it from `exactly-one` to `any`,
+  # which constrains nothing, and its list then drifted from the vocabulary
+  # unnoticed because nothing read it — `tiny-models` was never added
+  # (ADR-049).
+  tags:
+    # Closed (ADR-035): since the chain invariant reads `tags`, an
+    # undeclared word can bind a relation, so a tag typed once would
+    # quietly assert that two documents share a subject. Closing it makes
+    # every tag one the vocabulary above names. NOTE's `tags:` declares no
+    # vocabulary at all and is not covered — see the decision.
+    closed: true
+    many: true
+    required: true
+    vocabulary: topics
 schemes:
   # ── The product: one document per recommendation ─────────────────────────
   # `requires` is the rule that this anthology is about *justified* practice:
@@ -560,7 +692,6 @@ schemes:
   SOTA:
     dir: record/practices.d
     output: docs/practices
-    active: Active
     render: index
     allocate: merge
     # `source:` holds a LIST of LIT codes, and the relationship is declared
@@ -679,17 +810,11 @@ schemes:
       # other side, so a comparison is stated once on whichever practice ran it
       # rather than on every member of the family (LU-ADR-084).
       compared_against:
-        explain: cited   # ADR-063
-        label: Measured against
         blurb: >-
           this work evaluated itself against that one — somebody ran the
           comparison (ADR-011). Not an analogy, not a family resemblance, and
           not a general rule beside its instance: those are `extends` or
           nothing.
-        scheme: SOTA
-        required: false
-        many: true
-        converse: compared_against
       # The same sign at the practice layer (ADR-017). A recommendation that exists
       # because its predecessor breaks — QK-Clip under Muon, mHC under
       # hyper-connections — is a different step from one that refines a predecessor
@@ -727,42 +852,26 @@ schemes:
       # because the far side would be a list of practices on a NOTE, and a
       # note is a paper's standing rather than a docket of what it undercuts.
       contested_by:
-        explain: cited   # ADR-063
-        label: Contested by
         blurb: >-
           the published work that disputes this practice. Required once
           `consensus` says `contested`, so the claim that the field disagrees
           has to name who.
-        scheme: LIT
-        required: false
-        many: true
         required_when:
           consensus:
           - contested
       superseded_by:
-        scheme:
-        - SOTA
-        - THEORY
-        many: true
-        required: false
         required_when:
           status:
           - Superseded
         forbidden_when:
           status:
           - Active
+    use:
+    - primary_topic
+    - promote_when
+    - published
+    - tags
     fields:
-      # A provisional practice must say what would settle it (ADR-014). Required
-      # only at the statuses where something is actually pending: an Active
-      # practice has nothing to be waiting for, and a Superseded one's successor
-      # already answers the question. The condition is prose on purpose — a
-      # machine-checkable one would have to be a COUNT of evidence, and counting
-      # is the error that produced the decision.
-      promote_when:
-        required_when:
-          status:
-          - Proposed
-          - Deferred
       # Lineage between practices, the same two relations the literature carries
       # (ADR-011). A practice line and a paper line are not the same shape: the
       # papers fork where the *designs* differ, the practices fork where the
@@ -778,56 +887,19 @@ schemes:
       consensus:
         vocabulary: consensus
         default: unassessed
-      # The primary topic, named rather than merely constrained. The tag group
-      # below guarantees that exactly one tag comes from the vocabulary; this says
-      # WHICH tag that is, by reading the first one. Two things follow that the
-      # group alone could not give: the topic can be compared across documents (the
-      # chains' `invariant` below), and it can be read as a value rather than
-      # inferred by intersecting a list against a vocabulary.
-      #
-      # Derived, so it is stored nowhere and cannot drift: retagging a practice
-      # retags its primary topic in the same edit. The cost is a convention nothing
-      # checks — the primary tag must be listed FIRST — which holds in all 188
-      # practices and all 218 notes today and is a silent error the day it does
-      # not. LU-#229 asks luria for the guard.
-      primary_topic:
-        derive: '{tags[0]}'
-      # The publication date of the work this rests on, read from the paper rather
-      # than copied onto the practice (#119, LU-ADR-088).
-      #
-      # `source[0]` is the PRIMARY source: ADR-010 makes the list ordered and
-      # ADR-017 makes the first entry the one that would force a rewrite if it were
-      # retracted. That was already the convention -- 175 of the 183 practices that
-      # carried the field by hand used exactly this -- but it was never written
-      # down, so eight practices drifted to the date of a source they no longer
-      # cited. Nothing could see it: concretize rewrites references, not values.
-      published:
-        derive: '{published}'
-        from: source[0]
-      # `status:` declared as the controlled vocabulary it is (#181),
-      # written by `luria upgrade statuses`.
       status:
         vocabulary: sota-statuses
-      tags:
-        vocabulary: topics
-        many: true
-        required: true
-        # Closed (ADR-035): since the chain invariant reads `tags`, an
-        # undeclared word can bind a relation, so a tag typed once would
-        # quietly assert that two documents share a subject. Closing it makes
-        # every tag one the vocabulary above names. NOTE's `tags:` declares no
-        # vocabulary at all and is not covered — see the decision.
-        closed: true
-        # Tag ORDER is load-bearing: `primary_topic` derives `{tags[0]}`, so the
-        # first topic listed is the primary one and every chain invariant compares
-        # against it. A reordering is a silent retag; LU-#229 asks luria for the
-        # guard. A `groups.primary_topic` block used to sit here listing thirteen
-        # of the fourteen topics. ADR-035 relaxed it from `exactly-one` to `any`,
-        # which constrains nothing, and its list then drifted from the vocabulary
-        # unnoticed because nothing read it — `tiny-models` was never added
-        # (ADR-049).
+        groups:
+          undecided:
+            tags:
+            - Proposed
+            - Deferred
+            blurb: not yet decided — what the pending report selects
+          retired:
+            tags: [Superseded, Rejected]
+            label: Retired
+            blurb: no longer held — a citation of one is reported unless it also cites the successor
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   # ── The explanation: one document per claim about why something works ────
   # A practice is an instruction; a theory is a finding. They were one scheme
@@ -844,7 +916,6 @@ schemes:
   THEORY:
     dir: record/theory.d
     output: docs/theory
-    active: Active
     render: index
     allocate: merge
     references:
@@ -929,15 +1000,10 @@ schemes:
       # no converse, exactly as on SOTA) and by a rival account of the same
       # phenomenon (`rivals`, symmetric, so it names itself as its converse).
       contested_by:
-        explain: cited   # ADR-063
-        label: Contested by
         blurb: >-
           the published work whose evidence disputes this account. Not a
           paper that merely proposes a different account: that is `rivals`,
           between the two theories.
-        scheme: LIT
-        required: false
-        many: true
       rivals:
         explain: cited   # ADR-063
         label: Rival account
@@ -950,56 +1016,36 @@ schemes:
         many: true
         converse: rivals
       superseded_by:
-        scheme: SOTA
-        many: true
-        required: false
         required_when:
           status:
           - Superseded
         forbidden_when:
           status:
           - Active
+    use:
+    - primary_topic
+    - promote_when
+    - published
+    - tags
     fields:
-      # The same rule as the practice registry's (ADR-014), and if anything a
-      # sharper one here: what distinguishes an explanation from a story is
-      # being able to say what would show it wrong.
-      promote_when:
-        required_when:
-          status:
-          - Proposed
-          - Deferred
       status:
         vocabulary: theory-statuses
-      primary_topic:
-        derive: '{tags[0]}'
-      # Read from the paper, like everywhere else (#119, LU-ADR-088). An
-      # explanation is dated by the work that first published it, which is
-      # `source[0]` by the same ordering rule ADR-010 gives the practices.
-      published:
-        derive: '{published}'
-        from: source[0]
-      # The same thirteen, for the reason ADR-026 gives: the schemes differ in
-      # what a document IS, not in what it may be ABOUT. A third scheme with a
-      # fourth copy of the list is how the glosses drifted the last time; the
-      # WORDS are one table in `vocabularies.topics` and only the rule is here.
-      tags:
-        vocabulary: topics
-        many: true
-        required: true
-        # Closed (ADR-035): since the chain invariant reads `tags`, an
-        # undeclared word can bind a relation, so a tag typed once would
-        # quietly assert that two documents share a subject. Closing it makes
-        # every tag one the vocabulary above names. NOTE's `tags:` declares no
-        # vocabulary at all and is not covered — see the decision.
-        closed: true
+        groups:
+          undecided:
+            tags:
+            - Proposed
+            - Deferred
+            blurb: not yet decided — what the pending report selects
+          retired:
+            tags: [Superseded, Rejected]
+            label: Retired
+            blurb: no longer held — a citation of one is reported unless it also cites the successor
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   # ── The evidence: one note per paper ─────────────────────────────────────
   LIT:
     dir: record/literature.d
     output: docs/literature
-    active: Active
     render: index
     allocate: merge
     # The identifier this anthology gave up, given back as a second spelling.
@@ -1031,7 +1077,7 @@ schemes:
         - url
         require: at-least-one
         # And no two notes may name the SAME source (LU-ADR-111, LU-#165).
-        # inactive-ok-block: LIT-006, LIT-029, LIT-090, LIT-105 — all four are Rejected, and that is exactly why they are named: this comment is the account of the duplicates the check exists for, so citing the live half instead would name the wrong documents.
+        # pattern-ok-block: retired-citations LIT-006, LIT-029, LIT-090 — all four are Rejected, and that is exactly why they are named: this comment is the account of the duplicates the check exists for, so citing the live half instead would name the wrong documents.
         # The record found this out three times the expensive way. LIT-006,
         # LIT-029 and LIT-105 each stop, in their own bodies, to say that two
         # documents could name one paper with the lint clean throughout —
@@ -1090,15 +1136,9 @@ schemes:
         many: true
         converse: extends
       compared_against:
-        explain: cited   # ADR-063
-        label: Measured against
         blurb: >-
           this paper evaluated itself against that one. Somebody ran the
           comparison; a shared topic is not one (ADR-011).
-        scheme: LIT
-        required: false
-        many: true
-        converse: compared_against
       # Corrective succession (ADR-017). `extends:` says a work builds on its
       # parent; `corrects:` says it exists because the parent is broken, and the
       # test is the child's own text — does it name a defect in the parent as its
@@ -1124,17 +1164,15 @@ schemes:
         many: true
         converse: corrects
       superseded_by:
-        scheme:
-        - LIT
-        - ARXIV
-        many: true
-        required: false
         required_when:
           status:
           - Superseded
         forbidden_when:
           status:
           - Active
+    use:
+    - primary_topic
+    - tags
     fields:
       # The publication date, and the one place it lives. A LIT note is about a
       # paper, so the paper's date is this scheme's fact; SOTA and NOTE read it
@@ -1146,31 +1184,19 @@ schemes:
       # findings. It also feeds this scheme's `alias` template above.
       published:
         required: true
-      # The same derivation on the reading list, over the wider vocabulary below.
-      primary_topic:
-        derive: '{tags[0]}'
       status:
         vocabulary: lit-statuses
-      tags:
-        vocabulary: topics
-        many: true
-        required: true
-        # Closed (ADR-035): since the chain invariant reads `tags`, an
-        # undeclared word can bind a relation, so a tag typed once would
-        # quietly assert that two documents share a subject. Closing it makes
-        # every tag one the vocabulary above names. NOTE's `tags:` declares no
-        # vocabulary at all and is not covered — see the decision.
-        closed: true
-        # Tag ORDER is load-bearing: `primary_topic` derives `{tags[0]}`, so the
-        # first topic listed is the primary one and every chain invariant compares
-        # against it. A reordering is a silent retag; LU-#229 asks luria for the
-        # guard. A `groups.primary_topic` block used to sit here listing thirteen
-        # of the fourteen topics. ADR-035 relaxed it from `exactly-one` to `any`,
-        # which constrains nothing, and its list then drifted from the vocabulary
-        # unnoticed because nothing read it — `tiny-models` was never added
-        # (ADR-049).
+        groups:
+          undecided:
+            tags:
+            - Proposed
+            - Deferred
+            blurb: not yet decided — what the pending report selects
+          retired:
+            tags: [Superseded, Rejected]
+            label: Retired
+            blurb: no longer held — a citation of one is reported unless it also cites the successor
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   # ── The reading: one document per paper someone actually opened ──────────
   # A LIT note says what a paper's STANDING is here. It never said what the
@@ -1183,13 +1209,11 @@ schemes:
   NOTE:
     dir: record/notes.d
     output: docs/notes
-    # `active = "Read"` and not "Active": this scheme's statuses say how deeply
-    # the paper was read, so the in-force value is the one that means someone
-    # finished it. A `Skimmed` note is a real document and deliberately not in
-    # force: citing one is acknowledged at the site, which is where the citing
-    # document says which of its sections it rests on. A practice may source
-    # a skimmed paper for what the skim read (ADR-071, amending ADR-025).
-    active: Read
+    # This scheme's statuses say how deeply the paper was read, so only
+    # `Superseded` retires a reading (the `retired` group below). A `Skimmed`
+    # note is cited without acknowledgement; the citing document says in its
+    # prose which sections it rests on, and a practice may source a skimmed
+    # paper for what the skim read (ADR-071, amending ADR-025; ADR-tmpy9xyv).
     render: index
     allocate: merge
     # Every NOTE is `Read`, and that is the decision rather than an oversight
@@ -1220,9 +1244,6 @@ schemes:
         required: true
         many: false
       superseded_by:
-        scheme: NOTE
-        many: true
-        required: false
         required_when:
           status:
           - Superseded
@@ -1232,6 +1253,11 @@ schemes:
     fields:
       status:
         vocabulary: note-statuses
+        groups:
+          retired:
+            tags: [Superseded]
+            label: Retired
+            blurb: replaced by a later reading — a citation of one is reported unless it also cites the successor
       # A reading is about one paper, so its date is that paper's (#119).
       published:
         derive: '{published}'
@@ -1261,77 +1287,58 @@ schemes:
         from: paper
         many: true
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   # ── This project reasoning about itself ──────────────────────────────────
   ADR:
     dir: record/decisions.d
     output: docs/decisions
-    active: Active
     render: index
     allocate: merge
+    use:
+    - status
     fields:
-      status:
-        vocabulary: adr-statuses
       tags:
         vocabulary: adr-tags
         many: true
         required: true
         closed: false
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
     references:
       superseded_by:
-        scheme: ADR
-        many: true
-        required: false
         required_when:
           status:
           - Superseded
         forbidden_when:
           status:
           - Active
-      influenced_by:
-        scheme: ADR
-        many: true
-        required: false
     influence: influenced_by
   DP:
     dir: record/principles.d
     output: docs/design-principles.md
-    active: Active
     render: document
     allocate: merge
     # A principle that names AdamW is a claim about AdamW, not a principle. The
     # terms it must avoid are in [luria.lint] below.
     titles_generalize: true
+    use:
+    - status
     fields:
-      status:
-        vocabulary: adr-statuses
       tags:
         vocabulary: dp-tags
         many: true
         required: true
         closed: false
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
     references:
       superseded_by:
-        scheme: DP
-        many: true
-        required: false
         required_when:
           status:
           - Superseded
         forbidden_when:
           status:
           - Active
-      influenced_by:
-        scheme: ADR
-        many: true
-        required: false
     influence: influenced_by
 remotes:
   # ── arXiv as a remote ────────────────────────────────────────────────────
@@ -1343,12 +1350,6 @@ remotes:
     name: arXiv
     uid: (\d{4})[.:](\d{4,5})(v\d+)?
     url: https://arxiv.org/abs/{1}.{2}
-    uris:
-      # Where to ask what this identifier actually is, and how to read the answer
-      # (LU-#166). `luria remotes --resolve` fetches it; `luria lint` compares the
-      # recorded title offline against what was recorded here.
-      title: https://export.arxiv.org/api/query?id_list={1}.{2}
-    title_re: <entry>.*?<title>(.*?)</title>
   # DOIs the same way (ADR-009). The delimiter moves out of the way of the
   # dots and slash a DOI carries: `DOI:10.1145/3600006.3613165`.
   DOI:
@@ -1420,6 +1421,20 @@ site:
 # `unresolved-codes`, which would have caught the attic pointing at papers
 # not in the corpus — are reported on every run and promoted to failures in
 # phase 4, once the backlog they surface has been worked through.
+# The identifier check (LU-ADR-164): does an `arxiv:` name the paper its
+# document claims? It moved out of core into the `luria-sources` extension in
+# luria 2.1.0, so it is named here to run at all; installing the package turns
+# nothing on. Where to ask what an identifier is, and how to read the answer
+# (LU-#166): `luria-sources resolve` fetches it into `remotes.lock.json`, and
+# `luria lint` compares the recorded title offline. `source-mismatch` below is
+# this extension's class.
+extensions:
+  sources:
+    titles:
+      ARXIV:
+        url: https://export.arxiv.org/api/query?id_list={1}.{2}
+        pattern: <entry>.*?<title>(.*?)</title>
+
 lint:
   # The enforcement dial (LU-ADR-035). Empty since the record was built, which
   # meant every check was advice. `source-mismatch` is not advice: it is the
@@ -1615,3 +1630,13 @@ views:
   briefs-index:
     template: .claude/briefs/parts/index.md.j2
     output: docs/briefs/README.md
+pending: undecided
+roles:
+  scanned:
+    scanned: true
+    blurb: every file the reference scan reads, as the built-in citation check did
+patterns:
+  retired-citations:
+    match: (w:scanned)-[:CITES]->(r:SOTA|THEORY|LIT|NOTE|ADR|DP WHERE r.status IN retired) WHERE NOT (w)-[:CITES]->(s)<-[:superseded_by]-(r)
+    report: true
+    blurb: a citation of a retired document from a file that does not also cite its successor — Proposed and Deferred work is the pending report's business, not this check's (ADR-tmpy9xyv)

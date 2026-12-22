@@ -11,7 +11,6 @@ summary: >-
   GRUs with only 1–4 units predict individual animals' and humans' choices in six reward-learning tasks better than 30+ classical cognitive models of the same dimensionality. Because they are so small, they can be read as dynamical systems, exposing strategies (state-dependent learning rates, perseveration, reward-induced indifference) that no classical model contains.
 ---
 
-<!-- inactive-ok-file: LIT-719 — Deferred: this is the seeded skim of the paper, filed with it on 2026-09-25 -->
 
 # NOTE-373: Tiny RNNs discover cognitive strategies
 

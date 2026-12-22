@@ -41,7 +41,6 @@ summary: >-
   segmentation, 49.0 fell to 43.6 (p = 2.9e-6). Greedy longest-prefix was
   level with BPE's merges. 350M models, single runs, one group.
 ---
-<!-- inactive-ok-file: SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-534: Segment text with the method the vocabulary was built for, and do not re-segment it to minimize the token count
 

@@ -49,9 +49,6 @@ explained_by:
 - THEORY-014
 ---
 
-<!-- inactive-ok-file: THEORY-014 — Proposed, and cited as the Proposed
-     account that orders this practice's two components. The practice rests
-     on LIT-212, LIT-214 and LIT-373 without it. -->
 
 # SOTA-155: Train across poorly connected islands: many inner steps per worker, an outer momentum optimizer over the deltas, and a streamed synchronisation
 

@@ -16,7 +16,6 @@ summary: >-
   were not read.
 ---
 
-<!-- inactive-ok-file: SOTA-329 — Proposed, filed in this same contribution from this paper; new, not retired, and cited as the practice this document sources -->
 
 # NOTE-290: ReFT
 

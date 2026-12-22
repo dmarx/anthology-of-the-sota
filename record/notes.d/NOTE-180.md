@@ -16,8 +16,6 @@ summary: >-
 
 # NOTE-180: Estimating Training Data Influence by Tracing Gradient Descent
 
-<!-- inactive-ok-file: SOTA-246 — Proposed, the practice this reading corroborates,
-     filed in the same contribution. -->
 
 ## Contribution
 

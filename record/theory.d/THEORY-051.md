@@ -42,17 +42,8 @@ summary: >-
   features' predictive strength weakened or reversed.
 ---
 
-<!-- inactive-ok-file: SOTA-460 — Deferred; listed as a practice this theory explains, filed with it as untested -->
 
-<!-- inactive-ok-file: SOTA-298 — Proposed, filed in this same
-     contribution; this theory declares `explains:` on it, so the citation is
-     the relation itself -->
 
-<!-- inactive-ok-file: THEORY-057 — Proposed, filed in the same
-     contribution as this v2. It is named in "A second narrowing", whose
-     entire content is that the record has NOT joined the two accounts;
-     citing a document in order to say the connection is unmeasured is the
-     opposite of citing it as settled. -->
 
 # THEORY-051: A text feature predicts success partly by being uncommon, so a tool that gives it to everyone destroys its predictive value
 

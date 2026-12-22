@@ -14,7 +14,6 @@ summary: >-
   curvature-based step-size rule loses to the fixed step size it forbids.
 ---
 
-<!-- inactive-ok-file: THEORY-030 SOTA-272 — THEORY-030 is Proposed and is cited for what its own promote_when says, which is the gap this reading fills; SOTA-272 is Proposed and filed here from this reading -->
 # NOTE-205: Edge of Stability
 
 ## Contribution

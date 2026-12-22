@@ -134,19 +134,17 @@ rejected the deeper one on throughput, the same trade named here.
 
 ## Bearing on the record
 
-<!-- inactive-ok-block: SOTA-190, SOTA-125 — both Proposed; this paragraph is about what the reading produced and what it corroborates -->
 **Produces [SOTA-190](../practices.d/SOTA-190.md)** (increase depth before any other dimension), filed from
 R1, `Proposed`, `compared_against: SOTA-125`.
 
 **Contradicted five practices that cited it.** [SOTA-064](../practices.d/SOTA-064.md), [SOTA-065](../practices.d/SOTA-065.md), [SOTA-066](../practices.d/SOTA-066.md) and
-<!-- inactive-ok-block: SOTA-064, SOTA-065, SOTA-066, SOTA-067, SOTA-068 — all retired in #112; this paragraph is the record of why -->
+<!-- pattern-ok-block: retired-citations SOTA-064, SOTA-065, SOTA-066, SOTA-067, SOTA-068 — all retired in #112; this paragraph is the record of why -->
 [SOTA-067](../practices.d/SOTA-067.md) are `Rejected` and [SOTA-068](../practices.d/SOTA-068.md) `Superseded` as a result. They described
 warmup length, layer-norm initialisation, gradient clipping and an early
 instability window. This paper contains the strings `warmup`, `gradient
 clip`, `layer norm` and `instabilit` **zero times each**. The
 [LIT-052](../literature.d/LIT-052.md) takeaways they were written from belonged to some other paper.
 
-<!-- inactive-ok: SOTA-190 — Proposed, and this paragraph says why -->
 **C6 is the reason [SOTA-190](../practices.d/SOTA-190.md) is `Proposed` rather than `Active`.** The
 promotion condition asks for a depth comparison at a scale where model
 parallelism binds, reporting wall-clock — which is exactly the measurement
@@ -164,7 +162,6 @@ this paper declines to make.
 
 ## Open questions
 
-<!-- inactive-ok-block: SOTA-190 — Proposed; named as the practice this open question would promote -->
 - Where is the parallelism limit? A depth-versus-width comparison reporting
   wall-clock under model parallelism at frontier scale would settle both
   C6 and [SOTA-190](../practices.d/SOTA-190.md)'s promotion.

@@ -15,7 +15,6 @@ summary: >-
   appendix was skimmed.
 ---
 
-<!-- inactive-ok-file: SOTA-339 — Proposed, filed in this same contribution from this paper -->
 
 # NOTE-302: CycleGAN
 

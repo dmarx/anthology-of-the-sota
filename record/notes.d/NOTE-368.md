@@ -17,7 +17,6 @@ summary: >-
   on a synthetic reasoning corpus.
 ---
 
-<!-- inactive-ok-file: SOTA-403 — Proposed; named as a practice this paper bears on without settling, and its status is not relied on -->
 
 # NOTE-368: Attention-only transformers
 

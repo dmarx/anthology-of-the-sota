@@ -24,7 +24,6 @@ summary: >-
 ---
 
 # THEORY-031: The aggregate loss curve is a lossy projection of training, in at least three measured ways
-<!-- inactive-ok-file: THEORY-030 — Proposed, and filed in this same contribution; named to contrast its narrower scope with this account's -->
 
 ## Source
 

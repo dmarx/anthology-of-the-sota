@@ -14,7 +14,6 @@ summary: >-
   negative below about 100B parameters.
 ---
 
-<!-- inactive-ok-file: SOTA-130 — Proposed, and named for the same reason: it extends what this paper established and had no antecedent in the record -->
 # NOTE-216: Chain-of-Thought Prompting
 
 ## Contribution

@@ -46,10 +46,6 @@ explained_by:
 - THEORY-059
 ---
 
-<!-- inactive-ok-file: THEORY-059 — Proposed, filed in this same
-     contribution. This practice declares `explained_by:` on it, so the
-     citation is the relation itself, and the sentence citing it says the
-     spectral premise is what remains unsettled. -->
 
 # SOTA-314: Absorb quantization outliers into a high-precision low-rank branch taken from the weights, and fuse its kernels into the low-bit ones
 

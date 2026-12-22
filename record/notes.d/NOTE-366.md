@@ -20,7 +20,6 @@ summary: >-
   encoder–decoder masked LM.
 ---
 
-<!-- inactive-ok-file: SOTA-158 — Proposed; named as the practice squared ReLU's unbounded range is in tension with, not relied on as settled -->
 
 # NOTE-366: Primer
 

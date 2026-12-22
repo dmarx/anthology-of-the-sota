@@ -45,7 +45,6 @@ explained_by:
 - THEORY-136
 ---
 
-<!-- inactive-ok-file: SOTA-326 — Proposed, named as the practice this one contests and is contested by -->
 
 # SOTA-471: Fund n-gram memory from the expert budget: move about a fifth to a quarter of an MoE's inactive parameters into the table
 

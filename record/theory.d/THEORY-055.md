@@ -34,13 +34,7 @@ summary: >-
   **which phase** was accelerated rather than on how much time was saved.
 ---
 
-<!-- inactive-ok-file: SOTA-303 — Proposed, filed in this same
-     contribution; this theory declares `explains:` on it, so the citation is
-     the relation itself -->
 
-<!-- inactive-ok-file: THEORY-051 — Proposed, cited in "what this does not
-     say" precisely to record that the two accounts are rivals and neither is
-     settled -->
 
 # THEORY-055: A producer's own rate of return is the price of their time, so making them faster raises the bar on every marginal hour of improvement
 

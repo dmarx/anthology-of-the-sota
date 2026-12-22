@@ -45,7 +45,6 @@ summary: >-
   a policy trained against it. Deferred: the paper is registered from its
   abstract, and the record's other evidence is one adoption by the same lab.
 ---
-<!-- inactive-ok-file: LIT-925 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-524: Against reward hacking in RLHF, fine-tune several reward models from one pretrained initialization and use their weight average as the reward
 

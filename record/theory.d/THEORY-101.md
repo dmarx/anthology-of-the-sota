@@ -22,10 +22,6 @@ summary: >-
   should move there — was tested and holds.
 ---
 
-<!-- inactive-ok-file: THEORY-100 — Proposed, named in a section whose whole point is that these
-     two accounts should NOT be read as corroborating each other: different
-     modality, quantity, cause and remedy, and no comparison anyone ran
-     (ADR-011). Its status is not load-bearing here. -->
 # THEORY-101: A large trained ViT repurposes redundant patch tokens as scratch space for global information, which is what its feature-map artifacts are
 
 ## Source

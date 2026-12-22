@@ -71,7 +71,7 @@ from the set `{64,128} × {64,128}` it tunes over. Not one is a sequence
 length. The strings `multiple of` and `divisible` appear **zero times**.
 
 So the constant was not invented, which distinguishes this from
-<!-- inactive-ok-block: SOTA-067 — Rejected, named as the contrasting failure -->
+<!-- pattern-ok-block: retired-citations SOTA-067 — Rejected, named as the contrasting failure -->
 [SOTA-067](SOTA-067.md)'s `~5000`. It was transposed: a real number about the shape of a
 tile, restated as a constraint on the length of a sequence.
 
@@ -93,7 +93,7 @@ It bites in two real places: variable-length batches, where sequences are
 packed or padded per example rather than to a global length, and evaluation
 or inference on short inputs. In the first, the practice is really an
 argument for padding to a block multiple rather than to the longest sequence
-<!-- inactive-ok-block: SOTA-108 — Rejected in the same change, and the pair is the point -->
+<!-- pattern-ok-block: retired-citations SOTA-108 — Rejected in the same change, and the pair is the point -->
 in the batch — which is [SOTA-108](SOTA-108.md) stated from the other end.
 
 `LIT-106` does not state this constant. It follows from the blocked design;

@@ -114,7 +114,7 @@ composes exactly this with ZeRO data parallelism and pipeline parallelism to
 train 530B. Complementary to `SOTA-017`'s pipeline parallelism, which the paper
 explicitly says it is orthogonal to.
 
-<!-- inactive-ok-block: SOTA-107 — Rejected in #114 for exactly this reason, and named as the retired practice this constant explains -->
+<!-- pattern-ok-block: retired-citations SOTA-107 — Rejected in #114 for exactly this reason, and named as the retired practice this constant explains -->
 The **multiple of 128** here is worth pinning next to `SOTA-107`. `#114` found
 that practice's "multiple of 128" was a head dimension and block size in
 FlashAttention, never a sequence length. Megatron's 128 is a *third* thing —
@@ -142,7 +142,7 @@ carries backpropagation, which is to say not at all. That is a gap, but it is a
 gap about the record's coverage of systems technique rather than an error, and
 filing it belongs to a session with that scope.
 
-<!-- inactive-ok-block: SOTA-023, SOTA-024 — both Superseded by GQA, and named as the practices that reason about head structure at all -->
+<!-- pattern-ok-block: retired-citations SOTA-023, SOTA-024 — both Superseded by GQA, and named as the practices that reason about head structure at all -->
 R4 is the one the record could act on today and does not: `SOTA-023`/`SOTA-024`
 (multi-query and grouped-query attention) reason about head structure entirely
 in memory-bandwidth terms at inference. Megatron says head *count* also prices

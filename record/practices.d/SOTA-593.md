@@ -44,7 +44,6 @@ summary: >-
   under U[0.3, 0.8] against 31.72. Smaller blocks preferred heavier
   masking. Single runs; across clipped ranges the spread is at most 0.21.
 ---
-<!-- inactive-ok-file: SOTA-264, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-593: When training a masked-diffusion LM, draw mask rates from a clipped range rather than U[0, 1], chosen to minimise the loss estimator's variance, and mask more heavily the smaller the block
 

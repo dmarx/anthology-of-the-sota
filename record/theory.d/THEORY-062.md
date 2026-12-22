@@ -32,11 +32,7 @@ summary: >-
   runs collapses into fewer than 10 directions. `Proposed`: it is one group's
   counterexample to another group's account, at 300M and below.
 ---
-<!-- inactive-ok-file: THEORY-061 — Proposed, and the account this one
-     corrects. The `corrects` relation is the citation. -->
 
-<!-- inactive-ok-file: SOTA-320 — Proposed, filed in this same
-     contribution and named in the `explains` table. -->
 
 # THEORY-062: What crashes a transformer is spectral energy concentrating in the query-key product, not low attention entropy as such
 

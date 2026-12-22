@@ -17,15 +17,6 @@ summary: >-
   Read in full at arXiv v4, appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-464, SOTA-469 — Proposed; cited as related work, its status noted where it bears -->
-<!-- inactive-ok-file: LIT-848 — Deferred, named for the evaluation it supplies -->
-<!-- inactive-ok-file: SOTA-023 — Superseded, named as the predecessor the comparison is about -->
-<!-- inactive-ok-file: SOTA-024 — Superseded, named as the predecessor the comparison is about -->
-<!-- inactive-ok-file: SOTA-179 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- inactive-ok-file: SOTA-268 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- inactive-ok-file: SOTA-293 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- inactive-ok-file: THEORY-025 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- inactive-ok-file: THEORY-090 — Proposed, named as a practice this document bears on or sits beside -->
 # NOTE-447: Gemma: Open Models Based on Gemini Research and Technology
 
 Read in full from the arXiv v4 PDF (16 April 2024) as extracted text:

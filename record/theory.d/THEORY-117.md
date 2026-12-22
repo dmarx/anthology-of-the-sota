@@ -39,7 +39,6 @@ summary: >-
   and commas, whose values are small, and [THEORY-019](THEORY-019.md) is the sink account it
   belongs to. No experiment in either paper separates the two.
 ---
-<!-- inactive-ok-file: SOTA-495 — Proposed; cited as related work, its status noted where it bears -->
 
 # THEORY-117: A separator token condenses the content of the segment it closes, rather than only receiving attention a head has nowhere else to put
 

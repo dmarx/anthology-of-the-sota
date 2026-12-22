@@ -17,9 +17,6 @@ summary: >-
 
 # NOTE-177: Deep Learning on a Data Diet: Finding Important Examples Early in Training
 
-<!-- inactive-ok-file: SOTA-244, SOTA-243 — the practice this reading files and the
-     one its R3 corrects, both Proposed and both filed here. Cited to say where each
-     recommendation landed. -->
 
 ## Contribution
 

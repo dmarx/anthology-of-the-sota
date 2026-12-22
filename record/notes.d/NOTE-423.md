@@ -15,7 +15,6 @@ summary: >-
   appendix captions included. The figures could not be inspected.
 ---
 
-<!-- inactive-ok-file: SOTA-461, SOTA-344 — Proposed, named in Bearing on the record as the practice this reading files and the one it adds a condition to -->
 
 # NOTE-423: Sparse Autoencoders Trained on the Same Data Learn Different Features
 

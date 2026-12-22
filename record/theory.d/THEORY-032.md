@@ -60,7 +60,6 @@ summary: >-
   realized training.
 ---
 
-<!-- inactive-ok-file: THEORY-024 SOTA-274 THEORY-033 — THEORY-024 is Proposed and is distinguished from, not leaned on; the other two are Proposed and filed in this same contribution -->
 # THEORY-032: A spectral update wins where the incoming activations are low stable rank and the gradient spectrum is spread out
 
 ## Source

@@ -14,7 +14,6 @@ summary: >-
   among other parameter-efficiency strategies with "no consistent
   performance gains", printing no numbers and naming no metric.
 ---
-<!-- inactive-ok-file: SOTA-326, SOTA-512, SOTA-557 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-468: On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability
 

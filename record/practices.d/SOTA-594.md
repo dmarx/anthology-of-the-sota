@@ -62,7 +62,6 @@ summary: >-
   separate drafter (DFlash) finds equal acceptance at half the speed, and
   confounds training with design. Deferred.
 ---
-<!-- inactive-ok-file: SOTA-544, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-594: Train the drafter after pretraining on the frozen backbone, and keep training it through post-training with no gradient into the backbone, rather than drafting with pretraining's MTP heads
 

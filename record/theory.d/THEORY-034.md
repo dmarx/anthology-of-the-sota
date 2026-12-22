@@ -37,7 +37,6 @@ summary: >-
 ---
 
 # THEORY-034: Concepts sit in embedding space as intersections of half-spaces, so inclusion, intersection and union are geometric operations
-<!-- inactive-ok-file: THEORY-036 — Proposed, and filed in this same contribution; named as standing on the same absent trunk -->
 
 ## Source
 
@@ -126,4 +125,3 @@ makes the canonical form's linear-independence condition more than a
 convenience. The two accounts share their weak point: neither is tested
 beyond curated concepts.
 
-<!-- inactive-ok-file: THEORY-090 — Proposed, named as the antecedent account this document had said was missing -->

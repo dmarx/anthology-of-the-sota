@@ -33,7 +33,6 @@ summary: >-
 rivals:
 - THEORY-070
 ---
-<!-- inactive-ok-file: THEORY-070 — Proposed, and named here as the rival account of the same delay; that it is unsettled is the point -->
 
 # THEORY-072: Training and test loss disagree as functions of weight norm, and shrinking the norm through the gap is what takes so long
 

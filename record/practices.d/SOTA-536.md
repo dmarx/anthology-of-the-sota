@@ -41,7 +41,6 @@ summary: >-
   lower training loss than ReLU at every depth from 4 to 1,024 blocks.
   Training loss only, one task, block depth 1.
 ---
-<!-- inactive-ok-file: SOTA-275 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-536: In a residual network with one layer per block, use an even nonlinearity such as the absolute value rather than ReLU
 

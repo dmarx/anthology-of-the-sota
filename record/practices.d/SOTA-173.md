@@ -46,7 +46,6 @@ summary: >-
 ---
 
 # SOTA-173: Augment the objective to make multi-epoch pretraining productive on a fixed corpus
-<!-- inactive-ok-file: SOTA-255 — Proposed, and filed in this same contribution as the cheaper remedy this section names -->
 
 ## Source
 
@@ -80,8 +79,6 @@ it are the two recorded below.
 ## The reframing is worth more than the recipe
 
 The record now holds three positions on repetition and this is the third.
-<!-- inactive-ok-block: SOTA-124 — Proposed, and named as one of the three
-     positions this reframes -->
 [SOTA-124](SOTA-124.md) says heavy repetition is safe when epoch size exceeds the
 memorization window; [SOTA-171](SOTA-171.md) says four epochs and then diminishing
 returns; this says repetition overfits severely **and the overfitting is a

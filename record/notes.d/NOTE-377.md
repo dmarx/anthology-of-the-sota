@@ -11,7 +11,6 @@ summary: >-
   In a randomized experiment with 680 US participants, generative-AI writing aids raised engagement and output on a simulated social platform but lowered perceived quality and authenticity, with negative spill-over into threads, and no single tool improved both producer and consumer experience.
 ---
 
-<!-- inactive-ok-file: LIT-716 — Deferred: this is the seeded skim of the paper, filed with it on 2026-09-25 -->
 
 # NOTE-377: Generative AI on social media: an experiment
 

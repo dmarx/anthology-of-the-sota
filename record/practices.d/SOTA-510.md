@@ -43,7 +43,6 @@ summary: >-
   thrown away with the output embedding. Single pre-training runs, and in
   English three extra layers dropped after pre-training did better.
 ---
-<!-- inactive-ok-file: SOTA-509 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-510: In an encoder pre-trained for transfer, make the untied output embedding wider than the hidden size; it is discarded before fine-tuning
 

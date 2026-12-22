@@ -48,7 +48,6 @@ summary: >-
   rollout, at about 740K generated tokens per problem. No baseline at
   matched tokens, majority voting included, and one run.
 ---
-<!-- inactive-ok-file: LIT-908, LIT-916 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-487: For test-time compute, aggregate candidate solutions over rounds while carrying forward only a fixed-length tail of each, and train the model on aggregation prompts
 

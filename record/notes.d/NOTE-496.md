@@ -17,7 +17,6 @@ summary: >-
   than autoregressive drafting and is still 1.4× faster. Single runs
   throughout. Read in full at arXiv v2, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-157, SOTA-229 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-496: DFlash: Block Diffusion for Flash Speculative Decoding
 

@@ -15,7 +15,6 @@ summary: >-
   distorts FID. Read §1–5; the appendix was not read.
 ---
 
-<!-- inactive-ok-file: SOTA-338 — Proposed and contested, filed in this same contribution from this paper -->
 
 # NOTE-303: Projected GAN
 

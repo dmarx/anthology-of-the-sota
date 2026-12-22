@@ -47,7 +47,6 @@ summary: >-
   control residual-norm growth with depth. No number, size or comparison
   table is given. Deferred until one is.
 ---
-<!-- inactive-ok-file: LIT-904, SOTA-282 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-535: Put a learned per-channel scale and shift on the residual stream and on each branch output, as a cheaper alternative to gating attention
 

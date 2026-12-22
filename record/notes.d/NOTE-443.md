@@ -17,7 +17,6 @@ summary: >-
   45.2). Engram ships at 196B, with no table-versus-expert comparison.
 ---
 
-<!-- inactive-ok-file: SOTA-141, SOTA-148, SOTA-136, SOTA-169, SOTA-326, SOTA-471, SOTA-473, SOTA-479, SOTA-474, THEORY-136 — Proposed; named in Recommendations and Bearing on the record as documents this reading bears on, does not bear on, or files -->
 
 # NOTE-443: DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression
 

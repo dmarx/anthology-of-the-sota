@@ -18,7 +18,6 @@ summary: >-
   4B tokens, transfers only at the end of training. Read in full at arXiv
   v5, appendices included.
 ---
-<!-- inactive-ok-file: SOTA-144, SOTA-275, SOTA-276, THEORY-024 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-506: Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks
 

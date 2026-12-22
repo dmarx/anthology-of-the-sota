@@ -24,7 +24,6 @@ corrected_by:
 - THEORY-080
 ---
 
-<!-- inactive-ok-file: THEORY-080 — Proposed, filed in this same contribution as the account that replaces this one -->
 
 # THEORY-079: What makes a diffusion model generative is iterated restoration of any degradation, not Gaussian noise
 

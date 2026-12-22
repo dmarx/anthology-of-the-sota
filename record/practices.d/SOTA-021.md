@@ -33,7 +33,7 @@ Two problems, and either alone would be enough.
 
 **It is not actionable.** "Monitor loss landscape smoothness during training"
 names no signal you could plot, no threshold, and no response — the same gap
-<!-- inactive-ok: SOTA-073, SOTA-074 — Rejected for the same reason as this one, and named as the precedent -->
+<!-- pattern-ok: retired-citations SOTA-073, SOTA-074 — Rejected for the same reason as this one, and named as the precedent -->
 that retired [SOTA-073](SOTA-073.md) and [SOTA-074](SOTA-074.md). Landscape smoothness is not a quantity
 training loops compute; the nearest practical proxy is the Hessian
 eigenvalue ratio in [SOTA-011](SOTA-011.md), which is expensive and periodic rather than

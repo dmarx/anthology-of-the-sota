@@ -45,12 +45,6 @@ explained_by:
 - THEORY-012
 ---
 
-<!-- inactive-ok-file: THEORY-012 — Proposed, and cited here AS the
-     Proposed account that reconciles this practice with SOTA-218. The
-     instruction stands on LIT-265's measurements without it. -->
-<!-- inactive-ok-file: SOTA-215 — Proposed, and named as the neighbouring
-     answer for a different constraint (communication cost, not batch size),
-     which is a pointer rather than support. -->
 
 # SOTA-221: To train past the batch size where your optimizer stalls, change the optimizer's conditioning rather than the scaling rule
 

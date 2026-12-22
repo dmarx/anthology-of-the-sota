@@ -120,21 +120,21 @@ optimised-GEMM comparison as its target rather than its baseline.
 
 **One of three practices confirmed; two retired.**
 
-<!-- inactive-ok-block: SOTA-107, SOTA-108 — Rejected in this same change; the table is the record of why -->
+<!-- pattern-ok-block: retired-citations SOTA-107, SOTA-108 — Rejected in this same change; the table is the record of why -->
 | practice | disposition |
 |---|---|
 | [SOTA-106](../practices.d/SOTA-106.md) prefer FA-2 to FA-1 | confirmed — R1, and its body's three changes match the paper exactly |
 | [SOTA-107](../practices.d/SOTA-107.md) keep sequence lengths a multiple of 128 | `Rejected` |
 | [SOTA-108](../practices.d/SOTA-108.md) pad attention masks to block boundaries | `Rejected` |
 
-<!-- inactive-ok-block: SOTA-107 — Rejected in this same change; the paragraph is the record of why -->
+<!-- pattern-ok-block: retired-citations SOTA-107 — Rejected in this same change; the paragraph is the record of why -->
 **`SOTA-107`'s 128 is traced, and it belongs to a different quantity.** The
 string `128` occurs fifteen times in the paper. Every one of them is a **head
 dimension** (64 or 128) or a **block size** (`{64,128} × {64,128}`). Not one
 is a sequence length, and `multiple of` and `divisible` appear **zero times**.
 The constant is real and the practice attaches it to the wrong axis.
 
-<!-- inactive-ok-block: SOTA-108 — Rejected in this same change; the paragraph is the record of why -->
+<!-- pattern-ok-block: retired-citations SOTA-108 — Rejected in this same change; the paragraph is the record of why -->
 **`SOTA-108` is not in the paper at all.** `padding`, `padded`, `pad`,
 `block boundar` and `divisible` are **zero** each.
 

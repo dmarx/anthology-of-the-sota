@@ -45,7 +45,6 @@ summary: >-
   against other relaxations at matched speed, and the paper's own main
   figures use a different rule.
 ---
-<!-- inactive-ok-file: SOTA-498, SOTA-577 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-530: If you relax speculative acceptance, interpolate the target toward the draft, (1−λ)p + λq: among relaxations fixed before the draft token is seen, it accepts most under a total-variation budget
 

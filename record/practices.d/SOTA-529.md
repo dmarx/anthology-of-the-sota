@@ -37,7 +37,6 @@ summary: >-
   varies δ, so the instruction is the analysis and an assertion, held
   until somebody measures it.
 ---
-<!-- inactive-ok-file: SOTA-485, SOTA-604 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-529: In diagonal AdaGrad's mirror-descent form, add δ outside the root of the accumulator and keep it small or zero
 

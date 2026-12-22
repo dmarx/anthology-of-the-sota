@@ -79,7 +79,6 @@ and a barrier remains on ImageNet ResNet50 after a 67% reduction (§5.1).
 
 ## What rests on it
 
-<!-- inactive-ok: SOTA-217 — Proposed, and the practice this account exists to explain -->
 [SOTA-217](../practices.d/SOTA-217.md), directly: align before averaging. The wider consequence is
 about the decentralized literature in this record. FedAvg, local SGD, DiLoCo
 and every gossip scheme here average weights or deltas across workers, and all

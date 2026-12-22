@@ -41,7 +41,6 @@ summary: >-
 extended_by:
 - SOTA-579
 ---
-<!-- inactive-ok-file: SOTA-579 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-477: For latency-insensitive batch generation with a model larger than the GPU, offload the KV cache as well as the weights and reuse each loaded layer across a block of batches
 

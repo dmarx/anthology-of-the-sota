@@ -10,7 +10,6 @@ date: '2026-12-10'
 summary: >-
   Barely skimmed: the abstract and the parameter-selection guidelines only. Min-p keeps tokens with probability at least p_base times the top token's; the authors recommend p_base between 0.05 and 0.1, and higher values only at very high temperature.
 ---
-<!-- inactive-ok-file: LIT-889, SOTA-549 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-471: Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs
 

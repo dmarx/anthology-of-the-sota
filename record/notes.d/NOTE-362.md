@@ -15,7 +15,6 @@ summary: >-
   its one comparison with another method is by eye.
 ---
 
-<!-- inactive-ok-file: SOTA-430 — Proposed; named as the practice this paper's argument sits against, not relied on as settled -->
 
 # NOTE-362: Integrated Gradients
 

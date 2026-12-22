@@ -22,9 +22,6 @@ summary: >-
   remainder bounds the deviation from the ideal path at `Δ/2` for all `T`.
 ---
 
-<!-- inactive-ok-file: SOTA-283 — Proposed, and the practice this account
-     explains; the document's point is that a sound explanation does not promote
-     the practice, so its unsettled status is the thing being said -->
 
 # THEORY-042: An update smaller than the lattice spacing is not merely rounded away — it is cancelled exactly, and carrying the remainder makes the discrete path shadow the continuous one within half a grid cell
 

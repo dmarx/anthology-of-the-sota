@@ -41,7 +41,6 @@ explained_by:
 - THEORY-078
 ---
 
-<!-- inactive-ok-file: THEORY-078 — Proposed, filed in this same contribution as the account of this practice's initialization -->
 
 # SOTA-332: When an implicit representation will be supervised through its derivatives, use sine activations with the SIREN initialization rather than a ReLU network
 

@@ -52,7 +52,6 @@ summary: >-
   2.286 against 2.297 for GQA and MHA and 2.321 for MLA. Plain latent
   attention without the head-sharing beat only MLA. One run per arm.
 ---
-<!-- inactive-ok-file: SOTA-462 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-581: Run attention inside a compressed latent: down-project queries, keys and values, convolve queries and keys along the sequence, and share key-value heads within the latent
 

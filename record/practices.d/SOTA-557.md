@@ -48,7 +48,6 @@ summary: >-
   backbone each residual branch gets its own gate, and removing that cost
   slightly more.
 ---
-<!-- inactive-ok-file: SOTA-326, SOTA-512 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-557: Gate an n-gram memory read with the hidden state it is added to
 

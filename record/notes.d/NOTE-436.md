@@ -21,9 +21,6 @@ summary: >-
   appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-462 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- inactive-ok-file: SOTA-473 — Proposed, named as a practice this document bears on or sits beside -->
-<!-- inactive-ok-file: THEORY-129 — Proposed, named as a practice this document bears on or sits beside -->
 # NOTE-436: You Only Cache Once: Decoder-Decoder Architectures for Language Models
 
 Read in full from the arXiv v2 PDF (9 May 2024) as extracted text: five

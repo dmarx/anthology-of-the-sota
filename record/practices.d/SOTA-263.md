@@ -66,7 +66,6 @@ summary: >-
   resolution takes ImageNet 256 FID from 7.65 to 3.76 in pixel space. The
   direction is measured. The magnitude is tuned in every source.
 ---
-<!-- inactive-ok-file: SOTA-346 — Proposed; cited for a latent-space datum on the shift's magnitude, not as settled -->
 
 
 # SOTA-263: Shift the timestep schedule when the resolution changes, because more pixels need more noise

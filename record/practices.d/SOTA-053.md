@@ -40,7 +40,6 @@ its analysis in plain residual stacks; the gated case is a caveat rather than
 a result, and this practice inherits the caveat without the answer.
 
 That matters more now than it did, because the gated architectures in this
-<!-- inactive-ok-block: SOTA-177, SOTA-178 — Proposed, cited as the gated architectures this caveat now applies to -->
 record — the delta-rule recurrences of [SOTA-177](SOTA-177.md) and [SOTA-178](SOTA-178.md), the gated linear
 attention families — are exactly the case. The practice flags a real
 interaction and leaves the reader to resolve it.

@@ -76,8 +76,6 @@ two without noticing.
 
 ## Filed late, and the reason is worth keeping
 
-<!-- inactive-ok-block: SOTA-124 — Proposed, and this practice is the other
-     end of the axis it argues about -->
 This was in every pipeline the record describes before it was in the record.
 A step nobody argues about produces no debate to notice, which is a different
 way of going unrecorded from a technique that is too new to endorse — and the

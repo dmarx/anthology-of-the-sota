@@ -13,13 +13,7 @@ summary: >-
   point of the unit: the record carries that term for two distinct phenomena,
   and the conflation is the field's rather than ours.
 ---
-<!-- inactive-ok-file: SOTA-010 — Superseded, and named only to say where its
-     claim went: into THEORY-011, which is the account this paper supplies a
-     second and different reason alongside. Nothing here reads it as advice. -->
 
-<!-- inactive-ok-file: THEORY-064 — Proposed, named in an open question that
-     asks whether its account and this one pull against each other. The
-     question requires both to be unsettled. -->
 
 # NOTE-274: The trunk under a term the record was using for two different things
 

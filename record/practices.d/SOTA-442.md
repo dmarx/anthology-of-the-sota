@@ -60,7 +60,6 @@ explained_by:
 - THEORY-122
 ---
 
-<!-- inactive-ok-file: SOTA-302 — Proposed; named as the opposite case, a distilled generator where this anchor is intractable, not cited as settled advice -->
 
 # SOTA-442: To RL-tune a flow-matching generator, roll it out as a same-marginal SDE built from its own velocity, and anchor each step with the closed-form KL to the reference
 

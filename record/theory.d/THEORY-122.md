@@ -44,8 +44,6 @@ summary: >-
   ten-step discretization used for rollouts.
 ---
 
-<!-- inactive-ok-file: SOTA-442 — Proposed, and declared in `explains:`; the practice this account underwrites. Explaining a practice not yet in force is the normal case. -->
-<!-- inactive-ok-file: SOTA-302, THEORY-054 — Proposed; named to say how this account bears on the distilled-generator case, not cited as support -->
 
 # THEORY-122: A diffusion or flow sampler can be trained by a likelihood-ratio policy gradient only when each step is stochastic with a tractable density, and a same-marginal SDE built from the trained velocity supplies that without changing the marginals
 

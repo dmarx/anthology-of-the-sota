@@ -112,7 +112,6 @@ The third point on the allocation arc the record now carries end to end:
 sub-linear conclusion is derived; this is where the correction is confirmed by
 a different group.
 
-<!-- inactive-ok-block: SOTA-160 — Proposed, named as the practice this claim bears on rather than relied on -->
 C2 speaks directly to `SOTA-160` (treat the pretraining token budget and the
 post-training quantization plan as one decision) — same shape of argument,
 different lever, and neither cites the other.
@@ -143,7 +142,6 @@ or the independent confirmation that settled it (here). A reader asking "how
 confident should I be in 1:1?" now has all three documents and can see that the
 answer changed once and then held under replication at greater scale.
 
-<!-- inactive-ok-block: SOTA-160 — Proposed, named as the practice this claim bears on rather than relied on -->
 R2 is the loose end worth naming: it is a live claim about where to spend
 effort, it bears on `SOTA-160`, and neither the report nor the record shows the
 comparison behind it.

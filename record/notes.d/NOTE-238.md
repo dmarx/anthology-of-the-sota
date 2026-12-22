@@ -15,7 +15,7 @@ summary: >-
   next-token loss alone already scores 71%.
 ---
 
-<!-- inactive-ok-file: SOTA-101 — cited to mark a boundary rather than to
+<!-- pattern-ok-file: retired-citations SOTA-101 — cited to mark a boundary rather than to
      lean on it: perplexity filtering ranks documents by typicality, which is
      a different job for the same number, and this paper's claim is bounded
      away from it. A citation that says "this does not disturb that" does not

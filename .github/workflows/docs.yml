@@ -96,9 +96,9 @@ jobs:
         with:
           python-version: "3.12"
       - id: generate
-        uses: dmarx/luria/actions/generate@2.0.0
+        uses: dmarx/luria/actions/generate@2.3.0
         with:
-          pip-spec: luria==2.0.0
+          pip-spec: luria==2.3.0
           # Assign real numbers to merge-allocated temporary codes
           # (LU-ADR-049) — only where merges serialize, which is this job.
           # Concretizing on a branch is the premature number claim the
@@ -126,9 +126,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/lint@2.0.0
+      - uses: dmarx/luria/actions/lint@2.3.0
         with:
-          pip-spec: luria==2.0.0
+          # The identifier check is the `luria-sources` extension since luria
+          # 2.1.0 (LU-ADR-164), and luria.yaml names it, so the lint fails
+          # without it. It is not on PyPI; this installs it from the same tag.
+          pip-spec: "luria==2.3.0 git+https://github.com/dmarx/luria@2.3.0#subdirectory=extensions/luria-sources"
 
   # The pull-request shape: repair the sources, push the repair onto the
   # branch, and lint the sources in the same job. No view is written, so two
@@ -151,13 +154,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/generate@2.0.0
+      - uses: dmarx/luria/actions/generate@2.3.0
         with:
-          pip-spec: luria==2.0.0
+          pip-spec: luria==2.3.0
           views: "false"
-      - uses: dmarx/luria/actions/lint@2.0.0
+      - uses: dmarx/luria/actions/lint@2.3.0
         with:
-          pip-spec: ""
+          # luria came with the generate step; the extension did not, because
+          # that step does not resolve on a pull request (see docs-lint).
+          pip-spec: "git+https://github.com/dmarx/luria@2.3.0#subdirectory=extensions/luria-sources"
 
   collect:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
@@ -169,7 +174,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install luria==2.0.0
+      - run: pip install luria==2.3.0
       - run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

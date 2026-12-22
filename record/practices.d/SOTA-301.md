@@ -40,10 +40,6 @@ summary: >-
   between a plan that looks good and one that survives execution.
 ---
 
-<!-- inactive-ok-file: THEORY-053 — Proposed, filed in this same
-     contribution, and the sentence citing it says so and says the practice
-     does not rest on it: the empirical failure of the other ordering is
-     direct, the proofs are the account of why -->
 
 # SOTA-301: Apply the objective gradient before the denoiser, not after it, when guiding diffusion toward a task objective
 

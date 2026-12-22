@@ -41,12 +41,9 @@ summary: >-
   Li et al. (2017), [LIT-014](../literature.d/LIT-014.md) — [ARXIV-1712.09913](https://arxiv.org/abs/1712.09913).
 ---
 
-<!-- inactive-ok-file: SOTA-010 — Superseded; the sibling link is kept
-     deliberately and the frontmatter says why (ADR-034). -->
 
 # SOTA-012: sharpness in the loss landscape correlates with test error
 
-<!-- inactive-ok-file: SOTA-325 — Proposed, filed in this same contribution as the alternative measurement, filed today; new, not retired. -->
 
 ## Source
 

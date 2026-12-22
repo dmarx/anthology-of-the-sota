@@ -42,7 +42,6 @@ summary: >-
   degradation", with no number.
 ---
 
-<!-- inactive-ok-file: SOTA-473 — Proposed, the layer-sharing half of the same KV budget, filed from the same paper -->
 
 # SOTA-479: Store the attention KV cache in FP4, learned with quantization-aware training, and keep the small local-window cache at higher precision
 

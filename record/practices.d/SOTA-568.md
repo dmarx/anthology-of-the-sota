@@ -45,7 +45,6 @@ summary: >-
   the record does this and none tests it, so it is filed as probably right
   and not yet shown.
 ---
-<!-- inactive-ok-file: SOTA-229, SOTA-523, SOTA-551 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 
 # SOTA-568: Give a trained drafter the target's frozen embedding and output head, and train only its own layers
 

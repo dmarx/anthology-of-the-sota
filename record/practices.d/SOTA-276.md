@@ -34,7 +34,6 @@ explained_by:
 - THEORY-037
 ---
 
-<!-- inactive-ok-file: SOTA-275 — Proposed, and filed in this same contribution as what fixes the multiplier this practice says to add -->
 # SOTA-276: For a normalized or preconditioned optimizer, width-depth muP is width muP plus a hidden residual multiplier of order 1/L
 
 ## Source

@@ -91,7 +91,6 @@ phase.
 
 **Related.**
 
-<!-- inactive-ok: LIT-364 — Deferred; the reading filed under that id was not of that paper -->
 - Refinetti et al. 2021 ([LIT-364](../literature.d/LIT-364.md)) — Refinetti et al. apply similar ODE
   methods to the classification setting and derive the interpolation
   threshold precisely.

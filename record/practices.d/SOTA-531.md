@@ -71,7 +71,6 @@ extended_by:
 - SOTA-592
 ---
 
-<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-469, SOTA-494, SOTA-533, SOTA-538, SOTA-592, SOTA-596 — Proposed; named as the practices this one is distinguished from, with what the evidence does and does not show about each -->
 
 # SOTA-531: When you change a model's tokenizer and will keep training it, initialize each new token's embedding from the old model's embeddings, not at random
 

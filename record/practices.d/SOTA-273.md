@@ -38,8 +38,6 @@ summary: >-
 ---
 
 # SOTA-273: Choose a pretraining context whose association with the input is neither too strong nor too weak, and mix contexts to get there
-<!-- inactive-ok-file: SOTA-256 — Proposed, and named as the practice whose asymptote this one locates in the context -->
-<!-- inactive-ok-file: NOTE-207 — Skimmed, and cited precisely to record that this practice rests on a skim (ADR-025) -->
 
 ## Source
 

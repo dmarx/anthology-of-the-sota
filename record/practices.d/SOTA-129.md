@@ -30,7 +30,6 @@ source:
 - LIT-128
 introduced_by:
 - LIT-130
-# inactive-ok: SOTA-130 — a Proposed variation, named in the summary on purpose
 summary: >-
   Olmo Team (2025), [LIT-130](../literature.d/LIT-130.md) — the recipe behind every open reasoning model
   at 7B and above, released in Olmo 3 with every stage and checkpoint in
@@ -39,7 +38,6 @@ summary: >-
 compared_against:
 - SOTA-130
 ---
-<!-- inactive-ok-file: LIT-906, SOTA-547 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-129: Build a reasoning model in three stages: pretrain on general data, SFT on reasoning traces, then RL with verifiable rewards
 
@@ -75,7 +73,6 @@ separate set of hyperparameters, and the RL stage is the sensitive one.
 
 ## Successors and variations
 
-<!-- inactive-ok: SOTA-130 — a Proposed variation, named as such -->
 - **Drop the SFT stage** ([SOTA-130](SOTA-130.md)): RL with verifiable rewards directly on
   the base model, Olmo 3's RL-Zero track. Filed as *Proposed* because its
   source frames it as an experimental pathway.

@@ -101,10 +101,6 @@ components one at a time with FLOPs held to the dense architecture:
    and smaller than the step before it.
 3. **The layer norms.** Negligible *on top of* the other two.
 
-<!-- inactive-ok-block: THEORY-049 — Proposed, filed in this same
-     contribution, and the sentence citing it says so: the account is named as
-     an account and its unsettledness is stated in the same breath. What the
-     practice asserts is the ordering, which is measured; the theory is why -->
 
 Two reasons are offered for the ordering, and they are not the same reason.
 At a 4,096-token context the feed-forward is simply the larger share of the

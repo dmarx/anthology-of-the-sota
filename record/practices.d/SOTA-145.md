@@ -70,7 +70,6 @@ compared_against:
 extended_by:
 - SOTA-569
 ---
-<!-- inactive-ok-file: SOTA-569 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-145: Estimate the RL baseline from a group of samples for the same prompt instead of training a critic
 
@@ -134,8 +133,6 @@ without explanation.
 
 ## What this does not say
 
-<!-- inactive-ok-block: SOTA-146 — Proposed, and naming it as Proposed is
-     the whole point of the sentence -->
 
 It does not say run GRPO as published. That is
 [SOTA-146](SOTA-146.md), and it is `Proposed` for a reason: the
@@ -143,7 +140,6 @@ same three papers that kept the group baseline each found a different defect
 in the rest of the objective, and no two of them fixed the same one.
 
 It also does not say *when* to run RL. [SOTA-129](SOTA-129.md) is the
-<!-- inactive-ok: SOTA-130 — Proposed, named as the variation this is orthogonal to -->
 three-stage recipe and [SOTA-130](SOTA-130.md) the variation that skips the SFT
 stage; both name RLVR as a stage and neither names an algorithm. This is the
 algorithm, and it is orthogonal to that argument — the group baseline is what
@@ -165,7 +161,6 @@ Because a group is the unit the baseline needs, a prompt is dispatched
 whole, and [SOTA-569](SOTA-569.md) extends this practice with when to dispatch the
 next one: each time a group's worth of samples has completed.
 
-<!-- inactive-ok-block: SOTA-212 — Proposed, named as the rival compared directly against this practice -->
 The second rival ran its comparison against this practice directly. RandOpt
 ([SOTA-212](SOTA-212.md)) scores thousands of random weight perturbations in one parallel
 pass and majority-votes the best 50, and its paper matched it on training

@@ -40,7 +40,6 @@ summary: >-
   should learn its chunk boundaries across **two** stages. One learned stage
   only ties BPE and whitespace chunking. Expect about 2× slower training.
 ---
-<!-- inactive-ok-file: SOTA-468, SOTA-484, SOTA-559, SOTA-565 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-418: To drop the tokenizer without losing to BPE, use a two-stage hierarchy with learned chunk boundaries and SSM encoder and decoder layers, not an isotropic byte model
 

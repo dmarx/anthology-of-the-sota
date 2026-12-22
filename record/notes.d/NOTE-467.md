@@ -17,7 +17,6 @@ summary: >-
   as curves. Read in full at arXiv v2, appendices included.
 ---
 
-<!-- inactive-ok-file: SOTA-144, SOTA-168, SOTA-275, SOTA-276, THEORY-024 — Proposed; cited as related work, its status noted where it bears -->
 # NOTE-467: Shampoo: Preconditioned Stochastic Tensor Optimization
 
 Read in full from the arXiv v2 PDF (2 March 2018) as extracted text: six

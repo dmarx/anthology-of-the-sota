@@ -46,7 +46,6 @@ summary: >-
   One checkpoint, an imprecise detector, accuracy not reported, and the
   replay half not tested.
 ---
-<!-- inactive-ok-file: LIT-889, SOTA-519, SOTA-590 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-549: Sample RL rollouts with a min-p floor near 10⁻⁵ to stop rare-token gibberish, and compute the trainer's probabilities over the same kept tokens
 

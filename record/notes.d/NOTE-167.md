@@ -17,7 +17,6 @@ summary: >-
 
 # NOTE-167: The Surprising Effectiveness of Test-Time Training for Few-Shot Learning
 
-<!-- inactive-ok-file: SOTA-167 — Proposed, named for the same name-collision disambiguation -->
 
 Read from [LIT-379](../literature.d/LIT-379.md) — [ARXIV-2411.07279](https://arxiv.org/abs/2411.07279).
 

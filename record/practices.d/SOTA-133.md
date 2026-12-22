@@ -44,7 +44,6 @@ proposes Attention Residuals as the depth-wise dual of attention over time
 and reports its largest gains as GPQA-Diamond +7.5, Minerva Math +3.6 and
 HumanEval +3.1 at the 48B scale.
 
-<!-- inactive-ok: SOTA-136 — a Proposed practice, named as part of the residual chain -->
 The sibling variation is [SOTA-136](SOTA-136.md): where this keeps one stream and lets a
 layer attend over its predecessors, manifold-constrained hyper-connections
 widen the stream and constrain a fixed mixing. Both are Proposed and

@@ -28,9 +28,6 @@ summary: >-
   50% above a balanced baseline.
 ---
 
-<!-- inactive-ok-file: SOTA-290 — Proposed, and the practice this account
-     explains; naming it in the `explains` table is the relation, not a claim that
-     either is settled -->
 
 # THEORY-047: Personalizing a feed concentrates what it shows rather than broadening it, and a handful of moderate signals is enough to start
 

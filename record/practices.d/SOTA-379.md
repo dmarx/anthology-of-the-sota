@@ -91,4 +91,4 @@ before crediting a method, is what this practice files.
 
 - `hyperwords` (the authors' code)
 
-<!-- inactive-ok-file: SOTA-380 — Rejected, and named as the retired recommendation; this citation records its retirement -->
+<!-- pattern-ok-file: retired-citations SOTA-380 — Rejected, and named as the retired recommendation; this citation records its retirement -->

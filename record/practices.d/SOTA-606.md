@@ -47,7 +47,6 @@ summary: >-
   Untied, it gained 4.4, 3.0 and 1.4 on PTB. Single runs, the loss weight
   searched for these arms only, no label-smoothing control.
 ---
-<!-- inactive-ok-file: SOTA-469, THEORY-105 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-606: In a small word-level language model, add a soft-target term pulling the output toward the softmax of the target word's embedding similarities
 

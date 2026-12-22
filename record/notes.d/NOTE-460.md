@@ -15,7 +15,6 @@ summary: >-
   GSM8K 42.3 against 27.7 (§5, Table 1, one run per arm). The WSD schedule
   and the wind-tunnel experiments were not read.
 ---
-<!-- inactive-ok-file: SOTA-597 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-460: MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies
 

@@ -15,8 +15,6 @@ summary: >-
   concept directions sit at the bottom of the unembedding spectrum and static
   vocabulary contrasts sit at the top.
 ---
-<!-- inactive-ok-file: THEORY-034 — Proposed, named in a paragraph saying
-     the two answer different questions and the record has not joined them. -->
 
 # NOTE-270: Concepts live in the quiet directions, and the paper labels its own claims robust or partial
 

@@ -59,8 +59,6 @@ and it is why none of them is about *whether* to have one:
 
 - Where to normalise relative to the identity path — [SOTA-032](../practices.d/SOTA-032.md).
 - How weakly to initialise the branch that joins it — [SOTA-051](../practices.d/SOTA-051.md), [SOTA-060](../practices.d/SOTA-060.md).
-<!-- inactive-ok-block: SOTA-136, SOTA-169 — Proposed, and named as the open
-     question this account underwrites rather than settles -->
 - How many streams to run, and how to mix them — [SOTA-136](../practices.d/SOTA-136.md), [SOTA-169](../practices.d/SOTA-169.md), both
   `Proposed`, and both open questions of the form *how far does the smoothing
   argument stretch?*
@@ -90,8 +88,6 @@ and nothing here licenses the stronger reading that the residual loss surface
 is well-behaved in absolute terms.
 
 **It says nothing about how far the argument stretches.** If skip connections
-<!-- inactive-ok-block: SOTA-136, SOTA-169 — Proposed, and the open question
-     this account raises without answering -->
 help because they smooth, do two residual streams smooth more? [SOTA-136](../practices.d/SOTA-136.md) and
 [SOTA-169](../practices.d/SOTA-169.md) are that question, filed as practices and unresolved, and this
 account does not answer them — it is why the question is worth asking.

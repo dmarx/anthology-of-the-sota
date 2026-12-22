@@ -138,7 +138,6 @@ heterogeneous data, workers restarted from different checkpoints — and the
 literature in this record measures a penalty in those settings without naming
 this as a candidate cause.
 
-<!-- inactive-ok: THEORY-010 — Proposed, and this practice's own explanation -->
 The account of why is [THEORY-010](../theory.d/THEORY-010.md).
 
 ## What this does not settle
@@ -171,7 +170,6 @@ This practice is about networks that were **trained separately**. If the weight
 vectors you want to average share an optimization trajectory, there is no
 permutation to undo and no alignment to run.
 
-<!-- inactive-ok: SOTA-408 — Proposed or Active, and named as the cases this practice does not cover. What they do without alignment is the assertion, not their status. -->
 Three such cases are filed here. [SOTA-408](SOTA-408.md) averages points visited along one
 SGD trajectory. [SOTA-407](SOTA-407.md) interpolates a zero-shot model with the model
 obtained by fine-tuning *from* it. [SOTA-409](SOTA-409.md) averages the members of a
@@ -199,5 +197,4 @@ practice because it is also the sharpest argument *for* it:
 So the test before averaging is not "are these the same architecture" or "do
 these solve the same task", but **did one of these weight vectors come from the
 other**. If yes, average. If no, this practice applies and
-<!-- inactive-ok: THEORY-010 — Proposed, and cited for the same reason it is cited above: it is the record's account of why the separately-trained case is hard. -->
 [THEORY-010](../theory.d/THEORY-010.md) says why.

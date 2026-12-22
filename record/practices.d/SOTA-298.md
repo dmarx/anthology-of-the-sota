@@ -40,10 +40,6 @@ summary: >-
   predicted it weakly or negatively.
 ---
 
-<!-- inactive-ok-file: THEORY-051 — Proposed, filed in this same
-     contribution, and the sentence citing it says so and says the practice
-     does not depend on it: all three candidate mechanisms imply the same
-     recommendation -->
 
 # SOTA-298: Measure a writing assistant by the outcome it was deployed to improve, not by the text features that used to predict it
 

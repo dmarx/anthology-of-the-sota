@@ -15,8 +15,8 @@ summary: >-
 ---
 
 # NOTE-195: How Does Critical Batch Size Scale in Pre-training?
-<!-- inactive-ok-file: SOTA-097 — Superseded in this same change, and this reading is half the evidence -->
-<!-- inactive-ok-file: SOTA-062 — Superseded in this same change, and this reading is the experiment that retires it -->
+<!-- pattern-ok-file: retired-citations SOTA-097 — Superseded in this same change, and this reading is half the evidence -->
+<!-- pattern-ok-file: retired-citations SOTA-062 — Superseded in this same change, and this reading is the experiment that retires it -->
 
 ## Contribution
 

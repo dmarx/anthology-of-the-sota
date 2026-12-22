@@ -61,7 +61,6 @@ summary: >-
   93.3% and raising maximum generation throughput 5.76× against the same
   team's dense 67B. Every DeepSeek model since is built on it.
 ---
-<!-- inactive-ok-file: SOTA-581 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-147: Compress the KV cache into one shared latent vector instead of sharing key and value heads
 

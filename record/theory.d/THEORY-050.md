@@ -32,9 +32,6 @@ summary: >-
   call a conjecture.
 ---
 
-<!-- inactive-ok-file: SOTA-297 — Proposed, filed in this same
-     contribution; this theory declares `explains:` on it, so the citation is
-     the relation itself and cannot wait on the practice being settled -->
 
 # THEORY-050: Parameters carry memorization and parallel computation carries reasoning
 

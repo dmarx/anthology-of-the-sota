@@ -46,7 +46,6 @@ extended_by:
 - SOTA-525
 - SOTA-585
 ---
-<!-- inactive-ok-file: LIT-938, SOTA-525, SOTA-577, SOTA-585 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-499: At batch 1, draft a tree of candidates and verify it in one tree-attention pass rather than a single chain
 

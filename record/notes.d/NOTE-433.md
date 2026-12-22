@@ -23,8 +23,6 @@ summary: >-
   rests on a synthetic grammar. Read in full at arXiv v2, appendix included.
 ---
 
-<!-- inactive-ok-file: SOTA-293, SOTA-552, SOTA-586 — Proposed; cited as related work, its status noted where it bears -->
-<!-- inactive-ok-file: SOTA-326, SOTA-471, THEORY-136 — Proposed. The n-gram memory practices and the theory this reading is set against; nothing here depends on their being adopted -->
 
 # NOTE-433: Over-Tokenized Transformer: Vocabulary is Generally Worth Scaling
 

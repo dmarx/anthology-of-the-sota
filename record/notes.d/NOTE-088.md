@@ -130,8 +130,6 @@ taken from a group of sampled outputs. Lineage is on the LIT.
 
 Filed as [LIT-241](../literature.d/LIT-241.md), `extended_by:` [LIT-127](../literature.d/LIT-127.md).
 
-<!-- inactive-ok-block: SOTA-146 — Proposed, and named as the practice that
-     corrects an objective descended from this paper -->
 **Three practices in this record are about modifications of this algorithm and
 none of them could cite it.** [SOTA-145](../practices.d/SOTA-145.md) recommends taking the RL baseline from
 a group of samples "instead of training a critic" — the critic is the `L_VF`

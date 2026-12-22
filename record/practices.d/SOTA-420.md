@@ -36,7 +36,6 @@ summary: >-
 explained_by:
 - THEORY-105
 ---
-<!-- inactive-ok-file: SOTA-558 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-420: When distilling a classifier, match the teacher's temperature-softened outputs at the same temperature and keep a down-weighted hard-label term
 

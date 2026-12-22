@@ -60,7 +60,6 @@ summary: >-
   and check each node is needed (minimality). One model, one task, no seeds,
   and the gaps the search found are uninterpreted.
 ---
-<!-- inactive-ok-file: SOTA-489, SOTA-545, SOTA-560, SOTA-603 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-548: Validate a circuit by faithfulness, by completeness searched adversarially over knockouts, and by minimality — not by showing that ablating it hurts
 

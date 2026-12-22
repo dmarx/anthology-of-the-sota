@@ -15,7 +15,6 @@ summary: >-
   hypernetwork embeddings before any merging. One seed, figure-read decoder
   numbers, FLOP-counted speed. Read in full at arXiv v3, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-247, SOTA-294, SOTA-468, SOTA-470 — Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-474: Retrofitting Large Language Models with Dynamic Tokenization
 

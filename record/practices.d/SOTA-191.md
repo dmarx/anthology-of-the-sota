@@ -88,7 +88,7 @@ The evidence here is 2019-era sequence models and machine translation, not
 decoder-only language models at scale, and no adopter in the record has
 tested the removal. That is enough to file it and not enough to recommend it.
 
-<!-- inactive-ok-block: SOTA-027 — Rejected in the same change; this paragraph is about the three practices that cited this paper -->
+<!-- pattern-ok-block: retired-citations SOTA-027 — Rejected in the same change; this paragraph is about the three practices that cited this paper -->
 It is filed rather than dropped for a specific reason. Three practices —
 [SOTA-025](SOTA-025.md), [SOTA-026](SOTA-026.md) and [SOTA-027](SOTA-027.md) — cited this paper for a decade of the
 record's life while recommending how to *set* the two parameters it argues

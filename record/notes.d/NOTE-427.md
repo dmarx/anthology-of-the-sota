@@ -18,8 +18,6 @@ summary: >-
   on documents than the encoder models. Read in full at arXiv v2.
 ---
 
-<!-- inactive-ok-file: SOTA-478 — Proposed, named as a practice this paper bears on -->
-<!-- inactive-ok-file: SOTA-179, SOTA-473, SOTA-479, SOTA-326, SOTA-328, SOTA-229, SOTA-234, SOTA-293, SOTA-399, SOTA-160 — Proposed; named as practices this report bears on or does not move, not as support -->
 
 # NOTE-427: Gemma 4 Technical Report
 

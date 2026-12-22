@@ -46,7 +46,6 @@ rewards, and the record should say so rather than leave a reader to assume
 this is current adaptation advice. The modern pipeline's stages are different
 in kind: the question is no longer "more pretraining before fine-tuning" but
 what mixture of supervised and reinforcement stages follows pretraining
-<!-- inactive-ok: SOTA-130 — Proposed; cited as the line the modern question runs along, not as advice -->
 ([SOTA-130](SOTA-130.md)'s line).
 
 What survives, and is still worth knowing, is the underlying claim: **the

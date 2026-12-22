@@ -45,7 +45,6 @@ summary: >-
 explained_by:
 - THEORY-019
 ---
-<!-- inactive-ok-file: SOTA-535 — Deferred; cited as related work, its status noted where it bears -->
 
 # SOTA-134: Gate each attention head's output with a sigmoid after the scaled dot-product
 

@@ -56,7 +56,7 @@ explained_by:
 - THEORY-011
 ---
 
-<!-- inactive-ok-file: ADR-029 — Proposed. Every mention here names it as the decision that added `introduced_by:`, which is the field this document uses; the citation is to the reasoning, not a claim the decision is settled -->
+<!-- pattern-ok-file: retired-citations ADR-029 — Proposed. Every mention here names it as the decision that added `introduced_by:`, which is the field this document uses; the citation is to the reasoning, not a claim the decision is settled -->
 
 # SOTA-060: Initialize weights from N(0, 0.02) and scale the residual-output projections by 1/sqrt(2N)
 

@@ -34,7 +34,6 @@ summary: >-
 
 # SOTA-323: Test a claim about what pretraining produces on a model trained with the pretraining objective, not one trained on the task family you are testing
 
-<!-- inactive-ok-file: SOTA-324 — Proposed, the sibling practice filed in this same contribution and named as its counterpart; it is new, not retired. -->
 
 ## Source
 

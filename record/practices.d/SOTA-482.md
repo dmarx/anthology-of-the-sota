@@ -49,7 +49,6 @@ summary: >-
   baseline (0.331 untied, 0.381 all tied). Small models, short training,
   and tying did cost on sequence tasks that need direction.
 ---
-<!-- inactive-ok-file: SOTA-478, SOTA-582 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-482: To save attention parameters in a small vision transformer for image classification, tie the query, key and value projections; no tying cost measurable accuracy there
 

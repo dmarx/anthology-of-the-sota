@@ -45,11 +45,6 @@ explained_by:
 - THEORY-058
 ---
 
-<!-- inactive-ok-file: THEORY-058 — Proposed, filed in this same
-     contribution and carrying the object-level question this practice
-     deliberately does not settle. The practice declares `explained_by:` on
-     it, so the citation is the relation itself, and the sentence citing it
-     says in as many words that it is unsettled. -->
 
 # SOTA-312: State the noise or binning assumption behind any mutual information you report for a deterministic network, and show the conclusion survives changing it
 

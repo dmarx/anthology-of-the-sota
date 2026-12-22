@@ -18,7 +18,6 @@ summary: >-
   configuration, 128 to 300 problems per task. Read in full at arXiv v3,
   appendix included.
 ---
-<!-- inactive-ok-file: SOTA-284, SOTA-353, SOTA-411, SOTA-459 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # NOTE-478: Large Language Monkeys: Scaling Inference Compute with Repeated Sampling
 

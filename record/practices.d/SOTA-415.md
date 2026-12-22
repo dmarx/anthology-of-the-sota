@@ -59,10 +59,7 @@ summary: >-
   fork the anneal is ahead on MMLU at the end.
 ---
 
-<!-- inactive-ok-file: SOTA-156 — Proposed; named as the rival practice for dropping the
-     decay, which this one explicitly does not recommend -->
 
-<!-- inactive-ok-file: SOTA-428, SOTA-432, LIT-720 — SOTA-428 is Proposed and named as the alternative to a heuristic this practice carries, not as settled support. SOTA-432 and LIT-720 appear only in a v3 history note recording that v2's references pointed at a duplicate filing that was retired the same day; naming a retired code is the point of that note. -->
 
 # SOTA-415: During a warmup-stable-decay run, estimate the annealed score from a uniform average of recent stable-phase checkpoints instead of launching a decay branch
 

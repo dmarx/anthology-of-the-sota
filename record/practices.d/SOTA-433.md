@@ -52,7 +52,6 @@ summary: >-
   entirely.
 ---
 
-<!-- inactive-ok-file: SOTA-397, SOTA-428, THEORY-112 — SOTA-428 is cited as a precondition measured in the source (equal EMA lengths cost FID 1.34 to 1.53), SOTA-397 as a neighbouring problem this practice is not solving, and THEORY-112 as this practice's own account. All Proposed; none relied on as settled. -->
 
 # SOTA-433: Guide a diffusion model with a smaller, less-trained copy of itself rather than an unconditional model, and make sure the two models are degraded in the same way
 

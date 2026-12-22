@@ -75,7 +75,6 @@ Reading it beside [LIT-186](../literature.d/LIT-186.md) is what makes the practi
 than noting. Scaling Laws for Precision reports post-training quantization
 damage **increasing with training tokens**, far enough that additional
 pretraining data becomes harmful for a model destined to be quantized.
-<!-- inactive-ok: SOTA-160 — Proposed, and named as the practice this paper offers a second resolution to; the tension is the content -->
 [SOTA-160](../practices.d/SOTA-160.md) already encodes that as "treat the token budget and the
 quantization plan as one decision". This paper is the other resolution of the
 same tension: if the format is decided in advance, there is no compression

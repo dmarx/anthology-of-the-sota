@@ -28,7 +28,6 @@ Evci, Ioannou, Keskin and Dauphin (2020), [LIT-039](../literature.d/LIT-039.md).
 
 ## What was actually shown
 
-<!-- inactive-ok: THEORY-002 — Proposed, and this document is part of why: cited as the claim being qualified, not as a settled one. -->
 The question is the one [THEORY-002](THEORY-002.md) leaves open: why does a sparse
 structure trained from a random initialization do worse than the same
 structure obtained by pruning a dense network? The answer offered is gradient
@@ -46,7 +45,6 @@ that this sparse structure was a good one.
 
 ## What it corrects
 
-<!-- inactive-ok: THEORY-002 — Proposed; the sentence says exactly which part of it survives, which is what citing an unsettled claim owes. -->
 Not the existence result. The measurement in [THEORY-002](THEORY-002.md) stands, and
 nothing here says the ticket fails to match the dense network.
 

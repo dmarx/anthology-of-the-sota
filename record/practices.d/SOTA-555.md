@@ -47,7 +47,6 @@ summary: >-
   that no longer grows with context. Applied identically in post-training.
   No quality or speed number is given.
 ---
-<!-- inactive-ok-file: SOTA-463, SOTA-473 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-555: In a learned-indexer sparse attention, let the first indexer pick candidate blocks by their best token score and have later layers' indexers search only those blocks, with the same restriction in training
 

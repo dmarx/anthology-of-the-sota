@@ -44,7 +44,6 @@ summary: >-
 explained_by:
 - THEORY-021
 ---
-<!-- inactive-ok-file: SOTA-533 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-247: Add a multi-token word to a frozen model's vocabulary from the model's own detokenized representation of it
 

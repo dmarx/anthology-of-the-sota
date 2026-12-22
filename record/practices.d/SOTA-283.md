@@ -33,8 +33,6 @@ explained_by:
 - THEORY-042
 ---
 
-<!-- inactive-ok-file: THEORY-006 — Proposed, and named in 'What is not claimed
-     here' to say this practice is not evidence for it -->
 
 # SOTA-283: To fine-tune a model that is already quantized, bank the part of each update that is smaller than the lattice spacing, and rebuild the accumulator from seeds rather than storing it
 

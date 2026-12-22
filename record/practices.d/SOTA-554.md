@@ -50,7 +50,6 @@ summary: >-
   On language modelling a larger feature dimension did not help, and on
   translation DPFP led the Performer at 256 features and trailed it at 512.
 ---
-<!-- inactive-ok-file: SOTA-490 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-554: For exact key-value retrieval with linear attention, keep the number of stored associations below the feature dimension, and raise that dimension with a deterministic feature map rather than random features
 

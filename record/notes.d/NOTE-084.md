@@ -145,7 +145,6 @@ and builds a reconciliation on it. Lineage is on the LIT.
 
 ## Recommendations
 
-<!-- inactive-ok-block: SOTA-213 — Proposed, and named as where this recommendation landed -->
 - **R1** — Treat non-monotonic training reward as a diagnostic of
   heterogeneous curvature, not as a bug or as overfitting. *Topic:*
   post-training. *Strength:* moderate, and the most transferable idea here.
@@ -163,11 +162,8 @@ and builds a reconciliation on it. Lineage is on the LIT.
 
 ## Bearing on the record
 
-<!-- inactive-ok-block: THEORY-007 — Proposed, filed from this reading in this same change -->
 Filed as [LIT-236](../literature.d/LIT-236.md) and [THEORY-007](../theory.d/THEORY-007.md).
 
-<!-- inactive-ok-block: THEORY-006 — Proposed, and this paragraph is about the
-     relation between the two accounts, which is what the citation is for -->
 **It is the account [THEORY-006](../theory.d/THEORY-006.md) was built on top of, and the record filed them
 in the wrong order.** [LIT-233](../literature.d/LIT-233.md) cites this paper and offers the
 reconciliation in its own words: the thicket is "the intersection of (a) a
@@ -178,8 +174,6 @@ are complementary by the later paper's construction — one about the basin, one
 about the directions in it — and not the rivals they would look like filed
 side by side without this note.
 
-<!-- inactive-ok-block: THEORY-006 — Proposed, and this paragraph is the
-     record of the disagreement between the two accounts -->
 **They still disagree about scale, and it is a methodological disagreement
 worth keeping open.** [THEORY-006](../theory.d/THEORY-006.md) measures the fraction of perturbations
 improving by a margin at a *fixed* `σ = 1e-3` and finds it rising from 0% at

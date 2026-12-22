@@ -32,9 +32,6 @@ explained_by:
 - THEORY-047
 ---
 
-<!-- inactive-ok-file: THEORY-047 — Proposed, and the account this practice
-     declares as its explanation. Both rest on one six-week audit of one platform,
-     which is the state being recorded -->
 
 # SOTA-290: To measure what a deployed recommender does, use sock-puppets that never interact, follow sets curated to your question, and exposure weighted by rank
 

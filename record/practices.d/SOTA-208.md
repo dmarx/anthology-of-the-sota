@@ -28,7 +28,7 @@ summary: >-
   hybrid the record recommends is an instance of.
 ---
 
-<!-- inactive-ok-file: ADR-029 — Proposed. Every mention here names it as the decision that added `introduced_by:`, which is the field this document uses; the citation is to the reasoning, not a claim the decision is settled -->
+<!-- pattern-ok-file: retired-citations ADR-029 — Proposed. Every mention here names it as the decision that added `introduced_by:`, which is the field this document uses; the citation is to the reasoning, not a claim the decision is settled -->
 
 # SOTA-208: Factorize long-sequence attention into a local window and a second head that escapes it
 
@@ -94,7 +94,6 @@ what a hand-chosen pattern risks — which is the argument for [SOTA-138](SOTA-1
 
 ## What did not get superseded
 
-<!-- inactive-ok-block: SOTA-176 — Proposed, named as one instance among five of the pairing this paper requires, not relied on -->
 
 The window-plus-escape pairing. Every hybrid in this record is an instance of
 it, reached independently and with a different escape each time: designated

@@ -10,7 +10,7 @@ version: 2
 history:
 - version: 2
   date: '2026-09-09'
-  # inactive-ok-block: SOTA-065, SOTA-066, SOTA-067, SOTA-068 — retired in this
+  # pattern-ok-block: retired-citations SOTA-065, SOTA-066, SOTA-067, SOTA-068 — retired in this
   # same change; the note exists to say they went together
   note: >-
     Rejected. Retired together with SOTA-065, SOTA-066, SOTA-067 and
@@ -56,7 +56,7 @@ move with scale. But the anthology's rule is that a recommendation names the
 paper that established it ([ADR-001](../decisions.d/ADR-001.md)), and no paper in the record establishes
 this one. Restating it would need a source found first, not a source assumed.
 
-<!-- inactive-ok-block: SOTA-065, SOTA-066, SOTA-067, SOTA-068 — Rejected or Superseded in the same change, and the point is that all five went together -->
+<!-- pattern-ok-block: retired-citations SOTA-065, SOTA-066, SOTA-067, SOTA-068 — Rejected or Superseded in the same change, and the point is that all five went together -->
 Retired alongside [SOTA-065](SOTA-065.md), [SOTA-066](SOTA-066.md), [SOTA-067](SOTA-067.md) and [SOTA-068](SOTA-068.md). All five
 came from the same six bullets, which is why this is one finding about a note
 rather than five findings about practices.

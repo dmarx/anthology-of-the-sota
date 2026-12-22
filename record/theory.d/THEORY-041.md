@@ -28,13 +28,7 @@ summary: >-
   slower, and nothing yet connects the two.
 ---
 
-<!-- inactive-ok-file: SOTA-122 — Proposed, named as the intervention that would
-     come closest to settling this account, which is a use that requires it to
-     be untested rather than one that leans on it -->
 
-<!-- inactive-ok-file: SOTA-282 — Proposed, and the practice this account
-     explains; naming it in the `explains` table is the relation, not a claim
-     that either is settled -->
 
 # THEORY-041: Left unconstrained, a transformer's matrices drift into a badly conditioned, rank-deficient shape, and the norms are the part nothing was managing
 

@@ -103,8 +103,6 @@ a benchmark.
 
 ## Conditions, and they are severe
 
-<!-- inactive-ok-block: THEORY-006 — Proposed, filed from the same paper
-     in this same change, and held no more firmly than this practice is -->
 **The base model has to be big enough.** Below roughly 1.5B parameters the
 gains are small; at GPT-2 scale there are none; applied to un-pretrained
 weights the method returns near zero at every scale tested. This is not a
@@ -131,8 +129,6 @@ moved before believing a number.
 
 ## Against the record's post-training spine
 
-<!-- inactive-ok-block: SOTA-146 — Proposed, and named as one of the three
-     practices that assume the paradigm this steps outside of -->
 [SOTA-129](SOTA-129.md) makes reinforcement learning with verifiable rewards the third stage
 of the reasoning recipe, [SOTA-145](SOTA-145.md) recommends the group baseline inside it and
 [SOTA-146](SOTA-146.md) corrects the objective. All three assume the paradigm. This is the

@@ -56,4 +56,3 @@ from the same analysis.
 The editing methods (MEMIT is [SOTA-347](../practices.d/SOTA-347.md)), and causal tracing as a
 description of where information flows. What does not survive is using one
 to choose the other. Pick the edit layers by measured editing performance.
-<!-- inactive-ok-file: SOTA-347 — Proposed and contested, cited as the editing method that survives this account's rejection -->

@@ -53,7 +53,6 @@ explained_by:
 - THEORY-121
 ---
 
-<!-- inactive-ok-file: SOTA-394 — Proposed; named for its diversity condition, which this practice responds to, not cited as settled advice -->
 
 # SOTA-447: When distilling a large image or video model by continuous-time consistency, add a small DMD distribution-matching term
 

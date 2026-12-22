@@ -47,7 +47,6 @@ summary: >-
   55% smaller, and lost 0.6 on German XNLI. One model, one pretraining run
   per arm.
 ---
-<!-- inactive-ok-file: SOTA-247, SOTA-598 — Deferred/Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-596: To specialize a multilingual encoder to one medium- or low-resource language, do not extend its vocabulary; replace it with a language-specific one or keep it
 

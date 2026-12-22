@@ -18,10 +18,6 @@ summary: >-
   supposed to stop paying.
 ---
 
-<!-- inactive-ok-file: SOTA-229 — Proposed, and the practice this
-     reading supports. Proposed because one target and one benchmark is
-     what the paper has, which is stated in the practice's own
-     promote_when. -->
 
 # NOTE-163: EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test
 

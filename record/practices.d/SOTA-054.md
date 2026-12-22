@@ -10,7 +10,7 @@ history:
     heuristic standing in for a mechanism, and not what LIT-059 recommends.
     That paper's contribution is to stop choosing the interval by hand at all.
 - version: 2
-# inactive-ok-block: SOTA-055 — Rejected, named in the history entry as the practice retired instead of restated
+# pattern-ok-block: retired-citations SOTA-055 — Rejected, named in the history entry as the practice retired instead of restated
   note: >-
     Restated as what the source actually says. The subject is unchanged; the
     rule it states is now the source's rather than a paraphrase of it.
@@ -52,7 +52,7 @@ increase with training time" — was a heuristic standing in for that mechanism,
 and it was not what the cited paper says. There is a defensible intuition
 behind it, since the value at risk grows as a run proceeds, but the paper's
 answer is to let the profiler and the overhead bound settle the interval
-<!-- inactive-ok: SOTA-055 — Rejected, named as the practice retired for the same reason this one was restated -->
+<!-- pattern-ok: retired-citations SOTA-055 — Rejected, named as the practice retired for the same reason this one was restated -->
 rather than any schedule. Restated to match its source; [SOTA-055](SOTA-055.md), which
 proposed a closed-form epoch interval, is retired for the same reason.
 
@@ -74,7 +74,6 @@ exactly once. [LIT-059](../literature.d/LIT-059.md) says most implementations ge
 
 ## The other half of the trade
 
-<!-- inactive-ok-block: SOTA-189 — Proposed, named as the complementary way to set the interval -->
 This practice settles the interval from the *cost* side: how much
 checkpointing overhead the run will tolerate. [SOTA-189](SOTA-189.md) settles it from the
 *risk* side: expected work lost to a failure is half the interval, and a job's

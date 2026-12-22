@@ -32,9 +32,6 @@ summary: >-
   method rather than as sampling with a nudge.
 ---
 
-<!-- inactive-ok-file: SOTA-301 — Proposed, filed in this same
-     contribution; this theory declares `explains:` on it, so the citation is
-     the relation itself and cannot wait on the practice being settled -->
 
 # THEORY-053: The Stein posterior-mean denoiser acts as an approximate projection onto the learned data geometry
 

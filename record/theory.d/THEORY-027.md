@@ -38,7 +38,6 @@ extended_by:
 ---
 
 # THEORY-027: In continuous time the diffusion bound depends on the noise schedule only through its endpoints
-<!-- inactive-ok-file: SOTA-264 — Proposed, and filed in this same contribution as the practice this account licenses; it is also named in `explains:` -->
 
 ## Source
 

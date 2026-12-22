@@ -37,8 +37,6 @@ summary: >-
 ---
 
 # SOTA-256: Judge a monotone scaling recipe by its asymptote, not by its loss at a compute budget
-<!-- inactive-ok-file: SOTA-255 — Proposed, and filed in this same contribution from this same source -->
-<!-- inactive-ok-file: SOTA-257 — Proposed, and filed in this same contribution from this same source -->
 
 ## Source
 

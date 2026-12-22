@@ -16,7 +16,6 @@ summary: >-
   sampling is claimed and not measured, and every sampler uses one network
   call per token. Read in full at arXiv v3, appendix included.
 ---
-<!-- inactive-ok-file: SOTA-157, SOTA-254, SOTA-232, SOTA-229, SOTA-577, SOTA-289 — Proposed; named where this paper bears on them, and it is a source of none -->
 
 # NOTE-465: Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models
 

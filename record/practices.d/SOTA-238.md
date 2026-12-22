@@ -56,9 +56,7 @@ summary: >-
 ---
 
 # SOTA-238: Set domain weights with a small proxy model under group DRO on excess loss, then transfer them
-<!-- inactive-ok-file: SOTA-268 — Proposed, and filed in this same contribution as the practice drawn from the contesting paper -->
 
-<!-- inactive-ok-file: SOTA-166 — Proposed, and this practice's counterpart; naming it is how the record holds the choice -->
 
 ## Source
 

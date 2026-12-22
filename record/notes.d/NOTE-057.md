@@ -1,6 +1,6 @@
 ---
 number: 57
-# inactive-ok: LIT-057 — Rejected, and this document is the reading that says why the paper is in the attic and what survives it
+# pattern-ok: retired-citations LIT-057 — Rejected, and this document is the reading that says why the paper is in the attic and what survives it
 paper: LIT-057
 status: Read
 formerly:
@@ -76,7 +76,7 @@ Combine with JigSaw. Evaluate by linear readout and by transfer.
 
 ## Connections
 
-<!-- inactive-ok-block: LIT-092, LIT-044 — Rejected, and named as a paper this one argues with; each has its own reading saying why it is in the attic -->
+<!-- pattern-ok-block: retired-citations LIT-092, LIT-044 — Rejected, and named as a paper this one argues with; each has its own reading saying why it is in the attic -->
 `LIT-092`, read in the same batch, is the direct rebuttal at the level of
 theory: it argues that reasoning about augmentations and the contrastive loss
 **cannot** by itself explain downstream performance, because function class and
@@ -84,7 +84,7 @@ optimiser matter and are absent from such accounts. InfoMin is precisely an
 augmentation-and-objective account. The two documents disagree, they are both in
 this record, and the disagreement is the useful part.
 
-<!-- inactive-ok-block: LIT-044 — Rejected, and named as a paper facing the same obstacle; it has its own reading saying why it is in the attic -->
+<!-- pattern-ok-block: retired-citations LIT-044 — Rejected, and named as a paper facing the same obstacle; it has its own reading saying why it is in the attic -->
 `LIT-044` is the third: it manipulates the *negatives* rather than the views,
 and faces the same unlabelled-data obstacle — you cannot avoid false negatives
 without labels, just as you cannot preserve task information without knowing the
@@ -107,7 +107,7 @@ document is `Rejected`. Contrastive representation learning at 2020 image scale
 is not a line the anthology tracks, and the reading does not argue with the
 status.
 
-<!-- inactive-ok-block: LIT-092 — Rejected, and named as a paper this one argues with; each has its own reading saying why it is in the attic -->
+<!-- pattern-ok-block: retired-citations LIT-092 — Rejected, and named as a paper this one argues with; each has its own reading saying why it is in the attic -->
 What the reading is worth is the **pairing with `LIT-092`**. Both are `Rejected`,
 both are in this batch, and one is a direct methodological objection to the
 other. Recording that they disagree is worth more than either alone: a reader
@@ -131,7 +131,7 @@ information-bottleneck objective.
   setting is defined by not knowing it.
 - MI estimation in high dimensions is difficult, and the practical method uses
   proxies.
-<!-- inactive-ok-block: LIT-092 — Rejected, and named as a paper this one argues with; each has its own reading saying why it is in the attic -->
+<!-- pattern-ok-block: retired-citations LIT-092 — Rejected, and named as a paper this one argues with; each has its own reading saying why it is in the attic -->
 - `LIT-092` argues the entire framing is insufficient to predict downstream
   performance.
 

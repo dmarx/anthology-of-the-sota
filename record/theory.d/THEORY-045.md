@@ -29,9 +29,6 @@ summary: >-
   falls through training as the model's description grows.
 ---
 
-<!-- inactive-ok-file: SOTA-286 — Proposed, and the practice this account
-     explains; naming it in the `explains` table is the relation, not a claim
-     that either is settled -->
 
 # THEORY-045: How much of parameter space behaves like your trained network is a description length, and the better-generalizing network occupies more of it
 

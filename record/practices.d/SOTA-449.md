@@ -47,7 +47,6 @@ summary: >-
   regression and JPEG compressibility.
 ---
 
-<!-- inactive-ok-file: SOTA-445 — Proposed, filed in the same contribution; named as the offline counterpart from the same line of work, not as settled advice -->
 
 # SOTA-449: When reward-tuning a classifier-free-guided diffusion model over several rounds of sampling, train the guided prediction at the fixed sampling guidance weight, not the conditional prediction alone
 

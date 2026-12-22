@@ -55,7 +55,6 @@ summary: >-
   kind of checkpoint. Neither report evaluates a quantized model, so this is
   a recipe on record, not a measured one.
 ---
-<!-- inactive-ok-file: SOTA-160, SOTA-234, SOTA-479 — Proposed; cited as related work, its status noted where it bears -->
 
 # SOTA-504: To ship a low-bit checkpoint of a finished model, fine-tune it briefly with quantization-aware training against the unquantized model's probabilities
 

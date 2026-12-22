@@ -4,7 +4,6 @@
 in full.** They are short, they are specific to this project, and the rest of
 this file assumes you hold them.
 
-<!-- inactive-ok-file: ADR-020 — Superseded by ADR-026, which carries its decision forward; every mention here names it as the superseded document, deliberately -->
 
 This is an anthology of current ML practice: what to do, and the published
 work that says why. Organized by the **kind of claim**, not by the domain a
@@ -97,7 +96,7 @@ work perfectly well.
   added. Reaching for the nearest wrong tag because the right one is absent is
   the failure this is meant to prevent, and the lint's message does not yet
   say so (`LU-#273`).
-<!-- inactive-ok-block: LIT-041 — an example of the citation syntax -->
+<!-- pattern-ok-block: retired-citations LIT-041 — an example of the citation syntax -->
 - **Never hand-write a link target.** Write the bare code — `LIT-041`,
   `ADR-002`, `ARXIV-1412.6980` — and run `luria link --fix`. Prose renders
   into several directories and only the fixer knows which frame a target
@@ -171,10 +170,15 @@ grep when it ships.
 
 `luria lint` is warn-first: warnings are real findings, not noise, and the
 ones about retired citations are the check this project adopted the record to
-get. Acknowledge a deliberate one with an `inactive-ok:` comment at the
-citing site — and write it **from the lint's own report, after running it**,
-never from memory of a document's status. A directive naming no code vouches
-for nothing, and one vouching for an `Active` document is itself a finding.
+get. Since luria 2.3.0 they are the record's own `retired-citations` pattern
+(`patterns:` in `luria.yaml`): a citation of a `Superseded` or `Rejected`
+document from a file that does not also cite its successor. Citing `Proposed`
+or `Deferred` work is not a finding; the pending report tracks those.
+Acknowledge a deliberate one with a `pattern-ok: retired-citations CODE`
+comment at the citing site — and write it **from the lint's own report, after
+running it**, never from memory of a document's status. A directive naming no
+code vouches for nothing, and one naming a code in no match is reported as
+stale; `luria repair --prune_stale` drops it.
 
 Work goes to a branch and a pull request. File the fragment in the same
 contribution as the work — a fact written while the context is loaded costs a

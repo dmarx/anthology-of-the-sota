@@ -87,4 +87,3 @@ establish that 3/4 is the right exponent.
 - **Word-level skip-gram.** Other tasks and item distributions may want a
   different exponent
 
-<!-- inactive-ok-file: THEORY-092 — Proposed, filed in this same contribution as this practice's account -->

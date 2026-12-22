@@ -20,7 +20,7 @@ record file, with Quartz's graph and backlinks. The owner's rule is that
 every project runs the same, current tooling, and the owner's records now
 publish with mantle (dmarx/mantle), whose GitHub Action builds a luria
 record into a static site that queries the record's export in the browser.
-nucleation has deployed with it since mantle's [ADR-018](ADR-018.md).
+nucleation already deploys with it.
 
 A Quartz page is the generated markdown, so a list is what luria wrote:
 fixed columns, no sorting, no filters. This record's schemes run to

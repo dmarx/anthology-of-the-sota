@@ -6,7 +6,7 @@
 
 **The record** — what the schemes hold, and the rules between them.
 
-57 of 72 decisions. Back to the [full index](../README.md).
+57 of 73 decisions. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

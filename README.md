@@ -11,7 +11,7 @@
 ---
 
 <!-- luria:site -->
-📖 **[dmarx.github.io/anthology-of-the-sota](https://dmarx.github.io/anthology-of-the-sota/)** — this record, published by [mantle](https://github.com/dmarx/mantle).
+📖 **[dmarx.github.io/anthology-of-the-sota](https://dmarx.github.io/anthology-of-the-sota/)** — this record, published by `luria site`.
 <!-- /luria:site -->
 
 Why we -- AI/ML researchers and practitioners -- do the things that we do, and why we do those things the way that we do them.

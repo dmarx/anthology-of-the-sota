@@ -13,11 +13,11 @@ A document is awaiting a decision when its status is in its scheme's `undecided`
 
 Not covered: NOTE — no `undecided` group on their status.
 
-**465 document(s) awaiting a decision.**
+**466 document(s) awaiting a decision.**
 
 ## SOTAs
 
-328 of the 465.
+328 of the 466.
 
 | Open since | Status | Code | Cited | Title |
 |---|---|---|--:|---|
@@ -352,7 +352,7 @@ Not covered: NOTE — no `undecided` group on their status.
 
 ## THEORYs
 
-84 of the 465.
+84 of the 466.
 
 | Open since | Status | Code | Cited | Title |
 |---|---|---|--:|---|
@@ -443,7 +443,7 @@ Not covered: NOTE — no `undecided` group on their status.
 
 ## LITs
 
-49 of the 465.
+49 of the 466.
 
 | Open since | Status | Code | Cited | Title |
 |---|---|---|--:|---|
@@ -499,7 +499,7 @@ Not covered: NOTE — no `undecided` group on their status.
 
 ## ADRs
 
-4 of the 465.
+5 of the 466.
 
 | Open since | Status | Code | Cited | Title |
 |---|---|---|--:|---|
@@ -507,7 +507,8 @@ Not covered: NOTE — no `undecided` group on their status.
 | 2026-09-17 | Proposed | [ADR-045](../../record/decisions.d/ADR-045.md) | 10 | A claim about the signal is admissible however it was measured, including on people |
 | 2026-09-23 | Proposed | [ADR-058](../../record/decisions.d/ADR-058.md) | 4 | A library is evidence about consensus, and its observation lives in a report |
 | 2026-12-21 | Proposed | [ADR-072](../../record/decisions.d/ADR-072.md) | 2 | The record runs luria 2.3.0, and its citation check reports only citations of retired documents |
+| 2026-12-22 | Proposed | [ADR-073](../../record/decisions.d/ADR-073.md) | 0 | The published site is built by mantle, not by luria site |
 
 The citation count is the second axis, and it flips the priority: an old proposal nothing references is a stalled idea worth closing, while an old proposal many files cite is a decision the codebase has already made and hasn't written down.
 
-**Cited nowhere at all** (28): [ADR-012](../../record/decisions.d/ADR-012.md), [SOTA-175](../../record/practices.d/SOTA-175.md), [SOTA-220](../../record/practices.d/SOTA-220.md), [SOTA-287](../../record/practices.d/SOTA-287.md), [SOTA-300](../../record/practices.d/SOTA-300.md), [SOTA-316](../../record/practices.d/SOTA-316.md), [SOTA-385](../../record/practices.d/SOTA-385.md), [SOTA-387](../../record/practices.d/SOTA-387.md), [SOTA-391](../../record/practices.d/SOTA-391.md), [SOTA-393](../../record/practices.d/SOTA-393.md), [SOTA-396](../../record/practices.d/SOTA-396.md), [THEORY-116](../../record/theory.d/THEORY-116.md), [THEORY-121](../../record/theory.d/THEORY-121.md), [LIT-845](../../record/literature.d/LIT-845.md), [LIT-849](../../record/literature.d/LIT-849.md), [LIT-850](../../record/literature.d/LIT-850.md), [LIT-851](../../record/literature.d/LIT-851.md), [LIT-852](../../record/literature.d/LIT-852.md), [LIT-853](../../record/literature.d/LIT-853.md), [LIT-854](../../record/literature.d/LIT-854.md), [LIT-855](../../record/literature.d/LIT-855.md), [LIT-856](../../record/literature.d/LIT-856.md), [LIT-857](../../record/literature.d/LIT-857.md), [LIT-858](../../record/literature.d/LIT-858.md), [LIT-860](../../record/literature.d/LIT-860.md), [LIT-861](../../record/literature.d/LIT-861.md), [SOTA-458](../../record/practices.d/SOTA-458.md), [SOTA-472](../../record/practices.d/SOTA-472.md) — these are the cheapest to close, since nothing depends on the answer.
+**Cited nowhere at all** (29): [ADR-012](../../record/decisions.d/ADR-012.md), [SOTA-175](../../record/practices.d/SOTA-175.md), [SOTA-220](../../record/practices.d/SOTA-220.md), [SOTA-287](../../record/practices.d/SOTA-287.md), [SOTA-300](../../record/practices.d/SOTA-300.md), [SOTA-316](../../record/practices.d/SOTA-316.md), [SOTA-385](../../record/practices.d/SOTA-385.md), [SOTA-387](../../record/practices.d/SOTA-387.md), [SOTA-391](../../record/practices.d/SOTA-391.md), [SOTA-393](../../record/practices.d/SOTA-393.md), [SOTA-396](../../record/practices.d/SOTA-396.md), [THEORY-116](../../record/theory.d/THEORY-116.md), [THEORY-121](../../record/theory.d/THEORY-121.md), [LIT-845](../../record/literature.d/LIT-845.md), [LIT-849](../../record/literature.d/LIT-849.md), [LIT-850](../../record/literature.d/LIT-850.md), [LIT-851](../../record/literature.d/LIT-851.md), [LIT-852](../../record/literature.d/LIT-852.md), [LIT-853](../../record/literature.d/LIT-853.md), [LIT-854](../../record/literature.d/LIT-854.md), [LIT-855](../../record/literature.d/LIT-855.md), [LIT-856](../../record/literature.d/LIT-856.md), [LIT-857](../../record/literature.d/LIT-857.md), [LIT-858](../../record/literature.d/LIT-858.md), [LIT-860](../../record/literature.d/LIT-860.md), [LIT-861](../../record/literature.d/LIT-861.md), [SOTA-458](../../record/practices.d/SOTA-458.md), [SOTA-472](../../record/practices.d/SOTA-472.md), [ADR-073](../../record/decisions.d/ADR-073.md) — these are the cheapest to close, since nothing depends on the answer.

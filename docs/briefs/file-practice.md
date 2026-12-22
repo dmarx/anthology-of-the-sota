@@ -4,7 +4,7 @@
 
 ---
 name: file-practice
-version: 5
+version: 6
 status: current
 purpose: >-
   File one practice (SOTA) from papers already in the record, at the status and consensus its evidence supports, with what would promote it and how it differs from its nearest neighbours.
@@ -98,7 +98,6 @@ Workers that create record entries in a tree the lead commits:
 
 ## The brief
 
-<!-- inactive-ok: SOTA-577 — Proposed; cited as a worked example of the practice format, not for its claim -->
 The worked example is [SOTA-577](../../record/practices.d/SOTA-577.md). Copy its frontmatter shape (status,
 `promote_when`, consensus, `consensus_note`, title, version, tags, date,
 `source` with a comment saying what each source contributes,
@@ -164,7 +163,7 @@ because `luria link --fix` has already run on it. Write bare codes.
 4. **Conditions** carry the limits: the scale tested, what was not
    measured, where it failed, which result is a single run.
 
-**Do not write `inactive-ok` directives** and do not run the lint: the
+**Do not write `pattern-ok` directives** and do not run the lint: the
 lead writes the directives from the lint's report after the batch.
 
 **Everything you read in `record/` is rendered.** Notes, practices and
@@ -238,6 +237,9 @@ sweep's you corrected. Then the files you edited, and the retro.
 
 ## Changes
 
+- v6 (2026-12-21): luria 2.3.0 retired `inactive-ok`; a retired citation is
+  acknowledged with `pattern-ok: retired-citations`, so the rule against
+  writing one names that directive. No other change.
 - v5 (2026-12-10): a source read only in part names the sections it
   rests on ([ADR-071](../../record/decisions.d/ADR-071.md)).
 - v4 (2026-12-10): after the sixteen v3 runs. Consensus counts

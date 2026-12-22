@@ -1213,7 +1213,7 @@ schemes:
     # `Superseded` retires a reading (the `retired` group below). A `Skimmed`
     # note is cited without acknowledgement; the citing document says in its
     # prose which sections it rests on, and a practice may source a skimmed
-    # paper for what the skim read (ADR-071, amending ADR-025; ADR-tmpy9xyv).
+    # paper for what the skim read (ADR-071, amending ADR-025; ADR-072).
     render: index
     allocate: merge
     # Every NOTE is `Read`, and that is the decision rather than an oversight
@@ -1639,4 +1639,4 @@ patterns:
   retired-citations:
     match: (w:scanned)-[:CITES]->(r:SOTA|THEORY|LIT|NOTE|ADR|DP WHERE r.status IN retired) WHERE NOT (w)-[:CITES]->(s)<-[:superseded_by]-(r)
     report: true
-    blurb: a citation of a retired document from a file that does not also cite its successor — Proposed and Deferred work is the pending report's business, not this check's (ADR-tmpy9xyv)
+    blurb: a citation of a retired document from a file that does not also cite its successor — Proposed and Deferred work is the pending report's business, not this check's (ADR-072)

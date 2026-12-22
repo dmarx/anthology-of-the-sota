@@ -14,14 +14,14 @@ meanings, see [Luria's configuration reference](https://github.com/dmarx/luria/b
 
 A code — `ADR-012` — resolves to a document, and every reference to it in this repository is checked. `luria lint` fails on a bare code that was never linked; `luria link --fix` writes the link so nobody has to know where the document renders.
 
-| a code looks like | filed in | rendered to | in force when status is |
-|---|---|---|---|
-| `SOTA-001` | `record/practices.d/` | `docs/practices/README.md` + tag pages | `Active` |
-| `THEORY-001` | `record/theory.d/` | `docs/theory/README.md` + tag pages | `Active` |
-| `LIT-001` | `record/literature.d/` | `docs/literature/README.md` + tag pages | `Active` |
-| `NOTE-001` | `record/notes.d/` | `docs/notes/README.md` + tag pages | `Read` |
-| `ADR-001` | `record/decisions.d/` | `docs/decisions/README.md` + tag pages | `Active` |
-| `DP-001` | `record/principles.d/` | `docs/design-principles.md` (one page, read as a whole) | `Active` |
+| a code looks like | filed in | rendered to |
+|---|---|---|
+| `SOTA-001` | `record/practices.d/` | `docs/practices/README.md` + tag pages |
+| `THEORY-001` | `record/theory.d/` | `docs/theory/README.md` + tag pages |
+| `LIT-001` | `record/literature.d/` | `docs/literature/README.md` + tag pages |
+| `NOTE-001` | `record/notes.d/` | `docs/notes/README.md` + tag pages |
+| `ADR-001` | `record/decisions.d/` | `docs/decisions/README.md` + tag pages |
+| `DP-001` | `record/principles.d/` | `docs/design-principles.md` (one page, read as a whole) |
 
 ## What an entry must carry
 
@@ -42,9 +42,11 @@ Every entry carries `title` and `date`. Everything else is listed below rather t
 - `consensus` — one of `unassessed`, `unreplicated`, `contested`, `emerging`, `converged`, `universal`; absent means `unassessed` (luria.yaml: schemes.SOTA.fields.consensus; vocabulary 'consensus': values) — *How far THE FIELD has converged on a practice, which is orthogonal to `status` — this record's own editorial position. The useful cases are the corners: `Deferred` + `converged` is a practice everybody follows that we have not satisfied ourselves is deliberate, and `Active` + `contested` is this record being ahead of the field and saying so, which an anthology should be able to do (ADR-015).*
 - `status` — optional, one of `Active`, `Proposed`, `Deferred`, `Superseded`, `Rejected` (luria.yaml: schemes.SOTA.fields.status; vocabulary 'sota-statuses': values) — *What a status means for a PRACTICE: whether this record says to do the thing today. It is not the standing of the paper underneath — that is `lit-statuses`, and the two are allowed to disagree — and it is not what the field does, which is `consensus` (ADR-002).*
 - `tags` — required, one or more of `training-optimization`, `systems-optimization`, `numerics-and-precision`, `model-stability`, `distributed-optimization`, `data-pipeline`, `attention-techniques`, `model-architecture`, `inference-optimization`, `adaptation-and-tuning`, `in-context-learning`, `representation-and-encoding`, `representation-learning`, `analysis-and-evaluation`, `generative-modeling`, `vision-and-graphics`, `multimodal-learning`, `deployment-and-society`, `biomolecular-modeling`, `signal-structure`, `concept-geometry`, `agents-and-environments`, `graphs-and-networks`, `physical-sciences`, `human-ai-interaction`, `tiny-models`, `capability-thresholds`, `flows-and-transport`, `few-step-generation`, `reinforcement-learning`, `recommender-systems`, `combinatorial-optimization` (luria.yaml: schemes.SOTA.fields.tags; vocabulary 'topics': values) — *The thirty-two kinds of claim this anthology files against — the primary axis of both the practice registry and the reading list, and the same thirty-two for each (ADR-026). The filing rule is the point: take a domain topic when the claim is ABOUT the domain; a claim merely discovered in one still takes its kind. The axis organizes the record, it does not bound it: content the list cannot place is evidence the list is short (ADR-059).*
-- `promote_when` — required when `status` is `Proposed`, `Deferred` (luria.yaml: schemes.SOTA.fields.promote_when)
 - `primary_topic` — derived — `{tags[0]}`, never written (luria.yaml: schemes.SOTA.fields.primary_topic)
+- `promote_when` — required when `status` is `Proposed`, `Deferred` (luria.yaml: schemes.SOTA.fields.promote_when)
 - `published` — derived — `{published}` from `source[0]`, never written (luria.yaml: schemes.SOTA.fields.published)
+- `undecided` — any of `Deferred`, `Proposed` (luria.yaml: schemes.SOTA.fields.status.groups.undecided) — *not yet decided — what the pending report selects*
+- `retired` — any of `Rejected`, `Superseded` (luria.yaml: schemes.SOTA.fields.status.groups.retired) — *no longer held — a citation of one is reported unless it also cites the successor*
 
 **`THEORY`**
 
@@ -59,9 +61,11 @@ Every entry carries `title` and `date`. Everything else is listed below rather t
 - `superseded_by` — required when `status` is `Superseded`, one or more `SOTA` codes when present; forbidden when `status` is `Active` (luria.yaml: schemes.THEORY.references.superseded_by)
 - `status` — optional, one of `Active`, `Proposed`, `Deferred`, `Rejected`, `Superseded` (luria.yaml: schemes.THEORY.fields.status; vocabulary 'theory-statuses': values) — *Whether the record believes the ACCOUNT, which is not what the same word means on a practice. An explanation can be `Rejected` while the thing it explained goes on working exactly as well as it ever did (ADR-031).*
 - `tags` — required, one or more of `training-optimization`, `systems-optimization`, `numerics-and-precision`, `model-stability`, `distributed-optimization`, `data-pipeline`, `attention-techniques`, `model-architecture`, `inference-optimization`, `adaptation-and-tuning`, `in-context-learning`, `representation-and-encoding`, `representation-learning`, `analysis-and-evaluation`, `generative-modeling`, `vision-and-graphics`, `multimodal-learning`, `deployment-and-society`, `biomolecular-modeling`, `signal-structure`, `concept-geometry`, `agents-and-environments`, `graphs-and-networks`, `physical-sciences`, `human-ai-interaction`, `tiny-models`, `capability-thresholds`, `flows-and-transport`, `few-step-generation`, `reinforcement-learning`, `recommender-systems`, `combinatorial-optimization` (luria.yaml: schemes.THEORY.fields.tags; vocabulary 'topics': values) — *The thirty-two kinds of claim this anthology files against — the primary axis of both the practice registry and the reading list, and the same thirty-two for each (ADR-026). The filing rule is the point: take a domain topic when the claim is ABOUT the domain; a claim merely discovered in one still takes its kind. The axis organizes the record, it does not bound it: content the list cannot place is evidence the list is short (ADR-059).*
-- `promote_when` — required when `status` is `Proposed`, `Deferred` (luria.yaml: schemes.THEORY.fields.promote_when)
 - `primary_topic` — derived — `{tags[0]}`, never written (luria.yaml: schemes.THEORY.fields.primary_topic)
+- `promote_when` — required when `status` is `Proposed`, `Deferred` (luria.yaml: schemes.THEORY.fields.promote_when)
 - `published` — derived — `{published}` from `source[0]`, never written (luria.yaml: schemes.THEORY.fields.published)
+- `undecided` — any of `Deferred`, `Proposed` (luria.yaml: schemes.THEORY.fields.status.groups.undecided) — *not yet decided — what the pending report selects*
+- `retired` — any of `Rejected`, `Superseded` (luria.yaml: schemes.THEORY.fields.status.groups.retired) — *no longer held — a citation of one is reported unless it also cites the successor*
 
 **`LIT`**
 
@@ -70,12 +74,14 @@ Every entry carries `title` and `date`. Everything else is listed below rather t
 - `compared_against` — optional, one or more `LIT` codes when present (luria.yaml: schemes.LIT.references.compared_against) — *this paper evaluated itself against that one. Somebody ran the comparison; a shared topic is not one (ADR-011).*
 - `corrects` — optional, one or more `LIT` codes when present (luria.yaml: schemes.LIT.references.corrects) — *this paper shows the earlier one wrong on something it claimed. Retire by status, never by deletion — the body stays.*
 - `corrected_by` — optional, one or more `LIT` codes when present (luria.yaml: schemes.LIT.references.corrected_by) — *the converse of `corrects`, written by `luria link --fix`.*
-- `superseded_by` — required when `status` is `Superseded`, one or more `LIT` or `ARXIV` codes when present; forbidden when `status` is `Active` (luria.yaml: schemes.LIT.references.superseded_by)
+- `superseded_by` — required when `status` is `Superseded`, one or more `ARXIV` or `LIT` codes when present; forbidden when `status` is `Active` (luria.yaml: schemes.LIT.references.superseded_by)
 - `status` — optional, one of `Active`, `Proposed`, `Deferred`, `Superseded`, `Rejected` (luria.yaml: schemes.LIT.fields.status; vocabulary 'lit-statuses': values) — *A paper's standing in the anthology: whether it is worth reading. NOT whether its findings are true. Adam is `Active` here because it is worth reading; whether any particular thing it recommends is still what you should do is the SOTA scheme's business, and the two can disagree in either direction (ADR-002).*
 - `tags` — required, one or more of `training-optimization`, `systems-optimization`, `numerics-and-precision`, `model-stability`, `distributed-optimization`, `data-pipeline`, `attention-techniques`, `model-architecture`, `inference-optimization`, `adaptation-and-tuning`, `in-context-learning`, `representation-and-encoding`, `representation-learning`, `analysis-and-evaluation`, `generative-modeling`, `vision-and-graphics`, `multimodal-learning`, `deployment-and-society`, `biomolecular-modeling`, `signal-structure`, `concept-geometry`, `agents-and-environments`, `graphs-and-networks`, `physical-sciences`, `human-ai-interaction`, `tiny-models`, `capability-thresholds`, `flows-and-transport`, `few-step-generation`, `reinforcement-learning`, `recommender-systems`, `combinatorial-optimization` (luria.yaml: schemes.LIT.fields.tags; vocabulary 'topics': values) — *The thirty-two kinds of claim this anthology files against — the primary axis of both the practice registry and the reading list, and the same thirty-two for each (ADR-026). The filing rule is the point: take a domain topic when the claim is ABOUT the domain; a claim merely discovered in one still takes its kind. The axis organizes the record, it does not bound it: content the list cannot place is evidence the list is short (ADR-059).*
 - `published` — required (luria.yaml: schemes.LIT.fields.published)
 - `primary_topic` — derived — `{tags[0]}`, never written (luria.yaml: schemes.LIT.fields.primary_topic)
 - `source` — at least one of `arxiv`, `doi`, `url` (luria.yaml: schemes.LIT.field_groups.source)
+- `undecided` — any of `Deferred`, `Proposed` (luria.yaml: schemes.LIT.fields.status.groups.undecided) — *not yet decided — what the pending report selects*
+- `retired` — any of `Rejected`, `Superseded` (luria.yaml: schemes.LIT.fields.status.groups.retired) — *no longer held — a citation of one is reported unless it also cites the successor*
 
 **`NOTE`**
 
@@ -85,20 +91,25 @@ Every entry carries `title` and `date`. Everything else is listed below rather t
 - `published` — derived — `{published}` from `paper`, never written (luria.yaml: schemes.NOTE.fields.published)
 - `primary_topic` — derived — `{tags[0]}` from `paper`, never written (luria.yaml: schemes.NOTE.fields.primary_topic)
 - `tags` — derived — `{tags}` from `paper`, never written (luria.yaml: schemes.NOTE.fields.tags)
+- `retired` — any of `Superseded` (luria.yaml: schemes.NOTE.fields.status.groups.retired) — *replaced by a later reading — a citation of one is reported unless it also cites the successor*
 
 **`ADR`**
 
 - `superseded_by` — required when `status` is `Superseded`, one or more `ADR` codes when present; forbidden when `status` is `Active` (luria.yaml: schemes.ADR.references.superseded_by)
 - `influenced_by` — optional, one or more `ADR` codes when present (luria.yaml: schemes.ADR.references.influenced_by)
-- `status` — optional, one of `Active`, `Proposed`, `Deferred`, `Superseded`, `Rejected` (luria.yaml: schemes.ADR.fields.status; vocabulary 'adr-statuses': values) — *Whether a decision is in force. Shared by ADR and DP, because as far as being in force goes a principle and a decision are the same kind of object.*
 - `tags` — required, one or more of `record`, `taxonomy`, `mechanism`, `migration` (luria.yaml: schemes.ADR.fields.tags; vocabulary 'adr-tags': values) — *What a decision is about, in the order the index shows them. Open, unlike the topics: a decision that needs a word it does not have simply gets one.*
+- `status` — optional, one of `Active`, `Proposed`, `Deferred`, `Superseded`, `Rejected` (luria.yaml: schemes.ADR.fields.status; vocabulary 'adr-statuses': values) — *Whether a decision is in force. Shared by ADR and DP, because as far as being in force goes a principle and a decision are the same kind of object.*
+- `retired` — any of `Rejected`, `Superseded` (luria.yaml: schemes.ADR.fields.status.groups.retired) — *no longer held — a citation of one is reported unless it also cites the successor*
+- `undecided` — any of `Deferred`, `Proposed` (luria.yaml: schemes.ADR.fields.status.groups.undecided) — *not yet decided — what the pending report selects*
 
 **`DP`**
 
 - `superseded_by` — required when `status` is `Superseded`, one or more `DP` codes when present; forbidden when `status` is `Active` (luria.yaml: schemes.DP.references.superseded_by)
 - `influenced_by` — optional, one or more `ADR` codes when present (luria.yaml: schemes.DP.references.influenced_by)
-- `status` — optional, one of `Active`, `Proposed`, `Deferred`, `Superseded`, `Rejected` (luria.yaml: schemes.DP.fields.status; vocabulary 'adr-statuses': values) — *Whether a decision is in force. Shared by ADR and DP, because as far as being in force goes a principle and a decision are the same kind of object.*
 - `tags` — required, one or more of `record`, `evidence`, `craft` (luria.yaml: schemes.DP.fields.tags; vocabulary 'dp-tags': values) — *What a principle is about. Shares its words with the decision tags where they overlap, deliberately — the same subject should not have two names depending on which scheme is talking about it.*
+- `status` — optional, one of `Active`, `Proposed`, `Deferred`, `Superseded`, `Rejected` (luria.yaml: schemes.DP.fields.status; vocabulary 'adr-statuses': values) — *Whether a decision is in force. Shared by ADR and DP, because as far as being in force goes a principle and a decision are the same kind of object.*
+- `retired` — any of `Rejected`, `Superseded` (luria.yaml: schemes.DP.fields.status.groups.retired) — *no longer held — a citation of one is reported unless it also cites the successor*
+- `undecided` — any of `Deferred`, `Proposed` (luria.yaml: schemes.DP.fields.status.groups.undecided) — *not yet decided — what the pending report selects*
 
 ## Journals
 
@@ -155,6 +166,8 @@ Everything not listed here is at Luria's default.
 | `chains.practice` | *7 keys set* | *unset* |
 | `chains.lineage` | *6 keys set* | *unset* |
 | `chains.theory` | *6 keys set* | *unset* |
+| `patterns.retired-citations` | *3 keys set* | *unset* |
+| `roles.scanned` | *2 keys set* | *unset* |
 | `views.sota-tags` | *3 keys set* | *unset* |
 | `views.sota-consensus` | *3 keys set* | *unset* |
 | `views.sota-status` | *3 keys set* | *unset* |
@@ -168,9 +181,11 @@ Everything not listed here is at Luria's default.
 | `views.adr-status` | *3 keys set* | *unset* |
 | `views.brief` | *3 keys set* | *unset* |
 | `views.briefs-index` | *2 keys set* | *unset* |
+| `pending` | `undecided` | *empty* |
 | `lint.fail_on` | `source-mismatch` | *empty* |
 | `lint.mute` | `inert-status`, `acknowledged-uniformity` | *empty* |
 | `lint.narrow_terms` | `adam`, `adamw`, `batchnorm`, `layernorm`, `transformer`, `llama2`, `flash-attention`, `arxiv`, `registry` | *empty* |
+| `extensions.sources` | *1 key set* | *unset* |
 | `site.icon` | `assets/logo.svg` | *empty* |
 | `vocabularies.topics` | *4 keys set* | *unset* |
 | `vocabularies.sota-statuses` | *4 keys set* | *unset* |

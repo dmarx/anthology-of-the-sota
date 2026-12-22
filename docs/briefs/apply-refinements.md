@@ -4,7 +4,7 @@
 
 ---
 name: apply-refinements
-version: 2
+version: 3
 status: current
 purpose: >-
   Apply the refinement sentences a practice sweep proposed to existing practices, after checking each against the paper and the practice it edits.
@@ -18,7 +18,6 @@ used:
     sweep numbers and caught three sentences that widened their source.
     v2 settles the two questions it raised.
 ---
-<!-- inactive-ok-file: SOTA-466 — Proposed; named as the practice a run of this brief edited -->
 
 # Brief: apply a sweep's refinement sentences to existing practices
 
@@ -100,7 +99,7 @@ sentences the sweeps proposed. For each refinement:
 7. **Optional sentences** in a sweep are applied when they check out;
    suggested edits to the `consensus_note` of "same" rows are not
    refinements and are left to the lead.
-8. **Do not write `inactive-ok` directives**; the lead writes them from the
+8. **Do not write `pattern-ok` directives**; the lead writes them from the
    lint.
 
 ## Your report
@@ -120,6 +119,9 @@ sentences the sweeps proposed. For each refinement:
 
 ## Changes
 
+- v3 (2026-12-21): luria 2.3.0 retired `inactive-ok`; a retired citation is
+  acknowledged with `pattern-ok: retired-citations`, so the rule against
+  writing one names that directive. No other change.
 - v2 (2026-12-10): a relation added bumps the version with a history
   entry; optional sentences and consensus-note suggestions settled; the
   widening failure mode.

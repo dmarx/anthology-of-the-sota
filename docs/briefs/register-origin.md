@@ -4,7 +4,7 @@
 
 ---
 name: register-origin
-version: 2
+version: 3
 status: current
 purpose: >-
   Register a paper the record cites but does not hold as a Deferred note seeded from its abstract, and wire it into the relation it completes: an empty or misplaced `introduced_by`, a dissent behind `contested_by`, or a named origin.
@@ -23,7 +23,6 @@ used:
     the cases v1 missed.
 ---
 
-<!-- inactive-ok-file: LIT-694 — Deferred; cited as the worked example of a registration's shape, which is why it is Deferred -->
 
 # Brief: register an origin paper as a Deferred note, and wire it in
 
@@ -134,7 +133,7 @@ For each paper:
    Wiring is not a refinement and takes no version bump, committed or
    not.
 
-Do not write `inactive-ok` directives, do not run the lint, `link`,
+Do not write `pattern-ok` directives, do not run the lint, `link`,
 `index` or `repair`; other workers edit the same files, so read a file
 immediately before each edit and keep each edit small.
 
@@ -158,6 +157,9 @@ immediately before each edit and keep each edit small.
 
 ## Changes
 
+- v3 (2026-12-21): luria 2.3.0 retired `inactive-ok`; a retired citation is
+  acknowledged with `pattern-ok: retired-citations`, so the rule against
+  writing one names that directive. No other change.
 - v2 (2026-12-10): after three v1 runs. Resolve identifiers from the
   citing bibliography; read before wiring `introduced_by`; cases for an
   empty field, a different parameter, and an origin holding evidence;

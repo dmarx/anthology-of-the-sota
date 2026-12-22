@@ -4,7 +4,7 @@
 
 ---
 name: record-reading
-version: 3
+version: 4
 status: current
 purpose: >-
   Record, as a NOTE, the reading a worker did of a paper in the course of other work (checking a premise, settling an origin, finding a number), so that the reading is kept and not repeated.
@@ -125,7 +125,7 @@ For each paper:
 
 Do not change any practice's `source`, `status` or `consensus`: that
 is a filing decision, not a reading. If what you read is evidence that
-would change one, say so in your report. Do not write `inactive-ok`
+would change one, say so in your report. Do not write `pattern-ok`
 directives or run the lint, `link`, `index` or `repair`; others are
 editing the tree. Bare codes only: `grep -n "]("` your own lines.
 
@@ -139,6 +139,9 @@ editing the tree. Bare codes only: `grep -n "]("` your own lines.
 
 ## Changes
 
+- v4 (2026-12-21): luria 2.3.0 retired `inactive-ok`; a retired citation is
+  acknowledged with `pattern-ok: retired-citations`, so the rule against
+  writing one names that directive. No other change.
 - v1 (2026-12-10): written at the owner's word, after the workers of the
   batch filing and the origin registrations had read parts of some
   thirty papers and recorded none of it as a reading ([ADR-069](../../record/decisions.d/ADR-069.md)).

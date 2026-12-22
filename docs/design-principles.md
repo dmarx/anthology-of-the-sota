@@ -38,7 +38,7 @@ URL — because a URL cannot be found to be retired, cannot be counted, and
 cannot tell you that eleven practices depend on a paper you just decided was
 wrong.
 
-*v2 · shaped by [ADR-001](../record/decisions.d/ADR-001.md), [ADR-002](../record/decisions.d/ADR-002.md), [ADR-009](../record/decisions.d/ADR-009.md) · origin: 119 recommendations carried a `source` field and not one carried the `supporting_evidence` the schema defined for it — the field existed, was empty in every record, and nothing noticed for two years*
+*v2 · shaped by [ADR-001](../record/decisions.d/ADR-001.md), [ADR-002](../record/decisions.d/ADR-002.md), [ADR-009](../record/decisions.d/ADR-009.md) · **Active** · origin: 119 recommendations carried a `source` field and not one carried the `supporting_evidence` the schema defined for it — the field existed, was empty in every record, and nothing noticed for two years*
 
 <a id="dp-2"></a>
 
@@ -74,7 +74,7 @@ force. The finding is *"this field is currently carrying no information"*,
 addressed to a person, and a scheme that declares a vocabulary of one is a
 project saying so deliberately.
 
-*v1 · shaped by [ADR-001](../record/decisions.d/ADR-001.md), [ADR-002](../record/decisions.d/ADR-002.md) · origin: All 119 recommendations sat at one status because the two code paths that could set any other read a field no qualifying paper had. The schema defined three states, the data expressed one, and the build was green throughout*
+*v1 · shaped by [ADR-001](../record/decisions.d/ADR-001.md), [ADR-002](../record/decisions.d/ADR-002.md) · **Active** · origin: All 119 recommendations sat at one status because the two code paths that could set any other read a field no qualifying paper had. The schema defined three states, the data expressed one, and the build was green throughout*
 
 <a id="dp-3"></a>
 
@@ -108,7 +108,7 @@ The corollary people skip: keeping the entry obliges you to keep it
 indexes has been deleted in every sense that matters to a reader; it just
 still occupies a file.
 
-*v1 · shaped by [ADR-004](../record/decisions.d/ADR-004.md) · origin: Nine papers had been retired with reasons good enough to be worth reading — "too domain-specific", "needs per-case tuning, no consistent benefit" — and every one of those reasons was invisible in generated output*
+*v1 · shaped by [ADR-004](../record/decisions.d/ADR-004.md) · **Active** · origin: Nine papers had been retired with reasons good enough to be worth reading — "too domain-specific", "needs per-case tuning, no consistent benefit" — and every one of those reasons was invisible in generated output*
 
 <a id="dp-4"></a>
 
@@ -162,7 +162,7 @@ version of this lesson is the one where a clean report is quoted as a
 guarantee six months later by someone who was not there when the query was
 chosen.
 
-*v1 · shaped by [ADR-015](../record/decisions.d/ADR-015.md), [ADR-017](../record/decisions.d/ADR-017.md)*
+*v1 · shaped by [ADR-015](../record/decisions.d/ADR-015.md), [ADR-017](../record/decisions.d/ADR-017.md) · **Active***
 
 <a id="dp-5"></a>
 
@@ -200,7 +200,7 @@ and eight adopters is a different object from one with eight sources and no
 adopters, and telling a reader which they are looking at is most of what a
 collection like this is for.
 
-*v1 · shaped by [ADR-010](../record/decisions.d/ADR-010.md), [ADR-015](../record/decisions.d/ADR-015.md), [ADR-017](../record/decisions.d/ADR-017.md)*
+*v1 · shaped by [ADR-010](../record/decisions.d/ADR-010.md), [ADR-015](../record/decisions.d/ADR-015.md), [ADR-017](../record/decisions.d/ADR-017.md) · **Active***
 
 <a id="dp-6"></a>
 
@@ -246,7 +246,7 @@ The corollary people skip: this cuts the other way too. A document filed at a
 provisional status is a promise to revisit, and a provisional status with no
 condition attached is the same refusal wearing a document's clothes.
 
-*v1 · shaped by [ADR-014](../record/decisions.d/ADR-014.md), [ADR-015](../record/decisions.d/ADR-015.md)*
+*v1 · shaped by [ADR-014](../record/decisions.d/ADR-014.md), [ADR-015](../record/decisions.d/ADR-015.md) · **Active***
 
 <a id="dp-7"></a>
 
@@ -292,13 +292,11 @@ evidence — which sources support no recommendation, which notes explain a
 decision made in some other document — and they have to be run deliberately,
 because nothing will ever remind you to.
 
-*v1 · shaped by [ADR-011](../record/decisions.d/ADR-011.md), [ADR-017](../record/decisions.d/ADR-017.md)*
+*v1 · shaped by [ADR-011](../record/decisions.d/ADR-011.md), [ADR-017](../record/decisions.d/ADR-017.md) · **Active***
 
 <a id="dp-8"></a>
 
-<!-- inactive-ok-file: ADR-020 — Superseded by ADR-026, which carries its decision forward; every mention here names it as the superseded document, deliberately -->
-
-# DP-008: A vocabulary is a scope decision — a subject with no category is one you declined to hold
+## 8. A vocabulary is a scope decision — a subject with no category is one you declined to hold
 
 A closed list of categories reads like a filing convenience. It is not. Every
 entry has to take exactly one, so the list is the answer to "what is this
@@ -369,7 +367,7 @@ The principle survives its own application intact, and gains a sharper test
 from it: **ask whether the category was added because a decision was made, or
 so that one would not have to be.**
 
-*v2 · shaped by [ADR-002](../record/decisions.d/ADR-002.md), [ADR-003](../record/decisions.d/ADR-003.md)*
+*v2 · shaped by [ADR-002](../record/decisions.d/ADR-002.md), [ADR-003](../record/decisions.d/ADR-003.md) · **Active***
 
 <a id="dp-9"></a>
 
@@ -419,15 +417,11 @@ by decision, and never by one entry quietly taking a tag that does not fit.
 This principle says which way to lean when writing that decision, not that
 the decision can be skipped.
 
-*v1*
+*v1 · **Active***
 
 <a id="dp-10"></a>
 
-<!-- inactive-ok-file: SOTA-282 — Proposed, and named as the worked example of
-     this principle's instruction about units. The principle is about how to file
-     a claim, not about whether that practice should be adopted -->
-
-# DP-010: The most citable sentence in a paper is often its least supported one
+## 10. The most citable sentence in a paper is often its least supported one
 
 Papers are written to be read once. The sentence that survives that reading —
 the one that ends up in an abstract, a talk, a survey, a `summary:` field —
@@ -557,4 +551,4 @@ level down: a *sentence* being widespread says nothing about whether it was
 ever supported. Both are about the gap between how well-travelled a claim is
 and how well-founded, and both have the same remedy, which is to go and look.
 
-*v2*
+*v2 · **Active***

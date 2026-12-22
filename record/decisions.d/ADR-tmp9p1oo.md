@@ -48,7 +48,7 @@ its main-only deploy gate.
 - **Terms.** `tags` gets a page per value, across schemes.
 - **Search.** Search, by meaning and by keyword, reads each document's
   title, then its `summary`, `keywords` and `first_author`, then its body
-  (mantle's ADR-021), so a LIT note is found by its keywords and author
+  (mantle's decision on search fields), so a LIT note is found by its keywords and author
   even where its body doesn't repeat them.
 
 ## Consequences

@@ -46,6 +46,10 @@ its main-only deploy gate.
   declares: `retired` grey, `undecided` amber, Active green. `consensus`
   and `tags` take colours from a palette, so a new value needs no change.
 - **Terms.** `tags` gets a page per value, across schemes.
+- **Search.** Search, by meaning and by keyword, reads each document's
+  title, then its `summary`, `keywords` and `first_author`, then its body
+  (mantle's ADR-021), so a LIT note is found by its keywords and author
+  even where its body doesn't repeat them.
 
 ## Consequences
 

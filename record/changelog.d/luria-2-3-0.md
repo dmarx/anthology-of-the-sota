@@ -9,3 +9,7 @@
   work, or a `Skimmed` note, needs no acknowledgement any more. 1,461
   directives that answered for nothing were removed; 2 citations remain
   reported ([ADR-tmpy9xyv](record/decisions.d/ADR-tmpy9xyv.md)).
+- Relations and fields that several schemes declared alike are declared once,
+  under `relations:` and `fields:` in `luria.yaml`, by `luria upgrade
+  relation-registry` ([ADR-tmpy9xyv](record/decisions.d/ADR-tmpy9xyv.md)). `luria.yaml` is 33 lines shorter, and
+  nothing the lint reports changed.

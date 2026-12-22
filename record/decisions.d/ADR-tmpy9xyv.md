@@ -56,6 +56,14 @@ the citation check reports.
   no undecided group.
 - **The successor rule** is each `superseded_by`'s own
   `required_when: {status: [Superseded]}`, as before.
+- **Shared declarations are a registry.** `luria upgrade relation-registry`
+  declared 4 relations (`superseded_by`, `compared_against`,
+  `contested_by` and `influenced_by`) once under `relations:`, and 5 fields
+  (`status`, `tags`, `published`, `primary_topic` and `promote_when`) once
+  under `fields:`. Each scheme keeps what is its own: the conditions on its
+  `superseded_by`, its status vocabulary, and NOTE's status groups.
+  `corrects`, `extends` and `explained_by` stay per scheme, because their
+  converses are not declared alike on every target.
 - **The identifier check** is `extensions.sources`, with arXiv's title URL
   and pattern moved there unchanged. CI installs `luria-sources` from
   luria's `2.3.0` tag, because it is not on PyPI.
@@ -96,6 +104,14 @@ that was rejected, and a citation of retired work. It amends neither.
   `Skimmed` note needs no directive. The four briefs that forbid workers to
   write acknowledgements were bumped to name `pattern-ok`, and CLAUDE.md says
   what the check reports.
+- **A defect in luria 2.3.0's `relation-registry` upgrade.** It drops each
+  comment that sat on a declaration it moves, and it reads a comment as
+  belonging to the declaration *above* it. So it removed the rationale for
+  three declarations that stay per scheme: SOTA's and LIT's `corrects` and
+  SOTA's `consensus`. It also stranded the rationale for `promote_when` and
+  `primary_topic` over unrelated keys. Every block was put back by hand.
+  A check that every old comment's text is still present, above the key it
+  describes, passes.
 - **A defect in luria 2.2.0's `retired-citations` upgrade.** Run on a
   `luria.yaml` that itself holds `inactive-ok` comments (this one held
   four), it rewrites those comments from text read before its own config

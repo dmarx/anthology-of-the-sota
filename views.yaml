@@ -1,0 +1,51 @@
+# views.yaml
+# The record site's views, read by mantle (dmarx/mantle) when the Pages
+# workflow builds the site. Every scheme gets a list view from `default`;
+# an entry under `schemes` gives one its own columns, sorts, filters or
+# document layout. `document.header` is the fields a document page's
+# header line shows; `document.hide` the fields its facts leave out. The
+# four relation fields are hidden because the page's links panel already
+# lists them, typed. `fields` says how a field's values look; `terms`
+# names the many-valued fields that get a page per value; `search` the
+# fields search reads between a document's title and its body. mantle's
+# ADR-016, ADR-017, ADR-019 and ADR-021 say what each key means.
+default:
+  columns: [code, title, summary, status]
+  sorts: [number, title, status]
+  filters: [status]
+  document:
+    header: [status, date]
+    hide: [version, history, formerly, superseded_by, compared_against, contested_by, influenced_by]
+schemes:
+  LIT:
+    columns: [code, title, first_author, published, status]
+    sorts: [number, title, published, status]
+    document:
+      header: [status, published, first_author]
+  SOTA:
+    columns: [code, title, consensus, status]
+    sorts: [number, title, consensus, status]
+    filters: [status, consensus]
+    document:
+      header: [status, consensus, date]
+fields:
+  status:
+    display: pill
+    colors:
+      - group: retired
+        color: "#8a8478"
+      - group: undecided
+        color: "#b07d1a"
+      - values: [Active]
+        color: "#3b7d3a"
+  consensus:
+    display: pill
+    palette: categorical
+  tags:
+    display: pill
+    palette: categorical
+terms: [tags]
+palettes:
+  categorical: ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1", "#9c755f"]
+search:
+  fields: [summary, keywords, first_author]

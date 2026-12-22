@@ -690,6 +690,7 @@ schemes:
   # a recommendation with no paper behind it is an opinion, and fails the lint
   # until someone supplies the citation.
   SOTA:
+    title: Practices
     dir: record/practices.d
     output: docs/practices
     render: index
@@ -914,6 +915,7 @@ schemes:
   # and a claim outlives the paper that made it and can be contested by
   # papers that had nothing to do with it.
   THEORY:
+    title: Theory
     dir: record/theory.d
     output: docs/theory
     render: index
@@ -1044,6 +1046,7 @@ schemes:
     successor: superseded_by
   # ── The evidence: one note per paper ─────────────────────────────────────
   LIT:
+    title: Literature
     dir: record/literature.d
     output: docs/literature
     render: index
@@ -1207,6 +1210,7 @@ schemes:
   # mechanical check there is (#113) — only reading catches this, and the
   # record had nowhere to put a reading. See ADR-025.
   NOTE:
+    title: Notes
     dir: record/notes.d
     output: docs/notes
     # This scheme's statuses say how deeply the paper was read, so only
@@ -1290,6 +1294,7 @@ schemes:
     successor: superseded_by
   # ── This project reasoning about itself ──────────────────────────────────
   ADR:
+    title: Decisions
     dir: record/decisions.d
     output: docs/decisions
     render: index
@@ -1314,6 +1319,7 @@ schemes:
           - Active
     influence: influenced_by
   DP:
+    title: Design principles
     dir: record/principles.d
     output: docs/design-principles.md
     render: document

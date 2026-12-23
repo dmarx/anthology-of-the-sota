@@ -77,7 +77,7 @@ jobs:
           node-version: "22"
       # mantle installs the luria its own pyproject pins (2.3.0, as here).
       - id: site
-        uses: dmarx/mantle@24ffd50a750b623033b6774cae70ac8e5f81a5c7
+        uses: dmarx/mantle@6460f54d9baecc98d91ac03c818da3013e8d91d8
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.site.outputs.path }}

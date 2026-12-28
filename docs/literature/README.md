@@ -44,7 +44,7 @@ and that sentence is only true of three of them. A note tagged with one of the
 other two needs reading, not classifying — which is how LoRA sat here for a
 year sourcing nothing.
 
-<!-- GENERATED below this line by `luria index` — edit README.stub instead. -->
+<!-- GENERATED below this line by `mantle publish` — edit README.stub instead. -->
 
 ## By topic
 

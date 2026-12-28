@@ -6,6 +6,36 @@ in `.github/workflows/docs.yml` moves them here.
 
 <!-- luria-insert-here -->
 
+## 2026-12-28
+
+### Changed
+
+- The record runs luria 2.3.0, up from 2.0.0, in every CI job ([ADR-072](record/decisions.d/ADR-072.md)).
+  The identifier check is the `luria-sources` extension now, installed in CI
+  from luria's `2.3.0` tag.
+- The citation check reports only citations of retired documents
+  (`Superseded` or `Rejected`, and `Superseded` alone on NOTE) from a file
+  that does not also cite the successor. Citing `Proposed` or `Deferred`
+  work, or a `Skimmed` note, needs no acknowledgement any more. 1,461
+  directives that answered for nothing were removed; 2 citations remain
+  reported ([ADR-072](record/decisions.d/ADR-072.md)).
+- Relations and fields that several schemes declared alike are declared once,
+  under `relations:` and `fields:` in `luria.yaml`, by `luria upgrade
+  relation-registry` ([ADR-072](record/decisions.d/ADR-072.md)). `luria.yaml` is 33 lines shorter, and
+  nothing the lint reports changed.
+
+### Changed
+
+- The site is built with a newer mantle: a document page's side panel scrolls on its own when its links run longer than the window; where a document is named by code and title, only the code is a link; the dot beside the site's name spins while a page loads; a document's facts no longer show `formerly`; a URL in a field is a link; and in a list, each value of a vocabulary column links to its term page or to the list filtered to it.
+
+### Fixed
+
+- A failed background download of the search index no longer empties the page being read, and a download that failed once is tried again rather than failing until a reload.
+
+### Changed
+
+- The published site is built by mantle instead of `luria site` ([ADR-073](record/decisions.d/ADR-073.md)). Lists sort, filter and page; each tag has a page; search works by meaning and by keyword. `views.yaml` at the root says what each list shows and how status, consensus and tags look.
+
 ## 2026-12-15
 
 ### Added

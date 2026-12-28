@@ -46,6 +46,24 @@ fields:
     display: pill
     palette: categorical
 terms: [tags]
+# The graph on a document's page, of the document and what it is linked to
+# (mantle's ADR-029, as in nucleation). A node is coloured by its kind of
+# document and sized by how many documents it is linked to. No relation is
+# hidden: each one here is a claim about the two documents. A node's code
+# says its kind, so the colours need no legend; a kind not listed takes the
+# site's link colour. A close reading (NOTE) links only to its paper, so it
+# is under the default `min_nodes` and has none.
+graph:
+  max_nodes: 10
+  color_by: scheme
+  colors:
+    SOTA: "#4e79a7"
+    THEORY: "#59a14f"
+    LIT: "#bab0ab"
+    NOTE: "#8a8478"
+    ADR: "#f28e2b"
+    DP: "#b07aa1"
+  size_by: links
 palettes:
   categorical: ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1", "#9c755f"]
 search:

@@ -22,24 +22,25 @@ hasn't written down.
 
 Not covered: NOTE — no `undecided` group on their status.
 
-**467 documents awaiting a decision.**
+**468 documents awaiting a decision.**
 
 ## ADRs
 
-6 of the 467.
+7 of the 468.
 
 | Open since | Status | Code | Cited | Title |
 |---|---|---|---|---|
 | 2026-09-05 | Deferred | [ADR-012](../../record/decisions.d/ADR-012.md) | 0 | A practice declares its altitude, and one with no body cannot claim to be a design decision |
 | 2026-09-17 | Proposed | [ADR-045](../../record/decisions.d/ADR-045.md) | 10 | A claim about the signal is admissible however it was measured, including on people |
 | 2026-09-23 | Proposed | [ADR-058](../../record/decisions.d/ADR-058.md) | 4 | A library is evidence about consensus, and its observation lives in a report |
-| 2026-12-21 | Proposed | [ADR-072](../../record/decisions.d/ADR-072.md) | 4 | The record runs luria 2.3.0, and its citation check reports only citations of retired documents |
+| 2026-12-21 | Proposed | [ADR-072](../../record/decisions.d/ADR-072.md) | 5 | The record runs luria 2.3.0, and its citation check reports only citations of retired documents |
 | 2026-12-22 | Proposed | [ADR-073](../../record/decisions.d/ADR-073.md) | 2 | The published site is built by mantle, not by luria site |
-| 2026-12-28 | Proposed | [ADR-074](../../record/decisions.d/ADR-074.md) | 8 | The record runs luria 3.2.0, and mantle writes its pages |
+| 2026-12-28 | Proposed | [ADR-074](../../record/decisions.d/ADR-074.md) | 9 | The record runs luria 3.2.0, and mantle writes its pages |
+| 2026-12-28 | Proposed | [ADR-075](../../record/decisions.d/ADR-075.md) | 1 | arXiv is asked about identifiers nightly, not on every merge |
 
 ## LITs
 
-49 of the 467.
+49 of the 468.
 
 | Open since | Status | Code | Cited | Title |
 |---|---|---|---|---|
@@ -95,7 +96,7 @@ Not covered: NOTE — no `undecided` group on their status.
 
 ## SOTAs
 
-328 of the 467.
+328 of the 468.
 
 | Open since | Status | Code | Cited | Title |
 |---|---|---|---|---|
@@ -430,7 +431,7 @@ Not covered: NOTE — no `undecided` group on their status.
 
 ## THEORYs
 
-84 of the 467.
+84 of the 468.
 
 | Open since | Status | Code | Cited | Title |
 |---|---|---|---|---|

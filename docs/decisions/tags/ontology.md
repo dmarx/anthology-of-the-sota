@@ -6,7 +6,7 @@
 
 **ontology**.
 
-5 of 74 decisions. Back to the [full index](../README.md).
+5 of 75 decisions. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

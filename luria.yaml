@@ -1440,7 +1440,7 @@ code:
 # luria 2.1.0, so it is named here to run at all; installing the package turns
 # nothing on. Where to ask what an identifier is, and how to read the answer
 # (LU-#166): `luria-sources resolve` fetches it into `remotes.lock.json`, nightly,
-# in the Identifiers workflow (ADR-tmprl2yn), and
+# in the Identifiers workflow (ADR-075), and
 # `luria lint` compares the recorded title offline. `source-mismatch` below is
 # this extension's class.
 extensions:

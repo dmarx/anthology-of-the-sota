@@ -4,6 +4,7 @@
 # Enforce ADR-018: generated views land on `main` only. CI regenerates and
 # commits them on the push; a pull request writes none. A branch carrying
 # views is not more up to date, it is a conflict with every other branch.
+# docs/README.md is the one page there written by hand.
 #
 # Installed by `make hooks`, which sets core.hooksPath to this directory.
 
@@ -15,7 +16,7 @@ branch=$(git rev-parse --abbrev-ref HEAD)
 # authorship, and refusing it would make the branch unmergeable.
 git rev-parse -q --verify MERGE_HEAD >/dev/null 2>&1 && exit 0
 
-staged=$(git diff --cached --name-only --diff-filter=ACMR -- docs/)
+staged=$(git diff --cached --name-only --diff-filter=ACMR -- docs/ ':!docs/README.md')
 [ -z "$staged" ] && exit 0
 
 echo "pre-commit: refusing to commit generated views on '$branch' (ADR-018)." >&2
@@ -23,5 +24,5 @@ echo >&2
 echo "$staged" | sed 's/^/  /' >&2
 echo >&2
 echo "  make views-reset    # discard them, then commit again" >&2
-echo "  git commit --no-verify   # if you really are editing a source under docs/" >&2
+echo "  git commit --no-verify   # if you really mean to" >&2
 exit 1

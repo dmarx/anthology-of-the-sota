@@ -1,6 +1,7 @@
 # views.yaml
-# The record site's views, read by mantle (dmarx/mantle) when the Pages
-# workflow builds the site. Every scheme gets a list view from `default`;
+# What mantle (dmarx/mantle) publishes from this record: the site's views,
+# read when the Pages workflow builds it, and, under `files`, the pages in
+# docs/, written on `main` by the Docs workflow. Every scheme gets a list view from `default`;
 # an entry under `schemes` gives one its own columns, sorts, filters or
 # document layout. `document.header` is the fields a document page's
 # header line shows; `document.hide` the fields its facts leave out. The
@@ -49,3 +50,183 @@ palettes:
   categorical: ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1", "#9c755f"]
 search:
   fields: [summary, keywords, first_author]
+# `files`: the markdown pages mantle writes into docs/, which luria wrote
+# until 3.0. luria neither writes nor checks a page bound here.
+files:
+  sota-index:
+    layout: scheme-index
+    scheme: SOTA
+    output: docs/practices/README.md
+  theory-index:
+    layout: scheme-index
+    scheme: THEORY
+    output: docs/theory/README.md
+  lit-index:
+    layout: scheme-index
+    scheme: LIT
+    output: docs/literature/README.md
+  note-index:
+    layout: scheme-index
+    scheme: NOTE
+    output: docs/notes/README.md
+  adr-index:
+    layout: scheme-index
+    scheme: ADR
+    output: docs/decisions/README.md
+  dp-document:
+    layout: scheme-document
+    scheme: DP
+    output: docs/design-principles.md
+  practice:
+    layout: chain
+    chain: practice
+    output: docs/practice-lines.md
+  lineage:
+    layout: chain
+    chain: lineage
+    output: docs/lineage.md
+  theory:
+    layout: chain
+    chain: theory
+    output: docs/theory-lines.md
+  sota-tags:
+    layout: value-page
+    each: SOTA.tags
+    output: docs/practices/tags/{term}.md
+  sota-consensus:
+    layout: value-page
+    each: SOTA.consensus
+    output: docs/practices/consensus/{term}.md
+  sota-status:
+    layout: value-page
+    each: SOTA.status
+    output: docs/practices/status/{term}.md
+  theory-tags:
+    layout: value-page
+    each: THEORY.tags
+    output: docs/theory/tags/{term}.md
+  theory-status:
+    layout: value-page
+    each: THEORY.status
+    output: docs/theory/status/{term}.md
+  lit-tags:
+    layout: value-page
+    each: LIT.tags
+    output: docs/literature/tags/{term}.md
+  lit-status:
+    layout: value-page
+    each: LIT.status
+    output: docs/literature/status/{term}.md
+  note-tags:
+    layout: value-page
+    each: NOTE.tags
+    output: docs/notes/tags/{term}.md
+  note-status:
+    layout: value-page
+    each: NOTE.status
+    output: docs/notes/status/{term}.md
+  adr-tags:
+    layout: value-page
+    each: ADR.tags
+    output: docs/decisions/tags/{term}.md
+  adr-status:
+    layout: value-page
+    each: ADR.status
+    output: docs/decisions/status/{term}.md
+  curation-books:
+    layout: journal-book
+    journal: curation
+    output: docs/curation
+  record:
+    layout: record-description
+    output: docs/record.md
+  # One page per brief: the BRIEF document, with the standing instructions its
+  # `preface` names laid out before it. And their index (ADR-069).
+  briefs:
+    layout: composition
+    root: term
+    each: briefs
+    output: docs/briefs/{term}.md
+  briefs-index:
+    layout: composition
+    root: SEC-006
+    output: docs/briefs/README.md
+  # What luria's pending-decisions report said, from luria's own recipe
+  # (LU-ADR-171).
+  pending-decisions:
+    layout: composition
+    root: SEC-007
+    output: docs/reports/pending-decisions.md
+# `tables` and `queries`: the SQL the passages above name in their `query`.
+tables:
+  pending: >-
+    SELECT d.code, d.scheme, d.status, d.title, d.date,
+           (SELECT count(*) FROM citations c WHERE c.code = d.code AND c.resolves = 1) AS cites
+    FROM docs d JOIN groups g ON g.scheme = d.scheme AND g.field = 'status'
+         AND g.name = 'undecided' AND g.value = d.status
+queries:
+  briefs-list:
+    select: sql
+    sql: >-
+      SELECT t.label, t.value, t.blurb, n.path
+      FROM terms t LEFT JOIN nodes n ON n.code = t.code
+      WHERE t.vocabulary = 'briefs' ORDER BY t.position
+    layout: table
+    columns:
+      - {header: Brief, value: "[{label}]({value}.md)"}
+      - {header: For, value: "{blurb}"}
+  pending-scope:
+    select: sql
+    sql: >-
+      SELECT '- ' || scheme || ': ' || string_agg('`' || value || '`', ', ' ORDER BY value) AS line
+      FROM groups WHERE field = 'status' AND name = 'undecided' GROUP BY scheme ORDER BY scheme
+    layout: lines
+    item: "{line}"
+    empty: >-
+      No scheme declares an `undecided` group on its status, so no
+      document is awaiting a decision.
+  # A scheme with no `undecided` group looks exactly like one with nothing
+  # pending, so it is named (LU-DP-015).
+  pending-uncovered:
+    select: sql
+    sql: >-
+      SELECT string_agg(DISTINCT scheme, ', ' ORDER BY scheme) AS schemes FROM docs
+      WHERE scheme NOT IN (SELECT scheme FROM groups WHERE field = 'status' AND name = 'undecided')
+      HAVING count(*) > 0
+    layout: lines
+    item: "Not covered: {schemes} — no `undecided` group on their status."
+  pending-count:
+    select: sql
+    sql: >-
+      SELECT count(*) AS n, CASE count(*) WHEN 1 THEN 'document' ELSE 'documents' END AS noun,
+             CASE WHEN count(*) FILTER (WHERE date IS NULL) > 0
+                  THEN ', ' || count(*) FILTER (WHERE date IS NULL) || ' undated' ELSE '' END AS undated
+      FROM pending
+    layout: lines
+    item: "**{n} {noun} awaiting a decision{undated}.**"
+  pending-by-scheme:
+    select: sql
+    sql: >-
+      SELECT scheme, coalesce(date, 'undated') AS since, status, code, cites, title,
+             count(*) OVER (PARTITION BY scheme) AS n, count(*) OVER () AS total
+      FROM pending ORDER BY scheme, date NULLS LAST, cites DESC, code
+    layout: sections
+    by: scheme
+    heading: "{scheme}s"
+    intro: "{n} of the {total}."
+    then:
+      layout: table
+      columns:
+        - {header: Open since, value: "{since}"}
+        - {header: Status, value: "{status}"}
+        - {header: Code, value: "{code}"}
+        - {header: Cited, value: "{cites}"}
+        - {header: Title, value: "{title}"}
+  pending-uncited:
+    select: sql
+    sql: >-
+      SELECT count(*) AS n, string_agg(code, ', ' ORDER BY date NULLS LAST, code) AS codes,
+             CASE count(*) WHEN 1 THEN 'this is' ELSE 'these are' END AS these
+      FROM pending WHERE cites = 0 HAVING count(*) > 0
+    layout: lines
+    item: "**Cited nowhere at all** ({n}): {codes} — {these} the cheapest to close, since nothing depends on the answer."

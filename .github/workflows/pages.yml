@@ -4,10 +4,11 @@
 # mantle exports the record with luria and builds a static site that
 # queries it in the browser: a list view per scheme as `views.yaml`
 # declares, document pages, the lines of practice, work and explanation,
-# a page per tag, and search by meaning or keyword. It replaces the Quartz
-# vault `luria site` built.
+# a page per tag, and search by meaning or keyword.
 #
-# mantle is pinned by commit; move the pin to a tag once mantle cuts one.
+# mantle runs from its `main`, unpinned, as in docs.yml, which says why. A
+# change there reaches the site with this record's next Docs run, or a manual
+# run of this workflow; it starts no build itself.
 #
 # Before the first deploy succeeds, set Settings → Pages → Source to
 # "GitHub Actions". That is a repository setting; no file in the repository
@@ -75,9 +76,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      # mantle installs the luria its own pyproject pins (2.3.0, as here).
       - id: site
-        uses: dmarx/mantle@6460f54d9baecc98d91ac03c818da3013e8d91d8
+        uses: dmarx/mantle@main
+        with:
+          # The luria the Docs workflow runs, not the one mantle pins.
+          luria: luria==3.2.0
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.site.outputs.path }}

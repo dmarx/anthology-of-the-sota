@@ -33,8 +33,6 @@ summary: >-
   a considerably lower weight. Multiply the soft term by `T²`, so the balance
   does not move when `T` changes. Start low for a small student. The paper's
   best realistic setting was `T = 2`, and a 30-unit MNIST net wanted 2.5–4.
-explained_by:
-- THEORY-105
 ---
 
 # SOTA-420: When distilling a classifier, match the teacher's temperature-softened outputs at the same temperature and keep a down-weighted hard-label term

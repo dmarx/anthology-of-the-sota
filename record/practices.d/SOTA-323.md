@@ -15,8 +15,6 @@ source:
 introduced_by:
 - LIT-536
 contested_by: []
-explained_by:
-- THEORY-067
 promote_when: >-
   A second dispute outside in-context learning is resolved the same way —
   a claim about an emergent capability that survived while the evidence came

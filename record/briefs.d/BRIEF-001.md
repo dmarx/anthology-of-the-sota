@@ -1,9 +1,15 @@
-{% from ".claude/briefs/parts/standing.md.j2" import standing %}
-{#- .claude/briefs/file-paper.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-paper.md (ADR-069) -#}
 ---
-name: file-paper
-version: 2
-status: current
+number: 1
+status: Active
+title: File one paper into the anthology
+slug: file-paper
+summary: >-
+  filing one paper as a LIT note and a Read NOTE, with the corrections it
+  forces and every instruction it gives as a candidate practice
+revision: 2
+date: '2026-12-28'
+preface:
+- SEC-005
 purpose: >-
   File one paper into the anthology as a LIT note and a Read NOTE, report the corrections it forces on existing entries, and list every instruction it gives as a candidate practice.
 used:
@@ -23,9 +29,7 @@ used:
     (e) rewritten.
 ---
 
-# Brief: file one paper into the anthology
-
-{{ standing("writer") }}
+# BRIEF-001: File one paper into the anthology
 
 ## Parameters
 
@@ -43,7 +47,7 @@ used:
 ## The brief
 
 Before writing, read two worked examples and copy their structure and
-register: LIT-877 (a LIT note) and NOTE-434 (a Read note:
+register: [LIT-877](../literature.d/LIT-877.md) (a LIT note) and [NOTE-434](../notes.d/NOTE-434.md) (a Read note:
 Contribution, Key insight, Assumptions, Key results, Claims, Method,
 Concepts, Connections, Recommendations, Bearing on the record,
 Limitations, Open questions).
@@ -57,7 +61,7 @@ Limitations, Open questions).
    vocabulary in `luria.yaml`; the first is the primary topic, and tag
    liberally wherever a reader browsing that topic would expect the paper.
    Declare `extends:` and other relations only where true, and explain each
-   in body prose (ADR-063).
+   in body prose ([ADR-063](../decisions.d/ADR-063.md)).
    The summary and takeaways state only what the body of the paper
    supports, with the numbers: the baseline, the scale and the number of
    runs. Say where a headline claim is computed rather than measured, a
@@ -79,7 +83,7 @@ Limitations, Open questions).
   text.
 - **(e)** **Every instruction the paper gives or supports**, each worded
   as a practice title (an imperative: what to do, when). Filing is not
-  endorsement (DP-006): the question for each is only whether the paper
+  endorsement ([DP-006](../../docs/design-principles.md#dp-6)): the question for each is only whether the paper
   contains the instruction, not whether the evidence is strong. For each,
   give:
   - the evidence, honestly graded: ablated or not, controlled or not, at
@@ -111,7 +115,7 @@ Limitations, Open questions).
 ## Changes
 
 - v2 (2026-12-09): persisted from the scratchpad. (e) rewritten to apply
-  DP-006: list every instruction, grade its evidence into a status rather
+  [DP-006](../../docs/design-principles.md#dp-6): list every instruction, grade its evidence into a status rather
   than a verdict, and say whether it is the same claim as, a refinement of,
   or different from the nearest practice. Per-batch addenda become the
   `{FOCUS}` parameter, and a "For the retro" section is required.

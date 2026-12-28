@@ -41,8 +41,6 @@ summary: >-
   Spend it: optimise the endpoints against the VLB and the shape against the
   variance of the loss estimator. Same bound, faster optimisation, and a
   low-discrepancy sampler for the time variable cuts the variance further.
-explained_by:
-- THEORY-027
 compared_against:
 - SOTA-412
 ---

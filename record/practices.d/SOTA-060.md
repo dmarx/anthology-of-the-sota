@@ -52,8 +52,6 @@ summary: >-
   Shoeybi et al. (2019), [LIT-022](../literature.d/LIT-022.md) — [ARXIV-1909.08053](https://arxiv.org/abs/1909.08053).
 compared_against:
 - SOTA-051
-explained_by:
-- THEORY-011
 ---
 
 <!-- pattern-ok-file: retired-citations ADR-029 — Proposed. Every mention here names it as the decision that added `introduced_by:`, which is the field this document uses; the citation is to the reasoning, not a claim the decision is settled -->

@@ -79,8 +79,6 @@ summary: >-
   needs no data and takes seconds to minutes — and for wide enough networks
   the barrier is gone. At standard width, and on ImageNet, it shrinks but
   does not vanish.
-explained_by:
-- THEORY-010
 ---
 
 # SOTA-217: Align the hidden-unit permutation before averaging weights from separately trained networks

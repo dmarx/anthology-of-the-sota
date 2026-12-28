@@ -45,8 +45,6 @@ summary: >-
   three or four layers was worse than pairs at equal cache. It saves cache
   capacity, not per-step decode bandwidth. Gemma 4's on-device models
   ship it.
-extended_by:
-- SOTA-473
 ---
 
 

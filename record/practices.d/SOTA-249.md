@@ -20,8 +20,6 @@ source:
 - LIT-004
 introduced_by:
 - LIT-004
-extended_by:
-- SOTA-087
 implementations: []
 summary: >-
   Chen et al. (2016), [LIT-004](../literature.d/LIT-004.md) — [ARXIV-1604.06174](https://arxiv.org/abs/1604.06174). Store activations at

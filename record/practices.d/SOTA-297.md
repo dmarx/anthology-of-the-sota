@@ -30,8 +30,6 @@ source:
 introduced_by:
 - LIT-486
 implementations: []
-explained_by:
-- THEORY-050
 summary: >-
   Chen et al. (2025), [LIT-486](../literature.d/LIT-486.md) — run the same weights over `P`
   learnably-prefixed copies of the input and learn the aggregation. Loss falls

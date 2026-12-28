@@ -42,8 +42,6 @@ summary: >-
   averaging and FOBOS everywhere (RCV1 ECAT test error 0.044 against
   0.051), and lost to Passive-Aggressive on MNIST and to AROW on census
   income. One group; linear, convex models only.
-extended_by:
-- SOTA-485
 ---
 
 # SOTA-604: For a high-dimensional sparse linear model trained online, give each coordinate its own step size from its accumulated squared gradients

@@ -41,8 +41,6 @@ summary: >-
   validation set each time you would have read the loss, read the loss after
   it, and stop there; then keep the temperature. Measured across **196**
   classification datasets and a vision benchmark with ten runs per dataset.
-explained_by:
-- THEORY-060
 ---
 
 

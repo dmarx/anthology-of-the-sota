@@ -2,24 +2,24 @@
 # Four jobs, split by event because views and repairs belong in different
 # places:
 #
-#   docs-generate  PUSH ONLY. Regenerates the derived views (index, tag
-#                  pages, books, README badges, reference links) and commits
-#                  them back as the bot — derived documentation is built, not
-#                  maintained, and a view a human has to rebuild by hand will
-#                  drift. The README used to be assembled from templates in
-#                  this job as well; it is now an ordinary file with one
-#                  luria-managed region inside it.
+#   docs-generate  PUSH ONLY. Concretizes temporary codes and repairs the
+#                  sources with luria, then writes the pages under docs/ with
+#                  mantle (views.yaml `files`), and commits each back as the
+#                  bot — derived documentation is built, not maintained, and a
+#                  view a human has to rebuild by hand will drift. luria writes
+#                  no page since 3.0 (LU-ADR-171, LU-ADR-180).
 #   docs-lint      PUSH ONLY. Gates what a generator cannot decide:
 #                  unresolved references, wikilinks that resolve to nothing,
-#                  a title disagreeing with its heading, stray files in a
-#                  view directory. It `needs:` docs-generate and reads the
+#                  a title disagreeing with its heading, a page nothing
+#                  writes any more. It `needs:` docs-generate and reads the
 #                  SHA it output — a push made with GITHUB_TOKEN does not
 #                  retrigger workflows, so a lint anywhere else would keep a
 #                  red earned from the pre-regeneration commit and never
 #                  clear it.
 #   docs-check     PULL REQUEST ONLY. Repairs the sources, pushes the repair
-#                  onto the branch, and lints the sources in the same job —
-#                  `views: "false"`, so no view is written here.
+#                  onto the branch, and lints the sources in the same job. It
+#                  also has mantle write the pages, to prove they still can be
+#                  written, and throws them away.
 #   collect        assembles changelog fragments on a cadence, never
 #                  per-merge (LU-ADR-002 — a per-merge bot commit races
 #                  in-flight rebases, reintroducing the conflict fragments
@@ -35,10 +35,11 @@
 # the branch where the review reads it. Views on the default branch only,
 # repairs on the branch that authored them (LU-ADR-068).
 #
-# The staleness check inside `luria lint` stays meaningful with generation
-# automated: on a push it catches a generator that didn't run or couldn't
-# push. On a pull request the lint runs in the same job as the repair and
-# reads sources, so a branch carrying no view is not stale — it is correct.
+# mantle runs from its `main`, unpinned, here and in Pages, as in nucleation
+# (its decision 198), so a change there needs no pull request here. A fault on
+# mantle's main can therefore fail docs-check on every open pull request; the
+# remedy is to fix mantle, or to put a commit in place of `main` in both
+# workflows. luria is pinned to a release.
 #
 # One caution for maintainers, and it is stricter than this file used to say:
 # GitHub skips a workflow run when the head commit message carries its skip
@@ -87,7 +88,7 @@ jobs:
     permissions:
       contents: write
     outputs:
-      sha: ${{ steps.generate.outputs.sha }}
+      sha: ${{ steps.publish.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -96,9 +97,9 @@ jobs:
         with:
           python-version: "3.12"
       - id: generate
-        uses: dmarx/luria/actions/generate@2.3.0
+        uses: dmarx/luria/actions/generate@3.2.0
         with:
-          pip-spec: luria==2.3.0
+          pip-spec: luria==3.2.0
           # Assign real numbers to merge-allocated temporary codes
           # (LU-ADR-049) — only where merges serialize, which is this job.
           # Concretizing on a branch is the premature number claim the
@@ -113,7 +114,28 @@ jobs:
           # pull request, so a wrong `arxiv:` is still caught before merge —
           # only the write moved here.
           resolve: "true"
+          # The shape for the default branch: what concretize and resolve wrote
+          # is committed with the repairs. The name is from when luria wrote
+          # views; it writes none now.
           views: "true"
+      # The pages, from the commit just concretized and committed the same way,
+      # as the bot, where merges serialize.
+      - uses: dmarx/mantle/publish@main
+        with:
+          mode: write
+      # `add -A`: a new value's first page is a file git has never seen.
+      - id: publish
+        run: |
+          git add -A
+          if git diff --staged --quiet; then
+            echo "sha=${{ steps.generate.outputs.sha }}" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -qm "docs: publish mantle files [skip ci]"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
   docs-lint:
     if: github.event_name == 'push'
@@ -126,17 +148,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/lint@2.3.0
+      - uses: dmarx/luria/actions/lint@3.2.0
         with:
           # The identifier check is the `luria-sources` extension since luria
           # 2.1.0 (LU-ADR-164), and luria.yaml names it, so the lint fails
           # without it. It is not on PyPI; this installs it from the same tag.
-          pip-spec: "luria==2.3.0 git+https://github.com/dmarx/luria@2.3.0#subdirectory=extensions/luria-sources"
+          pip-spec: "luria==3.2.0 git+https://github.com/dmarx/luria@3.2.0#subdirectory=extensions/luria-sources"
 
   # The pull-request shape: repair the sources, push the repair onto the
-  # branch, and lint the sources in the same job. No view is written, so two
-  # branches cannot conflict on one — and the lint needs none, because it
-  # reads sources rather than checking a view it just declined to build.
+  # branch, and lint the sources in the same job. No view is committed, so
+  # two branches cannot conflict on one — and the lint needs none, because it
+  # reads sources.
   docs-check:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
@@ -154,15 +176,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/generate@2.3.0
+      - uses: dmarx/luria/actions/generate@3.2.0
         with:
-          pip-spec: luria==2.3.0
+          pip-spec: luria==3.2.0
           views: "false"
-      - uses: dmarx/luria/actions/lint@2.3.0
+      # Lays out every page, so a views.yaml binding, a passage or a query that
+      # no longer works fails here rather than on `main`. Then discards them.
+      - uses: dmarx/mantle/publish@main
+        with:
+          mode: write
+      - run: git checkout -- docs && git clean -fdq -- docs
+      - uses: dmarx/luria/actions/lint@3.2.0
         with:
           # luria came with the generate step; the extension did not, because
           # that step does not resolve on a pull request (see docs-lint).
-          pip-spec: "git+https://github.com/dmarx/luria@2.3.0#subdirectory=extensions/luria-sources"
+          pip-spec: "git+https://github.com/dmarx/luria@3.2.0#subdirectory=extensions/luria-sources"
 
   collect:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
@@ -174,7 +202,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install luria==2.3.0
+      - run: pip install luria==3.2.0
       - run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

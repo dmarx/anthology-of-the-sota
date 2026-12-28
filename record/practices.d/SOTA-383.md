@@ -27,8 +27,6 @@ consensus_note: >-
 extends:
 - SOTA-307
 implementations: []
-explained_by:
-- THEORY-095
 summary: >-
   Bińkowski et al. (2018), [LIT-615](../literature.d/LIT-615.md) — the FID estimator is biased,
   the bias depends on the distribution being measured, and no unbiased

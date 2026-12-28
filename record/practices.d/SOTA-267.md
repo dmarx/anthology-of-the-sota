@@ -60,8 +60,6 @@ summary: >-
   plateau and costs the tail, and a warm-up that trains on a subset of the
   entities first, then on all of them, beat the best fixed distribution
   tried, in single-seed runs on synthetic biographies.
-explained_by:
-- THEORY-028
 ---
 
 # SOTA-267: Warm up on a subset of the entities before training on all of them, rather than holding one distribution fixed throughout

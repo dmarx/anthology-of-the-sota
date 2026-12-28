@@ -15,8 +15,6 @@ source:
 introduced_by:
 - LIT-535
 contested_by: []
-explained_by:
-- THEORY-067
 promote_when: >-
   The layer-to-iteration measurement is run on a model pretrained on a general
   objective rather than on the task family, and reports a rate — of any order —

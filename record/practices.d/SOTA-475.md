@@ -57,8 +57,6 @@ summary: >-
   quarters of the gain, prediction about a sixth, the buffer the rest.
   Single request, decode only; old, small, top-1 models; latencies partly
   modelled.
-explained_by:
-- THEORY-135
 ---
 
 

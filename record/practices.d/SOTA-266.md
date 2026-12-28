@@ -90,8 +90,6 @@ summary: >-
   it for video at 5B. In SD3's latent text-to-image sweep, the timestep
   distribution decides the ranking: uniform does not beat tuned
   ε-prediction and logit-normal does.
-explained_by:
-- THEORY-106
 compared_against:
 - SOTA-422
 ---

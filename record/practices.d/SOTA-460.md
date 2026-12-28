@@ -19,8 +19,6 @@ tags:
 date: '2026-11-28'
 source:
 - LIT-487
-explained_by:
-- THEORY-051
 ---
 
 

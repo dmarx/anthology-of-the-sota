@@ -28,8 +28,6 @@ source:
 introduced_by:
 - LIT-656
 implementations: []
-explained_by:
-- THEORY-100
 ---
 
 # SOTA-399: Choose pre-training weight decay, dropout, clipping and precision for the quantization you intend to ship

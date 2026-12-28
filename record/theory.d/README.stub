@@ -27,7 +27,7 @@ nothing yet is still a finding.
 File one with `luria new theory`. Never hand-write a link target: write the
 bare code and run `luria link --fix`.
 
-<!-- GENERATED below this line by `luria index` — edit README.stub instead. -->
+<!-- GENERATED below this line by `mantle publish` — edit README.stub instead. -->
 
 ## By topic
 

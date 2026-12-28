@@ -41,8 +41,6 @@ summary: >-
   AdamW could not follow. This does not license skipping the retuning in
   [SOTA-218](SOTA-218.md) — the two say different things about different activities, and
   [THEORY-012](../theory.d/THEORY-012.md) is why.
-explained_by:
-- THEORY-012
 ---
 
 

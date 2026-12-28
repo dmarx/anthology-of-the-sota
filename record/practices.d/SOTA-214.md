@@ -35,9 +35,6 @@ summary: >-
   that the record holds is a report of that step being skipped: rank-4
   PowerSGD fails on Cifar10 without it, and gradient sparsification at 99.9%
   degrades badly without the momentum-buffer version of it.
-extended_by:
-- SOTA-215
-- SOTA-224
 ---
 
 # SOTA-214: Pair any gradient compressor with error feedback, and correct the momentum it is applied under

@@ -25,9 +25,6 @@ summary: >-
   (`n L_n(w_0) + λ log n`, not BIC), the Bayes generalisation error
   (`λ/n`), and the sense in which one trained network is simpler than another.
   Curvature is the prefactor, and the prefactor is not what governs any of them.
-extended_by:
-- THEORY-073
-- THEORY-074
 ---
 
 # THEORY-075: Neural networks are singular, so effective complexity is how the volume of near-optimal parameters scales, not how curved the optimum is

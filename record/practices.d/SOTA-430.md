@@ -160,12 +160,6 @@ summary: >-
   correlation 0.254. **The verdict is per-modality** — the same test on a BERT
   text classifier reverses it for global Integrated Gradients — and pass or fail
   is read from curves with no threshold anywhere.
-explained_by:
-- THEORY-113
-- THEORY-114
-- THEORY-115
-extended_by:
-- SOTA-435
 ---
 
 

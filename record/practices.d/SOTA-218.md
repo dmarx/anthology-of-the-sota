@@ -43,8 +43,6 @@ summary: >-
   heuristic failed.
 compared_against:
 - SOTA-221
-explained_by:
-- THEORY-012
 ---
 
 

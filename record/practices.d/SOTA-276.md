@@ -30,8 +30,6 @@ summary: >-
   update has a norm that does not depend on the residual multiplier, so the
   depth factor the raw gradient carries is removed and the optimizer's own
   muP rule is unchanged. SGD is the exception and needs more.
-explained_by:
-- THEORY-037
 ---
 
 # SOTA-276: For a normalized or preconditioned optimizer, width-depth muP is width muP plus a hidden residual multiplier of order 1/L

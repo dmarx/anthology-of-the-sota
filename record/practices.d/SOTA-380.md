@@ -27,8 +27,6 @@ summary: >-
   the authors recommend "anybody interested in using DSMs" to "go for the
   predict models". Retired: [LIT-607](../literature.d/LIT-607.md) traces the gap to settings the count
   models were not given, and finds no consistent winner once they are.
-corrected_by:
-- SOTA-379
 ---
 
 # SOTA-380: Use prediction-based word vectors rather than count-based distributional vectors

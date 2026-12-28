@@ -15,8 +15,6 @@ date: '2026-09-17'
 source:
 - LIT-403
 explains: []
-corrected_by:
-- THEORY-018
 summary: >-
   Koh and Liang (2017), [LIT-403](../literature.d/LIT-403.md) — the account the method was derived
   from and named for: the estimate approximates leave-one-out retraining, so

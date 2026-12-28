@@ -49,8 +49,6 @@ summary: >-
   fixes it in samples. Four-step Wan2.1-1.3B VBench is 84.43 against a
   re-implemented DMD2's 84.56. sCM's own Fig. 7 ([LIT-790](../literature.d/LIT-790.md)) is why the
   consistency term stays primary: distribution matching alone loses recall.
-explained_by:
-- THEORY-121
 ---
 
 

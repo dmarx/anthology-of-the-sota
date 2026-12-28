@@ -38,8 +38,6 @@ summary: >-
   gives 7.32 token/s against 1.57 for DeepSpeed's GPU-cache, row-by-row
   policy. On OPT-175B, one batch per block instead of eight cuts 0.69 to
   0.27. The price is latency: hours per block.
-extended_by:
-- SOTA-579
 ---
 
 # SOTA-477: For latency-insensitive batch generation with a model larger than the GPU, offload the KV cache as well as the weights and reuse each loaded layer across a block of batches

@@ -1,9 +1,15 @@
-{% from ".claude/briefs/parts/standing.md.j2" import standing %}
-{#- .claude/briefs/practice-sweep.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/practice-sweep.md (ADR-069) -#}
 ---
-name: practice-sweep
-version: 2
-status: current
+number: 5
+status: Active
+title: Sweep filed papers for instructions with no practice
+slug: practice-sweep
+summary: >-
+  listing every instruction a set of filed papers gives that the record
+  holds no practice for, graded for filing
+revision: 2
+date: '2026-12-28'
+preface:
+- SEC-004
 purpose: >-
   Read a set of filed papers and list every instruction they give that the record holds no practice for, graded so the lead can file each at an honest status.
 used:
@@ -20,9 +26,7 @@ used:
     and the reporting rule nine notes each wrote down separately.
 ---
 
-# Brief: sweep filed papers for instructions with no practice
-
-{{ standing("reader") }}
+# BRIEF-005: Sweep filed papers for instructions with no practice
 
 ## Parameters
 
@@ -39,7 +43,7 @@ used:
 These papers were filed with a brief whose question on candidate practices
 asked whether a practice was "already covered" and, in one batch, demanded
 a controlled result. That is the bar for believing a claim used as the bar
-for filing it, which DP-006 rules out. Your job is to find what that cost.
+for filing it, which [DP-006](../../docs/design-principles.md#dp-6) rules out. Your job is to find what that cost.
 
 For each paper:
 
@@ -70,7 +74,7 @@ For each paper:
 4. **Read the papers side by side before grouping.** An instruction
    several papers each support weakly can be one practice with real
    evidence; one the record holds only as specific branches may want its
-   trunk (DP-007). Where two papers contradict each other, keep two rows
+   trunk ([DP-007](../../docs/design-principles.md#dp-7)). Where two papers contradict each other, keep two rows
    and mark both contested.
 5. **Grade the evidence** of each new one: ablated or not, controlled or
    not, scale, runs, how many independent groups (other papers in the
@@ -101,4 +105,4 @@ Your reply gives the path and the count of rows by disposition.
   in-flight and contrary dispositions; Superseded; read side by side and
   group, keeping contradictions apart.
 - v1 (2026-12-10): written for the sweep of the 2026-12-09 batches
-  (ADR-069).
+  ([ADR-069](../decisions.d/ADR-069.md)).

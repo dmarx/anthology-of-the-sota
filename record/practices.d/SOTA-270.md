@@ -30,8 +30,6 @@ summary: >-
   time-averages oscillation, sums over differently-timed abrupt transitions,
   and reads flat while the weights still travel. Smoothness is what many
   breakthroughs look like added up, so it is not evidence about the training.
-explained_by:
-- THEORY-031
 ---
 
 # SOTA-270: Do not read a smooth loss curve as evidence of smooth training; decompose it when the answer matters

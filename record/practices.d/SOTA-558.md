@@ -58,8 +58,6 @@ summary: >-
   single runs.
 compared_against:
 - SOTA-546
-extended_by:
-- SOTA-600
 ---
 
 # SOTA-558: Distil a separate drafter on the target's logits over generated text, not a fixed dataset; the drafter's own samples are the cheap source

@@ -20,8 +20,6 @@ introduced_by:
 - LIT-005
 summary: >-
   Ioffe et al. (2015), [LIT-002](../literature.d/LIT-002.md) — [ARXIV-1502.03167](https://arxiv.org/abs/1502.03167).
-explained_by:
-- THEORY-003
 ---
 
 # SOTA-006: Consider alternatives like LayerNorm for transformers

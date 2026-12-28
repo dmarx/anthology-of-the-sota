@@ -33,8 +33,6 @@ summary: >-
   to local SGD with H around 16 to 32 for the rest. The early phase is where
   the gradient noise is doing work; the late phase is where communication is
   pure overhead.
-explained_by:
-- THEORY-014
 ---
 
 

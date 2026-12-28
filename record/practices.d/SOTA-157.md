@@ -65,8 +65,6 @@ summary: >-
   reverse process predicting masked tokens, optimizing a likelihood lower
   bound. Competitive with LLaMA3 8B on in-context learning; past GPT-4o on
   reversal poem completion. Filed `Proposed` — one group, one model, 8B.
-extended_by:
-- SOTA-254
 ---
 
 # SOTA-157: Train the language model as a masked diffusion model rather than autoregressively

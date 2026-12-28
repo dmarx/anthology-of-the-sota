@@ -66,9 +66,6 @@ summary: >-
   before training on RoBERTa, a lead that shrinks to about a point after
   12.8–65.5B tokens. No paper shows the similarity weighting beating the
   plain mean. All at 278M or below, one pretraining run per arm.
-extended_by:
-- SOTA-538
-- SOTA-592
 ---
 
 

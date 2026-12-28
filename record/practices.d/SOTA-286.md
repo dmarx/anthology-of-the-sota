@@ -27,8 +27,6 @@ source:
 introduced_by:
 - LIT-476
 implementations: []
-explained_by:
-- THEORY-045
 ---
 
 

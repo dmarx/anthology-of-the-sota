@@ -1,9 +1,15 @@
-{% from ".claude/briefs/parts/standing.md.j2" import standing %}
-{#- .claude/briefs/file-practice.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-practice.md (ADR-069) -#}
 ---
-name: file-practice
-version: 6
-status: current
+number: 2
+status: Active
+title: File one practice from papers already in the record
+slug: file-practice
+summary: >-
+  filing one practice at the status and consensus its evidence supports,
+  distinguished from its nearest neighbours
+revision: 7
+date: '2026-12-28'
+preface:
+- SEC-005
 purpose: >-
   File one practice (SOTA) from papers already in the record, at the status and consensus its evidence supports, with what would promote it and how it differs from its nearest neighbours.
 used:
@@ -29,9 +35,7 @@ used:
     scaffolding a batch before cross-referencing it.
 ---
 
-# Brief: file one practice from papers already in the record
-
-{{ standing("writer") }}
+# BRIEF-002: File one practice from papers already in the record
 
 ## Parameters
 
@@ -57,7 +61,7 @@ used:
 
 ## The brief
 
-The worked example is SOTA-577. Copy its frontmatter shape (status,
+The worked example is [SOTA-577](../practices.d/SOTA-577.md). Copy its frontmatter shape (status,
 `promote_when`, consensus, `consensus_note`, title, version, tags, date,
 `source` with a comment saying what each source contributes,
 `introduced_by`, relations, `implementations`, summary) and its sections
@@ -73,7 +77,7 @@ because `luria link --fix` has already run on it. Write bare codes.
    if the claim rests on it, and mark each reading approximate.
    A source whose only reading is a `Skimmed` note, or your own reading
    of a few sections, is a valid source for what those sections show
-   (ADR-071). Name them in the body. Put what you did not read in
+   ([ADR-071](../decisions.d/ADR-071.md)). Name them in the body. Put what you did not read in
    Conditions when it could bear on the claim.
 2. **Decide whether it is a new practice.** Read every practice in
    `{NEAREST}`, and grep `record/practices.d` for others. If the
@@ -89,7 +93,7 @@ because `luria link --fix` has already run on it. Write bare codes.
 3. **`luria new sota --title "..."`**, and fill it in.
    - **The title is an imperative**: what to do, and when if it matters.
    - **`status`** is the record's belief. Filing is not endorsement
-     (DP-006): weak but honest evidence is `Proposed`, not absent.
+     ([DP-006](../../docs/design-principles.md#dp-6)): weak but honest evidence is `Proposed`, not absent.
      `Active` only where the evidence is controlled and replicated.
      An instruction the evidence shows to be harmful is filed `Rejected`,
      which on a practice means "do not do this".
@@ -98,12 +102,12 @@ because `luria link --fix` has already run on it. Write bare codes.
      groups disagree), and so on; see the `consensus` vocabulary in
      `luria.yaml`. Consensus measures how far the field has converged,
      so independent adoption counts toward it; it does not count toward
-     `status`, and it is never a `source` on its own (DP-005). `contested`
+     `status`, and it is never a `source` on its own ([DP-005](../../docs/design-principles.md#dp-5)). `contested`
      needs a published disagreement, not the lead's doubt.
    - **Claimed but not shown** (the authors assert a measured result and
      print no number): `Proposed` if they say what was compared, `Deferred`
      if nothing beyond the design is stated. An instruction with no
-     result, only adoption, is `Deferred` (DP-007); its `source` names the
+     result, only adoption, is `Deferred` ([DP-007](../../docs/design-principles.md#dp-7)); its `source` names the
      adopting papers, each with a comment saying it is adoption.
    - **`Superseded`** is right when the evidence shows the instruction
      dominated by a practice already filed; name it in `superseded_by` and
@@ -117,7 +121,7 @@ because `luria link --fix` has already run on it. Write bare codes.
      (where the instruction was first stated), and `extends`,
      `compared_against`, `contested_by` or `corrects` against other
      practices only where true. **Every code in a relation is cited again
-     in the body, in prose saying what that paper showed** (ADR-063). The
+     in the body, in prose saying what that paper showed** ([ADR-063](../decisions.d/ADR-063.md)). The
      `## Source` list does not count, and nor does a code in backticks.
 4. **Conditions** carry the limits: the scale tested, what was not
    measured, where it failed, which result is a single run.
@@ -146,8 +150,8 @@ as the sentence it proposes, with a `version` bump and a `history`
 entry if the practice keeps one. Other workers are editing the same
 files: read a file immediately before each edit, keep each edit to an
 append or a single sentence, and if an edit fails because the file
-changed, read it again and redo it. Never run `luria link --fix`,
-`index` or `repair`; the lead runs them once, after every worker.
+changed, read it again and redo it. Never run `luria link --fix`
+or `repair`; the lead runs them once, after every worker.
 In a practice, a cross-reference goes at the end of the last prose
 section, before `## Source` and `## Known implementations`; in a note,
 at the end of "Standing in the anthology". One paragraph per document
@@ -170,9 +174,9 @@ sweep's you corrected. Then the files you edited, and the retro.
   or a refinement), with the proposed text.
 - The title as filed, and why it differs from `{INSTRUCTION}` if it does.
 - The status, consensus and `promote_when`, with the evidence for each.
-- **Converse sentences to add**: `luria link --fix` will write the
-  converse of each relation onto the other document (a LIT's `sources`
-  list, a practice's `extended_by`). For each, one sentence the lead can
+- **Converse sentences to add**: each relation is read from both ends, on
+  the site and by the queries, though only `compared_against` is written
+  onto the other document. For each, one sentence the lead can
   append to that document's body saying what your practice takes from it,
   citing your practice's code.
 - **Edits to existing practices**: a cross-reference sentence for each
@@ -196,11 +200,14 @@ sweep's you corrected. Then the files you edited, and the retro.
 
 ## Changes
 
+- v7 (2026-12-28): luria 3.2 computes `extended_by` and `corrected_by`
+  rather than storing them, and `luria index` is gone, so the report's
+  converse item and the list of commands say so. No other change.
 - v6 (2026-12-21): luria 2.3.0 retired `inactive-ok`; a retired citation is
   acknowledged with `pattern-ok: retired-citations`, so the rule against
   writing one names that directive. No other change.
 - v5 (2026-12-10): a source read only in part names the sections it
-  rests on (ADR-071).
+  rests on ([ADR-071](../decisions.d/ADR-071.md)).
 - v4 (2026-12-10): after the sixteen v3 runs. Consensus counts
   adoption, status does not; claimed-but-not-shown and adoption-only
   statuses; everything in `record/` is rendered; evidence outside the
@@ -214,4 +221,4 @@ sweep's you corrected. Then the files you edited, and the retro.
   what a refinement is; splitting one instruction into two documents; plot
   readings marked approximate.
 - v1 (2026-12-10): written for filing the practices that the
-  `file-paper` v1 runs of 2026-12-09 left unfiled (ADR-069).
+  `file-paper` v1 runs of 2026-12-09 left unfiled ([ADR-069](../decisions.d/ADR-069.md)).

@@ -23,14 +23,16 @@ it disagrees with `luria --help` or with the record, this file is wrong.
   recommendation, `theory.d/` one per explanation, `literature.d/` one note
   per paper, plus the decisions,
   principles, changelog fragments and curation journal.
-- `docs/` is where a reader **browses**. Everything in it is generated — see
-  [docs/README.md](docs/README.md). Never edit an assembled page; edit the
-  `README.stub` beside the sources and run `luria index`.
-- `.claude/briefs/` holds the briefs delegated workers are given (paper
-  filers, checkers), as versioned templates rendered with the standing
-  instructions of each kind of worker ([ADR-069](record/decisions.d/ADR-069.md)). Render one with
-  `python3 src/scripts/briefs/render_brief.py <name> <path>` and point the
-  worker at the file with its parameters; never paraphrase a brief into
+- `docs/` is where a reader **browses**. Every page the list in
+  [docs/README.md](docs/README.md) names is generated, by mantle, from what
+  `views.yaml` binds. Never edit one; edit the sources, or the `README.stub`
+  beside them.
+- `record/briefs.d/` holds the briefs delegated workers are given (paper
+  filers, checkers), and `record/passages.d/` the standing instructions of
+  each kind of worker, which mantle lays out with them ([ADR-069](record/decisions.d/ADR-069.md),
+  [ADR-tmpm38ha](record/decisions.d/ADR-tmpm38ha.md)). Render one with
+  `python3 src/scripts/briefs/render_brief.py <name> <path> --mantle <checkout>`
+  and point the worker at the file with its parameters; never paraphrase a brief into
   the invoking message. Fix a brief in the pull request of the run that
   showed its flaw, and record each run in its `used:` list. See
   `.claude/briefs/README.md`.
@@ -122,27 +124,32 @@ work perfectly well.
 
     luria new sota --title "..."   # or: theory, lit, adr, dp, changelog
     luria repair                  # created:, status notes, stale config refs
-    luria link --fix              # spell the targets, complete the relations
-    luria index                   # regenerate every view
+    luria link --fix              # spell the targets, complete `compared_against`
     luria lint                    # the only command that can fail
 
-Or `make ready`, which runs those four and discards the views ([ADR-054](record/decisions.d/ADR-054.md)).
+Or `make check`, which runs the last three ([ADR-054](record/decisions.d/ADR-054.md)).
 **You need both `repair` and `link --fix`, and neither contains the other.**
 `repair` populates a journal entry's `created:` from the path `luria new`
-chose, moves a note out of `status:`, and retires a stale config reference.
-`link --fix` **writes the converse of a declared relation**, which `repair`
-does not — measured, not assumed: `repair` reported nothing to do on a tree
-where `link --fix` then wrote two back-references.
+chose, moves a note out of `status:`, retires a stale config reference, and
+moves a relation written on its derived side to the side that stores it.
+`link --fix` **writes `compared_against` and `rivals` onto the other
+document**, which `repair` does not.
 
-Run all of them before pushing — then **do not commit what `luria index`
-regenerated.** Views land on `main` only: CI regenerates and commits them on
-the push, and a pull request writes none ([ADR-018](record/decisions.d/ADR-018.md)). Run `index` locally
-anyway, because the lint checks the views against the sources; then
-`git checkout -- docs/` before you commit. (Since luria 0.33 the lint lists
-every site of a retired or unresolved citation itself, so the reports are no
-longer the only place to find them.) A branch carrying views is not more up to date, it is a conflict with
-every other branch. Run `make hooks` once per clone and the tracked
-`pre-commit` hook refuses them for you.
+**State a directed relation on the forward side only** (`extends`,
+`corrects`, `explains`). `extended_by`, `corrected_by` and `explained_by` are
+computed and stored nowhere ([ADR-tmpm38ha](record/decisions.d/ADR-tmpm38ha.md)): read them on the site, on the
+lines pages, or with `grep -l`, not in the older document's frontmatter.
+
+**A pull request writes no page under `docs/`** ([ADR-018](record/decisions.d/ADR-018.md)). luria renders
+none; mantle writes the ones `views.yaml` binds under `files:`, on the push to
+`main`. A branch carrying them is not more up to date, it is a conflict with
+every other branch. The pull request's `docs-check` lays them out and throws
+them away, so a binding, passage or query that no longer works fails there.
+The exception is `docs/README.md`, which is written by hand. Run `make hooks`
+once per clone and the tracked `pre-commit` hook refuses the rest for you.
+
+`luria.yaml` `roles:` says which files luria checks and for what; `luria lint
+--explain PATH` prints it for one file.
 
 <!-- unresolved-ok-block: LIT-tmpxxxxx — not a citation: the shape a temporary code takes, written generically so concretization cannot strand it. -->
 **Temporary codes land on `main` and are renamed a commit later, so wait for

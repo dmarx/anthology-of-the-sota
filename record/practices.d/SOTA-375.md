@@ -42,8 +42,6 @@ summary: >-
   nearly the only negatives, while keeping rare words rare. The authors report it
   "outperformed significantly the unigram and the uniform distributions …
   on every task we tried", but give no numbers.
-explained_by:
-- THEORY-092
 ---
 
 # SOTA-375: When training with sampled negatives, draw them from the unigram distribution raised to the 3/4 power, not from the unigram or uniform distribution

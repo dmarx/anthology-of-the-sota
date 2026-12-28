@@ -34,8 +34,6 @@ source:
 introduced_by:
 - LIT-601
 implementations: []
-extended_by:
-- SOTA-429
 ---
 
 # SOTA-372: Run the encoder on visible tokens only and push the mask tokens into a small decoder you discard

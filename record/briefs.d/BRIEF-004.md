@@ -1,9 +1,15 @@
-{% from ".claude/briefs/parts/standing.md.j2" import standing %}
-{#- .claude/briefs/register-origin.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/register-origin.md (ADR-069) -#}
 ---
-name: register-origin
-version: 3
-status: current
+number: 4
+status: Active
+title: Register an origin paper as a Deferred note
+slug: register-origin
+summary: >-
+  seeding a Deferred note from a cited paper's abstract and wiring it into
+  the introduced_by or contested_by it completes
+revision: 3
+date: '2026-12-28'
+preface:
+- SEC-005
 purpose: >-
   Register a paper the record cites but does not hold as a Deferred note seeded from its abstract, and wire it into the relation it completes: an empty or misplaced `introduced_by`, a dissent behind `contested_by`, or a named origin.
 used:
@@ -21,10 +27,7 @@ used:
     the cases v1 missed.
 ---
 
-
-# Brief: register an origin paper as a Deferred note, and wire it in
-
-{{ standing("writer") }}
+# BRIEF-004: Register an origin paper as a Deferred note
 
 ## Parameters
 
@@ -41,7 +44,7 @@ A Deferred note is a registration, not a reading. It says what the paper
 claims about itself and why the record holds it. It is not evidence:
 **never add a Deferred note to a practice's `source:`**, and never let its
 abstract change a practice's status or consensus. The worked example of
-the shape is LIT-694: `status: Deferred`, a `status_note` saying it was
+the shape is [LIT-694](../literature.d/LIT-694.md): `status: Deferred`, a `status_note` saying it was
 seeded from the abstract, `arxiv:`, `published:`, `first_author:`, a
 summary, key takeaways from the abstract, an italic line saying what
 follows is the work's account of itself, and a "Standing in the record"
@@ -71,7 +74,7 @@ For each paper:
    - `introduced_by`: set it to the new code, and delete the frontmatter
      comment that said the origin was missing. Then add, in visible body
      prose, a sentence that cites the code and says what that paper
-     first stated (ADR-063). If the practice already had another
+     first stated ([ADR-063](../decisions.d/ADR-063.md)). If the practice already had another
      `introduced_by` (the earliest statement the record held), replace
      it only if the new paper states the same instruction; otherwise
      leave it and cite the new paper in the body as the older,
@@ -80,7 +83,7 @@ For each paper:
      dissent is described, replacing "not in the record".
    - body only: replace the "not in the record" phrase with the code.
    - an empty `introduced_by` whose named paper turns out older and
-     narrower: leave it empty with an ADR-053 comment saying what was
+     narrower: leave it empty with an [ADR-053](../decisions.d/ADR-053.md) comment saying what was
      checked, and cite the paper in the body. A practice with no
      `introduced_by` line gets `introduced_by: []` and the comment.
    - a paper that states the same instruction with a different
@@ -92,8 +95,8 @@ For each paper:
    Wiring is not a refinement and takes no version bump, committed or
    not.
 
-Do not write `pattern-ok` directives, do not run the lint, `link`,
-`index` or `repair`; other workers edit the same files, so read a file
+Do not write `pattern-ok` directives, do not run the lint, `link`
+or `repair`; other workers edit the same files, so read a file
 immediately before each edit and keep each edit small.
 
 ## Your report
@@ -111,7 +114,7 @@ immediately before each edit and keep each edit small.
 - Copying rendered links from neighbouring prose. Before reporting,
   `grep -n "]("` your own lines.
 - The `luria new lit` scaffold's heading reads "Standing in the
-  anthology" and prints a rendered link; follow LIT-694, not the
+  anthology" and prints a rendered link; follow [LIT-694](../literature.d/LIT-694.md), not the
   scaffold.
 
 ## Changes
@@ -125,4 +128,4 @@ immediately before each edit and keep each edit small.
   add `summary:` by hand.
 
 - v1 (2026-12-10): written to register the origin papers that the batch
-  filing of 2026-12-10 found missing (ADR-069).
+  filing of 2026-12-10 found missing ([ADR-069](../decisions.d/ADR-069.md)).

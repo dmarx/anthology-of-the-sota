@@ -37,8 +37,6 @@ summary: >-
   hidden weights U(±√(6/n)) and scale the first layer by ω₀ = 30 (tune it to
   the signal), or deep sine networks do not train. It fits images, video,
   SDFs and PDE solutions from derivative supervision.
-explained_by:
-- THEORY-078
 ---
 
 

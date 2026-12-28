@@ -38,9 +38,6 @@ source:
 - LIT-152
 introduced_by:
 - LIT-141
-extended_by:
-- SOTA-136
-- SOTA-137
 implementations: []
 summary: >-
   Zhu et al. (2024) and three successors, [LIT-141](../literature.d/LIT-141.md) / [LIT-140](../literature.d/LIT-140.md) / [LIT-151](../literature.d/LIT-151.md) /
@@ -48,8 +45,6 @@ summary: >-
   learn the mixing. All four agree the width helps and that the mixing needs
   a constraint; they disagree about which one, and that disagreement is the
   two practices extending this rather than this itself.
-explained_by:
-- THEORY-011
 ---
 
 # SOTA-169: Widen the residual stream into several streams and constrain the mixing between them

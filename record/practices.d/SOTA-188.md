@@ -60,11 +60,6 @@ introduced_by:
 implementations:
 - EDM
 - Stable Diffusion 3
-extended_by:
-- SOTA-195
-- SOTA-431
-explained_by:
-- THEORY-027
 ---
 
 # SOTA-188: Parametrize the network so its prediction target has unit variance at every noise level, and sample training noise from a log-normal

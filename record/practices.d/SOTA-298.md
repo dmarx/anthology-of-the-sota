@@ -29,8 +29,6 @@ source:
 introduced_by:
 - LIT-487
 implementations: []
-explained_by:
-- THEORY-051
 summary: >-
   Corpus et al. (2025), [LIT-487](../literature.d/LIT-487.md) — Change.org's AI drafting tool made
   petitions 49% longer, more lexically varied and better rated by human judges

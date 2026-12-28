@@ -52,8 +52,6 @@ summary: >-
   72.6. Expect a decoder still to lose several points on MMLU and on code.
   The hypernetwork costs about 3.1B tokens of training per base model. One
   group, single runs.
-extended_by:
-- SOTA-605
 ---
 
 # SOTA-533: When a trained model must take a new tokenizer with little or no further training, predict the new embeddings with a hypernetwork trained for that model, not with a mean-of-pieces or similarity heuristic

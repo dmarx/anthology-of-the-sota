@@ -1,9 +1,15 @@
-{% from ".claude/briefs/parts/standing.md.j2" import standing %}
-{#- .claude/briefs/apply-refinements.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/apply-refinements.md (ADR-069) -#}
 ---
-name: apply-refinements
-version: 3
-status: current
+number: 6
+status: Active
+title: Apply a sweep's refinement sentences to existing practices
+slug: apply-refinements
+summary: >-
+  applying the refinement sentences a sweep proposed, each checked against
+  its paper and the practice it edits
+revision: 3
+date: '2026-12-28'
+preface:
+- SEC-005
 purpose: >-
   Apply the refinement sentences a practice sweep proposed to existing practices, after checking each against the paper and the practice it edits.
 used:
@@ -17,9 +23,7 @@ used:
     v2 settles the two questions it raised.
 ---
 
-# Brief: apply a sweep's refinement sentences to existing practices
-
-{{ standing("writer") }}
+# BRIEF-006: Apply a sweep's refinement sentences to existing practices
 
 ## Parameters
 
@@ -51,7 +55,7 @@ sentences the sweeps proposed. For each refinement:
    `contested_by:`, do it only if the paper's evidence is about the
    practice's own claim, add a comment line saying what it contributes, and
    make sure the body cites the code in prose saying what it showed
-   (ADR-063).
+   ([ADR-063](../decisions.d/ADR-063.md)).
 6. **A relation added is a revision**: bump `version:` and add a
    `history:` entry saying what joined and why. Sentences that only scope
    or illustrate do not.
@@ -84,4 +88,4 @@ sentences the sweeps proposed. For each refinement:
 - v2 (2026-12-10): a relation added bumps the version with a history
   entry; optional sentences and consensus-note suggestions settled; the
   widening failure mode.
-- v1 (2026-12-10): written for the 2026-12-10 practice sweep (ADR-069).
+- v1 (2026-12-10): written for the 2026-12-10 practice sweep ([ADR-069](../decisions.d/ADR-069.md)).

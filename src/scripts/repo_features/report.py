@@ -4,7 +4,7 @@
 The prose matters as much as the table. A list of what the big repositories
 ship reads as a leaderboard unless the page says otherwise, and it is not one
 — it is a record of what is *served*, which `DP-005` says is not a record of
-what is good. `unbound-lineage.md` is the model: say what a row usually means
+what is good. luria's old unbound-lineage report is the model: say what a row usually means
 where the reader will hit it, not in a decision nobody opens.
 """
 # implements rather than one it relies on.

@@ -38,9 +38,6 @@ introduced_by:
 - LIT-142
 summary: >-
   DeepSeek-AI (2025), [LIT-142](../literature.d/LIT-142.md) — a small FP8 indexer scores past tokens and only the top-k enter attention; initialised for 2.1B tokens with dense attention on and the rest frozen; V4 repeats the pattern with a 1T-token dense warm-up.
-extended_by:
-- SOTA-465
-- SOTA-555
 ---
 
 # SOTA-138: Train sparse attention natively with a learned top-k indexer, warmed up under dense attention

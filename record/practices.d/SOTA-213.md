@@ -44,8 +44,6 @@ summary: >-
   monotonically reduces prior-task degradation. Anchored Weight Decay buys the
   same reduction at population 30 for 1-2% runtime. Do not stop early instead:
   the prior-task dip is often transient and recovers by the end of training.
-explained_by:
-- THEORY-007
 ---
 
 # SOTA-213: Control evolution-strategies drift with a larger population or an anchor penalty, not by stopping training early

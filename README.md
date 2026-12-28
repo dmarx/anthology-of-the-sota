@@ -10,9 +10,7 @@
 
 ---
 
-<!-- luria:site -->
-📖 **[dmarx.github.io/anthology-of-the-sota](https://dmarx.github.io/anthology-of-the-sota/)** — this record, published by `luria site`.
-<!-- /luria:site -->
+📖 **[dmarx.github.io/anthology-of-the-sota](https://dmarx.github.io/anthology-of-the-sota/)** — this record, published by [mantle](https://github.com/dmarx/mantle).
 
 Why we -- AI/ML researchers and practitioners -- do the things that we do, and why we do those things the way that we do them.
 
@@ -48,6 +46,5 @@ is most of what makes the current entry worth stating.
 ```
 luria new sota    # file a practice (or: theory, lit, adr, dp, changelog)
 luria link --fix  # spell the link targets; never hand-write one
-luria index       # regenerate every view
 luria lint        # the only command that can fail
 ```

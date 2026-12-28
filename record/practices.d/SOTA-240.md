@@ -75,11 +75,6 @@ summary: >-
   time and it is not a drop-in — the paper's own recipe pairs it with n/p
   units, 10-100x the learning rate, momentum 0.95-0.99 and a max-norm
   constraint. Introduced by Hinton et al. (2012), [LIT-394](../literature.d/LIT-394.md).
-explained_by:
-- THEORY-015
-- THEORY-016
-extended_by:
-- SOTA-427
 ---
 
 

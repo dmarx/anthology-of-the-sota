@@ -68,8 +68,6 @@ summary: >-
   **1–2%** across four model sizes and every compute budget to 2M steps.
   Ten times the sampling budget shrinks the small term by `√10` and leaves the
   large one untouched. A lucky training seed is worth up to **2× the compute**.
-extended_by:
-- SOTA-383
 ---
 
 # SOTA-307: Report generative FID as an error bar over several training seeds, and treat any gap below about 2% of the mean as inconclusive

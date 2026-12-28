@@ -33,8 +33,6 @@ summary: >-
   **6.0** points to one model and **3.1** to the other, so running the same
   procedure on both is not enough — the ordering is a property of the
   procedure you chose to report.
-extended_by:
-- SOTA-602
 ---
 
 

@@ -29,8 +29,6 @@ introduced_by:
 extends:
 - SOTA-154
 implementations: []
-explained_by:
-- THEORY-042
 ---
 
 

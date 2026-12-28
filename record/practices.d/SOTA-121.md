@@ -45,19 +45,10 @@ introduced_by:
 - LIT-159
 summary: >-
   Falcon-LLM Team (2026), [LIT-119](../literature.d/LIT-119.md) — the Falcon-H1-Tiny technical blogpost. Stable at nearly the same optimal LR as AdamW, better evaluations; used for every Falcon-H1-Tiny model.
-corrected_by:
-- SOTA-131
 compared_against:
 - SOTA-168
 extends:
 - SOTA-165
-explained_by:
-- THEORY-024
-- THEORY-033
-- THEORY-099
-extended_by:
-- SOTA-493
-- SOTA-601
 ---
 
 

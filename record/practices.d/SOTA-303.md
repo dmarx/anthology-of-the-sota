@@ -33,8 +33,6 @@ source:
 introduced_by:
 - LIT-492
 implementations: []
-explained_by:
-- THEORY-055
 summary: >-
   Duede, Gross, Crockett and Bergstrom (2026), [LIT-492](../literature.d/LIT-492.md) — in a
   marginal-value-theorem model, accelerating the phase before value is known

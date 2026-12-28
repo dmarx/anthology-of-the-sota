@@ -46,9 +46,6 @@ summary: >-
   steps more than doubled PaLM 540B on GSM8K, beating a fine-tuned model with
   a verifier. Three ablations rule out the equation, the extra tokens and
   knowledge activation. Below ~100B it does nothing or hurts.
-extended_by:
-- SOTA-280
-- SOTA-281
 ---
 
 # SOTA-279: Put worked reasoning steps in the few-shot exemplars when the task needs more than one step, and only once the model is large enough

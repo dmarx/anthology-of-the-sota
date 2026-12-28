@@ -59,8 +59,6 @@ summary: >-
   what matters when the thing being protected is a residual stack deep enough
   to attenuate, or a pretrained model expensive enough that adapter noise
   is not worth risking.
-explained_by:
-- THEORY-011
 ---
 
 # SOTA-051: Initialize a residual or adapter branch to exactly zero, not merely near zero

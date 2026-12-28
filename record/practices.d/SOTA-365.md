@@ -42,8 +42,6 @@ source:
 introduced_by:
 - LIT-594
 implementations: []
-explained_by:
-- THEORY-087
 ---
 
 # SOTA-365: Learn without negatives by breaking the symmetry: a predictor on one branch and a stop-gradient on the other

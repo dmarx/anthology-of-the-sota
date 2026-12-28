@@ -31,8 +31,6 @@ summary: >-
   fixed. Optimal batch size likewise goes as `D^0.38`. The compute exponent
   the field has used since Kaplan fits a projection: along the Chinchilla
   line `C` and `D` move together and only `D` is doing the work.
-explained_by:
-- THEORY-026
 ---
 
 # SOTA-258: Scale batch size with the token budget, not with compute or model size

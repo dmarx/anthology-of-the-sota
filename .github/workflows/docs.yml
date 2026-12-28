@@ -105,16 +105,10 @@ jobs:
           # Concretizing on a branch is the premature number claim the
           # temporary codes exist to avoid.
           concretize: "true"
-          # Record what upstream says each cited identifier is, in the same
-          # commit as the views and for the same reason (LU-DP-002: one
-          # artifact, one writer, and the writer is wherever merges
-          # serialize). Until luria 0.28.0 the LINT wrote `remotes.lock.json`,
-          # so every branch that filed a paper carried a diff on it and two
-          # such branches conflicted over nothing. The lint still ASKS on a
-          # pull request, so a wrong `arxiv:` is still caught before merge —
-          # only the write moved here.
-          resolve: "true"
-          # The shape for the default branch: what concretize and resolve wrote
+          # No `resolve`: asking arXiv about every identifier is the
+          # Identifiers workflow's, nightly, since it held each merge back
+          # by up to 45 minutes. identifiers.yml says more.
+          # The shape for the default branch: what concretize wrote
           # is committed with the repairs. The name is from when luria wrote
           # views; it writes none now.
           views: "true"
@@ -134,6 +128,8 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git commit -qm "docs: publish mantle files [skip ci]"
+          # The nightly Identifiers run may have pushed since the checkout.
+          git pull --rebase -q origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 

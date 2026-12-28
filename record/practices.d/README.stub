@@ -18,7 +18,7 @@ actually claims.
 File one with `luria new sota`. Never hand-write a link target: write the bare
 code and run `luria link --fix`.
 
-<!-- GENERATED below this line by `luria index` — edit README.stub instead. -->
+<!-- GENERATED below this line by `mantle publish` — edit README.stub instead. -->
 
 ## By topic
 

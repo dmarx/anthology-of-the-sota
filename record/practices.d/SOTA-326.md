@@ -55,12 +55,6 @@ summary: >-
   benchmark. Grown on top of the budget, the table keeps lowering loss after
   downstream accuracy has flattened. Layer 2 is a systems choice: the
   host-memory prefetch overlaps layer 1.
-explained_by:
-- THEORY-136
-extended_by:
-- SOTA-512
-- SOTA-557
-- SOTA-561
 ---
 
 

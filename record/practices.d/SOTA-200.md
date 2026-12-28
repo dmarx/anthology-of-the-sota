@@ -57,10 +57,6 @@ source:
 introduced_by:
 - LIT-077
 implementations: []
-explained_by:
-- THEORY-039
-- THEORY-040
-- THEORY-069
 ---
 
 # SOTA-200: Check whether an emergent capability is a metric artefact before believing it

@@ -57,8 +57,6 @@ source:
 introduced_by:
 - LIT-601
 implementations: []
-explained_by:
-- THEORY-088
 ---
 
 # SOTA-373: Set the masking ratio by the signal's redundancy, not by the ratio that worked on text

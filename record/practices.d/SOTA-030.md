@@ -14,8 +14,6 @@ extends:
 - SOTA-029
 summary: >-
   Rajbhandari et al. (2020), [LIT-027](../literature.d/LIT-027.md) — [ARXIV-1910.02054](https://arxiv.org/abs/1910.02054).
-extended_by:
-- SOTA-116
 ---
 
 # SOTA-030: Use ZeRO-3 only when other strategies insufficient

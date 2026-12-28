@@ -48,8 +48,6 @@ source:
 introduced_by:
 - LIT-491
 implementations: []
-explained_by:
-- THEORY-054
 summary: >-
   Eyring et al. (2025), [LIT-491](../literature.d/LIT-491.md) — train a LoRA hypernetwork to
   predict an improved initial noise for a frozen step-distilled generator.

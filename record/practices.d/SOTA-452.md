@@ -41,8 +41,6 @@ summary: >-
   0.122, and the same 8 eigenvectors through SignNet give 0.121. For GINE
   and PNA, flipped eigenvectors are no better than no encoding. On OGB
   molecules, whose features already mark rings, every gain is under 2%.
-explained_by:
-- THEORY-133
 ---
 
 

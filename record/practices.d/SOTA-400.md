@@ -28,8 +28,6 @@ introduced_by:
 - LIT-662
 implementations:
 - DINOv2
-explained_by:
-- THEORY-101
 ---
 
 # SOTA-400: Append a few register tokens to a ViT so it does not commandeer background patches for scratch space

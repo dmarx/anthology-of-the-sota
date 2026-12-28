@@ -22,8 +22,6 @@ summary: >-
   alone from the same initial values, matches the full network in at most
   the same number of steps. The reset is the claim; the same structure
   re-initialized randomly does not do it.
-corrected_by:
-- THEORY-004
 ---
 
 # THEORY-002: A dense network contains a sparse subnetwork that matches its accuracy when trained from the same initialization

@@ -37,8 +37,6 @@ summary: >-
   LIT-462's GPT-2-style sweeps. It is not a general Transformer failure:
   Depth-µP's own Megatron sweep (LIT-933) transferred the end-of-run
   optimum, and on ViTs to depth 60 it transferred (LIT-929).
-explained_by:
-- THEORY-037
 ---
 
 # SOTA-275: Pick the depth parameterization from the residual branch: a Transformer branch has more than one transformation, so it needs the stricter rule

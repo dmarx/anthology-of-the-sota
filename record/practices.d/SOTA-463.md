@@ -37,8 +37,6 @@ summary: >-
   training (49.9 against 50.2). Evenly spaced and untrained, it costs 7.2.
   Measured end to end at 200K: 1.82× prefill, 1.48× decode. Each layer
   keeps its own cache; only the selection is shared.
-extended_by:
-- SOTA-473
 ---
 
 # SOTA-463: In a learned-indexer sparse attention, run the indexer in a minority of layers and let the others reuse the nearest earlier top-k; train for it, or search for which layers keep one

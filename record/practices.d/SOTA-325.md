@@ -15,8 +15,6 @@ source:
 introduced_by:
 - LIT-542
 contested_by: []
-explained_by:
-- THEORY-075
 promote_when: >-
   A group other than the measure's authors reports the lower-LLC/better-
   generalization relation on a workload they were not studying the measure with,

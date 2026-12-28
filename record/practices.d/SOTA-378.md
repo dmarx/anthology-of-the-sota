@@ -38,8 +38,6 @@ summary: >-
   7B and Gemma-2B by heatmap. Contested by a null for cross-lingual transport
   in 17 models.
 implementations: []
-explained_by:
-- THEORY-090
 ---
 
 # SOTA-378: Compare, project and orthogonalize a language model's concept directions after whitening by the unembedding covariance, not by raw cosine

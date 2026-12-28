@@ -42,8 +42,6 @@ summary: >-
   branch, quantize the residual. Then fuse: run naïvely the branch costs
   **57%** latency and cancels the win; fused it gives **3.0×** over W4A16 and
   **3.5×** memory on 12B FLUX.1.
-explained_by:
-- THEORY-059
 ---
 
 

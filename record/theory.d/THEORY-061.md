@@ -31,8 +31,6 @@ summary: >-
   because the idealized Adam update's spectral norm grows like `√w` in the
   width. `Proposed`, because a later paper exhibits a stable network in
   precisely the collapsed state.
-corrected_by:
-- THEORY-062
 ---
 
 

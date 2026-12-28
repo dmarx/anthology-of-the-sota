@@ -46,8 +46,6 @@ summary: >-
   So bits per byte is not tokenizer-agnostic, and minimising it is not a way
   to pick a vocabulary size. Report each tokenizer's untrained baseline
   beside it, and decide on downstream scores.
-extended_by:
-- SOTA-542
 ---
 
 # SOTA-468: Do not read a bits-per-byte difference across tokenizers as a difference in model quality

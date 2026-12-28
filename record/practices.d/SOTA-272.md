@@ -32,8 +32,6 @@ summary: >-
   sharpness until its own step size cannot tolerate more, so a rule that
   anneals the step size to the measured curvature is chasing a number it is
   producing, and loses to the fixed step it forbids. Demonstrated full-batch.
-explained_by:
-- THEORY-035
 ---
 
 # SOTA-272: Expect the loss to be non-monotone at the step size that trains fastest, and do not set the step size from a curvature bound

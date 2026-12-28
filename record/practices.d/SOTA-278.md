@@ -26,8 +26,6 @@ summary: >-
   ways scores differently, and the gap widens as the model weakens. Lawsen
   (2025), [LIT-463](../literature.d/LIT-463.md), is the worked example: an output cap, a
   scorer that cannot express refusal, and instances with no solution.
-explained_by:
-- THEORY-039
 ---
 
 # SOTA-278: Before reporting that a model cannot do something, rule out the evaluation

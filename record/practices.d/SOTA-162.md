@@ -46,8 +46,6 @@ summary: >-
   you already trained.
 compared_against:
 - SOTA-480
-extended_by:
-- SOTA-480
 ---
 <!-- pattern-ok-file: retired-citations SOTA-539 — Deferred/Proposed/Superseded; cited as related work, its status noted where it bears -->
 

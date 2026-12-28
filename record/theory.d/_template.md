@@ -51,8 +51,8 @@ source:
 
 # Optional. The practices this explains — which is the whole point of the
 # scheme, and is optional anyway, because a finding that underwrites nothing
-# YET is still a finding. `luria link --fix` writes `explained_by:` back onto
-# each practice named here; never write that side by hand.
+# YET is still a finding. Each practice named here reads this back as
+# `explained_by:`, which is computed; never write that side by hand.
 explains: []
 
 # What the index table shows. The title already carries the claim, so spend

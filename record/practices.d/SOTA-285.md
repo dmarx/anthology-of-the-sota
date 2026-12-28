@@ -27,8 +27,6 @@ source:
 introduced_by:
 - LIT-475
 implementations: []
-explained_by:
-- THEORY-044
 ---
 
 # SOTA-285: Put dropout at the start of training if the model underfits, and at the end if it overfits — the schedule decides the sign, not the rate

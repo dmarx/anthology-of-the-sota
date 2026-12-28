@@ -35,8 +35,6 @@ source:
 introduced_by:
 - LIT-474
 implementations: []
-explained_by:
-- THEORY-043
 ---
 
 

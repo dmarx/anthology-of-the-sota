@@ -43,8 +43,6 @@ summary: >-
   before training accuracy has even saturated. Synthetic knowledge graphs
   only, and it buys rule application on facts already seen in compositions,
   not systematicity.
-explained_by:
-- THEORY-071
 ---
 
 # SOTA-402: To teach a model to reason over facts it holds, spend added data on facts derived from other facts rather than on more atomic facts

@@ -28,8 +28,6 @@ source:
 introduced_by:
 - LIT-480
 implementations: []
-explained_by:
-- THEORY-047
 ---
 
 

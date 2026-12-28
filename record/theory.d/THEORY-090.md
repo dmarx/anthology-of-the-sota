@@ -31,8 +31,6 @@ summary: >-
   concepts orthogonal maps one direction onto the other, and one member of
   that family is the inverse unembedding covariance. Proved under stated
   assumptions and shown on LLaMA-2 7B.
-extended_by:
-- THEORY-034
 ---
 
 # THEORY-090: A concept's shared word-pair direction, its linear probe and its steering vector are one object, related by an inner product under which causally separable concepts are orthogonal

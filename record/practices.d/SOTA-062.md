@@ -61,8 +61,6 @@ summary: >-
   compute-optimal frontier the model grows as `C^0.73` and the batch as
   `C^0.24`: over a billion-fold increase in compute, more than a
   million-fold in model size against about a hundred-fold in batch.
-corrected_by:
-- SOTA-258
 ---
 
 # SOTA-062: Scale batch size with model size but sub-linearly

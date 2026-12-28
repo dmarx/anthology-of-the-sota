@@ -56,8 +56,6 @@ summary: >-
   parallel step instead of hundreds of sequential ones — 3.2 minutes for
   OLMo3-7B on Countdown across 200 GH200s. Filed Proposed: one group, K
   forward passes per answer, and discrete answers only.
-explained_by:
-- THEORY-006
 ---
 
 # SOTA-212: Post-train by scoring many random weight perturbations in one parallel pass and majority-voting the best of them

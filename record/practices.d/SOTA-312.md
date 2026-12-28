@@ -41,8 +41,6 @@ summary: >-
   activity, loses its compression phase entirely; and
   [LIT-507](../literature.d/LIT-507.md) makes compression *appear* in ReLU networks by
   changing the binning the other way.
-explained_by:
-- THEORY-058
 ---
 
 

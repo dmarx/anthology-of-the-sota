@@ -64,8 +64,6 @@ summary: >-
   13B after five GPU-hours of training; EAGLE's group measured the released
   heads at 1.76–2.07× against 2.78–2.95× for EAGLE on the same devices.
   Superseded by drafters that also read the sampled token.
-extended_by:
-- SOTA-544
 ---
 
 # SOTA-539: Draft with decoding heads trained on the frozen target's last hidden state, and verify a pruned tree of their guesses exactly

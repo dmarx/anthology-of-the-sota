@@ -105,10 +105,6 @@ compared_against:
 implementations:
 - ViT-22B
 - DeepSeek-V4
-explained_by:
-- THEORY-061
-- THEORY-097
-- THEORY-127
 ---
 
 # SOTA-192: Normalize the queries and keys before the attention dot product

@@ -40,8 +40,6 @@ summary: >-
   one-step guarantee beats the Euclidean one by the ratio of gradient
   nuclear rank to incoming activation stable rank. Both are cheap to compute
   from a run you are already doing, and the paper never uses them to route.
-explained_by:
-- THEORY-032
 ---
 
 # SOTA-274: Before adopting a spectral optimizer, measure the stable rank of each block's incoming activations against its gradient's nuclear rank

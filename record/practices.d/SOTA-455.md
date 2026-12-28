@@ -40,8 +40,6 @@ summary: >-
   it by 5.5%. On NCI1 and VarMisuse the gains are mostly within one
   standard deviation. Making every layer fully adjacent was far worse.
   Proposed: one group, no retuning, and a quadratic cost in the last layer.
-explained_by:
-- THEORY-132
 ---
 
 

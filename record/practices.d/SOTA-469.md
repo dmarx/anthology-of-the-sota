@@ -49,10 +49,6 @@ summary: >-
   ([LIT-876](../literature.d/LIT-876.md)) found it cost 0.2 points at 125M and 0.6 at 350M while
   saving 16M and 29M parameters, and gained 0.2 once the saving bought two
   more layers. Single runs throughout.
-extended_by:
-- SOTA-488
-- SOTA-575
-- SOTA-606
 ---
 
 # SOTA-469: Tie the output projection to the input embedding in a small language model

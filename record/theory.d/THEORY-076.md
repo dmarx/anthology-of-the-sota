@@ -21,8 +21,6 @@ summary: >-
   µP rescales the readout and first layer so a width-independent rate is both
   stable and maximal for every layer. A theorem for SGD on MLPs. Why the
   *optimum* then transfers, and under Adam, is TP-V's claim, not this one.
-extended_by:
-- THEORY-037
 ---
 
 

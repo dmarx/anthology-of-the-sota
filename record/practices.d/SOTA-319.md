@@ -28,8 +28,6 @@ source:
 - LIT-523
 introduced_by:
 - LIT-523
-explained_by:
-- THEORY-061
 implementations:
 - ml-sigma-reparam
 summary: >-

@@ -20,8 +20,6 @@ summary: >-
   with noise, and Warm Diffusion's sweep degrades from 1.85 to 11.97 as noise
   is taken out. The procedure survives. The claim that noise is not what
   matters does not.
-corrected_by:
-- THEORY-080
 ---
 
 

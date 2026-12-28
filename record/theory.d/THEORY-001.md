@@ -17,8 +17,6 @@ summary: >-
   input distribution shifting as the layers below it update, and that holding
   those distributions steady is what buys the speed. Refuted in 2018;
   the technique was not.
-corrected_by:
-- THEORY-003
 ---
 
 # THEORY-001: Batch normalization works by reducing internal covariate shift

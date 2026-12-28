@@ -21,8 +21,6 @@ source:
 - LIT-124
 introduced_by:
 - LIT-124
-extended_by:
-- SOTA-128
 implementations: []
 summary: >-
   Bavarian et al. (2022), [LIT-124](../literature.d/LIT-124.md) — cut a document into prefix, middle and

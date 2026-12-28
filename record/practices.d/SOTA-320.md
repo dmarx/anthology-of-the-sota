@@ -28,8 +28,6 @@ source:
 - LIT-521
 introduced_by:
 - LIT-521
-explained_by:
-- THEORY-062
 implementations: []
 summary: >-
   Qi et al. (2025), [LIT-521](../literature.d/LIT-521.md) — if

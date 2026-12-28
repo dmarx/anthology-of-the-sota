@@ -35,8 +35,6 @@ introduced_by:
 implementations:
 - 'diffusers (DPMSolverMultistepScheduler)'
 - 'DPM-Solver++'
-explained_by:
-- THEORY-104
 summary: >-
   Lu et al. (2022), [LIT-676](../literature.d/LIT-676.md). [SOTA-203](SOTA-203.md)'s higher-order solver inverts under
   guidance: at scale 8.0 and 10 evaluations, FID is **13.04** for first-order

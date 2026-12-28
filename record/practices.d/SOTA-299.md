@@ -33,8 +33,6 @@ source:
 introduced_by:
 - LIT-488
 implementations: []
-explained_by:
-- THEORY-052
 summary: >-
   Khangaonkar and Pirsiavash (2025), [LIT-488](../literature.d/LIT-488.md) — the freshly-initialized
   mask head is the part that cannot generalize, because it has only ever seen

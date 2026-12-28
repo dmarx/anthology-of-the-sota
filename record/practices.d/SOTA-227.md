@@ -39,25 +39,6 @@ summary: >-
   built so the output distribution is the target's exactly. 2x-3x at 11B and
   2-2.5x at 70B, with no retraining, no architecture change and nothing traded
   away.
-extended_by:
-- SOTA-229
-- SOTA-577
-- SOTA-525
-- SOTA-539
-- SOTA-558
-- SOTA-498
-- SOTA-499
-- SOTA-507
-- SOTA-511
-- SOTA-523
-- SOTA-530
-- SOTA-537
-- SOTA-546
-- SOTA-550
-- SOTA-551
-- SOTA-576
-- SOTA-583
-- SOTA-594
 ---
 
 # SOTA-227: Decode with a draft model and an accept-reject rule, which is exactly lossless

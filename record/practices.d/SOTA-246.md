@@ -37,8 +37,6 @@ summary: >-
   points by their influence on their own loss and inspect from the top.
   Mislabelled examples are strong proponents of themselves, so they sort to
   the front; high training loss does not separate them nearly as well.
-explained_by:
-- THEORY-018
 ---
 
 # SOTA-246: Find mislabelled training data by self-influence, not by training loss

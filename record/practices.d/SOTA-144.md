@@ -47,10 +47,6 @@ extends:
 - SOTA-143
 summary: >-
   Dey et al. (2025), [LIT-150](../literature.d/LIT-150.md) — the depth exponent α = 1 transfers the optimal learning rate across depth and keeps deep layers learning; 11.8% fewer FLOPs than µP at optimal shapes, 34.4% at 179 layers. One group so far.
-explained_by:
-- THEORY-037
-extended_by:
-- SOTA-275
 ---
 
 # SOTA-144: Extend µP's transfer to depth with CompleteP so one sweep serves deeper models too

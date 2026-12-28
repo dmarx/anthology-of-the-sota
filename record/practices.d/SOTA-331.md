@@ -32,8 +32,6 @@ summary: >-
   matter. Gaussian features beat no mapping and log-spaced positional
   encoding on all seven image, shape, CT, MRI and view-synthesis tasks
   tested.
-explained_by:
-- THEORY-077
 ---
 
 

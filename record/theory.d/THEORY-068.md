@@ -24,8 +24,6 @@ summary: >-
   [LIT-536](../literature.d/LIT-536.md) proves an equivalent algorithm must share ICL's order
   sensitivity, which GD has none of. What survives is [THEORY-067](THEORY-067.md), the
   frame without the name.
-corrected_by:
-- THEORY-067
 ---
 
 # THEORY-068: In-context learning is gradient descent on an implicit model

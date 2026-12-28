@@ -28,8 +28,6 @@ source:
 introduced_by:
 - LIT-490
 implementations: []
-explained_by:
-- THEORY-053
 summary: >-
   Zhang et al. (2026), [LIT-490](../literature.d/LIT-490.md) — the usual recipe adds `−η∇f`
   after the denoising step, which walks the sample off the geometry the model

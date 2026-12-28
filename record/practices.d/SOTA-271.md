@@ -34,8 +34,6 @@ summary: >-
   modality helps find it. The vision direction is already common practice;
   the language direction is not, and the paper cites a case where adding
   image data improved text performance.
-explained_by:
-- THEORY-036
 ---
 
 # SOTA-271: Train on a second modality even when the target is single-modality

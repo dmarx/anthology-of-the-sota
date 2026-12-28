@@ -41,8 +41,6 @@ summary: >-
   WikiText-103), where mean-embedding initialization both fails to use them
   and degrades the model. The gain is largest where the tokenizer is worst:
   Arabic Wiki40B, 0.402 new-token accuracy against 0.117.
-explained_by:
-- THEORY-021
 ---
 
 # SOTA-247: Add a multi-token word to a frozen model's vocabulary from the model's own detokenized representation of it

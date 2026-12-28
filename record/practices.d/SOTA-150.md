@@ -58,14 +58,6 @@ summary: >-
   number. Measured against dense by [LIT-170](../literature.d/LIT-170.md) seven years later:
   DeepSeekMoE 16B matches LLaMA2 7B at roughly 40% of the compute, 145B
   approaches the same team's dense 67B at 28.5%.
-extended_by:
-- SOTA-148
-- SOTA-149
-- SOTA-180
-- SOTA-209
-- SOTA-475
-explained_by:
-- THEORY-005
 ---
 
 # SOTA-150: Make the feed-forward layers a sparse mixture of experts once the model is large enough to be compute-bound

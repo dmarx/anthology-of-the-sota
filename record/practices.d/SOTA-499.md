@@ -42,9 +42,6 @@ summary: >-
   tree ([LIT-912](../literature.d/LIT-912.md)). Batch 1, single runs; the verify pass costs more
   than a decoding step, so the tree has to be sized, and under load it
   shrinks ([SOTA-585](SOTA-585.md)).
-extended_by:
-- SOTA-525
-- SOTA-585
 ---
 
 # SOTA-499: At batch 1, draft a tree of candidates and verify it in one tree-attention pass rather than a single chain

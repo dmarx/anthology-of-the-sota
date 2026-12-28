@@ -41,8 +41,6 @@ summary: >-
   tokens. Loss is lowest with 20–25% of the inactive parameters in the
   table, at two compute budgets. Qwen ran the same trade, matched the loss
   optimum and saw no downstream gain.
-explained_by:
-- THEORY-136
 ---
 
 

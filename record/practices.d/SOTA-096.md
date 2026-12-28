@@ -33,8 +33,6 @@ summary: >-
 implementations:
 - chinchilla
 - llama2
-explained_by:
-- THEORY-108
 ---
 
 # SOTA-096: `num_tokens ~ 20 * num_params`

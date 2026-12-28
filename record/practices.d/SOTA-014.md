@@ -15,8 +15,6 @@ extends:
 - SOTA-016
 summary: >-
   Micikevicius et al. (2017), [LIT-011](../literature.d/LIT-011.md) — [ARXIV-1710.03740](https://arxiv.org/abs/1710.03740).
-extended_by:
-- SOTA-015
 ---
 
 # SOTA-014: Maintain master weights in FP32

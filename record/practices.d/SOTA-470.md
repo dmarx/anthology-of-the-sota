@@ -35,8 +35,6 @@ summary: >-
   compression 4 beat 1, 2, 6 and 8 at all eight budgets. SuperBPE, at 6.16
   bytes per token, was worse than ordinary 128k BPE at 4.57 at every budget.
   Longer tokens save sequence length but cost the model compute per byte.
-extended_by:
-- SOTA-521
 ---
 
 # SOTA-470: Do not push English tokenizer compression much past four bytes per token

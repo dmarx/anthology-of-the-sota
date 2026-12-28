@@ -33,8 +33,6 @@ summary: >-
   constant-depth decoder polynomially many parameters and a `log k`-layer one
   polylogarithmically. An exponential separation, proved unconditionally, and
   about what a shape can express rather than what a run will learn.
-explained_by:
-- THEORY-038
 ---
 
 # SOTA-277: For a task that is a sequential composition, buy depth rather than width

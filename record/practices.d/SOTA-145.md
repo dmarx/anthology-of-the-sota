@@ -62,13 +62,9 @@ summary: >-
   outputs sampled for the same prompt, which removes a model-sized chunk of
   the RL memory footprint and is what every later reasoning recipe in this
   record actually runs.
-corrected_by:
-- SOTA-146
 compared_against:
 - SOTA-154
 - SOTA-212
-extended_by:
-- SOTA-569
 ---
 
 # SOTA-145: Estimate the RL baseline from a group of samples for the same prompt instead of training a critic

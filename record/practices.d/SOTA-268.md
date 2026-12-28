@@ -34,8 +34,6 @@ summary: >-
   to over 60%. The critical ratio follows a power law in model size, so a
   ratio chosen at one scale can be on the wrong side of a transition at
   another.
-explained_by:
-- THEORY-029
 ---
 
 # SOTA-268: Do not transfer a data mixing ratio across model scales; the threshold where a domain starts being learned moves with size

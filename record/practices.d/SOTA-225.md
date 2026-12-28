@@ -26,9 +26,6 @@ summary: >-
   every other node talks to. The advantage appears where the central node's
   link is the constraint, and the paper establishes that by sweeping bandwidth
   and latency rather than by naming a threshold.
-extended_by:
-- SOTA-223
-- SOTA-226
 ---
 
 

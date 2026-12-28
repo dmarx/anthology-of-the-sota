@@ -105,14 +105,6 @@ summary: >-
   experiment. `Active` since Gan and Isola replicated the comparison on six
   further tasks with the RL arm tuned harder; `contested`, because Gu et al.
   argue direct ES at LLM scale does not work — on models at 1.5B and below.
-explained_by:
-- THEORY-006
-- THEORY-008
-- THEORY-007
-extended_by:
-- SOTA-212
-- SOTA-213
-- SOTA-283
 ---
 
 # SOTA-154: Fine-tune with evolution strategies instead of policy-gradient reinforcement learning

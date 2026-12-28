@@ -48,8 +48,6 @@ summary: >-
   becomes 0.74 when the same runs are relabelled. An offset-free loss–compute
   fit biases that exponent too. Do not compare exponents across studies that
   count differently.
-explained_by:
-- THEORY-108
 ---
 
 

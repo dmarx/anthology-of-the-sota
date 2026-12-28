@@ -20,11 +20,6 @@ summary: >-
   weighted by how often it occurs. NCE gives log P(w|c) − log k the same way.
   Exact at the optimum with unconstrained dimensions. At practical
   dimensions it describes the target, not the result.
-extended_by:
-- THEORY-089
-- THEORY-092
-- THEORY-094
-- THEORY-130
 ---
 
 # THEORY-093: Skip-gram with negative sampling implicitly factorizes the word-context PMI matrix shifted by log k, weighting frequent pairs more heavily

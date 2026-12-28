@@ -41,8 +41,6 @@ source:
 introduced_by:
 - LIT-482
 implementations: []
-explained_by:
-- THEORY-048
 ---
 
 # SOTA-291: Evaluate a specific intervention on a specific affordance rather than the net effect of the system, and never read an individual-level null as the absence of a collective effect

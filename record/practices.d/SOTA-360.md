@@ -24,11 +24,6 @@ source:
 introduced_by:
 - LIT-589
 implementations: []
-explained_by:
-- THEORY-085
-extended_by:
-- SOTA-359
-- SOTA-363
 ---
 
 # SOTA-360: Score a density ratio against sampled negatives instead of reconstructing the target

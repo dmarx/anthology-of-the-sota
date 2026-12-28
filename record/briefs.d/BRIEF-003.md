@@ -1,9 +1,15 @@
-{% from ".claude/briefs/parts/standing.md.j2" import standing %}
-{#- .claude/briefs/record-reading.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/record-reading.md (ADR-069) -#}
 ---
-name: record-reading
-version: 4
-status: current
+number: 3
+status: Active
+title: Record a reading already done
+slug: record-reading
+summary: >-
+  filing, as a Read or Skimmed NOTE, the reading a worker did of a paper
+  while checking something else, so it is not repeated
+revision: 4
+date: '2026-12-28'
+preface:
+- SEC-005
 purpose: >-
   Record, as a NOTE, the reading a worker did of a paper in the course of other work (checking a premise, settling an origin, finding a number), so that the reading is kept and not repeated.
 used:
@@ -20,9 +26,7 @@ used:
     v2 fixes these and says where appends go.
 ---
 
-# Brief: record a reading you have already done
-
-{{ standing("writer") }}
+# BRIEF-003: Record a reading already done
 
 ## Why this exists
 
@@ -55,7 +59,7 @@ For each paper:
    - **`status`** says how deeply you read, honestly: `Read` only if you
      read the paper through; `Skimmed` for the abstract, figures and
      selected sections, which is the usual case here. A `Skimmed` note
-     can source a practice on what its sections show (ADR-071), so
+     can source a practice on what its sections show ([ADR-071](../decisions.d/ADR-071.md)), so
      the list of what you read is what makes it usable.
    - **Say exactly what you read**, near the top: which sections,
      tables, figures (rendered or not), and which you did not.
@@ -85,7 +89,7 @@ For each paper:
 Do not change any practice's `source`, `status` or `consensus`: that
 is a filing decision, not a reading. If what you read is evidence that
 would change one, say so in your report. Do not write `pattern-ok`
-directives or run the lint, `link`, `index` or `repair`; others are
+directives or run the lint, `link` or `repair`; others are
 editing the tree. Bare codes only: `grep -n "]("` your own lines.
 
 ## Your report
@@ -103,10 +107,10 @@ editing the tree. Bare codes only: `grep -n "]("` your own lines.
   writing one names that directive. No other change.
 - v1 (2026-12-10): written at the owner's word, after the workers of the
   batch filing and the origin registrations had read parts of some
-  thirty papers and recorded none of it as a reading (ADR-069).
+  thirty papers and recorded none of it as a reading ([ADR-069](../decisions.d/ADR-069.md)).
 - v2 (2026-12-10): `{PAPERS}` comes from what was opened; quoted-code
   grep; extending a note bumps it, and where appends go; Claims is for
   `Read` notes only; the `Active` LIT case; a one-table reading still
   earns a note.
 - v3 (2026-12-10): a `Skimmed` note can source a practice on what it
-  read (ADR-071); the prohibition is gone.
+  read ([ADR-071](../decisions.d/ADR-071.md)); the prohibition is gone.

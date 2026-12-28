@@ -18,12 +18,11 @@ map, and it links the design principles that the rest assumes.
 
     luria new sota --title "..."   # or: lit, adr, dp, changelog
     luria link --fix               # spell the targets
-    luria index                    # regenerate every view
     luria lint                     # the only command that can fail
 
-Run all four before pushing, and do not commit what `luria index` wrote:
-views land on `main` only (`record/decisions.d/ADR-018.md`). CI regenerates
-and commits them on the push; a pull request writes none.
+Run `link --fix` and `lint` before pushing. The pages under `docs/` land on
+`main` only (`record/decisions.d/ADR-018.md`): CI writes them with mantle and
+commits them on the push; a pull request writes none.
 
 ### Conventions
 
@@ -63,4 +62,4 @@ rule are specified in `record/decisions.d/ADR-003.md` and enforced by
 directory for two years without being applied, which is why it is a decision
 now and not a document.
 
-Commands: `luria new`, `luria link --fix`, `luria index`, `luria lint`.
+Commands: `luria new`, `luria repair`, `luria link --fix`, `luria lint`.

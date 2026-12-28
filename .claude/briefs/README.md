@@ -26,7 +26,7 @@ paraphrase of a brief in an invoking message is a new, unreviewed version.
 ## Brief documents and standing instructions
 
 Each brief is a BRIEF document, `record/briefs.d/BRIEF-NNN.md`, whose `slug` is
-its name (ADR-tmpm38ha). mantle publishes one page per brief into
+its name (ADR-074). mantle publishes one page per brief into
 `docs/briefs/<slug>.md`, and their index beside them (`views.yaml` `files:`).
 
 - **Standing instructions** are the rules every worker of a kind gets. They

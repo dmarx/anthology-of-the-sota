@@ -30,7 +30,7 @@ it disagrees with `luria --help` or with the record, this file is wrong.
 - `record/briefs.d/` holds the briefs delegated workers are given (paper
   filers, checkers), and `record/passages.d/` the standing instructions of
   each kind of worker, which mantle lays out with them ([ADR-069](record/decisions.d/ADR-069.md),
-  [ADR-tmpm38ha](record/decisions.d/ADR-tmpm38ha.md)). Render one with
+  [ADR-074](record/decisions.d/ADR-074.md)). Render one with
   `python3 src/scripts/briefs/render_brief.py <name> <path> --mantle <checkout>`
   and point the worker at the file with its parameters; never paraphrase a brief into
   the invoking message. Fix a brief in the pull request of the run that
@@ -137,7 +137,7 @@ document**, which `repair` does not.
 
 **State a directed relation on the forward side only** (`extends`,
 `corrects`, `explains`). `extended_by`, `corrected_by` and `explained_by` are
-computed and stored nowhere ([ADR-tmpm38ha](record/decisions.d/ADR-tmpm38ha.md)): read them on the site, on the
+computed and stored nowhere ([ADR-074](record/decisions.d/ADR-074.md)): read them on the site, on the
 lines pages, or with `grep -l`, not in the older document's frontmatter.
 
 **A pull request writes no page under `docs/`** ([ADR-018](record/decisions.d/ADR-018.md)). luria renders

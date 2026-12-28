@@ -1,0 +1,71 @@
+# .github/workflows/identifiers.yml
+# Ask arXiv what each cited identifier is, and record the titles in
+# `remotes.lock.json`, which the lint compares each note's title with
+# (LU-ADR-164; the decision is titled "arXiv is asked about identifiers
+# nightly, not on every merge").
+#
+# Its own workflow, because it is slow and nothing waits on the answer: a
+# pause of three seconds between requests makes a full pass over 800
+# identifiers 40 minutes or more. It asks about identifiers with no recorded
+# title first, then every other again in random order, so a run arXiv cuts
+# short has still done the new ones. A pull request needs none of this: its
+# lint asks about the identifiers the lockfile lacks.
+#
+# Run it by hand from the Actions tab, for everything or for the identifiers
+# named in `only`.
+name: Identifiers
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Only these, separated by spaces (ARXIV/1412.6980 ...); empty asks about all"
+        type: string
+        default: ""
+
+concurrency:
+  group: identifiers
+  cancel-in-progress: false
+
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install luria==3.2.0 "git+https://github.com/dmarx/luria@3.2.0#subdirectory=extensions/luria-sources"
+      # Unquoted on purpose: each word of `only` is one argument. `set -f`
+      # keeps the shell from expanding a pattern in it.
+      - env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          set -f
+          luria-sources resolve $ONLY
+      # Main will have moved during a long run, so rebase onto it first. A
+      # Docs run writes no lockfile, so the two never touch one file.
+      - run: |
+          git add remotes.lock.json
+          if git diff --staged --quiet; then
+            echo "Every answer is the one already recorded."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -qm "chore: record identifier titles [skip ci]"
+          for try in 1 2 3; do
+            git pull --rebase -q && git push && exit 0
+            sleep 5
+          done
+          exit 1
+      # After the commit, so that a note can be corrected against the title
+      # just recorded. A title that changed upstream fails here first.
+      - run: luria lint

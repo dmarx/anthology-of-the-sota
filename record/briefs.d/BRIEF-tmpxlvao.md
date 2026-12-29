@@ -12,7 +12,7 @@ purpose: >-
   Give each document on a worksheet the short name a graph node shows, so a reader can tell it from the documents drawn around it.
 used:
 - date: '2026-12-29'
-  pr: PRLINK
+  pr: https://github.com/dmarx/anthology-of-the-sota/pull/419
   outcome: >-
     The pilot. v1, two workers over 96 documents, ten shared: papers came out
     well, practices and theories did not agree. v2, a third worker over the 50

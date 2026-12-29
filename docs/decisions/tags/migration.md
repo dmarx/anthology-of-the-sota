@@ -6,7 +6,7 @@
 
 **Migration** — moving off the YAML registry, and what happens to it.
 
-7 of 75 decisions. Back to the [full index](../README.md).
+7 of 76 decisions. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

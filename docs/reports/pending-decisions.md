@@ -22,11 +22,11 @@ hasn't written down.
 
 Not covered: NOTE — no `undecided` group on their status.
 
-**468 documents awaiting a decision.**
+**469 documents awaiting a decision.**
 
 ## ADRs
 
-7 of the 468.
+8 of the 469.
 
 | Open since | Status | Code | Cited | Title |
 |---|---|---|---|---|
@@ -35,12 +35,13 @@ Not covered: NOTE — no `undecided` group on their status.
 | 2026-09-23 | Proposed | [ADR-058](../../record/decisions.d/ADR-058.md) | 4 | A library is evidence about consensus, and its observation lives in a report |
 | 2026-12-21 | Proposed | [ADR-072](../../record/decisions.d/ADR-072.md) | 5 | The record runs luria 2.3.0, and its citation check reports only citations of retired documents |
 | 2026-12-22 | Proposed | [ADR-073](../../record/decisions.d/ADR-073.md) | 2 | The published site is built by mantle, not by luria site |
-| 2026-12-28 | Proposed | [ADR-074](../../record/decisions.d/ADR-074.md) | 9 | The record runs luria 3.2.0, and mantle writes its pages |
+| 2026-12-28 | Proposed | [ADR-074](../../record/decisions.d/ADR-074.md) | 10 | The record runs luria 3.2.0, and mantle writes its pages |
 | 2026-12-28 | Proposed | [ADR-075](../../record/decisions.d/ADR-075.md) | 1 | arXiv is asked about identifiers nightly, not on every merge |
+| 2026-12-29 | Proposed | [ADR-076](../../record/decisions.d/ADR-076.md) | 1 | Every document in the graph has a short label |
 
 ## LITs
 
-49 of the 468.
+49 of the 469.
 
 | Open since | Status | Code | Cited | Title |
 |---|---|---|---|---|
@@ -96,7 +97,7 @@ Not covered: NOTE — no `undecided` group on their status.
 
 ## SOTAs
 
-328 of the 468.
+328 of the 469.
 
 | Open since | Status | Code | Cited | Title |
 |---|---|---|---|---|
@@ -431,7 +432,7 @@ Not covered: NOTE — no `undecided` group on their status.
 
 ## THEORYs
 
-84 of the 468.
+84 of the 469.
 
 | Open since | Status | Code | Cited | Title |
 |---|---|---|---|---|

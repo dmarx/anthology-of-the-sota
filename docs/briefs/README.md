@@ -16,3 +16,4 @@ parameters. To change a brief, edit its document; how is in
 | [Register an origin paper as a Deferred note](register-origin.md) | seeding a Deferred note from a cited paper's abstract and wiring it into the introduced_by or contested_by it completes |
 | [Sweep filed papers for instructions with no practice](practice-sweep.md) | listing every instruction a set of filed papers gives that the record holds no practice for, graded for filing |
 | [Apply a sweep's refinement sentences to existing practices](apply-refinements.md) | applying the refinement sentences a sweep proposed, each checked against its paper and the practice it edits |
+| [Give documents a short label](short-labels.md) | naming each document in 24 characters or fewer, for its node in the graph |

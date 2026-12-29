@@ -54,9 +54,12 @@ terms: [tags]
 # what says its kind; a kind not listed takes the site's link colour. A close
 # reading (NOTE) links only to its paper, so it is under the default
 # `min_nodes` and has none.
+# `controls` puts a gear on the graph, where a reader can change how long its
+# labels are.
 graph:
   max_nodes: 14
   label_by: short_label
+  controls: [label_length]
   color_by: scheme
   colors:
     SOTA: "#4e79a7"

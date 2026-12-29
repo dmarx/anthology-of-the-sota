@@ -18,6 +18,7 @@ consensus_note: >-
   clipping legs are not chosen for quantization anywhere the record can see.
   Nobody has disputed it and nobody has repeated it.
 title: 'Choose pre-training weight decay, dropout, clipping and precision for the quantization you intend to ship'
+short_label: "Pretrain to be quantized"
 version: 1
 tags:
 - numerics-and-precision

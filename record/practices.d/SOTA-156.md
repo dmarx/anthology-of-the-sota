@@ -16,6 +16,7 @@ consensus_note: >-
   disagreement, which is what separates unreplicated from contested: the
   field has not looked rather than looked and differed.
 title: 'Train without a learning-rate schedule: average the iterates so no stopping time need be fixed'
+short_label: "Schedule-free averaging"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2ubdn
 title: 'A diffusion loss whose weighting falls monotonically with signal-to-noise is maximum likelihood on noise-augmented data; a non-monotone one is not a likelihood objective'
+short_label: "Monotone diffusion ELBO"
 version: 1
 tags:
 - generative-modeling

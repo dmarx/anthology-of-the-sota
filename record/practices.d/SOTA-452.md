@@ -12,6 +12,7 @@ promote_when: >-
   uses RWPE or SignNet without that ablation does not count, nor does a
   result on ZINC.
 title: 'Give a message-passing GNN random-walk positional encodings, or Laplacian eigenvectors through a sign-invariant encoder, rather than raw Laplacian eigenvectors with random sign flips'
+short_label: "GNN positional encodings"
 version: 1
 tags:
 - graphs-and-networks

@@ -5,6 +5,7 @@ formerly:
 - THEORY-tmpde7eo
 status_note: per-fact causal-tracing localization explains 0.1% of the variance in edit success once the edit layer is accounted for, and edits succeed at layers tracing does not point to
 title: 'Causal tracing shows where a language model stores a fact, and that is where the fact should be edited'
+short_label: "Causal tracing for edits"
 version: 1
 tags:
 - analysis-and-evaluation

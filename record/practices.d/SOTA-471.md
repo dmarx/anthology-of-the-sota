@@ -12,6 +12,7 @@ promote_when: >-
   alone does not count: both groups already agree on that. Demotes if the
   replication reproduces the Qwen null instead.
 title: "Fund n-gram memory from the expert budget: move about a fifth to a quarter of an MoE's inactive parameters into the table"
+short_label: "Swap experts for n-grams"
 version: 1
 tags:
 - model-architecture

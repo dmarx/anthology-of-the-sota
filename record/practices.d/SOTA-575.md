@@ -25,6 +25,7 @@ consensus_note: >-
   arm in both papers is a single run except LIT-711's early loss. T5
   ships the three-way tie, which is adoption (DP-005).
 title: 'In an encoder-decoder translation model with a joint subword vocabulary, share one embedding matrix across the encoder input, the decoder input and the decoder output'
+short_label: "Three-way embedding tie"
 version: 1
 tags:
 - model-architecture

@@ -17,6 +17,7 @@ consensus_note: >-
   contradicts what essentially every pretraining recipe in this record does,
   which is a reason for care rather than for dismissal.
 title: 'Use the smallest batch size that still saturates the device, and do not gradient-accumulate to avoid it'
+short_label: "Smallest efficient batch"
 version: 1
 tags:
 - training-optimization

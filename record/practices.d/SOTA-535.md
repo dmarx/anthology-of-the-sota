@@ -19,6 +19,7 @@ consensus_note: >-
   replace is SOTA-134's, which is shipped by Qwen and Kimi and rests on a
   30-variant ablation (LIT-138).
 title: 'Put a learned per-channel scale and shift on the residual stream and on each branch output, as a cheaper alternative to gating attention'
+short_label: "Residual scale and shift"
 version: 1
 tags:
 - model-architecture

@@ -16,6 +16,7 @@ consensus_note: >-
   nobody outside this line has applied it to the parameter lattice of a
   quantized model.
 title: 'To fine-tune a model that is already quantized, bank the part of each update that is smaller than the lattice spacing, and rebuild the accumulator from seeds rather than storing it'
+short_label: "Quantized ES fine-tuning"
 version: 1
 tags:
 - numerics-and-precision

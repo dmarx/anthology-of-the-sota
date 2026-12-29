@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpacv6c
 title: A metric that composes or thresholds per-token error turns a smooth capability curve into a sharp one, with nothing happening in the model
+short_label: "Metrics create emergence"
 version: 1
 tags:
 - analysis-and-evaluation

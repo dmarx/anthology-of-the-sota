@@ -2,6 +2,7 @@
 number: 121
 status: Active
 title: 'Use Muon with decoupled weight decay and AdamW-matched update RMS in place of AdamW'
+short_label: "Muon over AdamW"
 version: 3
 history:
 - version: 2

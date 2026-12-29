@@ -12,6 +12,7 @@ consensus_note: >-
   AdamW at batch sizes AdamW cannot reach, rests on one group's experiments on
   two workloads, and no second group has redrawn the comparison.
 title: "To train past the batch size where your optimizer stalls, change the optimizer's conditioning rather than the scaling rule"
+short_label: "Large-batch conditioning"
 version: 2
 history:
 - version: 2

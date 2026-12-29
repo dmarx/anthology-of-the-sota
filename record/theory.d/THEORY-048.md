@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5y2y6
 title: 'Randomizing individuals estimates an individual quantity, and when the units interact the collective effect is not the sum of it — so a null from such a trial is not evidence of no effect'
+short_label: "Trials miss group effect"
 version: 1
 tags:
 - deployment-and-society

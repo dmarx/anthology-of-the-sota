@@ -20,6 +20,7 @@ consensus_note: >-
   bert2BERT, LIT-749), but no independent group has re-run the symmetric
   construction on decoder language models. Read as of 2026-10.
 title: 'To pretrain a wider language model when a smaller pretrained one of the same depth exists, initialize it by function-preserving symmetric width expansion rather than at random'
+short_label: "Width-expansion init"
 version: 1
 tags:
 - training-optimization

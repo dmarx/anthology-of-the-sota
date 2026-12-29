@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmprzpgu
 title: 'When an ImageNet classifier is anywhere in the pipeline — training the generator or steering its sampling — confirm FID gains with a Fréchet distance in a non-ImageNet feature space'
+short_label: "Non-ImageNet FID check"
 version: 4
 history:
 - version: 2

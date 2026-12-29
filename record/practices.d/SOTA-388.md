@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmp7zgk5
 title: 'Train a plain ViT on ImageNet-1k with average pooling, fixed 2D sin-cos positions, a 1024 batch and light augmentation'
+short_label: "Plain ViT recipe"
 version: 2
 history:
 - version: 2

@@ -12,6 +12,7 @@ consensus_note: Built on one natural experiment (LIT-487) and one Proposed theor
 title: Retrain a deployed text-quality scorer on fresh outcomes, and monitor the prevalence
   of the features it rewards, because steering toward a predictive feature can erase its predictive
   value
+short_label: "Retrain text scorers"
 version: 1
 tags:
 - deployment-and-society

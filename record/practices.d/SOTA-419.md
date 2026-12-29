@@ -19,6 +19,7 @@ promote_when: >-
   step would not settle it, because faster steps are not in doubt. The claim
   is that nothing else in the architecture pays.
 title: 'Under a fixed compute budget, change the architecture only where it cuts step time at constant parameter count'
+short_label: "Cut step time, not size"
 version: 1
 tags:
 - model-architecture

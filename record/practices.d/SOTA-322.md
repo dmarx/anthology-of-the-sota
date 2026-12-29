@@ -20,6 +20,7 @@ consensus_note: >-
   single-group shape recommendations pointing opposite ways with no
   experiment between them.
 title: 'Trade attention heads for depth: more heads conditions the attention block, and the layers you drop cost nothing'
+short_label: "More heads, fewer layers"
 version: 1
 tags:
 - model-architecture

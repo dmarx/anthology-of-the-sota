@@ -9,6 +9,7 @@ promote_when: >-
   source's one example that fraction-of-loss-recovered ranks SAEs
   differently from, or less discriminatingly than, that measure.
 title: 'Report a sparse autoencoder''s fidelity as downstream loss in compute-equivalent terms, not as fraction of loss recovered against zero ablation'
+short_label: "SAE fidelity as compute"
 version: 1
 tags:
 - analysis-and-evaluation

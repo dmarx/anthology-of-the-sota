@@ -18,6 +18,7 @@ consensus_note: >-
   one dataset — the framework paper itself reports no image metric. Read as
   of 2026-10.
 title: 'Tune the stochastic sampler''s diffusion coefficient after training; it is not fixed by the forward process'
+short_label: "Tune SDE sampler noise"
 version: 3
 history:
 - version: 2

@@ -27,6 +27,7 @@ consensus_note: >-
   Per `DP-005`, the reference implementation shipping it is adoption, not
   evidence. Read as of 2026-09.
 title: 'Maintain two power-function weight averages during training and snapshot them, so the averaging length is a post-hoc sweep instead of a guess you have to make before the run'
+short_label: "Post-hoc EMA (duplicate)"
 version: 1
 tags:
 - training-optimization

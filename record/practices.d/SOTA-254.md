@@ -16,6 +16,7 @@ consensus_note: >-
   unique tokens. Nothing in the record contests it; nothing replicates it
   either. It strengthens SOTA-157 rather than competing with it.
 title: 'Train the language model as a masked diffusion model when the corpus is fixed and the compute is not'
+short_label: "Diffusion LM, fixed data"
 version: 2
 history:
 - version: 2

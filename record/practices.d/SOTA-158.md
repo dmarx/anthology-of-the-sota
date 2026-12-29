@@ -18,6 +18,7 @@ consensus_note: >-
   quality; both object to its range. Not `converged`, because the two
   remedies differ and nobody has compared them.
 title: "Bound the activation's output range when training in low precision"
+short_label: "Bound activation range"
 version: 1
 tags:
 - model-architecture

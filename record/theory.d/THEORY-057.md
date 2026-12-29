@@ -13,6 +13,7 @@ promote_when: >-
   be formulaic. That is the observation this is an account of, and the record
   already holds two.
 title: 'A corpus a model generates is narrower than the distribution it imitates, and the narrowing shows up as n-gram over-concentration'
+short_label: "Synthetic text is narrow"
 version: 2
 history:
 - version: 2

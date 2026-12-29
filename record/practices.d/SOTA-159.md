@@ -18,6 +18,7 @@ consensus_note: >-
   production report in the record trained under it — the same profile as
   SOTA-144, the other one-group extension of the same practice.
 title: 'Combine µP with unit scaling so the hyperparameters decouple and FP8 needs no loss scaling'
+short_label: "Unit-scaled muP"
 version: 1
 tags:
 - training-optimization

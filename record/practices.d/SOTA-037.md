@@ -2,6 +2,7 @@
 number: 37
 status: 'Active'
 title: 'LM in-context learning emerges at scale'
+short_label: "ICL emerges at scale"
 version: 1
 tags:
 - in-context-learning

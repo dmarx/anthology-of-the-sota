@@ -16,6 +16,7 @@ promote_when: >-
   normals model that ships single-step inference would not count, because
   that is adoption.
 title: 'To make an image diffusion model a dense geometric predictor, fine-tune it end to end as a one-step model at t = T with a task loss'
+short_label: "One-step depth diffusion"
 version: 1
 tags:
 - vision-and-graphics

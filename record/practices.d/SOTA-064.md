@@ -6,6 +6,7 @@ status_note: >-
   shape for downstream fine-tuning; this claim came from a takeaway that
   belonged to no identifiable source, and no paper in the record supports it
 title: 'Warmup needed scales sub-linearly with model size'
+short_label: "Sublinear warmup scaling"
 version: 2
 history:
 - version: 2

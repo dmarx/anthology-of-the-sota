@@ -2,6 +2,7 @@
 number: 14
 status: 'Active'
 title: 'Maintain master weights in FP32'
+short_label: "FP32 master weights"
 version: 1
 tags:
 - numerics-and-precision

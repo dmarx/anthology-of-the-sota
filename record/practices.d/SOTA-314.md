@@ -11,6 +11,7 @@ consensus_note: >-
   outside diffusion. The 4-bit weight-and-activation setting it targets is
   also young enough that there is no field position to report.
 title: 'Absorb quantization outliers into a high-precision low-rank branch taken from the weights, and fuse its kernels into the low-bit ones'
+short_label: "Low-rank outlier branch"
 version: 2
 history:
 - version: 2

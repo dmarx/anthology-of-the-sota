@@ -15,6 +15,7 @@ consensus_note: >-
   supplied the algorithms and closed it on real networks wide enough to
   allow it.
 title: 'Align the hidden-unit permutation before averaging weights from separately trained networks'
+short_label: "Permute, then merge nets"
 version: 4
 history:
 - version: 2

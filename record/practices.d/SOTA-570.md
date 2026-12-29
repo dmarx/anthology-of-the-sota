@@ -18,6 +18,7 @@ consensus_note: >-
   report achieved TFLOP/s; the record has not surveyed which comparisons
   that misleads.
 title: 'Compare attention variants that do different amounts of arithmetic by measured latency, not by achieved TFLOP/s'
+short_label: "Time attention variants"
 version: 1
 tags:
 - analysis-and-evaluation

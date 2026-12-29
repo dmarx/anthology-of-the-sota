@@ -9,6 +9,7 @@ promote_when: >-
   model. Both findings here come from one lab's line of work, and a third
   paper from that line satisfies nothing.
 title: 'Dense feed-forward layers are already mixtures of experts, and pre-training settles the partition before the neurons'
+short_label: "Dense FFNs are MoEs"
 version: 1
 tags:
 - model-architecture

@@ -10,6 +10,7 @@ consensus_note: >-
   adoption, not evidence — `DP-005` — and the evidence column holds one paper
   about 2022-era models.
 title: 'Try the single step-by-step instruction before writing exemplars; it recovers most of the gain for none of the labour'
+short_label: "Zero-shot CoT prompt"
 version: 1
 tags:
 - in-context-learning

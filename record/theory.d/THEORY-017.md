@@ -8,6 +8,7 @@ status_note: >-
   networks the three largest terms of the discrepancy turn out not to be
   approximation error at all
 title: 'An influence-function estimate predicts the effect of removing a training point and retraining'
+short_label: "Leave-one-out influence"
 version: 1
 tags:
 - analysis-and-evaluation

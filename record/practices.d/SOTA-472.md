@@ -10,6 +10,7 @@ promote_when: >-
   the deployed length, on more than one model. One perplexity number per
   window does not settle it.
 title: 'Serve an interleaved sliding-window model with a narrower window than it was trained with, if you need the memory'
+short_label: "Shrink attention window"
 version: 1
 tags:
 - inference-optimization

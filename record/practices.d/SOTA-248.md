@@ -20,6 +20,7 @@ consensus_note: >-
   evidence for this particular fix. Nobody has published clipped softmax at
   scale in either direction.
 title: 'Stretch and clip the softmax so an attention head can output exact zeros'
+short_label: "Clipped softmax"
 version: 1
 tags:
 - attention-techniques

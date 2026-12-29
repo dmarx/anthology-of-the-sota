@@ -14,6 +14,7 @@ promote_when: >-
   filtering result reporting a quality crossover, which is a different object
   ranked on a different axis and is already SOTA-170.
 title: 'Discard the easy examples when data is abundant and the hard ones when it is scarce'
+short_label: "Prune easy data if ample"
 version: 2
 history:
 - version: 2

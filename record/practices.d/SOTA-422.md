@@ -17,6 +17,7 @@ promote_when: >-
   and neither would a result that bundles it with guidance rescale or
   spacing changes, as its source's own table does.
 title: 'Rescale the noise schedule so the last timestep is pure noise, and train with v-prediction so the model can learn there'
+short_label: "Zero terminal SNR"
 version: 1
 tags:
 - generative-modeling

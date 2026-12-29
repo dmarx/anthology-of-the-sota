@@ -13,6 +13,7 @@ promote_when: >-
   puts a low-rank branch beside a quantized one and reports better images;
   nor a further measurement of `W`'s spectrum, which v2 records as answered.
 title: 'A low-rank branch corrects quantization because weight spectra are steep and quantization-error spectra are flat'
+short_label: "Low rank aids quantizing"
 version: 2
 history:
 - version: 2

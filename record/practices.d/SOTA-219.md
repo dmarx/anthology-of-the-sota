@@ -9,6 +9,7 @@ consensus_note: >-
   evidence this record asks for. It is one design decision inside one scheme,
   and its generality beyond outer-optimizer training is untested.
 title: 'Leave the inner optimizer state unsynchronised in local-update training'
+short_label: "Keep Adam moments local"
 version: 1
 tags:
 - distributed-optimization

@@ -14,6 +14,7 @@ promote_when: >-
   would not count, because hybrids differ from transformers in much more
   than expressivity.
 title: 'A more expressive architecture scales better by lowering the data coefficient rather than the exponent, because it can learn more of the discrete tasks in language-model data from the same tokens'
+short_label: "Expressivity saves data"
 version: 1
 tags:
 - training-optimization

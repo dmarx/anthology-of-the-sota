@@ -17,6 +17,7 @@ consensus_note: >-
   the honest value: this is a recommendation about reporting that one paper
   has argued for and nobody has counted.
 title: "Count embedding parameters when you report a tiny model's size"
+short_label: "Count embedding weights"
 version: 1
 tags:
 - tiny-models

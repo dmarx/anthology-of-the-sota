@@ -19,6 +19,7 @@ consensus_note: >-
   scale costs nothing in quality. Nobody outside this group has run it, and
   the field's answer to the same problem is still a low-rank adapter.
 title: 'When you are memory-bound rather than time-bound, train all the parameters a block at a time, partitioned on layer boundaries'
+short_label: "Block coordinate descent"
 version: 1
 tags:
 - systems-optimization

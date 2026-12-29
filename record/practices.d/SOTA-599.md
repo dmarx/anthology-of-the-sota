@@ -21,6 +21,7 @@ consensus_note: >-
   vision-language models from other groups exist but are not in the
   record.
 title: "Replace a multimodal model's vision and audio encoders with linear projections of raw patches and frames only if documents will be read at a high image-token budget"
+short_label: "Encoder-free multimodal"
 version: 1
 tags:
 - multimodal-learning

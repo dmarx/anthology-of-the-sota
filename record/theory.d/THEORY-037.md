@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmnsb5
 title: 'Residual-branch depth sets the depth scaling rule, because a branch with two transformations has a second-order update term that a branch with one does not'
+short_label: "Branch depth sets muP"
 version: 1
 tags:
 - training-optimization

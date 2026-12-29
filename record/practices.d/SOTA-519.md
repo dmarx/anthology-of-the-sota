@@ -21,6 +21,7 @@ consensus_note: >-
   of its operation set itself; neither earlier recipe, nor the FP16
   alternative it cites, is in the record. Not assessed beyond that.
 title: 'In RL with a separate rollout engine, run the same small set of operations in FP32 in the engine and the trainer, and check their agreement with an engine-against-trainer probability plot'
+short_label: "RL engine-trainer match"
 version: 1
 tags:
 - numerics-and-precision

@@ -14,6 +14,7 @@ consensus_note: >-
   settled; the *reason* is folklore with one published statement behind it,
   which is why the practice is Proposed while the consensus is converged.
 title: "Lower Adam's second-moment decay when the loss spikes, before reaching for the learning rate"
+short_label: "Lower beta2 on spikes"
 version: 1
 tags:
 - model-stability

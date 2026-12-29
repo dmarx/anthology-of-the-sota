@@ -2,6 +2,7 @@
 number: 83
 status: 'Active'
 title: 'Implement custom kernels for critical ops'
+short_label: "Custom compute kernels"
 version: 2
 history:
 - version: 2

@@ -20,6 +20,7 @@ consensus_note: >-
   one-shot alternative under a fixed budget, which is the comparison that
   makes it a recommendation rather than a habit.
 title: 'Generate a long program unit by unit, freezing each unit that passes an execution-based check, instead of regenerating the whole artifact on failure'
+short_label: "Unit-by-unit code checks"
 version: 1
 tags:
 - in-context-learning

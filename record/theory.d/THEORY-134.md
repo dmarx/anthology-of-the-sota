@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpv5yfb
 title: 'Stacked GCN propagation drives node features exponentially toward a subspace that keeps only connected-component membership and degree, at a rate set by the weights'' scale against the graph''s spectrum'
+short_label: "GCN layers oversmooth"
 version: 1
 tags:
 - graphs-and-networks

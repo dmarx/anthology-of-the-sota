@@ -2,6 +2,7 @@
 number: 58
 status: 'Active'
 title: 'Use sequence parallelism for the layer-norm and dropout regions that tensor parallelism leaves replicated'
+short_label: "Sequence parallelism"
 version: 2
 history:
 - version: 2

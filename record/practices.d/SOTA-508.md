@@ -20,6 +20,7 @@ consensus_note: >-
   RWKV-8's DeepEmbed is a related design, cited in LIT-152 and not in the
   record. Adoption, not evidence (DP-005); the field has not been assessed.
 title: 'For on-device models, add a token-keyed embedding table for every layer and hold it off the accelerator'
+short_label: "Per-layer embeddings"
 version: 1
 tags:
 - model-architecture

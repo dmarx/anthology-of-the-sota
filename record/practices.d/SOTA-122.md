@@ -11,6 +11,7 @@ consensus_note: >-
   independent group and adopted a different remedy, which is not agreement
   or disagreement about this one.
 title: 'Attach learnable per-row and per-column multipliers to weight matrices so their norms are learned, not set by LR and WD'
+short_label: "Learnable multipliers"
 version: 2
 history:
 - version: 2

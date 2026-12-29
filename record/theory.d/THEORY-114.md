@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8d1re
 title: 'A modified-backpropagation rule that keeps only non-negative relevance produces a matrix chain that converges to rank 1, so the later layers can only flip the map''s sign'
+short_label: "z⁺-rule decays to rank 1"
 version: 2
 history:
 - version: 2

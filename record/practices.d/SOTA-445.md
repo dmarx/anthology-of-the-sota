@@ -22,6 +22,7 @@ consensus_note: >-
   raters. Step-Video (LIT-624) uses Diffusion-DPO on a video model and does
   not run an SFT-on-winners arm. Read as of 2026-10.
 title: 'When the base text-to-image diffusion model is better than the models that generated the preference pairs, train on the pairs with Diffusion-DPO rather than fine-tuning on the preferred images'
+short_label: "Diffusion-DPO over SFT"
 version: 1
 tags:
 - adaptation-and-tuning

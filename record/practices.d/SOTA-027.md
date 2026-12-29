@@ -7,6 +7,7 @@ status_note: >-
   claim — treat norm parameters as their own group — is elsewhere in the
   record, and is about weight decay rather than rate
 title: 'Use a smaller learning rate for LayerNorm parameters'
+short_label: "LayerNorm-specific LR"
 version: 2
 history:
 - version: 2

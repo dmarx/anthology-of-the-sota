@@ -21,6 +21,7 @@ consensus_note: >-
   record holds no other paper applying it to RL rollouts. The replay half is a
   recommendation with no measurement.
 title: "Sample RL rollouts with a min-p floor near 10⁻⁵ to stop rare-token gibberish, and compute the trainer's probabilities over the same kept tokens"
+short_label: "Min-p for RL rollouts"
 version: 1
 tags:
 - adaptation-and-tuning

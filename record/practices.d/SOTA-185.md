@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmp0ttm7
 title: 'Quantize weights after training by compensating each rounding error into the columns not yet quantized'
+short_label: "GPTQ error compensation"
 version: 1
 tags:
 - numerics-and-precision

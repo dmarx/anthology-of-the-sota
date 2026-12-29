@@ -2,6 +2,7 @@
 number: 113
 status: 'Active'
 title: 'Use continuous batching for inference'
+short_label: "Continuous batching"
 version: 2
 history:
 - version: 2

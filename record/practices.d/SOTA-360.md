@@ -13,6 +13,7 @@ consensus_note: >-
   to file. A pretraining objective that reconstructs the observation is now
   the one that argues for itself. Read as of 2026-09.
 title: 'Score a density ratio against sampled negatives instead of reconstructing the target'
+short_label: "InfoNCE contrastive loss"
 version: 1
 tags:
 - representation-learning

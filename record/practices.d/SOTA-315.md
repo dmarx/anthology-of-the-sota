@@ -16,6 +16,7 @@ consensus_note: >-
   calibrator rather than anything new here. What is new is applying it
   inside model selection instead of after it.
 title: 'Early-stop and tune on validation loss after temperature scaling, then calibrate post hoc, instead of stopping on raw validation loss'
+short_label: "Stop on calibrated loss"
 version: 2
 history:
 - version: 2

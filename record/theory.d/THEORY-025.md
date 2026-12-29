@@ -12,6 +12,7 @@ promote_when: >-
   unique data. What would not settle it: another double-descent curve with
   parameters and samples on the axes, which is the framing this replaces.
 title: 'A transformer holds about 3.6 bits per parameter, and generalization begins where the data outgrows that budget'
+short_label: "3.6 bits per parameter"
 version: 2
 history:
 - version: 2

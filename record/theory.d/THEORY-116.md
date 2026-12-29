@@ -15,6 +15,7 @@ promote_when: >-
   them; or further proofs inside matrix and tensor factorization, which is
   where the account already holds.
 title: 'Gradient descent on a factorized model is biased toward low rank, not small norm: there are problems where it sends every norm to infinity to lower the rank'
+short_label: "Descent prefers low rank"
 version: 1
 tags:
 - training-optimization

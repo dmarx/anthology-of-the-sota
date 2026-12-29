@@ -11,6 +11,7 @@ consensus_note: >-
   argues against (aggressive model-based filtering, LIT-184 and
   LIT-398) is what the field was doing when this was published.
 title: 'Choose filtering aggressiveness by the token horizon: at long horizons rephrase what a filter would discard'
+short_label: "Filter by token horizon"
 version: 2
 history:
 - version: 2

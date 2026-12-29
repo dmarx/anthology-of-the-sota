@@ -22,6 +22,7 @@ promote_when: >-
   and they are why the consensus above reads `converged` while this line does
   not.
 title: 'Average the weights along the tail of training under a cyclical or high constant learning rate, then re-estimate the normalization statistics'
+short_label: "SWA weight averaging"
 version: 3
 history:
 - version: 2

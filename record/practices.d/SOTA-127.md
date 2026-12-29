@@ -2,6 +2,7 @@
 number: 127
 status: Active
 title: 'Filter chain-of-thought traces out of the training data of tiny specialized models'
+short_label: "No CoT data for tiny LMs"
 version: 2
 history:
 - version: 2

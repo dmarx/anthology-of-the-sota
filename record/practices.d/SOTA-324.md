@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SOTA-tmpxlbv7
 title: 'Separate rival accounts of an internal algorithm by convergence rate and conditioning, not by how well each fits the output'
+short_label: "ICL algorithm by rate"
 version: 1
 tags:
 - analysis-and-evaluation

@@ -14,6 +14,7 @@ promote_when: >-
   denoiser-as-projection intuition, which is the explanation being tested
   rather than evidence for it.
 title: 'The Stein posterior-mean denoiser acts as an approximate projection onto the learned data geometry'
+short_label: "Denoiser as projection"
 version: 1
 tags:
 - generative-modeling

@@ -24,6 +24,7 @@ consensus_note: >-
   Neither measures what auditing changes in a result. Curated re-releases
   of benchmarks exist and are not held; adoption, not evidence (DP-005).
 title: 'Before using a test suite as a grader or a selector, run it repeatedly on known-correct solutions to find flaky and wrong tests, and hand-check a sample of passing solutions'
+short_label: "Audit test-suite graders"
 version: 1
 tags:
 - analysis-and-evaluation

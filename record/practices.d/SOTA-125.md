@@ -15,6 +15,7 @@ consensus_note: >-
   and 350M, single runs, with all-in parameters fixed so depth and
   non-embedding size rise together; the SSM half is untested there.
 title: 'At a fixed tiny parameter budget, spend parameters on depth and SSM state width before MLP width'
+short_label: "Tiny LM: depth over MLP"
 version: 3
 history:
 - version: 2

@@ -12,6 +12,7 @@ consensus_note: >-
   full-attention frontier models are still being trained, and the adopters do
   not report the alternative.
 title: 'Interleave linear-attention layers with global attention at about 3:1 instead of using full attention throughout'
+short_label: "3:1 linear-attention mix"
 version: 3
 history:
 - version: 2

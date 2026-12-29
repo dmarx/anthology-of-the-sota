@@ -21,6 +21,7 @@ consensus_note: >-
   record has not checked, which is not a contradiction but is the reason
   to measure rather than assume.
 title: "Shrink the draft tree as batch size or concurrency grows, and measure where a larger tree stops paying in the engine you serve with"
+short_label: "Load-sized draft tree"
 version: 1
 tags:
 - inference-optimization

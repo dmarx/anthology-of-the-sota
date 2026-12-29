@@ -11,6 +11,7 @@ consensus_note: >-
   Sora and SD3 train on native aspect ratios. Per DP-005 that is adoption,
   and neither reports a controlled comparison.
 title: 'Pretrain a vision transformer on packed, aspect-preserved images at sampled resolutions, not on fixed square crops'
+short_label: "Packed native-aspect ViT"
 version: 2
 history:
 - version: 2

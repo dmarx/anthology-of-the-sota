@@ -11,6 +11,7 @@ consensus_note: >-
   measurement but a second workload family — it predates transformer
   language-model pretraining at scale.
 title: 'Retune the learning rate, momentum and schedule at every batch size you compare, never by a scaling heuristic'
+short_label: "Retune LR per batch size"
 version: 2
 history:
 - version: 1

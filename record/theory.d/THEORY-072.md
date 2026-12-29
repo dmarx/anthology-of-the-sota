@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpz9vjh
 title: 'Training and test loss disagree as functions of weight norm, and shrinking the norm through the gap is what takes so long'
+short_label: "Grokking as norm decay"
 version: 1
 tags:
 - model-stability

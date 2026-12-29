@@ -2,6 +2,7 @@
 number: 106
 status: 'Active'
 title: 'Use flash-attention-2 over original flash-attention when available'
+short_label: "FlashAttention-2"
 version: 3
 history:
 - version: 2

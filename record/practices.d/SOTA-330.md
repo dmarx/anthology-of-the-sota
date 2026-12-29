@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpazros
 title: 'Enforce output structure by masking logits against a grammar, with masks precomputed per automaton state and built on the CPU while the GPU runs the forward pass'
+short_label: "Grammar logit masking"
 version: 1
 tags:
 - inference-optimization

@@ -13,6 +13,7 @@ consensus_note: >-
   recommending it slightly ahead of the field on the strength of the
   production numbers.
 title: 'Compress the KV cache into one shared latent vector instead of sharing key and value heads'
+short_label: "Latent KV cache (MLA)"
 version: 3
 history:
 - version: 2

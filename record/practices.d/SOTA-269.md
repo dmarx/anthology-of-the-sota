@@ -11,6 +11,7 @@ consensus_note: >-
   factual knowledge in weights, so the recommendation describes a direction
   rather than a settled default.
 title: 'Keep a knowledge base outside the weights; parameters are an expensive and lossy place to memorise facts'
+short_label: "Store facts externally"
 version: 1
 tags:
 - inference-optimization

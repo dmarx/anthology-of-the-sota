@@ -20,6 +20,7 @@ consensus_note: >-
   whether other self-supervised recipes have it. Nobody has disputed the
   finding and nobody outside the group has looked.
 title: 'Anchor the patch Gram matrix to an early teacher when training long, because dense features decay while global metrics improve'
+short_label: "Gram anchoring"
 version: 1
 tags:
 - training-optimization

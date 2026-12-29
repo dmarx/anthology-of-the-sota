@@ -18,6 +18,7 @@ consensus_note: >-
   the comparison against those lines is acknowledged by its own authors to be
   architecture-mismatched.
 title: 'If you need to train without backpropagation, train each block to denoise a noisy label embedding conditioned on the raw input'
+short_label: "Backprop-free denoising"
 version: 1
 tags:
 - training-optimization

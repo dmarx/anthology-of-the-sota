@@ -13,6 +13,7 @@ promote_when: >-
   hardness theorem for another automaton class, which would add a second proof
   about a constructed family and still say nothing about the regime.
 title: 'Distinct state machines agree at chance on long random inputs, so a learner that reads only statistics loses the signal as the sequences get longer'
+short_label: "Automata signal decays"
 version: 2
 history:
 - version: 2

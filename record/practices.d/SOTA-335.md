@@ -10,6 +10,7 @@ promote_when: >-
   what matters. The source measures equivariance on single images under
   synthetic transforms.
 title: 'When generated content must move continuously, as in video or animation, build the generator alias-free: treat features as continuous signals and low-pass filter around every nonlinearity'
+short_label: "Alias-free generator"
 version: 1
 tags:
 - generative-modeling

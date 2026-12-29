@@ -19,6 +19,7 @@ consensus_note: >-
   number. Adoption and extension by outside groups, still with no head-to-head against an
   auxiliary-loss control from anyone but the originating lab.
 title: 'Balance mixture-of-experts load with a bias on the routing scores, not an auxiliary loss'
+short_label: "MoE balance by bias"
 version: 3
 history:
 - version: 2

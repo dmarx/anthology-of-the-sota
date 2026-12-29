@@ -2,6 +2,7 @@
 number: 5
 status: Active
 title: Sweep filed papers for instructions with no practice
+short_label: "Sweep for unfiled advice"
 slug: practice-sweep
 summary: >-
   listing every instruction a set of filed papers gives that the record

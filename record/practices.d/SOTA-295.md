@@ -20,6 +20,7 @@ consensus_note: >-
   diversity instruments agreeing — and it is still a comparison between one
   procedure and one alternative.
 title: 'Parameterize the generating prompt above the word list, and constrain how each sample opens'
+short_label: "Vary synthetic prompts"
 version: 1
 tags:
 - data-pipeline

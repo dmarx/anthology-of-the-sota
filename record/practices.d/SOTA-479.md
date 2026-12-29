@@ -11,6 +11,7 @@ promote_when: >-
   comparison. A report that ships FP4 and states the loss was "marginal"
   does not count, nor does a magnitude bound on the cached values.
 title: 'Store the attention KV cache in FP4, learned with quantization-aware training, and keep the small local-window cache at higher precision'
+short_label: "FP4 KV cache"
 version: 1
 tags:
 - numerics-and-precision

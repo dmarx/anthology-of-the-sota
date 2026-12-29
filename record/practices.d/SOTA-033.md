@@ -2,6 +2,7 @@
 number: 33
 status: 'Active'
 title: 'continued pre-training for fine tuning'
+short_label: "Continued pretraining"
 version: 1
 tags:
 - adaptation-and-tuning

@@ -7,6 +7,7 @@ status_note: >-
   discuss it. What survives is that a modern collectives library already
   chooses by size and topology, which is not a practice a reader acts on
 title: 'Use hierarchical allreduce for tensors > 1MB'
+short_label: "Hierarchical allreduce"
 version: 1
 tags:
 - distributed-optimization

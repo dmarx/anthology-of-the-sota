@@ -21,6 +21,7 @@ consensus_note: >-
   Kimi K3 gives an intuition and no ablation. Adoption by several groups,
   with no published number (DP-005).
 title: 'Under Muon, orthogonalize the attention projections one head at a time, not as whole matrices'
+short_label: "Per-head Muon"
 version: 1
 tags:
 - training-optimization

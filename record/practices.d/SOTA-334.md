@@ -10,6 +10,7 @@ promote_when: >-
   more than one run. The source's evidence is one group's visual artifact
   plus a single-run FID that does not move.
 title: 'In a style-modulated generator, demodulate the convolution weights instead of instance-normalizing the activations'
+short_label: "Weight demodulation"
 version: 1
 tags:
 - generative-modeling

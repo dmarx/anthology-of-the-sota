@@ -6,6 +6,7 @@ status_note: >-
   The same gap as SOTA-064, restated as a width claim. The cited paper
   contains no discussion of warmup at all
 title: 'Can use shorter warmup periods for wider models'
+short_label: "Warmup vs model width"
 version: 2
 history:
 - version: 2

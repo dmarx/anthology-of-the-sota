@@ -13,6 +13,7 @@ promote_when: >-
   The theorems are not in question; whether real models satisfy their
   premises is.
 title: 'A concept''s shared word-pair direction, its linear probe and its steering vector are one object, related by an inner product under which causally separable concepts are orthogonal'
+short_label: "Probe = steering vector"
 version: 1
 tags:
 - concept-geometry

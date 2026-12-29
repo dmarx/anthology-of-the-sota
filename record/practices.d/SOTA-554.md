@@ -21,6 +21,7 @@ consensus_note: >-
   compares DPFP with random features, and the delta-rule models that
   followed dropped feature maps of this kind for L2-normalised keys.
 title: 'For exact key-value retrieval with linear attention, keep the number of stored associations below the feature dimension, and raise that dimension with a deterministic feature map rather than random features'
+short_label: "Fast-weight capacity"
 version: 1
 tags:
 - attention-techniques

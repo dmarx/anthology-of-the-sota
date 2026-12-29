@@ -17,6 +17,7 @@ consensus_note: >-
   across four optimizers. Not `converged`: still no production report in the
   record trained under it, and no run at a realistic token budget.
 title: 'Extend µP''s transfer to depth with CompleteP so one sweep serves deeper models too'
+short_label: "CompleteP depth transfer"
 version: 2
 history:
 - version: 2

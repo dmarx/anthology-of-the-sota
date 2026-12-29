@@ -14,6 +14,7 @@ consensus_note: >-
   convergence; whether each adopter chose it deliberately is another
   question, which `DP-005` says is the right one to keep separate.
 title: 'Build a zero-shot classifier from prompt templates and ensemble them in embedding space'
+short_label: "Zero-shot prompt average"
 version: 1
 tags:
 - in-context-learning

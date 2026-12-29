@@ -21,6 +21,7 @@ consensus_note: >-
   nodes are now standard on long-range graph tasks has not been assessed
   here.
 title: 'On a graph-level task that depends on interactions between distant nodes, make the last message-passing layer fully adjacent before reaching for a wider model'
+short_label: "Fully adjacent GNN layer"
 version: 1
 tags:
 - graphs-and-networks

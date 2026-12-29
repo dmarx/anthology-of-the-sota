@@ -4,6 +4,7 @@ status: 'Superseded'
 formerly:
 - SOTA-tmpu69f8
 title: 'Factorize long-sequence attention into a local window and a second head that escapes it'
+short_label: "Fixed sparse attention"
 version: 1
 superseded_by:
 - SOTA-138

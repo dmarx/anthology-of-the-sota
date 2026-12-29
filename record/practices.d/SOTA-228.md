@@ -12,6 +12,7 @@ consensus_note: >-
   serving, now standard, is R1 taken to its conclusion. Nobody has published a
   second cost model because nobody needed one.
 title: 'Pick the inference partitioning from where the bottleneck is, and expect it to move between prefill and decode'
+short_label: "Inference partitioning"
 version: 1
 tags:
 - inference-optimization

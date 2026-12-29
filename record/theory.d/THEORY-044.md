@@ -11,6 +11,7 @@ promote_when: >-
   variance early is not it; that part is already shown across five
   model/optimizer pairs.
 title: 'Dropout early in training buys a biased gradient estimate with much less directional variance, and the trade is favourable until it is not'
+short_label: "Early dropout cuts noise"
 version: 1
 tags:
 - model-stability

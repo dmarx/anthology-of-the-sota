@@ -12,6 +12,7 @@ consensus_note: >-
   marginal because the people still training dense at this scale are doing it
   for reasons other than believing it wins on compute.
 title: 'Make the feed-forward layers a sparse mixture of experts once the model is large enough to be compute-bound'
+short_label: "Sparse MoE FFN"
 version: 3
 history:
 - version: 2

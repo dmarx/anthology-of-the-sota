@@ -17,6 +17,7 @@ consensus_note: >-
   Per DP-005, the columns appearing in tables is adoption of the metric, not of
   the practice. Read as of 2026-09.
 title: "Report precision and recall beside FID whenever the generator has a fidelity-diversity knob, because FID's best value sits in the interior of that trade"
+short_label: "FID + precision-recall"
 version: 2
 history:
 - version: 2

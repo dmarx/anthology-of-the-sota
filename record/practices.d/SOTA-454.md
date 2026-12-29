@@ -19,6 +19,7 @@ consensus_note: >-
   than comparing them. How often graph-to-text pipelines use per-node
   neighbour lists has not been assessed here.
 title: 'When putting a graph into a frozen LLM prompt to ask about a node''s neighbours or degree, write each node followed by its neighbours, with integer ids, not a flat edge list or named-entity relations'
+short_label: "Adjacency-list prompts"
 version: 1
 tags:
 - graphs-and-networks

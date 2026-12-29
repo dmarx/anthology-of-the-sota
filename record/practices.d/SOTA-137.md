@@ -4,6 +4,7 @@ status: Superseded
 superseded_by: SOTA-136
 status_note: constraining the mixing to a doubly-stochastic manifold keeps the width and restores the identity mapping this gave up
 title: 'Widen the residual stream into several streams with freely learned mixing (hyper-connections)'
+short_label: "Hyper-connections"
 version: 1
 tags:
 - model-architecture

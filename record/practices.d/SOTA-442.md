@@ -28,6 +28,7 @@ consensus_note: >-
   prompt: earlier evidence for the anchor, on a diffusion sampler rather
   than a flow. Read as of 2026-10.
 title: 'To RL-tune a flow-matching generator, roll it out as a same-marginal SDE built from its own velocity, and anchor each step with the closed-form KL to the reference'
+short_label: "SDE rollouts for flow RL"
 version: 1
 tags:
 - adaptation-and-tuning

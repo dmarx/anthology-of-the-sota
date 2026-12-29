@@ -2,6 +2,7 @@
 number: 45
 status: 'Active'
 title: 'Profile data loading separate from training'
+short_label: "Profile data loading"
 version: 1
 tags:
 - data-pipeline

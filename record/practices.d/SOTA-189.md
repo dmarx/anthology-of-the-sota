@@ -5,6 +5,7 @@ formerly:
 - SOTA-tmp3q7to
 consensus: unassessed
 title: "Set the checkpoint interval from the job's measured time-to-failure, which shrinks as the job grows"
+short_label: "Failure-rate checkpoints"
 version: 1
 tags:
 - distributed-optimization

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpk02h3
 title: 'In a message-passing GNN, how much one node''s output can depend on another node''s input is bounded by the graph between them, so wider layers only rescale the bound, deeper ones trade it for vanishing gradients, and only changing the graph moves it'
+short_label: "GNN over-squashing bound"
 version: 1
 tags:
 - graphs-and-networks

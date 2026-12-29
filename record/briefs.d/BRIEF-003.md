@@ -2,6 +2,7 @@
 number: 3
 status: Active
 title: Record a reading already done
+short_label: "Record a past reading"
 slug: record-reading
 summary: >-
   filing, as a Read or Skimmed NOTE, the reading a worker did of a paper

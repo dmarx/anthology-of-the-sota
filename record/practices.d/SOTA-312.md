@@ -13,6 +13,7 @@ consensus_note: >-
   planes mostly still do not say what binning they used. What is established
   is the finding, not the practice's currency.
 title: 'State the noise or binning assumption behind any mutual information you report for a deterministic network, and show the conclusion survives changing it'
+short_label: "Mutual info assumptions"
 version: 2
 history:
 - version: 2

@@ -11,6 +11,7 @@ promote_when: >-
   per arm so that a gap of under a point can be told from noise. A trained
   arm at one in eight would settle where the floor is.
 title: 'In a learned-indexer sparse attention, run the indexer in a minority of layers and let the others reuse the nearest earlier top-k; train for it, or search for which layers keep one'
+short_label: "Cross-layer index reuse"
 version: 1
 tags:
 - attention-techniques

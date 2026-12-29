@@ -19,6 +19,7 @@ consensus_note: >-
   adopted widely; the loss term itself does not appear elsewhere in the
   record, tested or adopted.
 title: "In a small word-level language model, add a soft-target term pulling the output toward the softmax of the target word's embedding similarities"
+short_label: "Embedding soft targets"
 version: 1
 tags:
 - training-optimization

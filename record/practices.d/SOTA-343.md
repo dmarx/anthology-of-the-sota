@@ -10,6 +10,7 @@ promote_when: >-
   do, with the lenses trained to convergence. The source's own lenses are,
   by its later account, undertrained.
 title: 'Read a transformer''s intermediate-layer predictions through a tuned lens, not the raw logit lens'
+short_label: "Tuned lens"
 version: 2
 history:
 - version: 2

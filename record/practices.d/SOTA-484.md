@@ -19,6 +19,7 @@ consensus_note: >-
   problem's cost or of the fix's effect, here or elsewhere in the
   record.
 title: "When patching by next-byte entropy, reset the entropy model's context at each newline and cut on entropy jumps rather than a global threshold"
+short_label: "Entropy patching reset"
 version: 1
 tags:
 - representation-and-encoding

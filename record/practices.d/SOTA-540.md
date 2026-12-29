@@ -18,6 +18,7 @@ consensus_note: >-
   (LIT-867). No other paper in the record examines a log-ratio penalty
   under stale rollouts. Not assessed beyond that.
 title: 'In pipelined RL, keep a signed sampled log-ratio against the generator policy out of the reward, and enforce the trust region another way'
+short_label: "No sampled KL in reward"
 version: 1
 tags:
 - adaptation-and-tuning

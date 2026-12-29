@@ -2,6 +2,7 @@
 number: 92
 status: 'Active'
 title: 'smaller batch sizes are more sample efficient (i.e., better loss as a function of tokens seen) earlier in training'
+short_label: "Small batches early"
 version: 1
 tags:
 # Retagged from the report of unbound lineage. `training-optimization` names

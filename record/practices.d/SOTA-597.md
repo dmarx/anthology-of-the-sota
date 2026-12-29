@@ -22,6 +22,7 @@ consensus_note: >-
   Gemma (LIT-871) adopts it, citing Gemini (LIT-510), with no comparison. Neither controlled comparison holds the high-quality
   data's total exposure fixed against spreading it through pretraining.
 title: 'Raise the share of high-quality data in the final learning-rate decay of pretraining, rather than holding it back for fine-tuning'
+short_label: "Quality data in LR decay"
 version: 1
 tags:
 - data-pipeline

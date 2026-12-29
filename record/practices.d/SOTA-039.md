@@ -4,6 +4,7 @@ status: Superseded
 superseded_by: SOTA-140
 status_note: warmup-stable-decay matches it and leaves the token budget open; every report since 2024 in the record uses a stable-then-decay schedule
 title: 'single cycle of cosine decay is sufficient lr schedule'
+short_label: "Single cosine decay"
 version: 1
 tags:
 - model-architecture

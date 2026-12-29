@@ -11,6 +11,7 @@ promote_when: >-
   unmasked arm does not settle it, and neither does a same-epoch comparison —
   at equal epochs this paper's own ViT-B/16 result is a loss.
 title: 'Drop half the image patches when training a CLIP-style model, spend the saving on more pairs and a larger batch, and unmask only for a short final tune'
+short_label: "Mask patches for CLIP"
 version: 1
 tags:
 - multimodal-learning

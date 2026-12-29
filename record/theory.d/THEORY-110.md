@@ -13,6 +13,7 @@ promote_when: >-
   model. A negative result would be as useful: a family where FID's best
   configuration is the high-precision one.
 title: 'FID is not neutral between fidelity and coverage: it weights coverage more, so optimizing it walks toward variety at the cost of per-sample quality'
+short_label: "FID favors coverage"
 version: 1
 tags:
 - analysis-and-evaluation

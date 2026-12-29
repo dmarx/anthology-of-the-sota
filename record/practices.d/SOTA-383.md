@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpfcgzq
 title: 'Fix the sample count before comparing FID values, and settle a close comparison with an unbiased estimator rather than a tighter error bar'
+short_label: "Fix FID sample count"
 version: 1
 tags:
 - analysis-and-evaluation

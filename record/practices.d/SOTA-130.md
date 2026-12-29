@@ -12,6 +12,7 @@ consensus_note: >-
   attributes to RLVR, and the source itself ships the SFT path for the
   models it releases.
 title: 'Skip the reasoning SFT stage and run RL with verifiable rewards directly on the base model'
+short_label: "RL on base LM, skip SFT"
 version: 4
 history:
 - version: 2

@@ -2,6 +2,7 @@
 number: 109
 status: 'Active'
 title: 'Prefer GQA to MQA or MHA'
+short_label: "GQA over MQA or MHA"
 version: 3
 history:
 - version: 2

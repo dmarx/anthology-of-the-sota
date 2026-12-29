@@ -11,6 +11,7 @@ promote_when: >-
   true measure is known. A further demonstration on an adversarially induced
   pair is not it.
 title: 'How much of parameter space behaves like your trained network is a description length, and the better-generalizing network occupies more of it'
+short_label: "Bigger basin generalizes"
 version: 1
 tags:
 - analysis-and-evaluation

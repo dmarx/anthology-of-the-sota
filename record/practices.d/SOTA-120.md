@@ -7,6 +7,7 @@ consensus_note: >-
   runs — deliberately or not. The gap between that and this practice's
   `Deferred` status is the point of having two axes.
 title: 'Prefer AdamW''s decoupled weight decay to L2 regularization added to the loss'
+short_label: "Decoupled weight decay"
 version: 2
 history:
 - version: 2

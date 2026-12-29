@@ -15,6 +15,7 @@ consensus_note: >-
   population knob follows from it directly. The anchor penalty has one group
   and one paper, from the lab whose method the criticism was aimed at.
 title: 'Control evolution-strategies drift with a larger population or an anchor penalty, not by stopping training early'
+short_label: "Curb ES weight drift"
 version: 1
 tags:
 - adaptation-and-tuning

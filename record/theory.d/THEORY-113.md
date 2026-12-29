@@ -15,6 +15,7 @@ promote_when: >-
   rather than a test of it; or a paper adopting the local variant because it
   passes, which is adoption (DP-005).
 title: 'A gradient attribution survives weight randomization because of its input multiplier, not because the attribution is insensitive to the weights'
+short_label: "Attribution echoes input"
 version: 4
 history:
 - version: 2

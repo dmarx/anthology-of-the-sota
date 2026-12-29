@@ -12,6 +12,7 @@ consensus_note: Assembled from three papers that each support one part; no sourc
 title: To steer generation with a learned critic, rerank several candidate outputs and veto
   on outcome signals the critic was not trained on, rather than optimizing the generator against
   the critic
+short_label: "Critic rerank and veto"
 version: 1
 tags:
 - analysis-and-evaluation

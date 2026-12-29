@@ -20,6 +20,7 @@ consensus_note: >-
   (LIT-137) keeps L2-normalised keys and queries, but that is adoption, not
   evidence (DP-005).
 title: "Normalise a delta-rule layer's keys and queries to unit L2 norm, and do not divide its output by a running denominator"
+short_label: "L2-norm delta-rule keys"
 version: 1
 tags:
 - attention-techniques

@@ -10,6 +10,7 @@ consensus_note: >-
   the record for graph networks from other groups (SOTA-349, SOTA-350). This
   field-specific version has one source.
 title: 'Before crediting a word-embedding method over count-based ones, give the baselines the same design choices and tune every method alike'
+short_label: "Word embedding baselines"
 version: 2
 history:
 - version: 2

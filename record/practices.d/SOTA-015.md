@@ -2,6 +2,7 @@
 number: 15
 status: 'Active'
 title: 'Store optimizer states in FP32'
+short_label: "FP32 optimizer states"
 version: 2
 history:
 - version: 2

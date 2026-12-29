@@ -23,6 +23,7 @@ consensus_note: >-
   continuous metric is established practice (SOTA-200); across tokenizers
   nobody else has compared proxies.
 title: 'To track multiple-choice accuracy smoothly across tokenizers, score the log loss renormalized over the options, not the code length of the correct answer'
+short_label: "Multiple-choice log loss"
 version: 1
 tags:
 - analysis-and-evaluation

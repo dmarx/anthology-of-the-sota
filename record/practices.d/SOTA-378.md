@@ -20,6 +20,7 @@ promote_when: >-
   cosine does, on more than one model family and at the layers where probes
   and steering vectors are actually taken.
 title: 'Compare, project and orthogonalize a language model''s concept directions after whitening by the unembedding covariance, not by raw cosine'
+short_label: "Causal inner product"
 version: 1
 tags:
 - concept-geometry

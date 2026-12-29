@@ -23,6 +23,7 @@ consensus_note: >-
   belief this practice contradicts, that saved time returns to the work that
   saved it, is widely held and equally unmeasured.
 title: 'Name the phase a time-saving tool accelerates before predicting what it will do to the quality of what people produce with it'
+short_label: "Which phase AI speeds up"
 version: 1
 tags:
 - deployment-and-society

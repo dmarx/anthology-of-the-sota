@@ -19,6 +19,7 @@ consensus_note: >-
   to agree or disagree with. The underlying infomax idea is old; its use as
   an interface score is this.
 title: "Score a control interface by the mutual information between the operator's command and the state change it induces, and choose the horizon of that state change deliberately"
+short_label: "Score interfaces by MI"
 version: 1
 tags:
 - human-ai-interaction

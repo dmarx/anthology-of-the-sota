@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpa7058
 title: 'When a model''s latent space is meant to be read by people, measure its interpretability with a human task such as word or topic intrusion, not by held-out likelihood'
+short_label: "Topic intrusion tests"
 version: 1
 tags:
 - analysis-and-evaluation

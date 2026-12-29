@@ -15,6 +15,7 @@ consensus_note: >-
   because it is a failure the authors had to explain rather than a result they
   set out to get.
 title: "Freeze Adam's variance term after a warmup before compressing its update, and never compress the update directly"
+short_label: "Freeze Adam's variance"
 version: 1
 tags:
 - distributed-optimization

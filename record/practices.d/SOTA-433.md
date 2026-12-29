@@ -29,6 +29,7 @@ consensus_note: >-
   with a coverage metric. Per DP-005, no adoption is claimed either way; the
   record has not assessed whether serving stacks ship it. Read as of 2026-09.
 title: 'Guide a diffusion model with a smaller, less-trained copy of itself rather than an unconditional model, and make sure the two models are degraded in the same way'
+short_label: "Autoguidance"
 version: 1
 tags:
 - generative-modeling

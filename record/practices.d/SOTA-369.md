@@ -14,6 +14,7 @@ consensus_note: >-
   than architecture results. `emerging` because the direction is clear and
   the method is not standardised. Read as of 2026-09.
 title: 'Curate a pretraining set by retrieving neighbours of curated seeds, rather than scaling the uncurated pool'
+short_label: "Retrieval-curated data"
 version: 1
 tags:
 - data-pipeline

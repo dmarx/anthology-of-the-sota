@@ -19,6 +19,7 @@ consensus_note: >-
   record. Povey et al. (2015), also not in the record, built a concurrent
   Kronecker method on the empirical Fisher. Not assessed.
 title: "Build a Kronecker-factored Fisher's output-gradient factor from targets sampled from the model, not from the training labels"
+short_label: "True Fisher for K-FAC"
 version: 1
 tags:
 - training-optimization

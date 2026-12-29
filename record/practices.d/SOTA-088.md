@@ -2,6 +2,7 @@
 number: 88
 status: 'Active'
 title: 'Fuse small operations into larger kernels'
+short_label: "Kernel fusion"
 version: 1
 tags:
 - systems-optimization

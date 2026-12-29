@@ -10,6 +10,7 @@ consensus_note: >-
   absorb the doubled on-chip footprint, citing this. Nobody has disputed it
   and nobody has independently reproduced the analysis.
 title: "Keep the attention output in FP32 during training, because flash attention's rounding bias compounds instead of cancelling"
+short_label: "FP32 attention output"
 version: 4
 history:
 - version: 2

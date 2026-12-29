@@ -20,6 +20,7 @@ consensus_note: >-
   aggregation and DAPO dynamic sampling, plus a binary total-variation
   trust region and MaxRL normalization. It compares none of them.
 title: 'Correct the GRPO objective before running it — the published form has three independently identified defects'
+short_label: "Fix the GRPO objective"
 version: 1
 tags:
 - adaptation-and-tuning

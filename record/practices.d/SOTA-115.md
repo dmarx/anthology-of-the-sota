@@ -2,6 +2,7 @@
 number: 115
 status: 'Active'
 title: 'Overlap prefill and decode compute'
+short_label: "Overlap prefill, decode"
 version: 1
 tags:
 - inference-optimization

@@ -6,6 +6,7 @@ status_note: >-
   domains — and filtering has the opposite failure mode to what it
   recommends. The string "filter" does not appear in it
 title: 'Use perplexity-based filtering for quality assessment'
+short_label: "Perplexity data filter"
 version: 2
 history:
 - version: 2

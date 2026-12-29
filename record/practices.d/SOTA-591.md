@@ -18,6 +18,7 @@ consensus_note: >-
   the paper that argues it (LIT-869, §5). No second group in the record
   compares long-context extensions at matched pre-training loss.
 title: 'When comparing architectures after a long-context extension, also start them from checkpoints matched on pre-training loss, not only on steps'
+short_label: "Long context, equal loss"
 version: 1
 tags:
 - analysis-and-evaluation

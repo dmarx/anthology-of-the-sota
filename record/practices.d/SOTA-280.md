@@ -10,6 +10,7 @@ consensus_note: >-
   no production report in the record trains or serves under it, and the
   compute cost means plenty of deployments reasonably decline it.
 title: 'Sample several reasoning paths and take the majority answer rather than decoding one greedily'
+short_label: "Self-consistency voting"
 version: 1
 tags:
 - in-context-learning

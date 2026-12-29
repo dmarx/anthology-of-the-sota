@@ -2,6 +2,7 @@
 number: 18
 status: 'Active'
 title: 'Balance pipeline stages to minimize bubble overhead'
+short_label: "Balance pipeline stages"
 version: 2
 history:
 - version: 2

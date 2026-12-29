@@ -19,6 +19,7 @@ consensus_note: >-
   established for an unreplicated result — the plateau's identity is shown
   by intervention, not inferred.
 title: 'Warm up on a subset of the entities before training on all of them, rather than holding one distribution fixed throughout'
+short_label: "Entity-subset warm-up"
 version: 3
 history:
 - version: 2

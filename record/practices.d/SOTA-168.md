@@ -15,6 +15,7 @@ consensus_note: >-
   placing it in the fastest group. Nobody disputes it and nobody ships it —
   the frontier labs in this record that left AdamW went to Muon.
 title: "Run Adam in Shampoo's eigenbasis (SOAP) instead of Shampoo itself"
+short_label: "SOAP over Shampoo"
 version: 1
 tags:
 - training-optimization

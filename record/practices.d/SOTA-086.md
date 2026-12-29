@@ -2,6 +2,7 @@
 number: 86
 status: 'Active'
 title: 'Tiling size should match hardware SRAM size'
+short_label: "SRAM attention tiling"
 version: 4
 history:
 - version: 2

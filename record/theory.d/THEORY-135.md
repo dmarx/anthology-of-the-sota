@@ -13,6 +13,7 @@ promote_when: >-
   are concentrated only because tokens are. More path-frequency histograms
   on the data the profile was built from do not count.
 title: "Expert routing can be predicted a layer ahead because the paths tokens take through an MoE are concentrated, even when every expert's load is balanced"
+short_label: "MoE paths concentrate"
 version: 1
 tags:
 - model-architecture

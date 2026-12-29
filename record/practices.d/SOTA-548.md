@@ -28,6 +28,7 @@ consensus_note: >-
   vocabulary, not a replication of the finding (DP-005). Nobody has
   disputed the criteria in what the record holds. Read as of 2026-12.
 title: 'Validate a circuit by faithfulness, by completeness searched adversarially over knockouts, and by minimality — not by showing that ablating it hurts'
+short_label: "Circuit validation tests"
 version: 1
 tags:
 - analysis-and-evaluation

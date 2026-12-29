@@ -22,6 +22,7 @@ consensus_note: >-
   that beats rCM in a human study, but it does not test the combination.
   Read as of 2026-10.
 title: 'When distilling a large image or video model by continuous-time consistency, add a small DMD distribution-matching term'
+short_label: "Add DMD to consistency"
 version: 1
 tags:
 - generative-modeling

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3pg79
 title: 'Dropout regularizes by imposing a data-dependent penalty, not an isotropic one'
+short_label: "Dropout is adaptive L2"
 version: 1
 tags:
 - model-stability

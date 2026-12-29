@@ -10,6 +10,7 @@ promote_when: >-
   here: it is what later work had to fall back on, and the fallback is the
   evidence against.
 title: 'A dense network contains a sparse subnetwork that matches its accuracy when trained from the same initialization'
+short_label: "Lottery tickets exist"
 version: 1
 tags:
 - analysis-and-evaluation

@@ -15,6 +15,7 @@ consensus_note: >-
   gated-delta line the record recommends. Nothing disputes it; nothing at
   frontier scale runs it either, and the largest released model is 2.9B.
 title: 'Give the recurrence vector-valued gating and in-context learning rates so it can track state a softmax layer provably cannot'
+short_label: "Vector-gated recurrence"
 version: 1
 tags:
 - model-architecture

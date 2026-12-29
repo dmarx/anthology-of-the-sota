@@ -20,6 +20,7 @@ consensus_note: >-
   schedule, equal FID, faster in about half the runs). That is not the
   second group the promote_when asks for.
 title: 'Fix the noise schedule''s endpoints against the bound and choose its shape to minimise the loss estimator''s variance'
+short_label: "Learned noise schedule"
 version: 2
 history:
 - version: 2

@@ -20,6 +20,7 @@ consensus_note: >-
   taken as exactly linear. Whether later offloading engines partition this
   way has not been assessed.
 title: 'To scale offloaded batch generation across machines, split the layers across them by pipeline parallelism, when the outputs are long enough for decoding to dominate'
+short_label: "Pipeline offloaded LLMs"
 version: 1
 tags:
 - inference-optimization

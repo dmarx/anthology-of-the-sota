@@ -2,6 +2,7 @@
 number: 59
 status: 'Active'
 title: 'Overlap communication with computation when possible'
+short_label: "Overlap communication"
 version: 1
 tags:
 - distributed-optimization

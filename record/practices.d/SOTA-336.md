@@ -10,6 +10,7 @@ promote_when: >-
   source is one group's single runs on two datasets, with an architecture
   the same paper introduced.
 title: 'Train high-resolution GANs at a fixed topology with output skips in the generator and a residual discriminator, not by progressive growing'
+short_label: "No progressive growing"
 version: 1
 tags:
 - generative-modeling

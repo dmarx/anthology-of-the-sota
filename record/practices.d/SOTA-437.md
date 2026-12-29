@@ -20,6 +20,7 @@ consensus_note: >-
   the record holds no measurement of it on model files from anyone else, and
   the delta and gradient results rest on single runs. Read as of 2026-10.
 title: 'Store and move model checkpoints losslessly compressed: code the float exponent as its own stream with an entropy coder alone, and store successive checkpoints as deltas against a periodic full base'
+short_label: "Lossless checkpoints"
 version: 1
 tags:
 - distributed-optimization

@@ -20,6 +20,7 @@ consensus_note: >-
   4B comparison. Per DP-005, that is adoption. The field agrees and has
   measured it once. Read as of 2026-09.
 title: 'In a video diffusion transformer, attend over space and time jointly rather than factorizing, and budget for the cost'
+short_label: "Full 3D video attention"
 version: 3
 history:
 - version: 2

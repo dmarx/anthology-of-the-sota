@@ -2,6 +2,7 @@
 number: 17
 status: 'Active'
 title: 'Use micro-batch splitting for pipeline parallelism'
+short_label: "Micro-batch pipelining"
 version: 2
 history:
 - version: 2

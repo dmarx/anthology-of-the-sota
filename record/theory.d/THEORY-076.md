@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9m644
 title: 'Under the standard parametrization a learning rate that stays stable as width grows leaves the network training as a kernel, and µP is the parametrization that escapes this by updating every layer maximally'
+short_label: "muP avoids kernel regime"
 version: 1
 tags:
 - training-optimization

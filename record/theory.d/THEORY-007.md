@@ -11,6 +11,7 @@ promote_when: >-
   LIT-211. What would not satisfy this: another demonstration that small
   populations work, which is the fact this account exists to explain.
 title: 'Fine-tuning landscapes are low-dimensional in curvature, and improving directions are degenerate rather than unique'
+short_label: "Stiff fine-tuning modes"
 version: 1
 tags:
 - analysis-and-evaluation

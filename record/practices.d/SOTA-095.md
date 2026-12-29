@@ -2,6 +2,7 @@
 number: 95
 status: 'Active'
 title: 'consider rewinding to earlier checkpoint and skipping a few batches to mitigate unusual loss spikes'
+short_label: "Rewind past loss spikes"
 version: 1
 tags:
 - model-architecture

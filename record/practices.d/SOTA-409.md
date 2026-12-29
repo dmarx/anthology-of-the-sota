@@ -13,6 +13,7 @@ consensus_note: >-
   are one line of work and `DP-005` says to count them as one. Read as of
   2026-09.
 title: 'Average the fine-tuned models from your hyperparameter sweep instead of keeping only the best, adding each one in validation order and only if it helps'
+short_label: "Greedy model soup"
 version: 1
 tags:
 - training-optimization

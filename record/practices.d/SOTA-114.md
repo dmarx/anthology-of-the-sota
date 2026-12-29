@@ -2,6 +2,7 @@
 number: 114
 status: 'Active'
 title: 'Fuse attention operations where possible'
+short_label: "Attention kernel fusion"
 version: 1
 tags:
 - systems-optimization

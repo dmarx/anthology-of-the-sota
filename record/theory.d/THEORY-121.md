@@ -16,6 +16,7 @@ promote_when: >-
   distribution-matching run restricted to high noise levels. Neither an FID
   table nor samples would settle it.
 title: "Distribution-matching distillation loses coverage because it descends a reverse divergence on the student's own samples, and a consistency term on teacher trajectories restores it"
+short_label: "DMD loses coverage"
 version: 1
 tags:
 - generative-modeling

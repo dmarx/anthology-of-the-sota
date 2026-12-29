@@ -12,6 +12,7 @@ promote_when: >-
   classification-scale result, or a score that needs a fully trained model,
   which is the cost this is trying not to pay.
 title: 'Score example importance a few epochs into training, averaged over several initializations'
+short_label: "Early EL2N data scores"
 version: 1
 consensus: unassessed
 consensus_note: >-

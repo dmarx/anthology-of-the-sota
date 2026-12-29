@@ -2,6 +2,7 @@
 number: 72
 status: 'Active'
 title: 'Implement early warning system for NaNs'
+short_label: "NaN early warning"
 version: 1
 tags:
 - model-stability

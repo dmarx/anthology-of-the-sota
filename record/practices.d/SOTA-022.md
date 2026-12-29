@@ -8,6 +8,7 @@ status_note: >-
   different notes and have coexisted since; SOTA-004 is the one with the
   originating source
 title: 'Place BN after linear/conv layers but before activation functions'
+short_label: "BatchNorm order (dup)"
 version: 1
 tags:
 - model-stability
@@ -17,14 +18,14 @@ source:
 introduced_by:
 - LIT-015
 summary: >-
-  Santurkar et al. (2018), [LIT-015](../literature.d/LIT-015.md) — [ARXIV-1806.02375](https://arxiv.org/abs/1806.02375).
+  Bjorck et al. (2018), [LIT-015](../literature.d/LIT-015.md) — [ARXIV-1806.02375](https://arxiv.org/abs/1806.02375).
 ---
 
 # SOTA-022: Place BN after linear/conv layers but before activation functions
 
 ## Source
 
-Santurkar et al. (2018), [LIT-015](../literature.d/LIT-015.md) — [ARXIV-1806.02375](https://arxiv.org/abs/1806.02375).
+Bjorck et al. (2018), [LIT-015](../literature.d/LIT-015.md) — [ARXIV-1806.02375](https://arxiv.org/abs/1806.02375).
 
 ## The same practice as [SOTA-004](SOTA-004.md)
 

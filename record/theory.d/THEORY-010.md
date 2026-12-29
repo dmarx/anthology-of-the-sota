@@ -13,6 +13,7 @@ promote_when: >-
   repeats the wide-network result would not satisfy this — the claim that is
   provisional is "most", not that alignment helps.
 title: 'Most of the loss barrier between two independently trained networks is permutation, not disagreement'
+short_label: "Barrier is permutation"
 version: 2
 history:
 - version: 2

@@ -21,6 +21,7 @@ consensus_note: >-
   literature on abstention and hallucination in post-training is not in the
   record, so where the field stands has not been assessed.
 title: 'Include examples of in-context attribution, hedging and refusal in post-training data to reduce hallucination'
+short_label: "Hedging and refusal data"
 version: 2
 history:
 - version: 2

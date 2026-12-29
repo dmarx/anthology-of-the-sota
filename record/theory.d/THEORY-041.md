@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp99061
 title: 'Left unconstrained, a transformer''s matrices drift into a badly conditioned, rank-deficient shape, and the norms are the part nothing was managing'
+short_label: "Matrices drift low-rank"
 version: 1
 promote_when: >-
   An intervention that separates conditioning from norm constraint — a model

@@ -12,6 +12,7 @@ promote_when: >-
   outer optimizer already in place does not settle it, because the two are
   confounded there exactly as they are in LIT-212.
 title: 'The outer optimizer is what buys the inner step count'
+short_label: "Outer momentum cuts sync"
 version: 1
 tags:
 - distributed-optimization

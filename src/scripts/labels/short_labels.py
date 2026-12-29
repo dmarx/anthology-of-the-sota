@@ -127,10 +127,14 @@ def worksheet(codes: list[str], docs: dict[str, Doc]) -> str:
             about.append("keywords: " + ", ".join(map(str, words)))
         out += [f"## {doc.shown}", str(doc.meta.get("title", "")), "; ".join(about),
                 "", str(doc.meta.get("summary") or "").strip()]
+        # One line per linked document: most are linked from both ends.
+        linked: dict[str, list[str]] = {}
         for relation, target in _links(doc):
-            if other := docs.get(target):
-                out.append(f"- {relation} {other.shown}: {other.meta.get('title')}")
-        out += [f"- {other.shown} {relation}: {other.meta.get('title')}" for relation, other in into.get(code, [])]
+            if target in docs:
+                linked.setdefault(target, []).append(relation)
+        for relation, other in into.get(code, []):
+            linked.setdefault(other.code, []).append(f"its {relation}")
+        out += [f"- {docs[c].shown}: {docs[c].meta.get('title')} ({', '.join(how)})" for c, how in linked.items()]
         out.append("")
     return "\n".join(out)
 

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpb0yyu
 title: 'No unbiased estimator of FID exists, so its plug-in bias can reverse a comparison while the sample variance stays small'
+short_label: "FID can't be unbiased"
 version: 1
 tags:
 - analysis-and-evaluation

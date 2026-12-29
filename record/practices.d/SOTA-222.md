@@ -15,6 +15,7 @@ consensus_note: >-
   next step's compute — is old and widely implemented; what is this paper's is
   the anchor construction that makes one step of slack enough.
 title: 'Overlap the synchronisation with one or two local steps instead of communicating every step'
+short_label: "Overlapped local SGD"
 version: 2
 history:
 - version: 2

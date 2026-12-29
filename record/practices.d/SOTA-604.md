@@ -20,6 +20,7 @@ consensus_note: >-
   neither paper is in the record, and use is not a reading of the field's
   judgement (DP-005). Not assessed rather than guessed.
 title: 'For a high-dimensional sparse linear model trained online, give each coordinate its own step size from its accumulated squared gradients'
+short_label: "Online sparse AdaGrad"
 version: 1
 tags:
 - training-optimization

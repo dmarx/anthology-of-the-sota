@@ -12,6 +12,7 @@ promote_when: >-
   failure is already documented and this account's content is the mechanism,
   not the fact.
 title: 'Cross-entropy pays an unbounded price for mass a learner never had, and that price grows with sequence length — which is why it drifts from what post-training needs'
+short_label: "Cross-entropy ≠ coverage"
 version: 1
 tags:
 - analysis-and-evaluation

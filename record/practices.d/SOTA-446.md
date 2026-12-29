@@ -23,6 +23,7 @@ consensus_note: >-
   weights, also without a table. Unreplicated rather than emerging because
   the adopters ran no comparison. Read as of 2026-10.
 title: 'In consistency training, take the target from the current weights under stop-gradient, not from an EMA teacher'
+short_label: "Consistency without EMA"
 version: 1
 tags:
 - generative-modeling

@@ -13,6 +13,7 @@ promote_when: >-
   it. What would NOT meet it: the anti-concentration measurement repeated on
   more models, which is the part already robust.
 title: 'Contextual concept directions sit in the low-variance tail of the unembedding spectrum while vocabulary contrasts sit at the top'
+short_label: "Low-variance concepts"
 version: 1
 tags:
 - concept-geometry

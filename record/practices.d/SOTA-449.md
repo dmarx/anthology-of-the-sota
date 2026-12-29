@@ -24,6 +24,7 @@ consensus_note: >-
   (LIT-774) is offline and does not face the question. Read as of
   2026-10.
 title: 'When reward-tuning a classifier-free-guided diffusion model over several rounds of sampling, train the guided prediction at the fixed sampling guidance weight, not the conditional prediction alone'
+short_label: "Reward-tune through CFG"
 version: 1
 tags:
 - adaptation-and-tuning

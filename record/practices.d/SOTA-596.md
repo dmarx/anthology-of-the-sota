@@ -21,6 +21,7 @@ consensus_note: >-
   et al. 2020) proposed extension for mBERT; none of those is in the record,
   so the agreement is reported, not read.
 title: 'To specialize a multilingual encoder to one medium- or low-resource language, do not extend its vocabulary; replace it with a language-specific one or keep it'
+short_label: "No added-language tokens"
 version: 1
 tags:
 - representation-and-encoding

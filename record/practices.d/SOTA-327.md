@@ -11,6 +11,7 @@ promote_when: >-
   A vendor exposing a `dimensions` parameter does not count, and neither does
   a comparison only against truncating an embedding trained without MRL.
 title: 'Train retrieval embeddings with nested losses, so a prefix of the vector can shortlist and the full vector re-rank'
+short_label: "Matryoshka embeddings"
 version: 1
 tags:
 - representation-learning

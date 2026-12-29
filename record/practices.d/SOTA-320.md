@@ -19,6 +19,7 @@ consensus_note: >-
   dropped outright rather than shortened or reshaped. That disagreement is
   real and unadjudicated, and the scales do not overlap.
 title: 'Bound the learning rate by the ratio of the update''s spectral norm to the weight''s, and drop warmup'
+short_label: "Spectral-norm LR cap"
 version: 1
 tags:
 - training-optimization

@@ -15,6 +15,7 @@ consensus_note: >-
   ordering against Mistral 7B reverses on three of the five benchmarks
   both tables share. The harness differences are not stated.
 title: 'Treat the inference-time decision procedure as part of what you are comparing, and report the ordering under each one'
+short_label: "Rank under each decoding"
 version: 1
 tags:
 - analysis-and-evaluation

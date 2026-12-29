@@ -13,6 +13,7 @@ promote_when: >-
   threshold in this same setting, which establishes the phenomenon again and
   not the explanation.
 title: 'A model of bounded capacity allocates it across datasets like a knapsack, so the optimum jumps rather than sliding'
+short_label: "Capacity as a knapsack"
 version: 1
 tags:
 - training-optimization

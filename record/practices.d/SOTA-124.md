@@ -17,6 +17,7 @@ contested_by:
 - LIT-166
 - LIT-175
 title: 'Repeat high-quality data freely when its epoch size exceeds the model''s memorization window'
+short_label: "Repeat high-quality data"
 version: 5
 history:
 - version: 2

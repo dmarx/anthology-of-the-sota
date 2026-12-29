@@ -12,6 +12,7 @@ promote_when: >-
   reports a good number is not it; that is adoption of the U-Net, not a test
   of the principle on anything else.
 title: 'Make every layer of a diffusion denoiser preserve activation magnitude, and force each weight vector back to fixed norm after every step'
+short_label: "Magnitude preservation"
 version: 1
 tags:
 - model-architecture

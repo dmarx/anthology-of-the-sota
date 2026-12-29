@@ -10,6 +10,7 @@ promote_when: >-
   one six-week window. A further measurement of Twitter/X, or a repeat of the
   same arms on the same platform, is not it.
 title: 'Personalizing a feed concentrates what it shows rather than broadening it, and a handful of moderate signals is enough to start'
+short_label: "Feeds narrow exposure"
 version: 1
 tags:
 - deployment-and-society

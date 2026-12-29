@@ -19,6 +19,7 @@ consensus_note: >-
   it, and no model in the record uses an even nonlinearity in its residual
   blocks.
 title: 'In a residual network with one layer per block, use an even nonlinearity such as the absolute value rather than ReLU'
+short_label: "Even resnet nonlinearity"
 version: 1
 tags:
 - model-architecture

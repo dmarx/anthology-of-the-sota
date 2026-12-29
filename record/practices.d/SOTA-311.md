@@ -12,6 +12,7 @@ consensus_note: >-
   standard was worth. That is an instance, not an assessment, and the value
   says so.
 title: 'Evaluate a search on tasks held out of its own fitness function, and report the gap against the tasks it selected on'
+short_label: "Held-out eval for search"
 version: 1
 tags:
 - analysis-and-evaluation

@@ -12,6 +12,7 @@ consensus_note: >-
   bandwidth-bound premise the design rests on is a claim about serving
   regimes that other labs may not share.
 title: "Keep the routed experts' weights in a down-projected latent space and spend the saved bandwidth on more of them"
+short_label: "Latent-space MoE experts"
 version: 1
 tags:
 - model-architecture

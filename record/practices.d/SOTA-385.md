@@ -11,6 +11,7 @@ promote_when: >-
   NOT meet it: another large model report stating its own clip value, which
   is adoption of a number rather than evidence about the relationship.
 title: 'Tighten the gradient-norm clip as the model grows rather than carrying one value across scales'
+short_label: "Clip big models tighter"
 version: 1
 tags:
 - model-stability

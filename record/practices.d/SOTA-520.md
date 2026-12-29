@@ -19,6 +19,7 @@ consensus_note: >-
   that holds the batch policy fixed is one problem; the momentum forms
   differ between the two. Nobody in the record disputes it.
 title: 'Give a Kronecker-factored preconditioner momentum'
+short_label: "K-FAC/Shampoo momentum"
 version: 1
 tags:
 - training-optimization

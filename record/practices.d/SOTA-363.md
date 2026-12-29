@@ -14,6 +14,7 @@ consensus_note: >-
   a converged half and a contested half, filed as `emerging` rather than
   averaging two different readings into one. Read as of 2026-09.
 title: 'Decouple the negative set from the batch with a queue, and keep the encoder that fills it slow'
+short_label: "Momentum contrast queue"
 version: 1
 tags:
 - representation-learning

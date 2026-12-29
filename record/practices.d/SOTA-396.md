@@ -19,6 +19,7 @@ consensus_note: >-
   practice matters when reusing an image model's components. Read as of
   2026-09.
 title: 'When a latent video model reuses an image autoencoder or upsampler, fine-tune them on video so they see time'
+short_label: "Fine-tune VAE on video"
 version: 1
 tags:
 - representation-and-encoding

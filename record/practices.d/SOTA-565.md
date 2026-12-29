@@ -21,6 +21,7 @@ consensus_note: >-
   is a consistency across different data, not a second ablation. H-Net
   (LIT-679) reaches a similar place with a different recipe.
 title: 'In a patch-based byte model, feed hashed byte n-gram embeddings to a one-layer local encoder, give the local decoder the depth, and connect both to the patches by cross-attention'
+short_label: "Byte n-gram embeddings"
 version: 1
 tags:
 - representation-and-encoding

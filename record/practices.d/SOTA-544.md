@@ -20,6 +20,7 @@ consensus_note: >-
   TensorRT-LLM and Hugging Face TGI is adoption of the heads, not of this
   training recipe, and not a measurement (DP-005).
 title: 'When you may change the served model, train the draft heads jointly with the backbone: heads first, a lower learning rate for the backbone, its own loss kept, and on self-generated data a KL to the original model'
+short_label: "Joint draft-head tuning"
 version: 1
 tags:
 - inference-optimization

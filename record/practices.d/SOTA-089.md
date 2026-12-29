@@ -2,6 +2,7 @@
 number: 89
 status: 'Active'
 title: 'Align tensor dimensions to hardware boundaries'
+short_label: "Hardware-aligned tensors"
 version: 1
 tags:
 - systems-optimization

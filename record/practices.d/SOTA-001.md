@@ -6,6 +6,7 @@ consensus_note: >-
   Adam as the default optimizer is what a paper departs from rather than
   argues for.
 title: 'Use Adam as the default optimizer absent a reason to choose otherwise'
+short_label: "Adam by default"
 version: 2
 history:
 - version: 1

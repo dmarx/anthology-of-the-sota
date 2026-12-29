@@ -2,6 +2,7 @@
 number: 1
 status: Active
 title: File one paper into the anthology
+short_label: "File one paper"
 slug: file-paper
 summary: >-
   filing one paper as a LIT note and a Read NOTE, with the corrections it

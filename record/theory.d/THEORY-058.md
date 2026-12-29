@@ -14,6 +14,7 @@ promote_when: >-
   binning scheme. That is the observation this is an account of, and the
   record already holds it.
 title: 'Apparent compression in the information plane is saturating activations collapsing into extreme bins, not information being discarded'
+short_label: "Tanh fakes compression"
 version: 1
 tags:
 - analysis-and-evaluation

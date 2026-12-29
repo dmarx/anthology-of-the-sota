@@ -17,6 +17,7 @@ consensus_note: >-
   record holds no other document on model provenance. The subject is new
   here, not contested.
 title: 'Verify a model''s lineage from the singular spectra of its attention products, which survive permutation and rescaling'
+short_label: "Spectral model lineage"
 version: 1
 tags:
 - deployment-and-society

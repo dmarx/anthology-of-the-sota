@@ -10,6 +10,7 @@ promote_when: >-
   holds with dead-latent mitigation applied to every arm. The source's
   comparisons are one lab's, and later architectures have moved on.
 title: 'Train sparse autoencoders with a TopK activation instead of an L1 penalty, and prevent dead latents with transposed-decoder initialization and an auxiliary loss'
+short_label: "TopK SAEs"
 version: 1
 tags:
 - analysis-and-evaluation

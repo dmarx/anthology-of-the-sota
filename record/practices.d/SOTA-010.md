@@ -14,6 +14,7 @@ status_note: >-
 superseded_by:
 - THEORY-011
 title: 'skip connections promote training stability by smoothing out the loss landscape'
+short_label: "Skips and loss landscape"
 version: 2
 history:
 - version: 1

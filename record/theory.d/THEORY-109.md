@@ -14,6 +14,7 @@ promote_when: >-
   guidance on FID and IS is not it: both are Inception-based, so a win there is
   consistent with both readings and is what this record already holds.
 title: 'Classifier guidance may flatter classifier-based metrics because it steps along a classifier gradient, and guidance without a classifier is the control'
+short_label: "Guidance may game FID"
 version: 3
 history:
 - version: 2

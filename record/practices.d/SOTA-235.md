@@ -4,6 +4,7 @@ status: 'Active'
 formerly:
 - SOTA-tmpv9jzu
 title: 'Update the weights at inference on the test instance when the task is structurally novel'
+short_label: "Test-time training"
 version: 3
 history:
 - version: 2

@@ -9,6 +9,7 @@ consensus_note: >-
   that followed. The record had the derived form of the principle (SOTA-188)
   and not the parameterization everyone actually types.
 title: 'Predict v rather than the noise when the model will be evaluated at low signal-to-noise'
+short_label: "v-prediction"
 version: 2
 history:
 - version: 2

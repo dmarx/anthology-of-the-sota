@@ -9,6 +9,7 @@ consensus_note: >-
   by implementation rather than by publication — every DGC implementation
   carries it, nobody has published a second measurement of it.
 title: 'Ramp the sparsity ratio up over the first few epochs rather than starting at the target'
+short_label: "Ramp gradient sparsity"
 version: 1
 tags:
 - distributed-optimization

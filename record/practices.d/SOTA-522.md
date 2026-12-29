@@ -17,6 +17,7 @@ consensus_note: >-
   "unlike previous approaches that utilize pre-tokenized data"; how far the
   field streams raw text against pre-tokenizing has not been looked at here.
 title: 'Filter and tokenize raw text during training rather than pre-tokenizing it, so the tokenizer can change without rebuilding the dataset'
+short_label: "On-the-fly tokenization"
 version: 1
 tags:
 - data-pipeline

@@ -11,6 +11,7 @@ promote_when: >-
   and unmeasured is that a narrowed convergence radius is why. A fourth solver
   family failing the same way would add another consequence, not the mechanism.
 title: "A large guidance scale amplifies the model's derivatives, which narrows a high-order solver's convergence radius"
+short_label: "CFG destabilizes solvers"
 version: 1
 tags:
 - analysis-and-evaluation

@@ -17,6 +17,7 @@ promote_when: >-
   test the mechanism rather than the recipe. Another paper that simply uses
   stop-gradient targets would not count.
 title: "Consistency training is a bootstrapped fixed-point iteration, not descent on a loss, so a target that lags the student swamps a data signal that enters only at the order of the step"
+short_label: "Consistency as bootstrap"
 version: 1
 tags:
 - generative-modeling

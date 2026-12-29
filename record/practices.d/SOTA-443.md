@@ -24,6 +24,7 @@ consensus_note: >-
   training, a different objective. Nobody in the record argues for plain
   squared L2. Read as of 2026-10.
 title: 'Down-weight large residuals in consistency and MeanFlow training: use a Pseudo-Huber loss or an adaptive inverse-error weight, not plain squared L2'
+short_label: "Robust consistency loss"
 version: 1
 tags:
 - generative-modeling

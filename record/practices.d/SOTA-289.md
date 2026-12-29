@@ -16,6 +16,7 @@ consensus_note: >-
   with several independent groups, but nobody outside this one has reported
   the few-step crossover, which is the claim.
 title: 'When the sampling budget is small, prefer uniform-state discrete diffusion with consistency distillation — masked diffusion cannot revise what it has already emitted'
+short_label: "Uniform-state diffusion"
 version: 2
 history:
 - version: 2

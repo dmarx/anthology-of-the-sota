@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpzz4sk
 title: 'Probe language-model activations with logistic regression on the raw activations, and credit sparse-autoencoder probes only against that baseline under validation-based selection'
+short_label: "Logistic probe baseline"
 version: 1
 tags:
 - analysis-and-evaluation

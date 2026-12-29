@@ -23,6 +23,7 @@ consensus_note: >-
   paper's comparison of its fitted optima with three tokenizers' rates,
   read off a figure.
 title: "Do not carry English's optimal compression to other languages: target more bytes per token where a language needs more bytes to say the same thing"
+short_label: "Bytes/token by language"
 version: 1
 tags:
 - representation-and-encoding

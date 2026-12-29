@@ -17,6 +17,7 @@ promote_when: >-
   not settle it. Neither would a sequence-level distillation result, which is
   a different method.
 title: "When distilling a classifier, match the teacher's temperature-softened outputs at the same temperature and keep a down-weighted hard-label term"
+short_label: "Soft-target distillation"
 version: 1
 tags:
 - inference-optimization

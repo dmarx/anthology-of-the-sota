@@ -14,6 +14,7 @@ consensus_note: >-
   generalization claim it rests on — that large-batch training loses something
   small-batch noise supplies — is itself contested elsewhere in this record.
 title: 'Switch from minibatch SGD to local SGD at the first learning-rate decay, rather than choosing between them'
+short_label: "Post-local SGD"
 version: 1
 tags:
 - distributed-optimization

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzuan6
 title: 'Neural networks are singular, so effective complexity is how the volume of near-optimal parameters scales, not how curved the optimum is'
+short_label: "Neural nets are singular"
 version: 1
 tags:
 - analysis-and-evaluation

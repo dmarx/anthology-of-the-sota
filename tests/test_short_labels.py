@@ -89,5 +89,11 @@ def test_a_title_over_several_lines_is_kept_whole(root):
 def test_the_worksheet_shows_links_from_both_ends(root):
     sheet = sl.worksheet(["LIT-002"], sl.load(root))
     assert "Decoupled Weight Decay" in sheet and "Decouples decay." in sheet
-    assert "extends LIT-001 [Adam]" in sheet
-    assert "SOTA-001 source: Use AdamW" in sheet
+    assert "- LIT-001 [Adam]: Adam: A Method (extends)" in sheet
+    assert "- SOTA-001: Use AdamW (its source)" in sheet
+
+
+def test_the_worksheet_lists_a_document_linked_twice_once(root):
+    docs = sl.load(root)
+    docs["SOTA-001"].meta["introduced_by"] = ["LIT-002"]
+    assert "- SOTA-001: Use AdamW (its source, its introduced_by)" in sl.worksheet(["LIT-002"], docs)

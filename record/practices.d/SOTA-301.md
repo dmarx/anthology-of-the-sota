@@ -19,6 +19,7 @@ consensus_note: >-
   nobody has re-run it. The strongest experiments are in the appendix and the
   benchmark most likely to be cited, D4RL, is the weakest arm.
 title: 'Apply the objective gradient before the denoiser, not after it, when guiding diffusion toward a task objective'
+short_label: "Guide before denoising"
 version: 1
 tags:
 - generative-modeling

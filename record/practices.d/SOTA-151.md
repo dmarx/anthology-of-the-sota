@@ -17,6 +17,7 @@ consensus_note: >-
 corrects:
 - SOTA-063
 title: "Extend a trained model's context by rescaling RoPE, not by fine-tuning at the longer length"
+short_label: "Rescale RoPE for context"
 version: 4
 history:
 - version: 2

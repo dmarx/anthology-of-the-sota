@@ -11,6 +11,7 @@ promote_when: >-
   the account from their objectives and show it only by examples and
   benchmark scores.
 title: 'Word vectors trained on co-occurrence behave linearly because they encode log co-occurrence statistics: differences carry log ratios, which gives analogies, and sums carry products of context distributions, which gives composition'
+short_label: "Analogies are log ratios"
 version: 3
 history:
 - version: 2

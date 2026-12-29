@@ -6,6 +6,7 @@ status_note: >-
   "divisible" appear zero times each; the body's reasoning about skipping
   fully-masked blocks is correct and is not the source's
 title: 'Pad attention masks to block boundaries for better hardware utilization'
+short_label: "Attention mask padding"
 version: 3
 history:
 - version: 2

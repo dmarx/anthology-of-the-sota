@@ -20,6 +20,7 @@ consensus_note: >-
   the trunk was frozen or trained at a tenth of the learning rate. Nothing
   else in the record converts a token model to bytes.
 title: "To get a byte-level model without pretraining one from scratch, initialize its latent Transformer from a pretrained token model's non-embedding weights"
+short_label: "Byte LM from token LM"
 version: 1
 tags:
 - adaptation-and-tuning

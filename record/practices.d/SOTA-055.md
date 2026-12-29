@@ -6,6 +6,7 @@ status_note: >-
   epoch-granular, hand-tuned checkpointing as the problem it solves, on
   both counts; SOTA-054 now states what that paper actually recommends
 title: 'Save optimizer state every N epochs (N ~ sqrt(total_epochs))'
+short_label: "Sqrt-epoch checkpoints"
 version: 1
 tags:
 - distributed-optimization

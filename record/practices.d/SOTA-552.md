@@ -20,6 +20,7 @@ consensus_note: >-
   same direction for a shared vocabulary, from a different group and a
   different kind of evidence.
 title: "Do not enlarge a small model's output vocabulary on the strength of input-vocabulary gains"
+short_label: "Small output vocabulary"
 version: 1
 tags:
 - representation-and-encoding

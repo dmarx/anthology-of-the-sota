@@ -2,6 +2,7 @@
 number: 91
 status: 'Active'
 title: 'Profile and optimize memory access patterns'
+short_label: "Profile memory access"
 version: 1
 tags:
 - systems-optimization

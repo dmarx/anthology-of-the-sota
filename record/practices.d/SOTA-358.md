@@ -13,6 +13,7 @@ consensus_note: >-
   architecture, so adopters below it inherit a choice the paper argues
   against. Read as of 2026-09.
 title: 'Drop the domain inductive bias once pre-training data is large enough, and keep it when it is not'
+short_label: "Inductive bias vs data"
 version: 3
 history:
 - version: 2

@@ -22,6 +22,7 @@ consensus_note: >-
   coupling: SD3 and the video reports train with independent pairs. Nothing
   in the record argues against it. Read as of 2026-10.
 title: 'When a flow will be sampled with a coarse ODE solver, pair noise and data within each minibatch by exact optimal transport'
+short_label: "Optimal transport pairs"
 version: 1
 tags:
 - generative-modeling

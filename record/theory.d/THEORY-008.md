@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpt76ks
 title: 'An evolution-strategies update is mostly a loss-invariant random walk whose size grows with steps and shrinks with population'
+short_label: "ES drift is random walk"
 version: 1
 tags:
 - analysis-and-evaluation

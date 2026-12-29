@@ -4,6 +4,7 @@ status: 'Proposed'
 formerly:
 - SOTA-tmp5nzpk
 title: 'Convert an autoregressive model into a diffusion model by continual pretraining rather than training one from scratch'
+short_label: "Adapt AR LM to diffusion"
 version: 1
 tags:
 - generative-modeling

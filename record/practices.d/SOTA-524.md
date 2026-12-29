@@ -20,6 +20,7 @@ consensus_note: >-
   "improved version" whose changes it does not give. No other group in the
   record uses it or disagrees with it.
 title: 'Against reward hacking in RLHF, fine-tune several reward models from one pretrained initialization and use their weight average as the reward'
+short_label: "Average reward models"
 version: 1
 tags:
 - adaptation-and-tuning

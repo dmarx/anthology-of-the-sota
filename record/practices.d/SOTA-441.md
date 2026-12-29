@@ -20,6 +20,7 @@ consensus_note: >-
   (Promptagator, LIT-757). Nobody in the record has re-run
   it on a scraped corpus. Read as of 2026-10.
 title: 'When a web-scraped pair corpus is noisy, filter it by self-consistency: keep only the pairs whose passage a model trained on the noisy set ranks near the top'
+short_label: "Consistency-filter pairs"
 version: 1
 tags:
 - data-pipeline

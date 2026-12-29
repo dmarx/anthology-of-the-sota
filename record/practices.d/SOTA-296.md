@@ -17,6 +17,7 @@ consensus_note: >-
   elsewhere in this record, which is a reason to find the result plausible
   and not a replication of it.
 title: 'Add the parallel streams in a short final training stage, not from the start'
+short_label: "Late parallel streams"
 version: 1
 tags:
 - training-optimization

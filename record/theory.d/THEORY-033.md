@@ -13,6 +13,7 @@ promote_when: >-
   the contested claim is that the geometry is what pays, and a fourth
   reformulation of the geometry does not test it.
 title: 'What a spectral optimizer buys is a step size that stays optimal, not adherence to a target geometry'
+short_label: "Muon wins on step size"
 version: 1
 tags:
 - training-optimization

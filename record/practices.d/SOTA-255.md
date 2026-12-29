@@ -16,6 +16,7 @@ consensus_note: >-
   reported rather than derived, so a practitioner still has to sweep — but
   the direction is the finding and it is unambiguous.
 title: 'Tune weight decay upward when pretraining over a repeated corpus, rather than inheriting the customary value'
+short_label: "Reused data, more decay"
 version: 2
 history:
 - version: 2

@@ -9,6 +9,7 @@ consensus_note: >-
   clip; the Kimi line takes the other route. The invariant is agreed, the
   instrument is not.
 title: 'Normalize the queries and keys before the attention dot product'
+short_label: "QK-norm"
 version: 9
 history:
 - version: 2

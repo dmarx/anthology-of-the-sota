@@ -12,6 +12,7 @@ promote_when: >-
   quality classifier beating a heuristic, which is the opposing frame getting
   better at its own game and says nothing about whether the frame is right.
 title: 'Select pretraining data by matching a target distribution you can sample from, not by scoring it for quality'
+short_label: "Match data to a target"
 version: 1
 consensus: unreplicated
 consensus_note: >-

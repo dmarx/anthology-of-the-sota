@@ -12,6 +12,7 @@ promote_when: >-
   short-context perplexity ablations already in hand do not count, and
   neither does a model report that ships the layout.
 title: 'Interleave sliding-window and global softmax attention layers, about one global in four to six, to shrink the KV cache; and pay for it at long context, more so with GQA'
+short_label: "Local-global attention"
 version: 1
 tags:
 - attention-techniques

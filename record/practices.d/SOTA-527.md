@@ -21,6 +21,7 @@ consensus_note: >-
   this one. Nobody else in the record measures sharing at equal parameters
   with compute doubled.
 title: 'When weight memory binds on device and compute does not, run each transformer block twice in a row with shared weights'
+short_label: "Block weight sharing"
 version: 1
 tags:
 - tiny-models

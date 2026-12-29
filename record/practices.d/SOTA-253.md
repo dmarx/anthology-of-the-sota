@@ -10,6 +10,7 @@ consensus_note: >-
   quantity — which is worth watching rather than discounting, since the
   same factoring shows up wherever a model is asked to memorise instances.
 title: 'Add a new instance by reconstructing it, not by training on it'
+short_label: "Add objects by scanning"
 version: 1
 tags:
 - vision-and-graphics

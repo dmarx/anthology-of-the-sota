@@ -14,6 +14,7 @@ consensus_note: >-
   the literature is a single number from a single run, which is not a
   competing measurement but the absence of one.
 title: 'Report generative FID as an error bar over several training seeds, and treat any gap below about 2% of the mean as inconclusive'
+short_label: "FID over training seeds"
 version: 5
 history:
 - version: 2

@@ -12,6 +12,7 @@ consensus_note: >-
   honest reading. The memory argument is strongest where it is hardest to
   see: teams with few accelerators, who publish least. Read as of 2026-09.
 title: 'Score each image-text pair independently with a sigmoid, so the loss needs no global normalization'
+short_label: "Sigmoid image-text loss"
 version: 1
 tags:
 - multimodal-learning

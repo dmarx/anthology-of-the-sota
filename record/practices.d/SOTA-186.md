@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmp3vux6
 title: 'Bootstrap a large annotation set with the model you are training, staging the automation as it improves'
+short_label: "Model-assisted labeling"
 version: 1
 tags:
 - data-pipeline

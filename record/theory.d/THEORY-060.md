@@ -12,6 +12,7 @@ promote_when: >-
   loss. That is evidence about the remedy, and the remedy already has its own
   document.
 title: 'Calibration error and refinement error have separate minimizers during training, so the loss minimum is optimal for neither'
+short_label: "Calibration ≠ refinement"
 version: 1
 tags:
 - analysis-and-evaluation

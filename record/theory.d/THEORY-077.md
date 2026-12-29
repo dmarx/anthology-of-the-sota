@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwobgx
 title: "A coordinate MLP learns high frequencies slowly because its tangent kernel's spectrum falls off fast, and a sinusoidal input mapping works by making that kernel stationary with a bandwidth you choose"
+short_label: "Fourier kernel bandwidth"
 version: 1
 tags:
 - representation-and-encoding

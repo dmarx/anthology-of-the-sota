@@ -13,6 +13,7 @@ promote_when: >-
   growing with scale, which cannot distinguish the two variables and is the
   measurement this account explains away.
 title: 'Critical batch size is set by how much data has been seen, not by how large the model is'
+short_label: "Data sets critical batch"
 version: 1
 tags:
 - training-optimization

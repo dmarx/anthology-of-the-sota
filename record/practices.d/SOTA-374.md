@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpt56rt
 title: 'When learning embeddings from co-occurrence, subsample very frequent tokens, discarding each occurrence with probability 1 − √(t/f) with t around 10⁻⁵'
+short_label: "Subsample frequent words"
 version: 4
 history:
 - version: 2

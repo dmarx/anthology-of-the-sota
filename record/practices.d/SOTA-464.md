@@ -12,6 +12,7 @@ promote_when: >-
   al.'s own runs, in either direction, does not count: those runs are the
   evidence already weighed here.
 title: 'Grow the vocabulary with the compute budget, sub-linearly'
+short_label: "Budget-scaled vocabulary"
 version: 1
 tags:
 - representation-and-encoding

@@ -10,6 +10,7 @@ consensus_note: >-
   refer to. The record holds no paper arguing for first-order sampling on
   quality grounds after 2022.
 title: 'Sample a diffusion model with a higher-order ODE solver on the weights you already trained'
+short_label: "Diffusion ODE solver"
 version: 3
 history:
 - version: 2

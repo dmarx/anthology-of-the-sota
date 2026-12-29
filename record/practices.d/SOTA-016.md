@@ -2,6 +2,7 @@
 number: 16
 status: 'Active'
 title: 'Perform forward/backward passes in FP16'
+short_label: "FP16 forward/backward"
 version: 1
 tags:
 - numerics-and-precision

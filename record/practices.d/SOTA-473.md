@@ -13,6 +13,7 @@ promote_when: >-
   sharing and compares itself with an earlier generation does not count,
   and neither does a computed cache size.
 title: 'Share the global KV cache across groups of layers in a sparse-attention model, and let some sharing layers re-select their own top-k'
+short_label: "Share KV by layer group"
 version: 1
 tags:
 - attention-techniques

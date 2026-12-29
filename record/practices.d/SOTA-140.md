@@ -10,6 +10,7 @@ consensus_note: >-
 contested_by:
 - LIT-131
 title: 'Use a warmup-stable-decay schedule: hold the learning rate, then decay it sharply over the final 10–20% of tokens'
+short_label: "Warmup-stable-decay LR"
 version: 5
 tags:
 - training-optimization

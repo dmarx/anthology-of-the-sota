@@ -19,6 +19,7 @@ consensus_note: >-
   embeddings (SOTA-379) from other groups. How far KGE papers now retune
   baselines has not been assessed here.
 title: 'Before crediting a knowledge-graph embedding score function, train the baselines with the same loss, negative sampling and embedding size'
+short_label: "Knowledge graph baseline"
 version: 1
 tags:
 - analysis-and-evaluation

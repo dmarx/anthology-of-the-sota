@@ -22,6 +22,7 @@ promote_when: >-
   2019 measurement without answering whether the asymmetry survives the
   architecture the field actually uses.
 title: 'Share the attention parameters across layers if you need to cut parameters; do not share the feed-forward ones'
+short_label: "Share attention, not FFN"
 version: 4
 history:
 - version: 2

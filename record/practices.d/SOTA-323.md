@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SOTA-tmpaocvh
 title: 'Test a claim about what pretraining produces on a model trained with the pretraining objective, not one trained on the task family you are testing'
+short_label: "Test ICL on real LMs"
 version: 1
 tags:
 - analysis-and-evaluation

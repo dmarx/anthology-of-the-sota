@@ -19,6 +19,7 @@ promote_when: >-
   blocks miss that coordinate's modes and three do not. Another image model
   whose one-block arm fails would not count; that half is not in doubt.
 title: "One affine autoregressive flow block makes every conditional a single Gaussian and cannot approximate an arbitrary density, while two blocks in opposite orders make every conditional but the last a Gaussian mixture and three make all of them one"
+short_label: "One AR flow isn't enough"
 version: 1
 tags:
 - generative-modeling

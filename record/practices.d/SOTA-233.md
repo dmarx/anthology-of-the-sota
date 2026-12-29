@@ -4,6 +4,7 @@ status: 'Active'
 formerly:
 - SOTA-tmpdrrh9
 title: "Train self-correction with multi-turn online RL on the model's own traces, rather than prompting for it"
+short_label: "RL for self-correction"
 version: 1
 tags:
 - adaptation-and-tuning

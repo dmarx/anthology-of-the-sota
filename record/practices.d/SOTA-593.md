@@ -18,6 +18,7 @@ consensus_note: >-
   of the same direction, adopted for a different reason, matching the
   inference input, and is not a test of the variance criterion.
 title: "When training a masked-diffusion LM, draw mask rates from a clipped range rather than U[0, 1], chosen to minimise the loss estimator's variance, and mask more heavily the smaller the block"
+short_label: "Clipped mask rates"
 version: 1
 tags:
 - generative-modeling

@@ -15,6 +15,7 @@ consensus_note: >-
   DeepSeek-V4 to exactly the 10% this practice's source argues against.
   Nobody argues it is wrong and nobody has moved.
 title: 'Decay the learning rate linearly all the way to zero'
+short_label: "Linear LR decay to zero"
 version: 3
 history:
 - version: 2

@@ -24,6 +24,7 @@ consensus_note: >-
   which matrices fall where, which is an argument for the instruction as
   stated — measure yours — and against any published list.
 title: 'Choose the rank per matrix when you compress a transformer, because low-rank structure varies by component and by depth'
+short_label: "Set low rank per matrix"
 version: 1
 tags:
 - inference-optimization

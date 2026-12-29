@@ -25,6 +25,7 @@ consensus_note: >-
   differ in architecture, task and schedule, so the disagreement is
   between settings as much as between groups.
 title: 'Judge a learning-rate transfer rule by the loss at the end of training, not at an early or mid-run checkpoint'
+short_label: "Judge LR transfer at end"
 version: 1
 tags:
 - training-optimization

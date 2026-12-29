@@ -15,6 +15,7 @@ promote_when: >-
   not just at a lower-guidance point. Its exposure as a library option would
   not count.
 title: "When classifier-free guidance over-exposes a latent diffusion model, rescale the guided prediction toward the conditional prediction's standard deviation"
+short_label: "CFG rescale"
 version: 1
 tags:
 - generative-modeling

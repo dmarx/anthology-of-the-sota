@@ -2,6 +2,7 @@
 number: 75
 status: 'Active'
 title: 'Use gradient compression for slow networks'
+short_label: "Gradient compression"
 version: 1
 tags:
 - distributed-optimization

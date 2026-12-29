@@ -9,6 +9,7 @@ promote_when: >-
   samples or filtering outputs by it beats the unranked alternative. Or the
   same head design shown calibrated outside structure prediction.
 title: 'Train a head that predicts the model''s own accuracy on each output, against the metric you care about, and use it to rank samples and filter predictions'
+short_label: "Predicted-accuracy head"
 version: 1
 tags:
 - analysis-and-evaluation

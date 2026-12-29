@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpm1xnl
 title: 'Parametrize the network so its prediction target has unit variance at every noise level, and sample training noise from a log-normal'
+short_label: "EDM preconditioning"
 version: 5
 history:
 - version: 2

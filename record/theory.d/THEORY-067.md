@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpknb4d
 title: 'A transformer can run a learning algorithm on a model held in its activations, and the architecture admits several, so a construction identifies none'
+short_label: "ICL admits many learners"
 version: 1
 tags:
 - in-context-learning

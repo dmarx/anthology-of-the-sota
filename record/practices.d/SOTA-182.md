@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmp5bfj6
 title: 'Compute the normalization statistic without centering (RMSNorm)'
+short_label: "RMSNorm"
 version: 2
 history:
 - version: 2

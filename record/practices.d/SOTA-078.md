@@ -2,6 +2,7 @@
 number: 78
 status: 'Active'
 title: 'Buffer size should be 2-3x batch size'
+short_label: "Shuffle buffer size"
 version: 1
 tags:
 - data-pipeline

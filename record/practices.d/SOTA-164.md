@@ -10,6 +10,7 @@ consensus_note: >-
   and Olmo 3 cites this paper for it. Not doing it is what would need
   justifying, which is the definition of the value.
 title: 'Deduplicate the pretraining corpus at both substring and document granularity before training on it'
+short_label: "Deduplicate the corpus"
 version: 2
 history:
 - version: 2

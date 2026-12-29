@@ -7,6 +7,7 @@ status_note: >-
   the paper does not do — the two were one practice split in the import,
   and SOTA-103 now describes the whole method
 title: 'Implement dynamic temperature scaling for mixing'
+short_label: "Data-mixing temperature"
 version: 2
 history:
 - version: 2

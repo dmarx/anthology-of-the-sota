@@ -12,6 +12,7 @@ consensus_note: >-
   Muon). Not `converged`: the same paper reports the advantage shrinking
   with scale, and most released models still train on AdamW.
 title: 'Precondition the gradient with matrices rather than entrywise scaling'
+short_label: "Matrix preconditioning"
 version: 1
 tags:
 - training-optimization

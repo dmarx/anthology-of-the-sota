@@ -17,6 +17,7 @@ consensus_note: >-
   6.9B. The transitions are unambiguous in that setting and nobody has looked
   for them in another.
 title: 'Do not transfer a data mixing ratio across model scales; the threshold where a domain starts being learned moves with size'
+short_label: "Retune data mix at scale"
 version: 1
 tags:
 - data-pipeline

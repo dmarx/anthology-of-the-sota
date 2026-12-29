@@ -2,6 +2,7 @@
 number: 31
 status: 'Active'
 title: 'Keep micro-batch size per GPU as large as memory allows'
+short_label: "Max micro-batch per GPU"
 version: 2
 history:
 - version: 2

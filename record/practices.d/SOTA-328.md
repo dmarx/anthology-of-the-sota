@@ -11,6 +11,7 @@ promote_when: >-
   not count: it is the authors' own organization and published no
   comparison.
 title: 'Train one nested model instead of a family of separately trained sizes, and extract the sizes you need from it'
+short_label: "Train nested model sizes"
 version: 1
 tags:
 - model-architecture

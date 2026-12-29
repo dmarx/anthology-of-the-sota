@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpmiiyl
 title: 'A memorising and a generalising circuit compete on logits per unit norm, and which one wins flips when the data makes memorising more expensive'
+short_label: "Grokking as circuit race"
 version: 2
 history:
 - version: 2

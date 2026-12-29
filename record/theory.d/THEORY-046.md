@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprosv3
 title: 'Uniform-state discrete diffusion is the argmax of a Gaussian diffusion, which is why Gaussian technique transfers to it and not to masked diffusion'
+short_label: "Argmax diffusion duality"
 version: 1
 tags:
 - generative-modeling

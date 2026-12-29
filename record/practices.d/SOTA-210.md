@@ -12,6 +12,7 @@ consensus_note: >-
   pass@1-only reporting; what keeps this short of `converged` is that the
   practice it corrects is still what almost every post-training result does.
 title: 'Report pass@k as well as pass@1 after post-training: reinforcement learning raises one and lowers the other'
+short_label: "Report pass@k after RL"
 version: 3
 history:
 - version: 2

@@ -18,6 +18,7 @@ contested_by:
 - LIT-119
 - LIT-175
 title: 'Repeat a data-constrained corpus for up to about four epochs; past that, added compute stops paying'
+short_label: "Up to 4 epochs of data"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: 'Proposed'
 formerly:
 - SOTA-tmpr318t
 title: 'Train in the target low-bit format from scratch rather than quantizing a finished model'
+short_label: "Low-bit from scratch"
 version: 1
 tags:
 - numerics-and-precision

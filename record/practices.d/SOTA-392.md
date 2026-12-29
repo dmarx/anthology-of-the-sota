@@ -28,6 +28,7 @@ consensus_note: >-
   and rCM (LIT-783) on the rectified-flow Wan2.1. That is adoption,
   not a test. Read as of 2026-10.
 title: 'To get a one-step sampler from a rectified flow, distil it; treat reflow as an optional extra pass, and keep the pre-reflow model for many steps'
+short_label: "Distil rectified flows"
 version: 3
 history:
 - version: 2

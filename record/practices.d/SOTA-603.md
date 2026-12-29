@@ -24,6 +24,7 @@ consensus_note: >-
   more fully (Kramár et al. 2024, Syed et al. 2023) are not held. Not
   assessed beyond these.
 title: 'Find a circuit by patching backwards from the output along paths into chosen receivers, and check any linear approximation of the patching against exact patching'
+short_label: "Path patching"
 version: 1
 tags:
 - analysis-and-evaluation

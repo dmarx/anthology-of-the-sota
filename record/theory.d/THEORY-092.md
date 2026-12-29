@@ -11,6 +11,7 @@ promote_when: >-
   mechanism and shows only that PPMI, the method most exposed to it, gains
   most.
 title: 'Raising context counts to the 3/4 power helps word representations because PMI overweights rare contexts, and smoothing lowers their association scores'
+short_label: "3/4 power tames PMI"
 version: 2
 history:
 - version: 2

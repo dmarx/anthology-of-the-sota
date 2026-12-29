@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpt7jr1
 title: 'Protect the salient weight channels by scaling them before rounding, choosing them from the activations rather than the weights'
+short_label: "AWQ weight scaling"
 version: 1
 tags:
 - numerics-and-precision

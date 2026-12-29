@@ -22,6 +22,7 @@ consensus_note: >-
   and hybrids (LIT-932) build on the block structure, which is
   adoption of the design for drafting, not a test of it as a generator.
 title: 'If a diffusion LM must generate variable-length output or reuse a KV cache, make it autoregressive over blocks with masked diffusion inside each, and expect likelihood to improve as blocks shrink without reaching autoregression'
+short_label: "Block diffusion LM"
 version: 1
 tags:
 - generative-modeling

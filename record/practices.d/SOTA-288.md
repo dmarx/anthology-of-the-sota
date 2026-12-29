@@ -17,6 +17,7 @@ consensus_note: >-
   only as baselines, so the *area* is settled practice while this particular
   method is not.
 title: 'Late in training, replicate a small subset of the weights, train the copies against shared base weights, and average the subset back into one model'
+short_label: "Late-phase weights"
 version: 1
 tags:
 - training-optimization

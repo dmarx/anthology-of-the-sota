@@ -2,6 +2,7 @@
 number: 110
 status: 'Active'
 title: 'Consider Monarch Mixer in place of attention for very long sequence tasks'
+short_label: "Long-range Monarch Mixer"
 version: 3
 history:
 - version: 1

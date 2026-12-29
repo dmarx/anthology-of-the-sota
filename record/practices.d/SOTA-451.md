@@ -12,6 +12,7 @@ consensus_note: >-
   conservative half is not universal. Where the field stands overall has not
   been assessed here.
 title: 'Fit a machine-learned interatomic potential to forces as well as energies, taking forces as the negative gradient of the predicted energy'
+short_label: "Fit forces and energies"
 version: 1
 tags:
 - physical-sciences

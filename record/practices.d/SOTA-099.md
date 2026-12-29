@@ -2,6 +2,7 @@
 number: 99
 status: 'Active'
 title: 'Track gradient norm statistics to detect training instabilities'
+short_label: "Track gradient norms"
 version: 1
 tags:
 # Retagged from the report of unbound lineage. Its own title says `to detect

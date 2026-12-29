@@ -12,6 +12,7 @@ consensus_note: >-
   `#304` reading found no joint-embedding method after 2020 that went back
   to two full-resolution views. Read as of 2026-09.
 title: 'Add many low-resolution views alongside the two full ones, because view count is what helps and resolution is what costs'
+short_label: "Multi-crop views"
 version: 1
 tags:
 - data-pipeline

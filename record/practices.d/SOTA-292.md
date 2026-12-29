@@ -16,6 +16,7 @@ consensus_note: >-
   computational field, and this record holds no comparable figure for its own
   sources.
 title: 'Check industry ties yourself when reading a literature about deployed platforms — disclosure is unreliable and the ties are mechanically detectable'
+short_label: "Check industry ties"
 version: 1
 tags:
 - deployment-and-society

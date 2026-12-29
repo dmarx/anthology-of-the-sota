@@ -10,6 +10,7 @@ consensus_note: >-
   has been built on repeatedly since, including by LIT-254 and LIT-315 in this
   record, which corroborates the regime rather than the measurement.
 title: 'Drop the parameter server for gossip once the network is the bottleneck, and measure where that is rather than inheriting a threshold'
+short_label: "Gossip on slow networks"
 version: 1
 tags:
 - distributed-optimization

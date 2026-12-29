@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpwa18v
 title: 'Pass low-dimensional coordinate inputs through sinusoids of sampled frequencies before an MLP, and tune the frequency scale rather than the distribution'
+short_label: "Fourier feature mapping"
 version: 1
 tags:
 - representation-and-encoding

@@ -4,6 +4,7 @@ status: 'Active'
 formerly:
 - SOTA-tmpjhh4p
 title: 'Predict scene geometry directly instead of solving for cameras first and triangulating'
+short_label: "Pose-free 3D regression"
 version: 1
 tags:
 - vision-and-graphics

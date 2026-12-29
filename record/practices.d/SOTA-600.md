@@ -19,6 +19,7 @@ consensus_note: >-
   practice in its own right; combining it with a distilled drafter is this
   paper's proposal and nobody else's measurement.
 title: 'To trade quality for latency, serve a smaller model distilled from the target, speculate on it with a distilled drafter, and measure the quality lost at the temperature you serve'
+short_label: "Distill target and draft"
 version: 1
 tags:
 - inference-optimization

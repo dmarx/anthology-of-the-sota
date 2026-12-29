@@ -23,6 +23,7 @@ consensus_note: >-
   and K-FAC's own papers assert it without measuring. Wide use of a
   recompute interval in implementations is adoption, not evidence (DP-005).
 title: "Recompute a Kronecker-factored preconditioner's inverse or root every few tens of steps, not every step"
+short_label: "Reuse Kronecker inverses"
 version: 1
 tags:
 - training-optimization

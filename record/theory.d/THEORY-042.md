@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8xhjh
 title: 'An update smaller than the lattice spacing is not merely rounded away — it is cancelled exactly, and carrying the remainder makes the discrete path shadow the continuous one within half a grid cell'
+short_label: "Rounding cancels updates"
 version: 1
 tags:
 - numerics-and-precision

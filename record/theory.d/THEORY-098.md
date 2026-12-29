@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4t3x7
 title: 'Softmax attention coefficients must disperse as the number of items grows, so no learned attention circuit stays sharp out of distribution'
+short_label: "Softmax must disperse"
 version: 1
 tags:
 - attention-techniques

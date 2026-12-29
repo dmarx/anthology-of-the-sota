@@ -14,6 +14,7 @@ promote_when: >-
   document is wrong in the way that matters. A paper reporting only an untuned
   large-batch result, however large the batch, satisfies neither branch.
 title: 'How far a batch-size scaling heuristic transfers is a property of the optimizer, not of the heuristic'
+short_label: "LR scaling by optimizer"
 version: 1
 tags:
 - training-optimization

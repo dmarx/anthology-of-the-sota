@@ -6,6 +6,7 @@ consensus_note: >-
   One group's design, one production adoption (LIT-131), and one third-party
   evaluation in someone else's harness (LIT-152). Moving, not arrived.
 title: 'Replace fixed residual accumulation with learned attention over preceding layers'
+short_label: "Attention residuals"
 version: 1
 tags:
 - model-architecture

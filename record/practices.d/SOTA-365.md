@@ -17,6 +17,7 @@ consensus_note: >-
   explanation is exactly the pair `ADR-031` splits apart. Read as of
   2026-09.
 title: 'Learn without negatives by breaking the symmetry: a predictor on one branch and a stop-gradient on the other'
+short_label: "Siamese stop-gradient"
 version: 2
 history:
 - version: 2

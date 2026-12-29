@@ -16,6 +16,7 @@ consensus_note: >-
   owner's reading of that evidence: three groups unconnected to the source
   now measure the property. Read as of 2026-10.
 title: 'Keep a multi-step sampling option in a few-step generative model'
+short_label: "Keep multi-step sampling"
 version: 3
 history:
 - version: 2

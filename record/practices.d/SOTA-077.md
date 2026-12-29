@@ -2,6 +2,7 @@
 number: 77
 status: 'Active'
 title: 'Use tar archives for dataset storage'
+short_label: "Tar archive datasets"
 version: 1
 tags:
 - data-pipeline

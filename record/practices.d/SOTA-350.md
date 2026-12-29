@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpdjto5
 title: 'Compare GNN architectures over many random data splits and seeds, with one shared training and hyperparameter-selection procedure for every model, never on a single fixed split'
+short_label: "GNN tests on many splits"
 version: 2
 history:
 - version: 2

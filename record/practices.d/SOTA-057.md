@@ -2,6 +2,7 @@
 number: 57
 status: 'Active'
 title: 'Implement multi-level checkpoint strategy'
+short_label: "Multi-level checkpoints"
 version: 1
 tags:
 - distributed-optimization

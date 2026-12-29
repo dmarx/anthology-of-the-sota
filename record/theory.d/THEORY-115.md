@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpv7nad
 title: 'Guided backpropagation and DeconvNet do partial image recovery, not attribution: the backward ReLU plus a CNN''s local connections reconstruct the input regardless of the class or the weights'
+short_label: "Guided backprop = input"
 version: 1
 tags:
 - analysis-and-evaluation

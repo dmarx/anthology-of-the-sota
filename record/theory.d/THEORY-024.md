@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpm3lav
 title: 'Orthogonalising the update is dualising it, and muP and Shampoo are two partial approximations of the same duality map'
+short_label: "Muon as duality map"
 version: 2
 history:
 - version: 2

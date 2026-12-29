@@ -19,6 +19,7 @@ consensus_note: >-
   it does not help their dropout-regularized large models and give no
   numbers. No later paper in the record uses or tests it.
 title: 'In a small tied-embedding language model trained without dropout, insert an L2-penalized square projection before the output embedding'
+short_label: "Regularize tied output"
 version: 1
 tags:
 - model-stability

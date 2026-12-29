@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpp9gpf
 title: 'Generate the harmlessness preference labels with the model itself, against a written set of principles'
+short_label: "AI harmlessness labels"
 version: 1
 tags:
 - data-pipeline

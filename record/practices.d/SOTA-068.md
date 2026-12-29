@@ -6,6 +6,7 @@ status_note: >-
   SOTA-035 is the same recommendation with a real source and without the
   false qualifier — clipping is applied throughout training, not only early
 title: 'Use gradient clipping during early training phase'
+short_label: "Early gradient clipping"
 version: 2
 history:
 - version: 2

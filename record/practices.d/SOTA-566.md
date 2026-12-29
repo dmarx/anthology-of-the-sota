@@ -22,6 +22,7 @@ consensus_note: >-
   a variable-resolution encoder with a token budget (LIT-864), which is
   not evidence against it either.
 title: 'When a fixed-resolution vision encoder must read text in non-square or high-resolution images, cut each image into equal crops at inference and encode every crop'
+short_label: "Pan & Scan image crops"
 version: 1
 tags:
 - multimodal-learning

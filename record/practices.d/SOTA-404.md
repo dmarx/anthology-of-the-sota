@@ -16,6 +16,7 @@ promote_when: >-
   third reversal would not settle it; a third paper naming the rule and
   applying it prospectively would.
 title: 'When you ablate an auxiliary loss, ablate the input construction that came with it, or the result is about both'
+short_label: "Auxiliary-loss ablation"
 version: 2
 history:
 - version: 2

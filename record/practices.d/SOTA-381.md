@@ -14,6 +14,7 @@ consensus_note: >-
   fall as data grows is rarely restated and the vision line assumed the
   opposite. Read as of 2026-09.
 title: 'Sample a handful of negatives instead of normalizing over the vocabulary, and let the count fall as the data grows'
+short_label: "Negative sampling"
 version: 2
 history:
 - version: 2

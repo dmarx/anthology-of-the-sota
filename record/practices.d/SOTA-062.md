@@ -9,6 +9,7 @@ status_note: >-
   following it along the Chinchilla line gives roughly the right answer for
   the wrong reason — the successor is [SOTA-258](SOTA-258.md).
 title: 'Scale batch size with model size but sub-linearly'
+short_label: "Batch size by model size"
 version: 3
 history:
 - version: 2

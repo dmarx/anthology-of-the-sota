@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp962qd
 title: 'In continuous time the diffusion bound depends on the noise schedule only through its endpoints'
+short_label: "Noise schedule endpoints"
 version: 2
 history:
 - version: 2

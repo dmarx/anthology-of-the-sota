@@ -23,6 +23,7 @@ consensus_note: >-
   is registered and has not been read in full here. PaLM 2 (LIT-099) is the source of the
   sampling protocol, not of the approximate criterion.
 title: "Audit a language model's memorization of its training data with approximate matches as well as exact ones, and report both rates"
+short_label: "Near-match memorization"
 version: 1
 tags:
 - analysis-and-evaluation

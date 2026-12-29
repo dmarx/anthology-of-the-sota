@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1rmwn
 title: 'A softmax head with nothing to attend to must place its mass somewhere, so models learn a positional sink'
+short_label: "Softmax attention sinks"
 version: 1
 tags:
 - attention-techniques

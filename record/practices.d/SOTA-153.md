@@ -13,6 +13,7 @@ consensus_note: >-
   nobody has compared it against a properly extended RoPE model at matched
   cost.
 title: 'Drop positional encoding from the global-attention layers of a hybrid and let the cheap local layers carry position'
+short_label: "NoPE in global attention"
 version: 4
 history:
 - version: 2

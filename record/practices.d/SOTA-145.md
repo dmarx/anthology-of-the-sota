@@ -11,6 +11,7 @@ consensus_note: >-
   baseline while changing something else. The dissent is about the objective's
   details, not about dropping the critic.
 title: 'Estimate the RL baseline from a group of samples for the same prompt instead of training a critic'
+short_label: "GRPO group baseline"
 version: 4
 history:
 - version: 2

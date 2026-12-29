@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmprsfsm
 title: 'Evaluate a knowledge edit on the facts it implies — logical consequences, multi-hop compositions, aliases and the subject''s other facts — not only on the edited prompt, its paraphrases and unrelated neighbours'
+short_label: "Edit ripple-effect tests"
 version: 1
 tags:
 - analysis-and-evaluation

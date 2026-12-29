@@ -13,6 +13,7 @@ consensus_note: >-
   the record now holds one 2024 measurement where eliciting the steps lost
   and one where the rationales behind correct answers were mostly wrong.
 title: 'Put worked reasoning steps in the few-shot exemplars when the task needs more than one step, and only once the model is large enough'
+short_label: "Chain-of-thought prompts"
 version: 2
 history:
 - version: 2

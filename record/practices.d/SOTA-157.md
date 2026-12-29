@@ -16,6 +16,7 @@ consensus_note: >-
   other practice in this record assumes the paradigm this one rejects, so
   the disagreement is wide and one-sided.
 title: 'Train the language model as a masked diffusion model rather than autoregressively'
+short_label: "Masked diffusion LM"
 version: 3
 history:
 - version: 2

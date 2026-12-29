@@ -2,6 +2,7 @@
 number: 6
 status: Active
 title: Apply a sweep's refinement sentences to existing practices
+short_label: "Apply sweep refinements"
 slug: apply-refinements
 summary: >-
   applying the refinement sentences a sweep proposed, each checked against

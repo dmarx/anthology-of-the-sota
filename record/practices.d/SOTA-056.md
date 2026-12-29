@@ -2,6 +2,7 @@
 number: 56
 status: 'Active'
 title: 'Use async I/O for checkpoint writing'
+short_label: "Async checkpoint writes"
 version: 1
 tags:
 - distributed-optimization

@@ -15,6 +15,7 @@ promote_when: >-
   the marginal producer, reader-side effects and simple skill loss all predict
   it too.
 title: "A producer's own rate of return is the price of their time, so making them faster raises the bar on every marginal hour of improvement"
+short_label: "Faster work, dearer time"
 version: 1
 tags:
 - deployment-and-society

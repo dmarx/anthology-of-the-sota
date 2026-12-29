@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpz2g03
 title: 'Influence functions on neural networks estimate the proximal Bregman response function, not leave-one-out retraining'
+short_label: "Influence ≠ retraining"
 version: 1
 tags:
 - analysis-and-evaluation

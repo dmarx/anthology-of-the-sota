@@ -2,6 +2,7 @@
 number: 48
 status: 'Active'
 title: 'Group small tensors before communication'
+short_label: "Gradient bucketing"
 version: 1
 tags:
 - distributed-optimization

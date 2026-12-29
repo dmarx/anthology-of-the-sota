@@ -17,6 +17,7 @@ consensus_note: >-
   its own outer optimizer came from. What stays unreplicated is the
   combination and the scale, not the mechanism.
 title: 'Train across poorly connected islands: many inner steps per worker, an outer momentum optimizer over the deltas, and a streamed synchronisation'
+short_label: "DiLoCo island training"
 version: 1
 tags:
 - distributed-optimization

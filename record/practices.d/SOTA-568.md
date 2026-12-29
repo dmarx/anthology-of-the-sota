@@ -20,6 +20,7 @@ consensus_note: >-
   A DP-007 case: the step every feature-reading drafter in the record takes,
   with no measurement of the alternative.
 title: "Give a trained drafter the target's frozen embedding and output head, and train only its own layers"
+short_label: "Drafter reuses LM head"
 version: 1
 tags:
 - inference-optimization

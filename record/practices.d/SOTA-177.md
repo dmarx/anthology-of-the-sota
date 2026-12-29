@@ -21,6 +21,7 @@ consensus_note: >-
 # group's mechanism is a restricted case of this one, not a repeat of it.
 # See the body's last section before moving it.
 title: 'Decouple the erase address from the write address in a delta-rule recurrence'
+short_label: "Delta rule erase address"
 version: 2
 history:
 - version: 2

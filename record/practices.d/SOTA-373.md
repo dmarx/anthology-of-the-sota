@@ -16,6 +16,7 @@ consensus_note: >-
   stated, and the record has not seen it tested on a third modality. Read as of
   2026-09.
 title: "Set the masking ratio by the signal's redundancy, not by the ratio that worked on text"
+short_label: "Masking ratio by signal"
 version: 3
 # LIT-672 while this recommendation did not change. Its being open is the point recorded here.
 history:

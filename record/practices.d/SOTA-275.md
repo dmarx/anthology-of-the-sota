@@ -18,6 +18,7 @@ promote_when: >-
   is always better. What would not settle it: another Transformer sweep
   confirming CompleteP-style scaling, which is the half already shown.
 title: 'Pick the depth parameterization from the residual branch: a Transformer branch has more than one transformation, so it needs the stricter rule'
+short_label: "Depth muP by branch type"
 version: 1
 tags:
 - training-optimization

@@ -30,6 +30,7 @@ consensus_note: >-
   argues against depth pruning. THEORY-020's refusal is this record's
   judgement, not a published disagreement.
 title: 'To cut depth from a trained LLM used for short-answer tasks, remove one contiguous block from the deep half, keep the first and last layers, and heal with a short low-rank fine-tune'
+short_label: "Prune deep layer block"
 version: 1
 tags:
 - inference-optimization

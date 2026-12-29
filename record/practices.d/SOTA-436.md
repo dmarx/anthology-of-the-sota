@@ -20,6 +20,7 @@ consensus_note: >-
   reading did not survey them. The evidence here is one group, one paper
   (LIT-747). Read as of 2026-10.
 title: 'Route a very large or non-grid input through cross-attention into a small learned latent array, so that depth no longer scales with input size'
+short_label: "Latent cross-attention"
 version: 1
 tags:
 - model-architecture

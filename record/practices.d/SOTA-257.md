@@ -17,6 +17,7 @@ consensus_note: >-
   than the underlying sweep — though the K=4 ensemble already beats the
   parameter-scaling limit without extrapolation.
 title: 'Spend surplus compute on an ensemble of independently seeded models and distil it, rather than on one larger model'
+short_label: "Distilled seed ensemble"
 version: 2
 history:
 - version: 2

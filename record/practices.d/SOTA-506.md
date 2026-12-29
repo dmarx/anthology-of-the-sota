@@ -19,6 +19,7 @@ consensus_note: >-
   WECHSEL (LIT-934) count only the target's tokens. Three papers are a
   sample, not a reading.
 title: "When quoting a training saving from starting at a pretrained checkpoint, charge the checkpoint's own pretraining, or say the saving is only for reusing a checkpoint that already exists"
+short_label: "Count warm-start cost"
 version: 1
 tags:
 - analysis-and-evaluation

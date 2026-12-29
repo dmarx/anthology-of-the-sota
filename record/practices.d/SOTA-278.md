@@ -11,6 +11,7 @@ consensus_note: >-
   benchmark number as a capability, and nobody has put a figure on what share
   of any reported limit is demand rather than absence.
 title: 'Before reporting that a model cannot do something, rule out the evaluation'
+short_label: "Rule out a faulty eval"
 version: 1
 tags:
 - analysis-and-evaluation

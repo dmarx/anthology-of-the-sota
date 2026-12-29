@@ -16,6 +16,7 @@ promote_when: >-
   it: further confirmation that transformer activations have low stable
   rank, which is already proved at initialization and measured in training.
 title: "Before adopting a spectral optimizer, measure the stable rank of each block's incoming activations against its gradient's nuclear rank"
+short_label: "Spectral optimizer check"
 version: 2
 history:
 - version: 2

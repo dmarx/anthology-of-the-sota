@@ -58,7 +58,7 @@ whole sentence.
   those two kinds.
 - A node no longer says its code. Pointing at it shows the title, and the lists
   beside the graph give every code.
-- The graph shows eight linked documents at most, where it showed ten: labels are
-  wider than codes, and ten overlapped in a 280-pixel panel.
+- The graph shows up to 14 linked documents, where it showed ten. In a window about
+  1,000 pixels wide its panel is 280, and the labels of a busy graph overlap there.
 - A document retired later may need a new label, since the graph does not show
   status.

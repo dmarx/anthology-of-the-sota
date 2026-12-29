@@ -32,7 +32,7 @@ used:
 
 ## The brief
 
-A document's page on the site draws it among up to eight documents it is
+A document's page on the site draws it among up to 14 documents it is
 linked to. Each is a dot with a label under it, and the label is all a reader
 sees without pointing at it. The dot's colour says the kind (practice, paper,
 theory), so a label need not. Give every document on the sheet a label.

@@ -25,6 +25,7 @@ consensus_note: >-
   its resolution-duration buckets. That is adoption, per DP-005. The field has
   converged, and no report has isolated the effect. Read as of 2026-09.
 title: 'Show a video diffusion model images before and alongside video'
+short_label: "Add images to video data"
 version: 4
 history:
 - version: 2

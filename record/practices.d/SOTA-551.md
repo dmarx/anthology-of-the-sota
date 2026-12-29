@@ -19,6 +19,7 @@ consensus_note: >-
   the vocabulary, exists outside the record; none of it has been read
   here, so the field has not been judged.
 title: "When a small drafter serves a large vocabulary, score token clusters and take the top few rather than projecting onto every token"
+short_label: "Drafter token clusters"
 version: 1
 tags:
 - inference-optimization

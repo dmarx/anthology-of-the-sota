@@ -12,6 +12,7 @@ promote_when: >-
   the early-use measure can, the account holds. The source's bimodal
   convergence is suggestive and was not designed as that test.
 title: 'Command-to-outcome mutual information scores an interface because it measures how reliably the operator''s input determines what happens at the chosen horizon, which rewards a learnable channel rather than an intuitive one'
+short_label: "MI rewards learnability"
 version: 1
 tags:
 - human-ai-interaction

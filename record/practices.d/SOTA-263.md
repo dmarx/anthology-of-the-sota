@@ -12,6 +12,7 @@ consensus_note: >-
   correction. `emerging` rather than `converged`, because the magnitude is
   tuned in every source and nobody agrees on it.
 title: 'Shift the timestep schedule when the resolution changes, because more pixels need more noise'
+short_label: "Resolution noise shift"
 version: 4
 history:
 - version: 2

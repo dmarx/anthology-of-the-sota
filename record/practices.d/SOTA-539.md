@@ -24,6 +24,7 @@ consensus_note: >-
   measurement (DP-005), and drafters published since compare against
   EAGLE-3 rather than Medusa.
 title: "Draft with decoding heads trained on the frozen target's last hidden state, and verify a pruned tree of their guesses exactly"
+short_label: "Medusa decoding heads"
 version: 1
 tags:
 - inference-optimization

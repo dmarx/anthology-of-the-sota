@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprceog
 title: 'A phrase placed in a word slot is read as a lemma, and the reading comes from the construction rather than the phrase''s frequency'
+short_label: "Word slot makes a lemma"
 version: 2
 history:
 - version: 2

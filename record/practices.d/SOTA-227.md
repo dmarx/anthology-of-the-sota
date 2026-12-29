@@ -13,6 +13,7 @@ consensus_note: >-
   it is chiefly a latency technique, and where it stops paying on throughput
   is less settled than this document first said — see the conditions.
 title: 'Decode with a draft model and an accept-reject rule, which is exactly lossless'
+short_label: "Speculative decoding"
 version: 2
 history:
 - version: 2

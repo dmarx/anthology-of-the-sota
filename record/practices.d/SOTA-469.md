@@ -12,6 +12,7 @@ promote_when: >-
   lab does not count, and neither does an encoder, whose output embedding
   is thrown away after pre-training.
 title: 'Tie the output projection to the input embedding in a small language model'
+short_label: "Tie embeddings if small"
 version: 1
 tags:
 - model-architecture

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpn1kz1
 title: 'Batch normalization helps by smoothing the optimization landscape, not by reducing internal covariate shift'
+short_label: "BatchNorm smooths loss"
 version: 1
 tags:
 - model-stability

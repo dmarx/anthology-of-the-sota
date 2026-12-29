@@ -14,6 +14,7 @@ promote_when: >-
   further measurement of LayerNorm gain spread, which is the correlate this
   account already rests on.
 title: 'Activation outliers are a product of pre-training optimization choices, not an emergent property of scale'
+short_label: "Outliers are recipe-made"
 version: 1
 tags:
 - numerics-and-precision

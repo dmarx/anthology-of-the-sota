@@ -12,6 +12,7 @@ promote_when: >-
   figures alone cannot satisfy this: the practice is worth its cost only
   if the check changes conclusions.
 title: 'Before resting a claim on a particular sparse-autoencoder latent, train a second seed and check that the latent recurs'
+short_label: "Check SAE latents recur"
 version: 1
 tags:
 - concept-geometry

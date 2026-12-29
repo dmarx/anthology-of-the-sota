@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpq5g15
 title: 'The aggregate loss curve is a lossy projection of training, in at least three measured ways'
+short_label: "Loss curves hide detail"
 version: 1
 tags:
 - analysis-and-evaluation

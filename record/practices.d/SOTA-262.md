@@ -13,6 +13,7 @@ consensus_note: >-
   used against the cross-attention conditioning they displace, and that the
   two ingredients have still never been separated.
 title: 'Give each modality its own weights and let the streams attend jointly'
+short_label: "Per-modality weights"
 version: 2
 history:
 - version: 2

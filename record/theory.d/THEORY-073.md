@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpgrdfw
 title: 'Training passes through stages marked by changes in loss-landscape degeneracy, and the loss curve does not show them'
+short_label: "Degeneracy marks stages"
 version: 1
 tags:
 - analysis-and-evaluation

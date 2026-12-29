@@ -13,6 +13,7 @@ consensus_note: >-
   Converged in the sense that the failure is known and handled, not in the
   sense that one fix won. Read as of 2026-09.
 title: "Break batch normalization's cross-sample leak before it solves your contrastive task for you"
+short_label: "Stop BatchNorm leakage"
 version: 1
 tags:
 - model-stability

@@ -6,6 +6,7 @@ status_note: >-
   stated, and no source here describes one. A measured version would
   resemble what CheckFreq does for checkpoint intervals (SOTA-054)
 title: 'Adapt buffer sizes to network conditions'
+short_label: "Network-adaptive buffers"
 version: 1
 tags:
 - distributed-optimization

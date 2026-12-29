@@ -13,6 +13,7 @@ consensus_note: >-
   four evaluation budgets, with the failure it corrects measured rather than
   asserted. Read as of 2026-09.
 title: 'For guided sampling, use a second-order multistep solver on the data-prediction parameterization, not a higher-order solver on the noise prediction'
+short_label: "DPM-Solver++ with CFG"
 version: 2
 history:
 - version: 2

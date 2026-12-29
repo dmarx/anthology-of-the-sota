@@ -17,6 +17,7 @@ promote_when: >-
   results from a model trained under the separator mask, where the
   condensation is forced by construction.
 title: 'A separator token condenses the content of the segment it closes, rather than only receiving attention a head has nowhere else to put'
+short_label: "Separators condense text"
 version: 1
 tags:
 - attention-techniques

@@ -21,6 +21,7 @@ consensus_note: >-
   in the record defends the objective now, which is the field moving away,
   not a replication of the reason.
 title: "Train the draft head to regress the target's next hidden feature, with a token loss beside it, and read tokens off the predicted feature"
+short_label: "EAGLE feature draft"
 version: 1
 tags:
 - inference-optimization

@@ -2,6 +2,7 @@
 number: 2
 status: Active
 title: File one practice from papers already in the record
+short_label: "File one practice"
 slug: file-practice
 summary: >-
   filing one practice at the status and consensus its evidence supports,

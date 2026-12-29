@@ -24,6 +24,7 @@ consensus_note: >-
   and does not carry to reflow. `emerging` stands because the practice is
   both halves together. Read as of 2026-10.
 title: 'Connect data and noise on a straight line, and sample the training timesteps from a logit-normal rather than uniformly'
+short_label: "Logit-normal timesteps"
 version: 5
 history:
 - version: 2

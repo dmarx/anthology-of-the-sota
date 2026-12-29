@@ -23,6 +23,7 @@ consensus_note: >-
   method as their baseline, EAGLE-3 (LIT-185) and DFlash's EAGLE-3 tree
   among them, which is adoption and not a second measurement of the tree.
 title: "Shape a draft tree per context by the drafter's path confidence, not by a fixed template"
+short_label: "Dynamic draft tree"
 version: 1
 tags:
 - inference-optimization

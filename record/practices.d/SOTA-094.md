@@ -2,6 +2,7 @@
 number: 94
 status: 'Active'
 title: 'count accelerator efficiency alongside sample efficiency when choosing a batch size: larger batches mean larger matrix multiplications'
+short_label: "Batch size for hardware"
 version: 1
 tags:
 # Retagged from the report of unbound lineage, with SOTA-092 and SOTA-093.

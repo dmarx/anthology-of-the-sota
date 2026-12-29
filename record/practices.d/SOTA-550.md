@@ -19,6 +19,7 @@ consensus_note: >-
   (about 6%) is of the order a single run's noise could produce. No other
   paper in the record selects among sampled one-pass drafts.
 title: "With a drafter that gives per-position marginals in one pass, sample several drafts and let the target pick the one it expects to accept furthest before verifying, tuning the drafter's temperature with the number of drafts"
+short_label: "Sample several drafts"
 version: 1
 tags:
 - inference-optimization

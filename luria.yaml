@@ -627,7 +627,7 @@ fields:
     derive: '{published}'
     from: source[0]
   # What a document is called where its title is too long: a node of the graph
-  # on a document's page (`graph.label_by` in views.yaml). BRIEF-tmpxlvao says how
+  # on a document's page (`graph.label_by` in views.yaml). BRIEF-007 says how
   # to write one. Optional: a node without one shows its code.
   short_label:
     label: Short label

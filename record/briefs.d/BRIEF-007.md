@@ -1,5 +1,8 @@
 ---
+number: 7
 status: Active
+formerly:
+- BRIEF-tmpxlvao
 title: 'Give documents a short label'
 slug: short-labels
 summary: >-
@@ -21,7 +24,7 @@ used:
     the runs and rewrote six. v3 has not been run.
 ---
 
-# BRIEF-tmpxlvao: Give documents a short label
+# BRIEF-007: Give documents a short label
 
 ## Parameters
 
@@ -128,4 +131,4 @@ From two v1 runs over 96 documents, ten of them given to both workers:
   closed list of abbreviations. The 18-character target is gone: 66 of 106
   labels missed it, and a graph still reads at 24. An example that
   broke the limit is fixed, and the check says what it needs.
-- v1 (2026-12-29): written for the pilot ([ADR-tmplxo6a](../decisions.d/ADR-tmplxo6a.md)).
+- v1 (2026-12-29): written for the pilot ([ADR-076](../decisions.d/ADR-076.md)).

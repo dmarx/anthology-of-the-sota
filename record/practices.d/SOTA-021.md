@@ -18,14 +18,14 @@ source:
 introduced_by:
 - LIT-015
 summary: >-
-  Santurkar et al. (2018), [LIT-015](../literature.d/LIT-015.md) — [ARXIV-1806.02375](https://arxiv.org/abs/1806.02375).
+  Bjorck et al. (2018), [LIT-015](../literature.d/LIT-015.md) — [ARXIV-1806.02375](https://arxiv.org/abs/1806.02375).
 ---
 
 # SOTA-021: Monitor loss landscape smoothness during training
 
 ## Source
 
-Santurkar et al. (2018), [LIT-015](../literature.d/LIT-015.md) — [ARXIV-1806.02375](https://arxiv.org/abs/1806.02375).
+Bjorck et al. (2018), [LIT-015](../literature.d/LIT-015.md) — [ARXIV-1806.02375](https://arxiv.org/abs/1806.02375).
 
 ## Why this is retired rather than rewritten
 

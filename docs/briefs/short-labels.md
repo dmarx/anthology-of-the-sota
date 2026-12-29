@@ -46,7 +46,9 @@ Workers that read and report, and change nothing in the record:
 
 - `{SHEET}`: the worksheet. Each document has a heading with its code, then
   its title, summary, and the documents it is linked to. A label already
-  given is in square brackets after the code.
+  given is in square brackets after the code. After each linked document is how
+  it is linked: `source` means it is this document's source, `its source` that
+  this document is a source of it.
 - `{OUT}`: the file to write your labels to.
 
 ## The brief
@@ -66,7 +68,8 @@ theory), so a label need not. Give every document on the sheet a label.
    about anything; "Decoder speedup baseline" could not.
 3. **Use the name a practitioner would**, where there is one: "EAGLE feature
    draft", not "Regress next feature". Do not coin an acronym or a term, and
-   take a name only from the sheet or the document. A paper's own name labels
+   take a name only from the sheet, the document or its
+   paper's close reading (NOTE). A paper's own name labels
    the paper; it labels a practice only when people call the practice that
    ("Medusa decoding heads"), not because the paper introduced it ("CausVid
    two-way teacher").
@@ -76,7 +79,7 @@ theory), so a label need not. Give every document on the sheet a label.
 5. **Not recommend or assert what the record has retired.** The graph does
    not show status. A document whose status is Superseded or Rejected gets
    the name of its idea, a noun phrase: "Internal covariate shift", not "BN
-   cuts covariate shift".
+   cuts covariate shift". A duplicate of another document is named as one: "BatchNorm order (dup)".
 
 **Form**
 
@@ -84,8 +87,9 @@ theory), so a label need not. Give every document on the sheet a label.
   do not drop the subject to get there.
 - Sentence case, no full stop, no document code. Keep a name's own spelling
   (`AdamW`, `muP`, `LLaMA 2`).
-- Abbreviate only these: LR, RL, LM, LLM, MoE, FFN, KV, CFG, MTP, SAE, BPE,
-  AR (autoregressive), and what a document's own title abbreviates. Write
+- Abbreviate only these: LR, RL, LM, LLM, ICL, CoT, GNN,
+  ES (evolution strategies), MoE, FFN, KV, CFG, MTP, SAE, BPE, MLA,
+  init, AR (autoregressive), and what a document's own title abbreviates. Write
   BatchNorm and LayerNorm, not BN and LN.
 - No two documents of one kind share a label. A practice and the paper it
   comes from may.
@@ -103,6 +107,12 @@ theory), so a label need not. Give every document on the sheet a label.
   ("BatchNorm smooths loss").
 - **ADR, DP, SEC, BRIEF**: the decision, principle, passage or task in a few
   words.
+
+**Work down the sheet about 25 documents at a time**: read them, append their
+labels to `{OUT}`, then go on, so a run that stops loses little. Write each
+label yourself from what you read; do not generate labels with a script.
+Where a linked document's label is in brackets, spell the technique as it
+does.
 
 **When the sheet does not settle it**, open the document. Say in your report
 which ones you opened.
@@ -140,8 +150,19 @@ From two v1 runs over 96 documents, ten of them given to both workers:
   worker labelled five practices with the name of the paper behind them.
 - **The check refused `EAGLE-2`** as a document code (v2). Fixed in the script.
 
+- **Workers saved two to four times, not every 25 documents** (v4). Nothing
+  was lost, but a run that stopped would have lost half a sheet.
+- **An old practice's summary is only a citation** (v4), so its sheet entry
+  says no more than its title. Open those: one title gave a figure its own
+  body disowns.
+
 ## Changes
 
+- v5 (2026-12-29): after the full run. More abbreviations, a form for
+  duplicates, and names may come from a close reading.
+- v4 (2026-12-29): for the full run. Labels are saved as the work goes, and a
+  technique is spelled as the labels already given spell it. The sheet lists
+  each linked document once.
 - v3 (2026-12-29): when a paper's name may label a practice.
 - v2 (2026-12-29): after the v1 pilot. Rules 2 and 5, names first in rule 3, a
   closed list of abbreviations. The 18-character target is gone: 66 of 106

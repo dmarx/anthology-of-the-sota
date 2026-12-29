@@ -27,6 +27,11 @@ promote_when: >-
 # that the two agree.
 title: What is true, stated as a finding
 
+# REQUIRED. What the graph on a document's page calls this one, 24 characters
+# at most: the only text under its dot, so it must say the subject on its own
+# and tell it from the documents linked to it. BRIEF-007 says how to write one.
+short_label: ''
+
 version: 1
 
 # Exactly one of the thirteen, from the same table the practices and the

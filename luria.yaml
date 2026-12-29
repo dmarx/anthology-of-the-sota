@@ -628,10 +628,18 @@ fields:
     from: source[0]
   # What a document is called where its title is too long: a node of the graph
   # on a document's page (`graph.label_by` in views.yaml). BRIEF-007 says how
-  # to write one. Optional: a node without one shows its code.
+  # to write one, and ADR-076 why each document has one. A close reading's is
+  # derived from its paper's.
   short_label:
     label: Short label
-    blurb: the name a graph node shows, 24 characters at most
+    blurb: >-
+      What the document is called in the graph on a document's page, where it
+      is drawn as a dot among the documents it is linked to. This is the only
+      text under the dot, so it has to say what the document is about to a
+      reader who has not opened it, and tell it from its neighbours. The dot's
+      colour gives the kind, and pointing at it shows the title. 24 characters
+      at most: a longer one is cut
+    required: true
     unique: true
   # `status:` declared as the controlled vocabulary it is (#181),
   # written by `luria upgrade statuses`.

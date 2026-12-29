@@ -28,6 +28,11 @@ status: Proposed
 # that the two agree, because two copies of a string is a projection that drifts.
 title: Decision, stated as the thing you did
 
+# REQUIRED. What the graph on a document's page calls this one, 24 characters
+# at most: the only text under its dot, so it must say the subject on its own
+# and tell it from the documents linked to it. BRIEF-007 says how to write one.
+short_label: ''
+
 # Which revision of this decision's claim you are reading. Standard frontmatter
 # for every scheme, and it moves rarely here: a decision that CHANGES is
 # superseded by a new one, not edited. Bump it when the same choice is restated

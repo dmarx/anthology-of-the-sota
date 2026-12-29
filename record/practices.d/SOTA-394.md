@@ -16,6 +16,7 @@ consensus_note: >-
   distribution-matching teacher for a causal 1.3B student. That is adoption
   and not a second test. Read as of 2026-09.
 title: 'When distilling a causal few-step video generator, take the teacher bidirectional, not causal'
+short_label: "Bidirectional teacher"
 version: 3
 history:
 - version: 2

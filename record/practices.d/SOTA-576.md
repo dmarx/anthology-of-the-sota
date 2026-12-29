@@ -20,6 +20,7 @@ consensus_note: >-
   warm-up; the aligned diffusion drafters that followed (SpecDiff-2,
   DFlash) draft from the first token.
 title: "When a diffusion drafter is not aligned to the target, draft the opening of each generation with an autoregressive drafter and switch to the diffusion drafter after it"
+short_label: "Warm up with AR drafter"
 version: 1
 tags:
 - inference-optimization

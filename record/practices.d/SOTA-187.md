@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmphxjle
 title: 'Train the generative model in a learned compressed latent, not at full resolution'
+short_label: "Generate in latent space"
 version: 5
 history:
 - version: 2

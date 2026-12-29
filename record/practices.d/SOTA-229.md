@@ -15,6 +15,7 @@ consensus_note: >-
   large. The architecture ships in SGLang, which is adoption of the method and
   not a second measurement of the scaling claim.
 title: "Scale the draft model's training data, once nothing constrains it to predict the target's features"
+short_label: "Scale up drafter data"
 version: 1
 tags:
 - inference-optimization

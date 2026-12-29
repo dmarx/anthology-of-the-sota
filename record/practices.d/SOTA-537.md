@@ -15,6 +15,7 @@ consensus_note: >-
   decoding at batch 1, against a speculative baseline of different size
   and data. Not `converged`.
 title: "Report a speculative or parallel decoder's speedup as tokens per second against an optimized plain decoder on the same stack, and state the load, the tokens verified per cycle and how the drafter and its baseline were trained"
+short_label: "Fair speculative speedup"
 version: 1
 tags:
 - analysis-and-evaluation

@@ -20,6 +20,7 @@ consensus_note: >-
   lenience functions, LIT-911), but none varies the drafter's
   denoising steps, so none bears on the joint sweep.
 title: 'With a general-purpose diffusion LM as drafter, and only where a lossy decoder is acceptable, sweep its denoising steps and the acceptance leniency together and choose from the joint frontier in both latency and throughput'
+short_label: "Sweep diffusion drafter"
 version: 1
 tags:
 - inference-optimization

@@ -18,6 +18,7 @@ consensus_note: >-
   in the three abstracts reports it, which is the habit this practice is
   against.
 title: 'Judge a depth-pruned model on held-out loss, generation and multi-step reasoning, not on knowledge multiple-choice benchmarks alone'
+short_label: "Test pruning beyond MCQ"
 version: 1
 tags:
 - analysis-and-evaluation

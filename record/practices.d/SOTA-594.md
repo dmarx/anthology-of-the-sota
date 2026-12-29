@@ -25,6 +25,7 @@ consensus_note: >-
   into an EAGLE-3-style draft model (SOTA-162's implementations). That is
   four labs and three arrangements, counted as adoption.
 title: "Train the drafter after pretraining on the frozen backbone, and keep training it through post-training with no gradient into the backbone, rather than drafting with pretraining's MTP heads"
+short_label: "Train drafter post hoc"
 version: 1
 tags:
 - inference-optimization

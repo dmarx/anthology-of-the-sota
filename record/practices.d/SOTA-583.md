@@ -19,6 +19,7 @@ consensus_note: >-
   below EAGLE is consistent with it but confounded by architecture and
   training, and is also that group's.
 title: "Give a draft head that reads the target's features the token actually sampled at the next position as well, not the feature alone"
+short_label: "Sampled token to drafter"
 version: 1
 tags:
 - inference-optimization

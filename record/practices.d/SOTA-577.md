@@ -24,6 +24,7 @@ consensus_note: >-
   slower than plain decoding (LIT-922), for reasons of integration
   rather than drafting. Engine support is adoption, not evidence (DP-005).
 title: 'Draft the whole block in one pass with a small diffusion drafter conditioned on the target'
+short_label: "One-pass diffusion draft"
 version: 1
 tags:
 - inference-optimization

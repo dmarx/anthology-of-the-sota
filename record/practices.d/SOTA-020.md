@@ -2,6 +2,7 @@
 number: 20
 status: 'Active'
 title: 'Use larger learning rates with batch normalization'
+short_label: "Higher LR with BatchNorm"
 version: 1
 tags:
 - model-stability

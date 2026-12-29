@@ -13,6 +13,7 @@ promote_when: >-
   count. What would not settle it: another method that regularizes in noise
   space and works, which is the observation this is one explanation of.
 title: 'The regularizer that is intractable in data space is tractable in noise space, and bounds the data-space divergence'
+short_label: "Noise KL bounds data KL"
 version: 1
 tags:
 - generative-modeling

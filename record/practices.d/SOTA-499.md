@@ -14,6 +14,7 @@ consensus_note: >-
   is adoption. Drafters that fill a block in one pass verify a chain, so
   the field is not uniform. All single runs, greedy.
 title: "At batch 1, draft a tree of candidates and verify it in one tree-attention pass rather than a single chain"
+short_label: "Draft a token tree"
 version: 1
 tags:
 - inference-optimization

@@ -5,6 +5,7 @@ formerly:
 - THEORY-tmp69thf
 status_note: the experiment that would have confirmed it was eventually run, and the benefit survived the shift being put back
 title: 'Batch normalization works by reducing internal covariate shift'
+short_label: "Internal covariate shift"
 version: 1
 tags:
 - model-stability

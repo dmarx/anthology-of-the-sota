@@ -2,6 +2,7 @@
 number: 79
 status: 'Active'
 title: 'Pre-fetch next batch during compute'
+short_label: "Prefetch next batch"
 version: 1
 tags:
 - data-pipeline

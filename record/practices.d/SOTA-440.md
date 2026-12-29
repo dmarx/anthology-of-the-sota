@@ -22,6 +22,7 @@ consensus_note: >-
   benchmark wins in the source are real but compare whole systems, with the
   baselines' numbers taken from their papers. Read as of 2026-10.
 title: "Supervise a feed-forward 3D reconstructor with a frozen camera-controlled video model's renderings instead of captured multi-view data"
+short_label: "Video renders as 3D data"
 version: 1
 tags:
 - vision-and-graphics

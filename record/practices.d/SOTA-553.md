@@ -18,6 +18,7 @@ consensus_note: >-
   abstract and unread, and followed in their one carried-state run. No paper in the record isolates
   it, so there is no result for anyone to have replicated or disputed.
 title: "If a recurrent layer's state will be carried across segments at inference, carry it across segments in training too"
+short_label: "Train with carried state"
 version: 1
 tags:
 - training-optimization

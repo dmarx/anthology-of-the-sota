@@ -19,6 +19,7 @@ consensus_note: >-
   unreplicated is a causal measurement of the proxy and the outcome moving
   apart in the same deployment.
 title: 'Measure a writing assistant by the outcome it was deployed to improve, not by the text features that used to predict it'
+short_label: "Measure writing outcomes"
 version: 1
 tags:
 - deployment-and-society

@@ -24,6 +24,7 @@ consensus_note: >-
   what `promote_when` asks for, and that is the first thing a full
   reading should check. Not judged against the field until it is.
 title: "Let the drafter cross-attend to the target's KV cache instead of prefilling a cache of its own"
+short_label: "Drafter reads target KV"
 version: 1
 tags:
 - inference-optimization

@@ -19,6 +19,7 @@ consensus_note: >-
   the gaps are of a size a second seed could reverse. No adopter, and no
   outside replication, in the record.
 title: 'With MTP heads that share the output head, train the heads and trunk on the self-distillation part of the MTP gradient only (Soft-MTP)'
+short_label: "Soft-MTP"
 version: 1
 tags:
 - training-optimization

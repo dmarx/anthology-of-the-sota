@@ -23,6 +23,7 @@ consensus_note: >-
   data, not a test of it. On-policy distillation of students in general
   (GKD, arXiv 2306.13649) is not in the record.
 title: "Distil a separate drafter on the target's logits over generated text, not a fixed dataset; the drafter's own samples are the cheap source"
+short_label: "Distil on generated text"
 version: 1
 tags:
 - inference-optimization

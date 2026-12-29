@@ -626,6 +626,13 @@ fields:
   published:
     derive: '{published}'
     from: source[0]
+  # What a document is called where its title is too long: a node of the graph
+  # on a document's page (`graph.label_by` in views.yaml). BRIEF-tmpxlvao says how
+  # to write one. Optional: a node without one shows its code.
+  short_label:
+    label: Short label
+    blurb: the name a graph node shows, 24 characters at most
+    unique: true
   # `status:` declared as the controlled vocabulary it is (#181),
   # written by `luria upgrade statuses`.
   status:
@@ -854,6 +861,7 @@ schemes:
     - promote_when
     - published
     - tags
+    - short_label
     fields:
       # Lineage between practices, the same two relations the literature carries
       # (ADR-011). A practice line and a paper line are not the same shape: the
@@ -1012,6 +1020,7 @@ schemes:
     - promote_when
     - published
     - tags
+    - short_label
     fields:
       status:
         vocabulary: theory-statuses
@@ -1158,6 +1167,7 @@ schemes:
     use:
     - primary_topic
     - tags
+    - short_label
     fields:
       # The publication date, and the one place it lives. A LIT note is about a
       # paper, so the paper's date is this scheme's fact; SOTA and NOTE read it
@@ -1270,6 +1280,11 @@ schemes:
         derive: '{tags}'
         from: paper
         many: true
+      # Its paper's name too, for the same reason. The two are told apart in
+      # the graph by colour.
+      short_label:
+        derive: '{short_label}'
+        from: paper
     axis: tags
     successor: superseded_by
   # ── This project reasoning about itself ──────────────────────────────────
@@ -1279,6 +1294,7 @@ schemes:
     allocate: merge
     use:
     - status
+    - short_label
     fields:
       tags:
         vocabulary: adr-tags
@@ -1307,6 +1323,7 @@ schemes:
     titles_generalize: true
     use:
     - status
+    - short_label
     fields:
       tags:
         vocabulary: dp-tags
@@ -1338,6 +1355,7 @@ schemes:
     allocate: merge
     use:
     - status
+    - short_label
     references:
       parts:
         label: Parts
@@ -1358,6 +1376,7 @@ schemes:
     alias: BRIEF-{slug}
     use:
     - status
+    - short_label
     fields:
       slug:
         label: Slug

@@ -2,6 +2,7 @@
 number: 6
 status: 'Active'
 title: 'Consider alternatives like LayerNorm for transformers'
+short_label: "LayerNorm over BatchNorm"
 version: 1
 tags:
 - model-stability

@@ -20,6 +20,7 @@ consensus_note: >-
   acceptance (LIT-912) and DistillSpec's lenience functions
   (LIT-911), are different rules, used without reference to this one.
 title: 'If you relax speculative acceptance, interpolate the target toward the draft, (1−λ)p + λq: among relaxations fixed before the draft token is seen, it accepts most under a total-variation budget'
+short_label: "Interpolated acceptance"
 version: 1
 tags:
 - inference-optimization

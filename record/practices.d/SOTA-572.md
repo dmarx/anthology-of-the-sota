@@ -19,6 +19,7 @@ consensus_note: >-
   and partly not significant for SaGe. At 1.3B and 2.4B the BPE-seeded
   PathPiece fell behind plain BPE.
 title: 'When building a vocabulary top-down by pruning, start from a large BPE vocabulary rather than the most frequent n-grams'
+short_label: "Prune down from BPE"
 version: 1
 tags:
 - representation-and-encoding

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgaak8
 title: 'Skip-gram node embeddings with negative sampling implicitly factorize a closed-form matrix: DeepWalk the log of the degree-normalized average of the first T random-walk transition powers, shifted by log b, and LINE the same with T = 1'
+short_label: "DeepWalk factorizes"
 version: 1
 tags:
 - graphs-and-networks

@@ -19,6 +19,7 @@ consensus_note: >-
   paper's own adaptation of DistillSpec. No other paper in the record
   trains a drafter on this objective.
 title: "When aligning a one-pass diffusion drafter to its target, train it to maximize the expected accepted streak over the whole draft window, not per-token agreement"
+short_label: "Accepted-streak drafter"
 version: 1
 tags:
 - inference-optimization

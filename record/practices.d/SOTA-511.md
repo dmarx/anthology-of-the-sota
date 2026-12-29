@@ -21,6 +21,7 @@ consensus_note: >-
   Aligned or target-conditioned diffusion drafters (SpecDiff-2, DFlash)
   verify their sampled block directly, so the field has not taken it up.
 title: "When an off-the-shelf diffusion LM drafts under greedy decoding, verify a left-to-right path searched through its per-position candidates with a causal scorer, not its per-position argmax"
+short_label: "Search diffusion drafts"
 version: 1
 tags:
 - inference-optimization

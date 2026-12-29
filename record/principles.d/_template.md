@@ -24,6 +24,11 @@ status: Active
 # `# DP-NNN:` heading; `luria lint` checks that the two agree.
 title: The principle, stated as a claim you can disagree with
 
+# REQUIRED. What the graph on a document's page calls this one, 24 characters
+# at most: the only text under its dot, so it must say the subject on its own
+# and tell it from the documents linked to it. BRIEF-007 says how to write one.
+short_label: ''
+
 # Principles are LIVING DOCUMENTS. Bump this whenever the principle's scope or
 # claim changes, and add a `history:` entry saying what changed. A principle
 # stated about one artifact is a principle nobody applies to the next one, and

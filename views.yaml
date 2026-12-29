@@ -16,7 +16,7 @@ default:
   filters: [status]
   document:
     header: [status, date]
-    hide: [version, history, formerly, superseded_by, compared_against, contested_by, influenced_by]
+    hide: [version, history, formerly, short_label, superseded_by, compared_against, contested_by, influenced_by]
 schemes:
   LIT:
     columns: [code, title, first_author, published, status]
@@ -47,20 +47,23 @@ fields:
     palette: categorical
 terms: [tags]
 # The graph on a document's page, of the document and what it is linked to
-# (mantle's ADR-029, as in nucleation). A node is coloured by its kind of
+# (mantle's decision 29, as in nucleation). A node is coloured by its kind of
 # document and sized by how many documents it is linked to. No relation is
-# hidden: each one here is a claim about the two documents. A node's code
-# says its kind, so the colours need no legend; a kind not listed takes the
-# site's link colour. A close reading (NOTE) links only to its paper, so it
-# is under the default `min_nodes` and has none.
+# hidden: each one here is a claim about the two documents. A node shows its
+# document's `short_label`, or its code until it has one, so the colour is
+# what says its kind; a kind not listed takes the site's link colour. A close
+# reading (NOTE) links only to its paper, so it is under the default
+# `min_nodes` and has none. Eight linked documents, not nucleation's ten:
+# labels are wider than codes, and ten overlap in a narrow window.
 graph:
-  max_nodes: 10
+  max_nodes: 8
+  label_by: short_label
   color_by: scheme
   colors:
     SOTA: "#4e79a7"
     THEORY: "#59a14f"
     LIT: "#bab0ab"
-    NOTE: "#8a8478"
+    NOTE: "#9c755f"
     ADR: "#f28e2b"
     DP: "#b07aa1"
   size_by: links

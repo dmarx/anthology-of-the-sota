@@ -37,7 +37,7 @@ Not covered: NOTE — no `undecided` group on their status.
 | 2026-12-22 | Proposed | [ADR-073](../../record/decisions.d/ADR-073.md) | 2 | The published site is built by mantle, not by luria site |
 | 2026-12-28 | Proposed | [ADR-074](../../record/decisions.d/ADR-074.md) | 10 | The record runs luria 3.2.0, and mantle writes its pages |
 | 2026-12-28 | Proposed | [ADR-075](../../record/decisions.d/ADR-075.md) | 1 | arXiv is asked about identifiers nightly, not on every merge |
-| 2026-12-29 | Proposed | [ADR-076](../../record/decisions.d/ADR-076.md) | 1 | Every document in the graph has a short label |
+| 2026-12-29 | Proposed | [ADR-076](../../record/decisions.d/ADR-076.md) | 2 | Every document in the graph has a short label |
 
 ## LITs
 

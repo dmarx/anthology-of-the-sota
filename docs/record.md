@@ -71,7 +71,7 @@ Every entry carries `title` and `date`. Everything else is listed below rather t
 - `primary_topic` — derived — `{tags[0]}`, never written (luria.yaml: schemes.SOTA.fields.primary_topic)
 - `promote_when` — required when `status` is `Proposed`, `Deferred` (luria.yaml: schemes.SOTA.fields.promote_when)
 - `published` — derived — `{published}` from `source[0]`, never written (luria.yaml: schemes.SOTA.fields.published)
-- `short_label` — optional (luria.yaml: schemes.SOTA.fields.short_label) — *the name a graph node shows, 24 characters at most*
+- `short_label` — required (luria.yaml: schemes.SOTA.fields.short_label) — *What the document is called in the graph on a document's page, where it is drawn as a dot among the documents it is linked to. This is the only text under the dot, so it has to say what the document is about to a reader who has not opened it, and tell it from its neighbours. The dot's colour gives the kind, and pointing at it shows the title. 24 characters at most: a longer one is cut*
 - `undecided` — any of `Deferred`, `Proposed` (luria.yaml: schemes.SOTA.fields.status.groups.undecided) — *not yet decided — what the pending report selects*
 - `retired` — any of `Rejected`, `Superseded` (luria.yaml: schemes.SOTA.fields.status.groups.retired) — *no longer held — a citation of one is reported unless it also cites the successor*
 
@@ -91,7 +91,7 @@ Every entry carries `title` and `date`. Everything else is listed below rather t
 - `primary_topic` — derived — `{tags[0]}`, never written (luria.yaml: schemes.THEORY.fields.primary_topic)
 - `promote_when` — required when `status` is `Proposed`, `Deferred` (luria.yaml: schemes.THEORY.fields.promote_when)
 - `published` — derived — `{published}` from `source[0]`, never written (luria.yaml: schemes.THEORY.fields.published)
-- `short_label` — optional (luria.yaml: schemes.THEORY.fields.short_label) — *the name a graph node shows, 24 characters at most*
+- `short_label` — required (luria.yaml: schemes.THEORY.fields.short_label) — *What the document is called in the graph on a document's page, where it is drawn as a dot among the documents it is linked to. This is the only text under the dot, so it has to say what the document is about to a reader who has not opened it, and tell it from its neighbours. The dot's colour gives the kind, and pointing at it shows the title. 24 characters at most: a longer one is cut*
 - `undecided` — any of `Deferred`, `Proposed` (luria.yaml: schemes.THEORY.fields.status.groups.undecided) — *not yet decided — what the pending report selects*
 - `retired` — any of `Rejected`, `Superseded` (luria.yaml: schemes.THEORY.fields.status.groups.retired) — *no longer held — a citation of one is reported unless it also cites the successor*
 
@@ -107,7 +107,7 @@ Every entry carries `title` and `date`. Everything else is listed below rather t
 - `tags` — required, one or more of `training-optimization`, `systems-optimization`, `numerics-and-precision`, `model-stability`, `distributed-optimization`, `data-pipeline`, `attention-techniques`, `model-architecture`, `inference-optimization`, `adaptation-and-tuning`, `in-context-learning`, `representation-and-encoding`, `representation-learning`, `analysis-and-evaluation`, `generative-modeling`, `vision-and-graphics`, `multimodal-learning`, `deployment-and-society`, `biomolecular-modeling`, `signal-structure`, `concept-geometry`, `agents-and-environments`, `graphs-and-networks`, `physical-sciences`, `human-ai-interaction`, `tiny-models`, `capability-thresholds`, `flows-and-transport`, `few-step-generation`, `reinforcement-learning`, `recommender-systems`, `combinatorial-optimization` (luria.yaml: schemes.LIT.fields.tags; vocabulary 'topics': values) — *The thirty-two kinds of claim this anthology files against — the primary axis of both the practice registry and the reading list, and the same thirty-two for each (ADR-026). The filing rule is the point: take a domain topic when the claim is ABOUT the domain; a claim merely discovered in one still takes its kind. The axis organizes the record, it does not bound it: content the list cannot place is evidence the list is short (ADR-059).*
 - `published` — required (luria.yaml: schemes.LIT.fields.published)
 - `primary_topic` — derived — `{tags[0]}`, never written (luria.yaml: schemes.LIT.fields.primary_topic)
-- `short_label` — optional (luria.yaml: schemes.LIT.fields.short_label) — *the name a graph node shows, 24 characters at most*
+- `short_label` — required (luria.yaml: schemes.LIT.fields.short_label) — *What the document is called in the graph on a document's page, where it is drawn as a dot among the documents it is linked to. This is the only text under the dot, so it has to say what the document is about to a reader who has not opened it, and tell it from its neighbours. The dot's colour gives the kind, and pointing at it shows the title. 24 characters at most: a longer one is cut*
 - `source` — at least one of `arxiv`, `doi`, `url` (luria.yaml: schemes.LIT.field_groups.source)
 - `undecided` — any of `Deferred`, `Proposed` (luria.yaml: schemes.LIT.fields.status.groups.undecided) — *not yet decided — what the pending report selects*
 - `retired` — any of `Rejected`, `Superseded` (luria.yaml: schemes.LIT.fields.status.groups.retired) — *no longer held — a citation of one is reported unless it also cites the successor*
@@ -129,7 +129,7 @@ Every entry carries `title` and `date`. Everything else is listed below rather t
 - `influenced_by` — optional, one or more `ADR` codes when present (luria.yaml: schemes.ADR.references.influenced_by)
 - `tags` — required, one or more of `record`, `taxonomy`, `mechanism`, `migration` (luria.yaml: schemes.ADR.fields.tags; vocabulary 'adr-tags': values) — *What a decision is about, in the order the index shows them. Open, unlike the topics: a decision that needs a word it does not have simply gets one.*
 - `status` — optional, one of `Active`, `Proposed`, `Deferred`, `Superseded`, `Rejected` (luria.yaml: schemes.ADR.fields.status; vocabulary 'adr-statuses': values) — *Whether a decision is in force. Shared by ADR and DP, because as far as being in force goes a principle and a decision are the same kind of object.*
-- `short_label` — optional (luria.yaml: schemes.ADR.fields.short_label) — *the name a graph node shows, 24 characters at most*
+- `short_label` — required (luria.yaml: schemes.ADR.fields.short_label) — *What the document is called in the graph on a document's page, where it is drawn as a dot among the documents it is linked to. This is the only text under the dot, so it has to say what the document is about to a reader who has not opened it, and tell it from its neighbours. The dot's colour gives the kind, and pointing at it shows the title. 24 characters at most: a longer one is cut*
 - `retired` — any of `Rejected`, `Superseded` (luria.yaml: schemes.ADR.fields.status.groups.retired) — *no longer held — a citation of one is reported unless it also cites the successor*
 - `undecided` — any of `Deferred`, `Proposed` (luria.yaml: schemes.ADR.fields.status.groups.undecided) — *not yet decided — what the pending report selects*
 
@@ -139,7 +139,7 @@ Every entry carries `title` and `date`. Everything else is listed below rather t
 - `influenced_by` — optional, one or more `ADR` codes when present (luria.yaml: schemes.DP.references.influenced_by)
 - `tags` — required, one or more of `record`, `evidence`, `craft` (luria.yaml: schemes.DP.fields.tags; vocabulary 'dp-tags': values) — *What a principle is about. Shares its words with the decision tags where they overlap, deliberately — the same subject should not have two names depending on which scheme is talking about it.*
 - `status` — optional, one of `Active`, `Proposed`, `Deferred`, `Superseded`, `Rejected` (luria.yaml: schemes.DP.fields.status; vocabulary 'adr-statuses': values) — *Whether a decision is in force. Shared by ADR and DP, because as far as being in force goes a principle and a decision are the same kind of object.*
-- `short_label` — optional (luria.yaml: schemes.DP.fields.short_label) — *the name a graph node shows, 24 characters at most*
+- `short_label` — required (luria.yaml: schemes.DP.fields.short_label) — *What the document is called in the graph on a document's page, where it is drawn as a dot among the documents it is linked to. This is the only text under the dot, so it has to say what the document is about to a reader who has not opened it, and tell it from its neighbours. The dot's colour gives the kind, and pointing at it shows the title. 24 characters at most: a longer one is cut*
 - `retired` — any of `Rejected`, `Superseded` (luria.yaml: schemes.DP.fields.status.groups.retired) — *no longer held — a citation of one is reported unless it also cites the successor*
 - `undecided` — any of `Deferred`, `Proposed` (luria.yaml: schemes.DP.fields.status.groups.undecided) — *not yet decided — what the pending report selects*
 
@@ -147,7 +147,7 @@ Every entry carries `title` and `date`. Everything else is listed below rather t
 
 - `parts` — optional, one or more `SEC` codes when present (luria.yaml: schemes.SEC.references.parts) — *the passages laid out under this one, in order, a heading level down*
 - `status` — optional, one of `Active`, `Proposed`, `Deferred`, `Superseded`, `Rejected` (luria.yaml: schemes.SEC.fields.status; vocabulary 'adr-statuses': values) — *Whether a decision is in force. Shared by ADR and DP, because as far as being in force goes a principle and a decision are the same kind of object.*
-- `short_label` — optional (luria.yaml: schemes.SEC.fields.short_label) — *the name a graph node shows, 24 characters at most*
+- `short_label` — required (luria.yaml: schemes.SEC.fields.short_label) — *What the document is called in the graph on a document's page, where it is drawn as a dot among the documents it is linked to. This is the only text under the dot, so it has to say what the document is about to a reader who has not opened it, and tell it from its neighbours. The dot's colour gives the kind, and pointing at it shows the title. 24 characters at most: a longer one is cut*
 - `retired` — any of `Rejected`, `Superseded` (luria.yaml: schemes.SEC.fields.status.groups.retired) — *no longer held — a citation of one is reported unless it also cites the successor*
 - `undecided` — any of `Deferred`, `Proposed` (luria.yaml: schemes.SEC.fields.status.groups.undecided) — *not yet decided — what the pending report selects*
 
@@ -158,7 +158,7 @@ Every entry carries `title` and `date`. Everything else is listed below rather t
 - `slug` — required (luria.yaml: schemes.BRIEF.fields.slug) — *the brief's name, as its page and a run spell it*
 - `revision` — required (luria.yaml: schemes.BRIEF.fields.revision) — *bumped with each change, which the brief's Changes section describes*
 - `purpose` — required (luria.yaml: schemes.BRIEF.fields.purpose) — *what the worker is sent to do*
-- `short_label` — optional (luria.yaml: schemes.BRIEF.fields.short_label) — *the name a graph node shows, 24 characters at most*
+- `short_label` — required (luria.yaml: schemes.BRIEF.fields.short_label) — *What the document is called in the graph on a document's page, where it is drawn as a dot among the documents it is linked to. This is the only text under the dot, so it has to say what the document is about to a reader who has not opened it, and tell it from its neighbours. The dot's colour gives the kind, and pointing at it shows the title. 24 characters at most: a longer one is cut*
 - `retired` — any of `Rejected`, `Superseded` (luria.yaml: schemes.BRIEF.fields.status.groups.retired) — *no longer held — a citation of one is reported unless it also cites the successor*
 - `undecided` — any of `Deferred`, `Proposed` (luria.yaml: schemes.BRIEF.fields.status.groups.undecided) — *not yet decided — what the pending report selects*
 

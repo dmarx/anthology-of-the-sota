@@ -44,6 +44,9 @@ Workers that create record entries in a tree the lead commits:
   and the proposed text.
 - **List every file you created** in your report, path by path, so the lead
   commits exactly those.
+- **Give each entry a `short_label`**, required on every kind but NOTE, which
+  takes its paper's: its name in the graph, 24 characters at most. Follow
+  "The brief" in [BRIEF-007](../../record/briefs.d/BRIEF-007.md).
 - **The H1 repeats the title word for word**, as `# CODE: title`.
 
 ## Parameters

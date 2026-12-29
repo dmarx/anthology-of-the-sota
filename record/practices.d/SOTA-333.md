@@ -11,6 +11,7 @@ promote_when: >-
   the authors. The source shows it on a small RNN with videos only. A system
   that adopts the recipe without reporting the ablation does not count.
 title: 'For autoregressive generation of continuous sequences, train with an independent noise level per token and condition the rollout on slightly noised history'
+short_label: "Diffusion Forcing"
 version: 4
 history:
 - version: 2

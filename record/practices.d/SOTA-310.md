@@ -13,6 +13,7 @@ consensus_note: >-
   practice of reporting one circuit is not a competing measurement; nobody had
   counted.
 title: 'Treat a mechanistic explanation that passes circuit error or causal alignment as one of many, and report what you did to rule the others out'
+short_label: "Rule out rival circuits"
 version: 1
 tags:
 - analysis-and-evaluation

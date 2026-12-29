@@ -19,6 +19,7 @@ promote_when: >-
   between it and Active. A benchmark gain from a model that changed other
   things along with the spacing would not count.
 title: 'When sampling a diffusion model in few steps, start at t = T: use trailing, not leading, timestep spacing'
+short_label: "Trailing timesteps"
 version: 2
 history:
 - version: 2

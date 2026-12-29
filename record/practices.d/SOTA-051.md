@@ -2,6 +2,7 @@
 number: 51
 status: 'Active'
 title: 'Initialize a residual or adapter branch to exactly zero, not merely near zero'
+short_label: "Zero-init branches"
 version: 5
 history:
 - version: 2

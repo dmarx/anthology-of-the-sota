@@ -12,6 +12,7 @@ promote_when: >-
   report that distils and compares itself with its previous generation
   does not count.
 title: 'Pretrain a small language model on a larger teacher''s next-token distributions instead of the observed tokens when it will train far past compute-optimal'
+short_label: "Pretraining distillation"
 version: 1
 tags:
 - training-optimization

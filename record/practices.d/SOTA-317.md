@@ -36,6 +36,7 @@ consensus_note: >-
   neighbouring measurement in LIT-516 is independent evidence that
   matrices differ, not evidence about this particular claim.
 title: 'Do not rank singular directions by magnitude when deciding what to discard; check the small end, and check it after fine-tuning'
+short_label: "Test low singular values"
 version: 1
 tags:
 - inference-optimization

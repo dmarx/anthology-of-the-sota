@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmp2qn9u
 title: "Evaluate graph models on a split that follows the application, by time, scaffold, species or target, and do not report a random split's score as the expected performance"
+short_label: "No random graph splits"
 version: 1
 tags:
 - analysis-and-evaluation

@@ -24,6 +24,7 @@ consensus_note: >-
   which is the teacher case this practice excludes. Nobody has re-run
   MeanFlow from scratch. Read as of 2026-10.
 title: 'Without a pretrained teacher, train a one-step generator as a MeanFlow average-velocity model rather than by consistency training or a shortcut model'
+short_label: "MeanFlow from scratch"
 version: 1
 tags:
 - generative-modeling

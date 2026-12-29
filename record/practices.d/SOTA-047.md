@@ -2,6 +2,7 @@
 number: 47
 status: 'Active'
 title: 'Overlap communication with backward pass'
+short_label: "Overlap gradient sync"
 version: 1
 tags:
 - distributed-optimization

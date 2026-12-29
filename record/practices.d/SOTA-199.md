@@ -9,6 +9,7 @@ consensus_note: >-
   arrived at independently in supervised fine-tuning. What is not converged is
   anyone stating it as one idea.
 title: "Regularize a narrow fine-tune against the pre-fine-tuning model's own samples"
+short_label: "Prior-preservation loss"
 version: 1
 tags:
 - adaptation-and-tuning

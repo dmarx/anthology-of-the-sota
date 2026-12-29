@@ -2,6 +2,7 @@
 number: 90
 status: 'Active'
 title: 'Use hardware-specific memory layouts'
+short_label: "Per-device memory layout"
 version: 1
 tags:
 - systems-optimization

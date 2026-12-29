@@ -18,6 +18,7 @@ consensus_note: >-
   effect on two. What nobody has done is use a coverage criterion to choose,
   so the recommendation has evidence for its motivation and none for itself.
 title: 'Choose the checkpoint you post-train from by how much mass it puts on good rare responses, not by validation cross-entropy'
+short_label: "Pick base LM by coverage"
 version: 2
 history:
 - version: 2

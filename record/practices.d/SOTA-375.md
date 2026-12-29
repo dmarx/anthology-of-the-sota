@@ -9,6 +9,7 @@ promote_when: >-
   compute, showing α near 3/4 is better by a stated margin, on more than one
   task. The source asserts the result without numbers.
 title: 'When training with sampled negatives, draw them from the unigram distribution raised to the 3/4 power, not from the unigram or uniform distribution'
+short_label: "Unigram^3/4 negatives"
 version: 2
 history:
 - version: 2

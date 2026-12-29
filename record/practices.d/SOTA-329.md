@@ -10,6 +10,7 @@ promote_when: >-
   parameter count. Another table of baseline numbers copied from earlier
   papers does not count, however large the margin.
 title: 'For short-output tasks, adapt a frozen model with a low-rank intervention on a few positions of the residual stream, not a weight adapter; do not use it for long chain-of-thought'
+short_label: "ReFT for short outputs"
 version: 1
 tags:
 - adaptation-and-tuning

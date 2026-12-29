@@ -15,6 +15,7 @@ consensus_note: >-
   expert, crediting an MLP router for making both unnecessary, and
   describing a FLOP-matched comparison without reporting it.
 title: 'Build the sparse layers from many small experts plus an always-on shared one, not a few large ones'
+short_label: "Many small MoE experts"
 version: 1
 tags:
 - model-architecture

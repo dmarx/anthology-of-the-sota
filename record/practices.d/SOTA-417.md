@@ -17,6 +17,7 @@ promote_when: >-
   Neither would one that bundles this filter with a model-based quality
   classifier.
 title: 'Filter pretraining text by how well the tokenizer compresses it'
+short_label: "Token-compression filter"
 version: 1
 tags:
 - data-pipeline

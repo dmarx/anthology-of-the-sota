@@ -12,6 +12,7 @@ promote_when: >-
   implementation detail. A paper that merely proposes a fifth account and
   shows it fits its own method would not settle it.
 title: 'Why a negative-free siamese network avoids collapse is unsettled, and the three accounts contradict each other'
+short_label: "Siamese collapse puzzle"
 version: 2
 history:
 - version: 2

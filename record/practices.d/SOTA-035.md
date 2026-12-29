@@ -2,6 +2,7 @@
 number: 35
 status: 'Active'
 title: 'use gradient clipping'
+short_label: "Gradient clipping"
 version: 1
 tags:
 - training-optimization

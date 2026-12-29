@@ -16,6 +16,7 @@ promote_when: >-
   settle it: another of those nine being run, which tests the derivation
   rather than the generalization.
 title: 'For a normalized or preconditioned optimizer, width-depth muP is width muP plus a hidden residual multiplier of order 1/L'
+short_label: "1/L residual multiplier"
 version: 1
 tags:
 - training-optimization

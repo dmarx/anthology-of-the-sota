@@ -17,6 +17,7 @@ consensus_note: >-
   The same paper's English appendix has a cheaper alternative beating it.
   No other group in the record has tried it.
 title: 'In an encoder pre-trained for transfer, make the untied output embedding wider than the hidden size; it is discarded before fine-tuning'
+short_label: "Wide output embedding"
 version: 1
 tags:
 - model-architecture

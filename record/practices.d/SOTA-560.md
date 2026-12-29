@@ -25,6 +25,7 @@ consensus_note: >-
   not a test of it (DP-005), and no comparison of ablation types is held.
   How far the field has settled on one has not been assessed here.
 title: 'When knocking out a model component to score a circuit, replace it with its mean over a reference distribution you name beside every score, not with zero'
+short_label: "Mean ablation, not zero"
 version: 1
 tags:
 - analysis-and-evaluation

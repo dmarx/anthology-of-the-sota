@@ -21,6 +21,7 @@ consensus_note: >-
   whether a second group's result agrees. Use in a lab's recipe is adoption,
   not evidence (DP-005).
 title: "In RL on a mixture-of-experts model whose rollouts come from a separate inference engine, replay the engine's expert choices in the trainer"
+short_label: "MoE router replay in RL"
 version: 1
 tags:
 - adaptation-and-tuning

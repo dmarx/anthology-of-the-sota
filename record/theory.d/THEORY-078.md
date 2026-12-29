@@ -12,6 +12,7 @@ promote_when: >-
   activation distribution or frequency. Another demonstration that SIREN
   trains well does not settle it. The claim is about why the others did not.
 title: 'Deep sine networks train when initialization holds every pre-activation near a standard normal, which keeps each layer arcsine-distributed and frequency growth slow; that initialization is what earlier periodic networks lacked'
+short_label: "Sine nets hinge on init"
 version: 1
 tags:
 - model-stability

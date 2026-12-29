@@ -22,6 +22,7 @@ consensus_note: >-
   generalization claim and the controls that attribute it, and those are
   what this practice rests on.
 title: 'Finetune the whole generative model, encoder and decoder, for a dense perception task instead of attaching a head to a backbone'
+short_label: "Generator for perception"
 version: 1
 tags:
 - vision-and-graphics

@@ -10,6 +10,7 @@ promote_when: >-
   depends on alignment depth and refinement does not. The source offers the
   account as a hypothesis to explain a depth threshold.
 title: 'AlphaFold 2 needs the sequence alignment to find a protein''s coarse fold, not to refine it, so accuracy collapses below a minimum alignment depth and barely improves above it'
+short_label: "Deep alignment sets fold"
 version: 1
 tags:
 - biomolecular-modeling

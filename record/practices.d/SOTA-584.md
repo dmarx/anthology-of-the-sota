@@ -21,6 +21,7 @@ consensus_note: >-
   not in the record. The record's other vocabulary papers fix one
   vocabulary per run.
 title: 'Grow the vocabulary during pre-training by merging runs the model already predicts at low entropy, rather than fixing it at step 0'
+short_label: "Vocabulary curriculum"
 version: 1
 tags:
 - representation-and-encoding

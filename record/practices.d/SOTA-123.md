@@ -2,6 +2,7 @@
 number: 123
 status: Active
 title: 'For tiny specialized models, pretrain from scratch on the target SFT or reasoning data instead of pretrain-then-finetune'
+short_label: "Tiny LM: pretrain on SFT"
 version: 1
 tags:
 - adaptation-and-tuning

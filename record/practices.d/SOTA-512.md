@@ -21,6 +21,7 @@ consensus_note: >-
   differ in backbone, tokenizer and training length (300 tokens per active
   parameter at Qwen).
 title: 'Before forming n-gram memory keys, collapse token ids that normalize to the same text'
+short_label: "Normalized n-gram keys"
 version: 1
 tags:
 - representation-and-encoding

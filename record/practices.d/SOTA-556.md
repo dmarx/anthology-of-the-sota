@@ -24,6 +24,7 @@ consensus_note: >-
   SAE features have since been widely built, which is adoption and has not
   been assessed here.
 title: 'Prefer sparse-autoencoder features to neurons as circuit units when the units must be read, keep each SAE''s error term as a node, and report faithfulness without the error nodes'
+short_label: "SAE feature circuits"
 version: 1
 tags:
 - analysis-and-evaluation

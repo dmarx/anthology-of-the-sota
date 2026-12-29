@@ -12,6 +12,7 @@ promote_when: >-
   The probe set must include tokens that do not end a named entity or set
   phrase. More LogitLens or CKA plots on entity tokens do not count.
 title: "N-gram memory works by taking over the early layers' assembly of multi-token patterns, which frees depth the way adding layers would"
+short_label: "N-gram memory adds depth"
 version: 1
 tags:
 - model-architecture

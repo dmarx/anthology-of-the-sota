@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmprlwc2
 title: 'Calibrate a trained classifier with a single temperature fitted on held-out data, not with a richer map'
+short_label: "Temperature scaling"
 version: 1
 tags:
 - analysis-and-evaluation

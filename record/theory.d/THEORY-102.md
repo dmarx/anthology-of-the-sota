@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptf1pd
 title: 'A causal mask implicitly encodes absolute position, because a token can count how many predecessors it may attend to'
+short_label: "Causal mask as position"
 version: 1
 tags:
 - representation-and-encoding

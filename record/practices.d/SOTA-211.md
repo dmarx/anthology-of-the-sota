@@ -17,6 +17,7 @@ consensus_note: >-
   and the practice they argue against is what the reference implementation of
   LIT-229 ships.
 title: 'Spend one fitness evaluation per evolution-strategies direction, not an antithetic pair'
+short_label: "No antithetic ES pairs"
 version: 1
 tags:
 - training-optimization

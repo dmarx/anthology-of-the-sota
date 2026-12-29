@@ -24,6 +24,7 @@ consensus_note: >-
   52.0 against 50.8 for an equal-parameter wide model on four unnamed
   benchmarks, single runs, no throughput.
 title: 'Increase depth before any other dimension when scaling a transformer'
+short_label: "Scale depth first"
 version: 3
 history:
 - version: 2

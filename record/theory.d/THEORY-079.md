@@ -5,6 +5,7 @@ formerly:
 - THEORY-tmpc9v4u
 status_note: its own paper's unconditional numbers contradict it, and a blur-to-noise sweep shows generation degrading sharply as noise is removed
 title: 'What makes a diffusion model generative is iterated restoration of any degradation, not Gaussian noise'
+short_label: "Noise-free diffusion"
 version: 1
 tags:
 - generative-modeling

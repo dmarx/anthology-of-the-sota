@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkh59b
 title: "A model builds a latent vocabulary in its early layers whose units are not the tokenizer's"
+short_label: "LMs build inner lexicons"
 version: 1
 tags:
 - representation-and-encoding

@@ -2,6 +2,7 @@
 number: 42
 status: 'Active'
 title: 'Memory-map large datasets'
+short_label: "Memory-map datasets"
 version: 1
 tags:
 - data-pipeline

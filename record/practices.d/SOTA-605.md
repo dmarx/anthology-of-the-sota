@@ -17,6 +17,7 @@ consensus_note: >-
   of a paper sharing two of its authors (LIT-910). No other group in
   the record has re-segmented a trained model per input.
 title: 'To shorten inputs whose text is known in advance, merge frequent adjacent subwords per batch up to word boundaries and embed the merged tokens with a hypernetwork; on a frozen decoder replace only the input embeddings'
+short_label: "Merge input subwords"
 version: 1
 tags:
 - inference-optimization

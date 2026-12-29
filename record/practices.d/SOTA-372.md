@@ -12,6 +12,7 @@ consensus_note: >-
   GPU-hours on the strength of it. `#304`'s remaining units are where a
   counterexample would show up; none has so far. Read as of 2026-09.
 title: 'Run the encoder on visible tokens only and push the mask tokens into a small decoder you discard'
+short_label: "Visible-token encoder"
 version: 2
 history:
 - version: 2

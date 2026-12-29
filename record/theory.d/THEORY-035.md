@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpp47kd
 title: 'Gradient descent drives the sharpness up to the largest value its own step size tolerates, and then trains there'
+short_label: "Sharpness rises to 2/eta"
 version: 2
 history:
 - version: 2

@@ -6,6 +6,7 @@ status_note: >-
   in the source is a head dimension or a block size; none is a sequence
   length, and "multiple of" and "divisible" appear zero times
 title: 'Keep sequence lengths multiple of 128 for best performance'
+short_label: "Multiple-of-128 lengths"
 version: 3
 history:
 - version: 2

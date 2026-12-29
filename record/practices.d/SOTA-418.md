@@ -21,6 +21,7 @@ promote_when: >-
   wall-clock. More reports that byte models are robust to typos would not
   count, because every byte model is.
 title: 'To drop the tokenizer without losing to BPE, use a two-stage hierarchy with learned chunk boundaries and SSM encoder and decoder layers, not an isotropic byte model'
+short_label: "Learned byte chunking"
 version: 1
 tags:
 - representation-and-encoding

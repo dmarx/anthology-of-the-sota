@@ -22,6 +22,7 @@ consensus_note: >-
   second test. That models now ship the gate is adoption (DP-005). Nobody
   in the record defends the ungated rule against the gate today.
 title: 'Write a linear-attention state with the plain delta rule and no decay gate, so that only the association under the current key changes'
+short_label: "Ungated delta rule"
 version: 1
 tags:
 - attention-techniques

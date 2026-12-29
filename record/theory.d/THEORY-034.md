@@ -11,6 +11,7 @@ promote_when: >-
   the intervention behaves as the geometry predicts. What would not settle it:
   another curated hierarchy recovered, which is the same friendly test again.
 title: 'Concepts sit in embedding space as intersections of half-spaces, so inclusion, intersection and union are geometric operations'
+short_label: "Concepts as half-spaces"
 version: 2
 history:
 - version: 2

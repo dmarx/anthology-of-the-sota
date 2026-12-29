@@ -25,6 +25,7 @@ consensus_note: >-
   carry the claim (Jacob et al. 2018, and the LLM-specific distillation
   variants) is not in the record, so the field has not been assessed.
 title: "To ship a low-bit checkpoint of a finished model, fine-tune it briefly with quantization-aware training against the unquantized model's probabilities"
+short_label: "Low-bit release tuning"
 version: 1
 tags:
 - numerics-and-precision

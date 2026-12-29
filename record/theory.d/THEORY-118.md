@@ -15,6 +15,7 @@ promote_when: >-
   the fixes work is FID curves from one setting. A further paper that adopts
   tangent normalization would not count.
 title: "Continuous-time consistency training is unstable through the time derivative in its tangent, and tangent normalization, which MeanFlow's adaptive loss weight already is, controls it"
+short_label: "Consistency instability"
 version: 1
 tags:
 - generative-modeling

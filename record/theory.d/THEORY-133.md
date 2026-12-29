@@ -12,6 +12,7 @@ promote_when: >-
   encoder's capacity alongside the sign handling does not count. Neither
   does one that only shows invariant encoders score well.
 title: 'Raw Laplacian eigenvector encodings underperform because the network must learn invariance to an arbitrary sign on every eigenvector, and building that invariance into the encoder recovers most of what they carry'
+short_label: "Laplacian sign ambiguity"
 version: 1
 tags:
 - graphs-and-networks

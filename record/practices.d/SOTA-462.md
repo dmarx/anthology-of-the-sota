@@ -12,6 +12,7 @@ promote_when: >-
   report that ships sharing and compares itself with an earlier
   generation does not count.
 title: 'Halve an MQA or GQA model''s KV cache by letting each pair of adjacent layers share one cache, and retune the learning rate'
+short_label: "Cross-Layer Attention"
 version: 1
 tags:
 - attention-techniques

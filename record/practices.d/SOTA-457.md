@@ -11,6 +11,7 @@ promote_when: >-
   virtual node alongside other changes does not settle it, and neither
   does a result from a model that already has global attention.
 title: 'In a message-passing GNN for graph-level prediction, try a virtual node connected to every node, and keep it only if validation favors it'
+short_label: "Try a GNN virtual node"
 version: 1
 tags:
 - graphs-and-networks

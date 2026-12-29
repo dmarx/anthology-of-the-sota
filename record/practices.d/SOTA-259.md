@@ -15,6 +15,7 @@ consensus_note: >-
   removes a previously published small-batch deficit — and the authors say
   they do not know why a fixed token half-life transfers across model scales.
 title: 'Hold Adam''s second-moment half-life fixed in tokens when the batch size changes, not beta_2'
+short_label: "Adam beta2 by batch size"
 version: 1
 tags:
 - training-optimization

@@ -2,6 +2,7 @@
 number: 40
 status: 'Active'
 title: 'larger models are more sample efficient'
+short_label: "Big-LM sample efficiency"
 version: 1
 tags:
 - training-optimization

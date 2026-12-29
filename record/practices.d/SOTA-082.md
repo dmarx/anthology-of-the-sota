@@ -2,6 +2,7 @@
 number: 82
 status: 'Active'
 title: 'Optimize memory layout for hardware'
+short_label: "Compiler memory layouts"
 version: 1
 tags:
 - systems-optimization

@@ -16,6 +16,7 @@ promote_when: >-
   likelihood, is not the number to reproduce. The comparison is VLB against
   VLB. Another model shipping a learned schedule does not count.
 title: 'When the target is likelihood, learn a per-dimension noise schedule conditioned on a learned latent; a scalar or unconditioned one buys nothing'
+short_label: "Per-pixel noise schedule"
 version: 1
 tags:
 - generative-modeling

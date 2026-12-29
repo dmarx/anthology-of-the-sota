@@ -17,6 +17,7 @@ consensus_note: >-
   the modules to build with, and this is the first result saying the
   state-space family kept moving in parallel and is ahead.
 title: 'Build linear-attention layers from the state-space view: expressive discretisation, complex-valued state, and a MIMO readout'
+short_label: "Mamba-3 layer design"
 version: 1
 tags:
 - model-architecture

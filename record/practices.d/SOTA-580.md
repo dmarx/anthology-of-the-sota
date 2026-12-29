@@ -24,6 +24,7 @@ consensus_note: >-
   causes (LIT-569). Nobody has re-evaluated an interpretation, editing or
   similarity method under the two measures, which the source says itself.
 title: 'Judge an intervention on the final hidden state by the prediction change it causes, per document and with its distribution, not by how far it moves the state or the logits'
+short_label: "Hidden-state edit effect"
 version: 1
 tags:
 - analysis-and-evaluation

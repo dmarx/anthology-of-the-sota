@@ -21,6 +21,7 @@ consensus_note: >-
   probe, beats the procedure on Gemma-2-2B before the head is retrained. Not
   assessed beyond this.
 title: 'To remove a classifier''s reliance on a signal that no labelled data separates from the label, ablate the SAE features in its circuit that a person judges irrelevant, then retrain the head'
+short_label: "Ablate spurious features"
 version: 1
 tags:
 - adaptation-and-tuning

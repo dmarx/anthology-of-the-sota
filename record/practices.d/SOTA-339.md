@@ -10,6 +10,7 @@ promote_when: >-
   dominated on appearance tasks. The source compares it only with GAN-only
   and one-directional variants of itself.
 title: 'For unpaired image-to-image translation of appearance, constrain both mappings with a cycle-consistency loss'
+short_label: "Cycle-consistency loss"
 version: 1
 tags:
 - generative-modeling

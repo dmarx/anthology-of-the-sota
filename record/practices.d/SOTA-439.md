@@ -25,6 +25,7 @@ consensus_note: >-
   and the same group's library already runs the tests, so its use is not
   independent. Read as of 2026-10.
 title: 'Test a Kronecker-factored curvature implementation against the cases where KFAC is exact before trusting it'
+short_label: "Test KFAC on exact cases"
 version: 1
 tags:
 - analysis-and-evaluation

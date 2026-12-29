@@ -2,6 +2,7 @@
 number: 93
 status: 'Active'
 title: 'larger batch sizes are beneficial later in training due to better gradient estimates'
+short_label: "Large batches late"
 version: 1
 tags:
 # Retagged from the report of unbound lineage. `training-optimization` names

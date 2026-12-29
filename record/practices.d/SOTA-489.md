@@ -20,6 +20,7 @@ consensus_note: >-
   judged by downstream use is Räuker et al. (2022), which is not held. Not
   assessed beyond this.
 title: 'Test a circuit by predicting from it inputs that should break the behaviour, and run them beside a control that differs only in the predicted cause'
+short_label: "Predict circuit failures"
 version: 1
 tags:
 - analysis-and-evaluation

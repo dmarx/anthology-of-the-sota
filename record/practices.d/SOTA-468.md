@@ -12,6 +12,7 @@ promote_when: >-
   it persists would settle it; a further derivation for untrained models
   would not.
 title: 'Do not read a bits-per-byte difference across tokenizers as a difference in model quality'
+short_label: "Bits per byte misleads"
 version: 2
 history:
 - version: 2

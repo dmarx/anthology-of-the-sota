@@ -13,6 +13,7 @@ consensus_note: >-
   objective converged; the efficiency argument behind it is rarely restated.
   Read as of 2026-09.
 title: 'Supervise vision from the caption, and match image to caption rather than predicting its words'
+short_label: "Contrastive image-text"
 version: 2
 history:
 - version: 2

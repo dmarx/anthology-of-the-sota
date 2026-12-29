@@ -12,6 +12,7 @@ consensus_note: >-
   local layer, whose attention bias can itself represent message passing.
   How widely the hybrid is used beyond these papers has not been assessed.
 title: 'In a graph transformer, keep a local message-passing layer beside global attention in every block, rather than relying on attention and positional encodings alone'
+short_label: "Local GNN plus attention"
 version: 1
 tags:
 - graphs-and-networks

@@ -2,6 +2,7 @@
 number: 71
 status: 'Active'
 title: 'Use gradient clipping with dynamic threshold'
+short_label: "Dynamic gradient clip"
 version: 1
 tags:
 - model-stability

@@ -16,6 +16,7 @@ consensus_note: >-
   literature behind it in representation learning, but nobody outside NVIDIA
   has trained a normalized transformer and reported the comparison.
 title: 'Put every matrix and hidden state on the unit hypersphere, and make each block''s residual step size a learned per-dimension parameter'
+short_label: "Unit-hypersphere weights"
 version: 1
 tags:
 - model-architecture

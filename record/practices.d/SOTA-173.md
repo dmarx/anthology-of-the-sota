@@ -16,6 +16,7 @@ consensus_note: >-
   One group, one paper, and the newest position in a three-way disagreement
   about repetition that nobody has yet run the decisive experiment on.
 title: 'Augment the objective to make multi-epoch pretraining productive on a fixed corpus'
+short_label: "Multi-epoch augmentation"
 version: 2
 history:
 - version: 2

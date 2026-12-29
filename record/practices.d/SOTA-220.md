@@ -15,6 +15,7 @@ consensus_note: >-
   scale with a robust aggregator, and the overhead of doing so is unmeasured
   here.
 title: 'Aggregate worker gradients coordinate-wise by median when any worker may be faulty'
+short_label: "Robust gradient median"
 version: 1
 tags:
 - distributed-optimization

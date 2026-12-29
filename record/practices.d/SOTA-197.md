@@ -10,6 +10,7 @@ consensus_note: >-
   groups now do, and the third puts a price on it — which is what the
   agreement had been missing.
 title: 'Account for test-set proximity to the training data when evaluating, and state your contamination exposure'
+short_label: "State test contamination"
 version: 2
 history:
 - version: 2

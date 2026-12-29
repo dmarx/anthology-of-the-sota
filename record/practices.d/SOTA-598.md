@@ -15,6 +15,7 @@ consensus_note: >-
   Not assessed. One paper in the record reports the effect, in an appendix,
   as an artifact of its own tokenizers (LIT-920).
 title: 'When training a SentencePiece vocabulary on noisy web text, set character coverage below 100% so rare single characters do not take thousands of entries'
+short_label: "Character coverage <100%"
 version: 1
 tags:
 - representation-and-encoding

@@ -19,6 +19,7 @@ promote_when: >-
   merely adopts total counts would not settle it, because it shows the
   convention and not which convention extrapolates.
 title: 'In a scaling-law study, count the output head in parameters and FLOPs, and fit loss against compute with an irreducible-loss offset'
+short_label: "Scaling-law accounting"
 version: 2
 history:
 - version: 2

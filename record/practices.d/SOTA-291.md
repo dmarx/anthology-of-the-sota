@@ -13,6 +13,7 @@ consensus_note: >-
   not `converged`: one worked example is not a method the field runs, and the
   two documents arguing for the programme still share a first author.
 title: 'Evaluate a specific intervention on a specific affordance rather than the net effect of the system, and never read an individual-level null as the absence of a collective effect'
+short_label: "Platform affordance test"
 version: 2
 history:
 - version: 2

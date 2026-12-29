@@ -12,6 +12,7 @@ promote_when: >-
   weights are more isotropic, which is the observation rather than the
   mechanism, or another demonstration that Muon beats Adam overall.
 title: 'Muon''s update matches the outer-product structure of associative memories, which is why it learns tail classes that Adam under-trains'
+short_label: "Muon fits outer products"
 version: 1
 tags:
 - training-optimization

@@ -15,6 +15,7 @@ promote_when: >-
   architecture family would raise it further; the control is what makes this an
   account rather than a story.
 title: "Classifier-free guidance improves image quality because its unconditional reference model is worse, not because it emphasizes the class, so guidance is adaptive truncation toward the better-fit density"
+short_label: "CFG needs a worse model"
 version: 1
 tags:
 - generative-modeling

@@ -20,6 +20,7 @@ promote_when: >-
   initialization and observed in training; nor another per-block ablation
   selecting blocks by architectural role rather than by this inequality.
 title: 'A spectral update wins where the incoming activations are low stable rank and the gradient spectrum is spread out'
+short_label: "When spectral steps win"
 version: 3
 history:
 - version: 2

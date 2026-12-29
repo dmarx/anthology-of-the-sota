@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpsb4lw
 title: 'Adapt a pretrained model by training a low-rank update to each weight matrix, not the matrix itself'
+short_label: "LoRA adapters"
 version: 2
 history:
 - version: 2

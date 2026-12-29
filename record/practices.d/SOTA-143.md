@@ -2,6 +2,7 @@
 number: 143
 status: Active
 title: 'Parameterize the model with µP and tune hyperparameters on a narrow proxy, transferring them across width'
+short_label: "muP width transfer"
 version: 2
 history:
 - version: 2

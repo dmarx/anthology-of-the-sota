@@ -10,6 +10,7 @@ consensus_note: >-
   trade on text sequence length, which is where it would matter most to this
   record.
 title: 'Train at low resolution and raise it only during the decay phase of a warmup-stable-decay schedule'
+short_label: "Raise resolution late"
 version: 1
 tags:
 - training-optimization

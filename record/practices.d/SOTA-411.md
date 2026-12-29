@@ -16,6 +16,7 @@ promote_when: >-
   more parameters. Another looped model that "improves with more iterations"
   would not count, because that is this paper's result, not its open question.
 title: 'To let a model spend more compute at inference without more parameters, train a depth-recurrent core on a randomly sampled iteration count, re-injecting the input at every iteration'
+short_label: "Recurrent-depth training"
 version: 1
 tags:
 - model-architecture

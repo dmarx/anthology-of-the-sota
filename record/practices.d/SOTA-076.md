@@ -7,6 +7,7 @@ status_note: >-
   something in a training run. ADR-026 (superseding ADR-020) scopes
   this record by the kind of claim, and this is a different kind
 title: 'Place replicas to minimize cross-rack traffic'
+short_label: "Rack-aware placement"
 version: 1
 tags:
 - distributed-optimization

@@ -22,6 +22,7 @@ consensus_note: >-
   are a perturbation scale tuned for larger models rather than a density that
   is absent.
 title: 'Fine-tune with evolution strategies instead of policy-gradient reinforcement learning'
+short_label: "ES fine-tuning, not RL"
 version: 4
 history:
 - version: 2

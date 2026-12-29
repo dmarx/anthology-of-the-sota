@@ -2,6 +2,7 @@
 number: 80
 status: 'Active'
 title: 'Use multiple worker processes (num_workers = 4 * num_gpus)'
+short_label: "4 loader workers per GPU"
 version: 1
 tags:
 - data-pipeline

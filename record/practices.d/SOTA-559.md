@@ -25,6 +25,7 @@ consensus_note: >-
   BPE (LIT-679). LIT-879 finds SuperBPE worse than BPE in bits per byte at
   every budget, with compression changed at the same time.
 title: "Keep word-boundary pre-tokenization: do not let a subword tokenizer's tokens cross spaces"
+short_label: "Pre-tokenize on spaces"
 version: 1
 tags:
 - representation-and-encoding

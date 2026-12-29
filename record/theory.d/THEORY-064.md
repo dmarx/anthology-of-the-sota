@@ -13,6 +13,7 @@ promote_when: >-
   transformers are more robust. Robustness rankings are what this account
   proposes to explain, and the record holds them already.
 title: 'Transformers are biased toward low-sensitivity functions, and that bias is what their robustness is made of'
+short_label: "Low sensitivity = robust"
 version: 1
 tags:
 - analysis-and-evaluation

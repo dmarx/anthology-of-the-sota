@@ -18,6 +18,7 @@ consensus_note: >-
   widely assumed and widely adopted; the record holds no second controlled
   measurement of it at a fixed token count.
 title: 'When the model must read text in images, use a vision encoder at higher input resolution, pooled to the same number of image tokens'
+short_label: "High-res vision encoder"
 version: 1
 tags:
 - multimodal-learning

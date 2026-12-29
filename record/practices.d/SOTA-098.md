@@ -2,6 +2,7 @@
 number: 98
 status: 'Active'
 title: 'Monitor the training loss for unexpected spikes, for the whole run'
+short_label: "Watch for loss spikes"
 version: 2
 history:
 - version: 2

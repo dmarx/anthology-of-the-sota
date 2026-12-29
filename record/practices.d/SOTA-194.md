@@ -8,6 +8,7 @@ consensus_note: >-
   Stated as a discipline by papers careful enough to notice the confound in
   their own results; not a named methodological norm anywhere.
 title: 'When an objective arrives with its own dataset, state the composition before crediting the objective'
+short_label: "Objective vs its dataset"
 version: 1
 tags:
 - analysis-and-evaluation

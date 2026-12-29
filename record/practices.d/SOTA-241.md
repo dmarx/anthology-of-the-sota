@@ -14,6 +14,7 @@ promote_when: >-
   its range; or a proxy that requires training a model, which is the cost
   this is trying not to pay.
 title: 'Rank candidate data selections with a model-free distributional proxy before spending a training run'
+short_label: "Rank data by n-gram KL"
 version: 1
 consensus: unassessed
 consensus_note: >-

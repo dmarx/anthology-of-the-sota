@@ -2,6 +2,7 @@
 number: 13
 status: 'Active'
 title: 'Use dynamic loss scaling that doubles every 2000 successful steps'
+short_label: "Dynamic loss scaling"
 version: 1
 tags:
 - numerics-and-precision

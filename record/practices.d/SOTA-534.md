@@ -20,6 +20,7 @@ consensus_note: >-
   evidence (DP-005). The same group's earlier work on segmentation of
   foreign vocabularies is not in the record.
 title: 'Segment text with the method the vocabulary was built for, and do not re-segment it to minimize the token count'
+short_label: "No fewest-token encoding"
 version: 1
 tags:
 - representation-and-encoding

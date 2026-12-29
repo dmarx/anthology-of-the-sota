@@ -25,6 +25,7 @@ consensus_note: >-
   of a reading tool, not a comparison of it with raw attention, which
   nobody in the record has run (DP-005). Read as of 2026-12.
 title: "Read an attention pattern weighted by the norm of each source position's value vector, so positions a head parks on do not look like attention to their content"
+short_label: "Value-weighted attention"
 version: 1
 tags:
 - analysis-and-evaluation

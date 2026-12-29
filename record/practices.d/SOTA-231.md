@@ -4,6 +4,7 @@ status: 'Active'
 formerly:
 - SOTA-tmpdf5n5
 title: 'Put an adapter on every linear layer, not just the attention query and value projections'
+short_label: "All-linear LoRA"
 version: 1
 tags:
 - adaptation-and-tuning

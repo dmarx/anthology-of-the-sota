@@ -18,6 +18,7 @@ consensus_note: >-
   zero-shot, which is adoption of the initializer and says nothing about
   using a smaller domain tokenizer to compress a model.
 title: 'To shrink a BERT-size encoder for one specialized domain, fit a smaller tokenizer to the domain text, transfer the embeddings by the mean of the pieces, retrain briefly, and choose the vocabulary size on validation'
+short_label: "Domain vocabulary shrink"
 version: 1
 tags:
 - inference-optimization

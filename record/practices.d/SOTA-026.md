@@ -2,6 +2,7 @@
 number: 26
 status: 'Active'
 title: 'Initialize LayerNorm bias to 0'
+short_label: "LayerNorm bias at 0"
 version: 2
 history:
 - version: 2

@@ -15,6 +15,7 @@ promote_when: >-
   same way. The residual-norm curve for SAN, SAN+MLP, SAN+skip and the full
   transformer is the observation, and the record already holds it.
 title: 'Pure self-attention collapses every token onto one, and skip connections prevent it by keeping short paths alive'
+short_label: "Skips stop rank collapse"
 version: 1
 tags:
 - attention-techniques

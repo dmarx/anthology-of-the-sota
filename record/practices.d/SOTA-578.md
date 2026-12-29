@@ -17,6 +17,7 @@ consensus_note: >-
   Distributed Shampoo offers the diagonal fallback among several options and
   measures only blocking (LIT-158). Not assessed.
 title: 'For a tensor dimension too large for a full Shampoo factor, fall back to a diagonal factor for that dimension only'
+short_label: "Partly diagonal Shampoo"
 version: 1
 tags:
 - training-optimization

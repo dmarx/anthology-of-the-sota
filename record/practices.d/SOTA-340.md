@@ -10,6 +10,7 @@ promote_when: >-
   its decay above it. The source's numbers are the kernel authors' own, all
   on NVIDIA Ampere-class GPUs.
 title: 'Expect weight-only 4-bit quantization to speed up batched serving only while the batch keeps the matmul memory-bound, and use a kernel built to stay there'
+short_label: "4-bit for small batches"
 version: 1
 tags:
 - inference-optimization

@@ -11,6 +11,7 @@ consensus_note: >-
   stored. DP-005 keeps adoption separate from evidence — the evidence is
   LIT-004's measurement, and the adoption is why nobody states the rule.
 title: 'Recompute activations from a sqrt(n) subset of checkpoints when activation memory is the binding constraint'
+short_label: "Gradient checkpointing"
 version: 1
 tags:
 - distributed-optimization

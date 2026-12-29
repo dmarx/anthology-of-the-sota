@@ -17,6 +17,7 @@ consensus_note: >-
   comparisons it licenses are the substance of two other practices in this
   record, so a reader deciding whether to trust those needs it stated.
 title: 'Judge a monotone scaling recipe by its asymptote, not by its loss at a compute budget'
+short_label: "Compare loss asymptotes"
 version: 1
 tags:
 - analysis-and-evaluation

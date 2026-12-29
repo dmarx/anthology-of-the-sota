@@ -11,6 +11,7 @@ promote_when: >-
   A result on bits per byte alone does not count unless it reports each
   tokenizer's untrained baseline (SOTA-468).
 title: 'Do not push English tokenizer compression much past four bytes per token'
+short_label: "Cap English bytes/token"
 version: 1
 tags:
 - representation-and-encoding

@@ -7,6 +7,7 @@ status_note: >-
   uniform coverage. The string "domain coverage" does not appear in the
   paper
 title: 'Monitor domain coverage during training'
+short_label: "Domain coverage tracking"
 version: 2
 history:
 - version: 2

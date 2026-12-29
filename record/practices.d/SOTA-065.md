@@ -7,6 +7,7 @@ status_note: >-
   by convention at every scale, so "closer to 1 for larger models" names no
   adjustable quantity
 title: 'Initialize layer norm weights closer to 1 for larger models'
+short_label: "LayerNorm init near one"
 version: 2
 history:
 - version: 2

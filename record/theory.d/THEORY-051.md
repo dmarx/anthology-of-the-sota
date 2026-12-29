@@ -13,6 +13,7 @@ promote_when: >-
   suspicion and diminished author effort are the other two, both of which
   predict the same null.
 title: 'A text feature predicts success partly by being uncommon, so a tool that gives it to everyone destroys its predictive value'
+short_label: "Writing signals wear out"
 version: 2
 history:
 - version: 2

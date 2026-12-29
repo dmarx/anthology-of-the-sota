@@ -18,6 +18,7 @@ consensus_note: >-
   it; the two frontier reports in this record that quantize say nothing about
   having priced it into their token budget.
 title: 'Treat the pretraining token budget and the post-training quantization plan as one decision, not two'
+short_label: "Token budget and bits"
 version: 1
 tags:
 - numerics-and-precision

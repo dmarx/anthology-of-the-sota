@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmp7wtf2
 title: 'Before crediting a graph transformer with long-range gains, retune the message-passing baselines under the same budget, including an MLP prediction head, positional encodings and input feature normalization'
+short_label: "Retune GNN baselines"
 version: 1
 tags:
 - analysis-and-evaluation

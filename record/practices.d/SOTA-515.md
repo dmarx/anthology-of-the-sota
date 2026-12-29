@@ -20,6 +20,7 @@ consensus_note: >-
   opposite configuration; whether any of them tried a nonlinear router is
   not recorded. Adoption either way is not evidence (DP-005).
 title: 'For top-1 expert routing without a shared expert, route with a small MLP over a down-projected state mixed with the previous layer''s router state, not a linear router'
+short_label: "MLP expert router"
 version: 1
 tags:
 - model-architecture

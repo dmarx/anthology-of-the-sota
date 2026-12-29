@@ -19,6 +19,7 @@ consensus_note: >-
   2603.28458) is not in the record. LIT-877's conclusion names "potential selection errors in CSA2"
   as an uncharacterized boundary.
 title: "In a learned-indexer sparse attention, let the first indexer pick candidate blocks by their best token score and have later layers' indexers search only those blocks, with the same restriction in training"
+short_label: "Prefilter indexer blocks"
 version: 1
 tags:
 - attention-techniques

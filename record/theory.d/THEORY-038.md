@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpahhzk
 title: 'A decoder cannot compose over a long context in few layers, because each position forgets what it forwarded'
+short_label: "Shallow decoders forget"
 version: 1
 tags:
 - model-architecture

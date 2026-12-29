@@ -17,6 +17,7 @@ consensus_note: >-
   pretrained language models. The direction this practice is about is the
   other one, and the record has a single cited instance of it being measured.
 title: 'Train on a second modality even when the target is single-modality'
+short_label: "Add a second modality"
 version: 1
 tags:
 - multimodal-learning

@@ -10,6 +10,7 @@ status_note: >-
   quantity is real — the successor is [SOTA-258](SOTA-258.md), and
   [ADR-017](../decisions.d/ADR-017.md)'s corrective succession is the shape.
 title: 'Optimal batch size scales approximately with compute budget - `B ∝ C^(1/4)`'
+short_label: "Batch size by compute"
 version: 4
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: 'Active'
 formerly:
 - SOTA-tmpasvp1
 title: 'Quantize the frozen base to 4-bit and keep the adapters in 16-bit'
+short_label: "QLoRA 4-bit base"
 version: 1
 tags:
 - adaptation-and-tuning

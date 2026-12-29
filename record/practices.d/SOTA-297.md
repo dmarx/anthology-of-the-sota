@@ -19,6 +19,7 @@ consensus_note: >-
   exchange rate, and the ingredients are old enough (prefix tuning, learned
   ensembling) that adoption would not be evidence for it.
 title: 'Scale parallel computation with learnable input transforms, not parameters, when inference memory is the binding constraint'
+short_label: "Parallel prefixed copies"
 version: 1
 tags:
 - inference-optimization

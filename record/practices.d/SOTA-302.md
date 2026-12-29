@@ -20,6 +20,7 @@ consensus_note: >-
   reward adaptation of a distilled generator degrades it while input-space
   adaptation improves it, on the same model, reward and budget.
 title: 'Steer a distilled generator by modulating its input noise, not by fine-tuning its weights'
+short_label: "Tune noise, not weights"
 version: 2
 history:
 - version: 2

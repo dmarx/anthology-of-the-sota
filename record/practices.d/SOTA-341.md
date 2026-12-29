@@ -10,6 +10,7 @@ promote_when: >-
   equal compute, with more than one run per arm. The source is one
   FID-5k run per arm on ImageNet.
 title: 'Condition an image generator on each training image''s original size instead of discarding or upsampling small images'
+short_label: "Image size conditioning"
 version: 1
 tags:
 - generative-modeling

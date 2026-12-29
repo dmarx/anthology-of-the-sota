@@ -19,6 +19,7 @@ consensus_note: >-
   with every training block packed into one sequence under a sparse
   FlexAttention mask. That is adoption, counted here and not in source.
 title: 'Train a block-diffusion model in one forward pass over the noised and clean sequences concatenated under a block-causal mask, not in two passes or a loop over blocks'
+short_label: "One-pass block diffusion"
 version: 1
 tags:
 - systems-optimization

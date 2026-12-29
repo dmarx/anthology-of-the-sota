@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxkux1
 title: 'Gaussian flow matching is a diffusion model; what separates the named recipes is loss weighting, network output and sampling schedule'
+short_label: "Flow-diffusion identity"
 version: 2
 history:
 - version: 2

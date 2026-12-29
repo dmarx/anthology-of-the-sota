@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpismnk
 title: 'Skip-gram with negative sampling implicitly factorizes the word-context PMI matrix shifted by log k, weighting frequent pairs more heavily'
+short_label: "Skip-gram factorizes PMI"
 version: 1
 tags:
 - representation-learning

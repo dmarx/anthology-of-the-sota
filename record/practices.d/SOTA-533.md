@@ -20,6 +20,7 @@ consensus_note: >-
   second reuses the first's released hypernetworks. Every comparison is one
   run. Nobody in the record has disagreed, and nobody else has tried it.
 title: 'When a trained model must take a new tokenizer with little or no further training, predict the new embeddings with a hypernetwork trained for that model, not with a mean-of-pieces or similarity heuristic'
+short_label: "Tokenizer-swap hypernet"
 version: 1
 tags:
 - representation-and-encoding

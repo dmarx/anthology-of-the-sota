@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9dr37
 title: "A wide two-layer network's training dynamics are a gradient flow on the distribution of its neurons, and that flow is convex"
+short_label: "Wide-net flow is convex"
 version: 1
 tags:
 - analysis-and-evaluation

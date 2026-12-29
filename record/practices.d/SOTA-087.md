@@ -2,6 +2,7 @@
 number: 87
 status: 'Active'
 title: 'Recompute attention during backward pass instead of storing it'
+short_label: "Recompute attention maps"
 version: 4
 history:
 - version: 2

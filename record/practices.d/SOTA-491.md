@@ -18,6 +18,7 @@ consensus_note: >-
   single autoencoder. Nobody in the record contests it, and nobody else in
   the record has measured it.
 title: 'Rescale a Kronecker-factored curvature step with a quadratic model under the exact mini-batch Fisher rather than taking it raw'
+short_label: "Fisher-rescaled K-FAC"
 version: 1
 tags:
 - training-optimization

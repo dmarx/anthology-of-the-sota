@@ -20,6 +20,7 @@ consensus_note: >-
   optimizer of its language-model runs. None of the three ablates it or
   gives a reason. Adoption, not evidence (DP-005).
 title: 'Exempt an n-gram embedding table from weight decay, even when the rest of the model is decayed'
+short_label: "No decay on n-gram table"
 version: 1
 tags:
 - training-optimization

@@ -9,6 +9,7 @@ promote_when: >-
   as in-context or retrieval-based editing, with neighborhood damage
   reported at the number of edits used.
 title: 'To write many facts into a model''s weights, update a range of early-to-mid MLP layers jointly in one batched solve (MEMIT), choosing the range by measured edit success rather than causal tracing'
+short_label: "MEMIT mass fact editing"
 version: 1
 tags:
 - adaptation-and-tuning

@@ -13,6 +13,7 @@ consensus_note: >-
   adjacent arguments in `THEORY-085` and `LIT-591` are independent of it and
   do not replicate it. Read as of 2026-09.
 title: 'Stop scaling the contrastive batch past about 32k, because the benefit saturates there'
+short_label: "≤32k contrastive batch"
 version: 1
 tags:
 - training-optimization

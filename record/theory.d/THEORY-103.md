@@ -12,6 +12,7 @@ promote_when: >-
   second is not enough: that pattern is what this account predicts, and it was
   already observed before the account existed.
 title: 'A transformer stores a fact where it needed it, so two-hop composition generalizes only to facts it already saw as a second hop'
+short_label: "Two-hop needs two copies"
 version: 2
 history:
 - version: 2

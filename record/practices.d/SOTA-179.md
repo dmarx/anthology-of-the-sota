@@ -16,6 +16,7 @@ consensus_note: >-
   through Llama 3 and everything since, on no mechanism at all until this
   paper supplied one.
 title: "Truncate the rotary encoding's low frequencies rather than rescaling its base"
+short_label: "Cut RoPE low frequencies"
 version: 2
 history:
 - version: 2

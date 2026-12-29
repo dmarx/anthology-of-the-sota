@@ -2,6 +2,7 @@
 number: 119
 status: 'Active'
 title: 'Choose sharding factor based on model and GPU memory size'
+short_label: "FSDP sharding factor"
 version: 1
 tags:
 - distributed-optimization

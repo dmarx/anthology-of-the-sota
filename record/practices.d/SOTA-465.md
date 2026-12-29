@@ -13,6 +13,7 @@ promote_when: >-
   that trains without the warm-up and says it was stable does not count,
   and neither does a comparison against full attention alone.
 title: 'Train sparse attention from scratch without a dense-attention warm-up, and keep the warm-up for retrofitting an indexer onto a trained dense model'
+short_label: "Sparse attention at init"
 version: 1
 tags:
 - attention-techniques

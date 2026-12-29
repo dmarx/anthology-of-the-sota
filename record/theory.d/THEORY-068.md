@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - THEORY-tmpvwjjo
 title: 'In-context learning is gradient descent on an implicit model'
+short_label: "ICL as gradient descent"
 version: 1
 tags:
 - in-context-learning

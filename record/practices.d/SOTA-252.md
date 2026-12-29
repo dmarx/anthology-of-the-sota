@@ -10,6 +10,7 @@ consensus_note: >-
   makes it easy to believe and hard to check. Filed for the argument, which
   is unusually clean, rather than for a number.
 title: 'Make the full-resolution path affordable instead of upsampling, when the shortcut is what breaks correctness'
+short_label: "3D GAN without upsampler"
 version: 1
 tags:
 - vision-and-graphics

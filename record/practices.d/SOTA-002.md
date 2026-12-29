@@ -2,6 +2,7 @@
 number: 2
 status: 'Active'
 title: 'Common hyperparameters: β₁=0.9, β₂=0.999, ε=1e-8'
+short_label: "Adam betas and epsilon"
 version: 2
 history:
 - version: 2

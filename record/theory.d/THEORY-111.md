@@ -24,6 +24,7 @@ promote_when: >-
   negative result — a knob whose sensitivity is unchanged by sweeping the average
   — would bound the claim usefully rather than refute it.
 title: 'A hyperparameter can look important because it is entangled with an averaging length you froze, so sensitivity attributed to one knob may belong to the pair'
+short_label: "EMA length entanglement"
 version: 1
 tags:
 - analysis-and-evaluation

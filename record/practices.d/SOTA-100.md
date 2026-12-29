@@ -2,6 +2,7 @@
 number: 100
 status: 'Active'
 title: 'Use learning rate warmup proportional to model size'
+short_label: "Size-proportional warmup"
 version: 2
 history:
 - version: 2

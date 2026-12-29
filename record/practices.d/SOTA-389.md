@@ -21,6 +21,7 @@ consensus_note: >-
   related one and found the opposite (see Conditions). Read as of
   2026-09.
 title: 'Caption training video with a model that watches the video, not with captions of its frames'
+short_label: "Video-native captioning"
 version: 3
 history:
 - version: 2

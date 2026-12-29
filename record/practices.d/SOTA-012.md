@@ -2,6 +2,7 @@
 number: 12
 status: 'Active'
 title: 'sharpness in the loss landscape correlates with test error'
+short_label: "Sharpness vs test error"
 version: 3
 history:
 - version: 1

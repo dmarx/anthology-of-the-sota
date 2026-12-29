@@ -11,6 +11,7 @@ promote_when: >-
   that is adoption, and it does not answer the question this practice turns
   on.
 title: 'Initialize a mixture-of-experts model from a dense checkpoint rather than training it from scratch'
+short_label: "Upcycle dense to MoE"
 version: 1
 tags:
 - model-architecture

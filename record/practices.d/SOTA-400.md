@@ -16,6 +16,7 @@ consensus_note: >-
   evaluations (OpenCLIP object discovery) is slightly worse with them. Read as
   of 2026-09.
 title: 'Append a few register tokens to a ViT so it does not commandeer background patches for scratch space'
+short_label: "ViT register tokens"
 version: 1
 tags:
 - model-architecture

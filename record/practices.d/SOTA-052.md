@@ -2,6 +2,7 @@
 number: 52
 status: 'Active'
 title: 'Use smaller variance for deep networks'
+short_label: "Shrink init with depth"
 version: 1
 tags:
 - model-stability

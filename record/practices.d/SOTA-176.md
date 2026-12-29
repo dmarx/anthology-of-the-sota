@@ -15,6 +15,7 @@ consensus_note: >-
   with two independent production lines behind it. Nobody disputes the
   design; nobody has run it at scale either.
 title: 'Hybridise inside the layer: long-term slots, a sliding window, and one softmax over both, with the window size as the only dial'
+short_label: "Hybrid attention layer"
 version: 1
 tags:
 - attention-techniques

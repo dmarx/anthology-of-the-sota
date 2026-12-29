@@ -21,6 +21,7 @@ consensus_note: >-
   record, so the disagreement is reported rather than weighed. LIT-881
   makes the parallel case for bits per byte, from another group.
 title: 'Do not choose between tokenizers by corpus token count or Rényi efficiency; train models on them and compare downstream'
+short_label: "Train to rank tokenizers"
 version: 1
 tags:
 - analysis-and-evaluation

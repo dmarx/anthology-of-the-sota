@@ -16,6 +16,7 @@ promote_when: >-
   is that the optimum *tracks* redundancy, which needs the correlation and not
   another point.
 title: 'Masked prediction transfers across modalities only after the masking ratio is rescaled to the signal''s information density'
+short_label: "Denser signal, less mask"
 version: 3
 history:
 - version: 2

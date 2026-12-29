@@ -11,6 +11,7 @@ consensus_note: >-
   DP-005 keeps that separate from evidence: what is measured is real, what is
   missing is an independent replication.
 title: 'Pretrain by predicting representations of masked regions, not their pixels'
+short_label: "Masked latent prediction"
 version: 1
 tags:
 - vision-and-graphics

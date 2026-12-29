@@ -17,6 +17,7 @@ consensus_note: >-
   dropout to a *prefix* of training, and reporting a fall in training loss as
   the point, is this paper's.
 title: 'Put dropout at the start of training if the model underfits, and at the end if it overfits — the schedule decides the sign, not the rate'
+short_label: "Early or late dropout"
 version: 1
 tags:
 - model-stability

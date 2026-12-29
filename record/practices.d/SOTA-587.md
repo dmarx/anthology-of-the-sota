@@ -21,6 +21,7 @@ consensus_note: >-
   The receptive-field argument it rests on is cited to prior work not in
   the record. No second group has reported the scheme.
 title: 'Do not persist sliding-window KV in the prefix cache; on a hit, rebuild it approximately by replaying only the last window of tokens'
+short_label: "Don't persist window KV"
 version: 1
 tags:
 - inference-optimization

@@ -20,6 +20,7 @@ consensus_note: >-
   reported a length ratio, a FLOP count or nothing in place of a speed. That
   is a count of omissions in one small sample, not a reading of the field.
 title: 'Report an inference speedup as measured latency or throughput with its hardware, batch size and padding, and with one-time costs included; do not report a length ratio, a FLOP count or a parameter share as speed'
+short_label: "Report measured speedup"
 version: 1
 tags:
 - analysis-and-evaluation

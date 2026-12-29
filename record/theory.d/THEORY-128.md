@@ -13,6 +13,7 @@ promote_when: >-
   not settle it, because it cannot tell the overwrite from other features
   the two models share.
 title: 'A delta-rule recurrence does not accumulate small per-step perturbations, because each write overwrites the state along the current key, so injected error plateaus and an impulse fades far faster than the forget gate implies'
+short_label: "Delta rule erases errors"
 version: 1
 tags:
 - attention-techniques

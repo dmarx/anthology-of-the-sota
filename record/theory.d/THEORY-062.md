@@ -13,6 +13,7 @@ promote_when: >-
   training by bounding singular values. Every remedy in this cluster does
   that, and it is compatible with either account.
 title: 'What crashes a transformer is spectral energy concentrating in the query-key product, not low attention entropy as such'
+short_label: "Low-rank QK crashes runs"
 version: 1
 tags:
 - model-stability

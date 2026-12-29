@@ -19,6 +19,7 @@ promote_when: >-
   few-step result that changes the coupling together with the loss, the
   initialization or the distiller would not settle any of them.
 title: "A flow's sampling ODE curves because the noise-data pairs it was trained on cross and the learned velocity averages them, so a coupling whose straight paths do not cross gives a straight flow"
+short_label: "Crossings bend flows"
 version: 1
 tags:
 - generative-modeling

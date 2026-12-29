@@ -4,6 +4,7 @@ status: 'Active'
 formerly:
 - SOTA-tmp4n8k9
 title: 'Set domain weights with a small proxy model under group DRO on excess loss, then transfer them'
+short_label: "Group DRO data mixing"
 version: 4
 history:
 - version: 2

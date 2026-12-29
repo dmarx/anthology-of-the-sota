@@ -21,6 +21,7 @@ consensus_note: >-
   here being bought with compute. RemBERT ships the design; that is
   adoption by the same group (DP-005).
 title: 'In an encoder pre-trained for transfer, untie the embeddings, narrow only the input table, and spend what it saves on depth if you can pay for the compute'
+short_label: "Narrow input embedding"
 version: 1
 tags:
 - model-architecture

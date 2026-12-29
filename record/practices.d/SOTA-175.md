@@ -15,6 +15,7 @@ consensus_note: >-
   follows the construction and keeps random splits alongside it for
   robustness, which is adoption of a hedged form rather than corroboration.
 title: 'Mask whole syntactic units for code fill-in-the-middle, not random character spans'
+short_label: "Syntax-aware FIM spans"
 version: 1
 tags:
 - data-pipeline

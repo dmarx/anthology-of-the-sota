@@ -14,6 +14,7 @@ promote_when: >-
   Capacity, output resolution and the survival of low-level detail through
   the encoder all predict the same ranking.
 title: 'Synthesis requires equivariant representations and discriminative pretraining rewards invariant ones, which is why a generative prior groups objects it was never shown'
+short_label: "Synthesis is equivariant"
 version: 1
 tags:
 - representation-learning

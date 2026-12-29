@@ -19,6 +19,7 @@ consensus_note: >-
   GLM-5 and Kimi K2.5, neither in the record; whether those
   dispatch at the same granularity is not said.
 title: "In asynchronous RL with group baselines, dispatch the next prompt whenever a group's worth of samples has completed, from any groups, not per batch or per finished group"
+short_label: "Async GRPO dispatch"
 version: 1
 tags:
 - adaptation-and-tuning

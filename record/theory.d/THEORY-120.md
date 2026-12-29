@@ -17,6 +17,7 @@ promote_when: >-
   show the effect is about likelihood-trained flows rather than TarFlow. A
   further flow that samples well with noise augmentation would not count.
 title: "A likelihood-trained normalizing flow samples well only when its training data carry Gaussian noise well above the quantization width, because its inverse must be well conditioned over the whole Gaussian latent"
+short_label: "Flow inverse needs noise"
 version: 1
 tags:
 - generative-modeling

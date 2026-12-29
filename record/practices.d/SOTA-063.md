@@ -2,6 +2,7 @@
 number: 63
 status: 'Active'
 title: 'use RoPE for LLM (1D sequence) positional embeddings'
+short_label: "RoPE"
 version: 3
 history:
 - version: 2

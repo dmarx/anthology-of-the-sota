@@ -10,6 +10,7 @@ consensus_note: >-
   reference recipes the FIM literature describes. The paper's own claim is
   that it costs nothing, and nobody has published a contradiction.
 title: 'Train autoregressive models with fill-in-the-middle by default: it is a data transformation, and it is free'
+short_label: "Fill-in-the-middle"
 version: 1
 tags:
 - data-pipeline

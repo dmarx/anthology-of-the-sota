@@ -16,6 +16,7 @@ consensus_note: >-
   figure the record has not read. Nobody in the record has used or
   questioned the procedure. Read as of 2026-12.
 title: "To measure what virtual attention heads contribute, freeze the attention patterns and remove path orders by rerunning on recorded head outputs, reading each order's marginal loss"
+short_label: "Virtual head ablation"
 version: 1
 tags:
 - analysis-and-evaluation

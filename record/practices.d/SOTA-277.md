@@ -19,6 +19,7 @@ promote_when: >-
   another lower bound, which strengthens the theory and not the
   recommendation.
 title: 'For a task that is a sequential composition, buy depth rather than width'
+short_label: "Depth for composed tasks"
 version: 1
 tags:
 - model-architecture

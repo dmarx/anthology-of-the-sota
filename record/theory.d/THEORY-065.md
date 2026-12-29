@@ -14,6 +14,7 @@ promote_when: >-
   further numerics on random `(Q, K, V)`. Those widen the idealization, and
   what is missing is not a wider idealization but one measurement outside it.
 title: 'Self-attention drives tokens into a few clusters, and the spectrum of the value matrix decides the geometry they land in'
+short_label: "Attention groups tokens"
 version: 1
 tags:
 - attention-techniques

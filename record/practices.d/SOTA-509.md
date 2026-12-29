@@ -19,6 +19,7 @@ consensus_note: >-
   proposal and preferred the other. No other group in the record has
   tried it.
 title: 'To add pre-training capacity to an encoder that is discarded before fine-tuning, pre-train a few extra top layers and drop them'
+short_label: "Drop extra top layers"
 version: 1
 tags:
 - model-architecture

@@ -2,6 +2,7 @@
 number: 103
 status: 'Active'
 title: 'Adjust data mixing proportions online from per-domain training loss'
+short_label: "Online Data Mixing"
 version: 2
 history:
 - version: 2

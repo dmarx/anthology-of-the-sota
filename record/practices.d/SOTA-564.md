@@ -19,6 +19,7 @@ consensus_note: >-
   of what the caps do, and has not looked for one outside the Gemma
   reports.
 title: 'Bound the attention logits and the final output logits with a tanh soft-cap'
+short_label: "Tanh logit soft-cap"
 version: 1
 tags:
 - model-stability

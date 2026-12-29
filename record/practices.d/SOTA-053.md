@@ -2,6 +2,7 @@
 number: 53
 status: 'Active'
 title: 'Special handling for gated architectures'
+short_label: "No double gating at init"
 version: 1
 tags:
 - model-stability

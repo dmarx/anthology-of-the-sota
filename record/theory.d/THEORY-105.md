@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpm6tyr
 title: "Soft targets transfer the teacher's similarity structure over wrong classes, which carries more information per example than a hard label"
+short_label: "Dark knowledge transfers"
 version: 1
 tags:
 - inference-optimization

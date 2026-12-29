@@ -12,6 +12,7 @@ promote_when: >-
   at larger scale, which is the trend already established and is what the
   conjecture is offered to explain.
 title: 'Representations converge across architectures, objectives and modalities, and the endpoint is a model of what generated the data'
+short_label: "Representations converge"
 version: 1
 tags:
 - representation-learning

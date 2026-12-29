@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmpola8o
 title: 'In a message-passing GNN for graph-level tasks, aggregate neighbours by sum with an MLP update, not by mean or max, when graph structure rather than node features carries the signal'
+short_label: "Sum aggregation in GNNs"
 version: 2
 history:
 - version: 2

@@ -13,6 +13,7 @@ consensus_note: >-
   is why the reason is the part of this document worth keeping. Read as of
   2026-09.
 title: 'Train through a projection head and then discard it, taking the layer before as the representation'
+short_label: "Discard projection head"
 version: 1
 tags:
 - representation-learning

@@ -15,6 +15,7 @@ promote_when: >-
   grid above 1B and finds them equal. A study that tunes per size without
   reporting the untuned exponent would not count.
 title: 'Before fitting a compute-optimal allocation law, tune learning rate, batch size and AdamW beta2 per model size and keep warmup short of the smallest run'
+short_label: "Tune scaling-law sweeps"
 version: 1
 tags:
 - training-optimization

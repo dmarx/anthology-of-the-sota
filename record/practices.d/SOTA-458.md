@@ -10,6 +10,7 @@ consensus: unassessed
 consensus_note: Synthesized; no source tests it. Not assessed against the field.
 title: When outcome labels are few and strongly clustered by batch, train and evaluate a text
   scorer on comparisons within a batch, not on per-item labels pooled across batches
+short_label: "Within-batch text scorer"
 version: 1
 tags:
 - analysis-and-evaluation

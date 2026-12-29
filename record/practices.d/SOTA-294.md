@@ -18,6 +18,7 @@ consensus_note: >-
   10K) and the size of the effect when it is isolated has essentially not
   been reported.
 title: 'Fit the tokenizer to the corpus when the corpus is deliberately narrow'
+short_label: "Narrow-corpus tokenizer"
 version: 1
 tags:
 - representation-and-encoding

@@ -11,6 +11,7 @@ consensus_note: >-
   still quantize per-tensor or not at all, and the format is young enough that
   hardware support is the reason it is spreading.
 title: 'Quantize with block-scaled microscaling formats rather than one scale per tensor'
+short_label: "Microscaling formats"
 version: 2
 history:
 - version: 2

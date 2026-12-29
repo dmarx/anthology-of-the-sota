@@ -22,6 +22,7 @@ consensus_note: >-
   LIT-681, SOTA-419) finds that reshaping buys little, which bounds the
   expected gain without testing this shape.
 title: 'Vary head count and FFN width linearly with depth, narrow near the input and wide near the output'
+short_label: "Width ramp over depth"
 version: 1
 tags:
 - model-architecture

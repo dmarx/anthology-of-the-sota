@@ -21,6 +21,7 @@ consensus_note: >-
   each. Nobody has measured how often a pattern-only reading is wrong, so
   where the field stands is not judged here. Read as of 2026-12.
 title: "Treat a head's attention pattern as a hypothesis: test it on inputs only the proposed mechanism can handle, find the heads that set it, and establish its role in each task separately"
+short_label: "Test attention patterns"
 version: 1
 tags:
 - analysis-and-evaluation

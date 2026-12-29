@@ -11,6 +11,7 @@ consensus_note: >-
   2026-09-23 when `LIT-588` was filed; the note previously said one
   measurement, which was true of the record and not of the literature.
 title: 'Report zero-shot and in-distribution performance separately; one hyperparameter can move them in opposite directions'
+short_label: "Report zero-shot apart"
 version: 2
 history:
 - version: 2

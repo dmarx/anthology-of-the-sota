@@ -2,6 +2,7 @@
 number: 139
 status: Active
 title: 'Extend the context length in stages during pretraining rather than training at the target length from the start'
+short_label: "Staged context extension"
 version: 1
 tags:
 - training-optimization

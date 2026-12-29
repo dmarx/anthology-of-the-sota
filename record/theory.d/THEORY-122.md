@@ -16,6 +16,7 @@ promote_when: >-
   reward. Another RL-tuned flow model that reports a higher benchmark score
   would not bear on it.
 title: "A diffusion or flow sampler can be trained by a likelihood-ratio policy gradient only when each step is stochastic with a tractable density, and a same-marginal SDE built from the trained velocity supplies that without changing the marginals"
+short_label: "Flow RL needs an SDE"
 version: 1
 tags:
 - adaptation-and-tuning

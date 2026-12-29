@@ -21,6 +21,7 @@ consensus_note: >-
   embedding tables by all-to-all in 2019, placing whole tables on devices
   rather than splitting one by rows.
 title: 'Shard a very large input embedding table by rows across data-parallel ranks and read it by all-to-all, rather than through FSDP'
+short_label: "Row-shard big embeddings"
 version: 1
 tags:
 - distributed-optimization

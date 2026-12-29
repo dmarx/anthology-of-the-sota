@@ -29,6 +29,7 @@ consensus_note: >-
   LIT-890's FLOP-matched comparison favours the smaller model on three
   tasks and the larger on one. Not assessed beyond these.
 title: 'Where a checker the deployed system has can judge each answer, draw many independent samples and keep one that passes, and set the budget from the coverage curve'
+short_label: "Best-of-N with a checker"
 version: 1
 tags:
 - inference-optimization

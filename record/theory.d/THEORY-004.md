@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqvo94
 title: 'A lottery ticket wins by re-learning the solution its dense run already found'
+short_label: "Lottery tickets relearn"
 version: 1
 tags:
 - analysis-and-evaluation

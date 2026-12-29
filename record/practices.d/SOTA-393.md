@@ -18,6 +18,7 @@ consensus_note: >-
   field does the opposite. That is consistent with the practice's condition,
   since none of them serves a checkpoint ecosystem. Read as of 2026-09.
 title: 'Freeze the image model''s spatial layers when adding time if checkpoint compatibility matters; do not expect a quality gain from it'
+short_label: "Freeze spatial for video"
 version: 1
 tags:
 - adaptation-and-tuning

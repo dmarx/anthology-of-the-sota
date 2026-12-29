@@ -13,6 +13,7 @@ promote_when: >-
   entropy. Every remedy in this cluster does both at once, which is exactly
   why the question is open.
 title: 'Attention entropy is bounded below by a quantity falling exponentially in the spectral norm of the query-key product'
+short_label: "Attention entropy floor"
 version: 1
 tags:
 - model-stability

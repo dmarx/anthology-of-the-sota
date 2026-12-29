@@ -10,6 +10,7 @@ promote_when: >-
   leave-one-out result shows separation helps and that its benefit is
   asymmetric; it does not show what the shared parameters were doing.
 title: 'Modalities compete for the same feed-forward parameters, the competition is not symmetric between them, and that is where separating by modality pays'
+short_label: "FFN modality competition"
 version: 1
 tags:
 - multimodal-learning

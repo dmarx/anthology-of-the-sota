@@ -2,6 +2,7 @@
 number: 38
 status: 'Active'
 title: 'ICL permits few-shot task adaptability'
+short_label: "Few-shot ICL"
 version: 3
 history:
 - version: 2

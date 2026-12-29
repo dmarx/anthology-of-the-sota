@@ -20,6 +20,7 @@ consensus_note: >-
   and finds it best. It shares the source's first author and method, so the
   practice is still one line's finding. Read as of 2026-10.
 title: 'Anneal a discretisation from coarse to fine over training rather than fixing it'
+short_label: "Discretization annealing"
 version: 2
 history:
 - version: 2

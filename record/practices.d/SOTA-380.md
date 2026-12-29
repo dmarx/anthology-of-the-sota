@@ -9,6 +9,7 @@ status_note: >-
   ([LIT-607](../literature.d/LIT-607.md)): no family wins consistently. Retired with no successor. What
   replaces it is an evaluation practice, [SOTA-379](SOTA-379.md), which corrects it
 title: 'Use prediction-based word vectors rather than count-based distributional vectors'
+short_label: "Predictive word vectors"
 version: 1
 tags:
 - representation-learning

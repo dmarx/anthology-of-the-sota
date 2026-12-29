@@ -15,6 +15,7 @@ promote_when: >-
   prediction instruction if the hit rate on fine-grained routing is too low
   for the prefetch to beat the cache alone.
 title: "To run a mixture of experts that does not fit in device memory, keep the dense weights resident and page the experts: quantize them, cache them, and prefetch the next layer's from the routing so far"
+short_label: "Offload MoE experts"
 version: 1
 tags:
 - inference-optimization

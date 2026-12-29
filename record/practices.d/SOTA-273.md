@@ -17,6 +17,7 @@ consensus_note: >-
   whether the field agrees, and saying `unassessed` is more honest than
   inferring a consensus from a document nobody here has read through.
 title: 'Choose a pretraining context whose association with the input is neither too strong nor too weak, and mix contexts to get there'
+short_label: "Mid-strength contextures"
 version: 1
 tags:
 - training-optimization

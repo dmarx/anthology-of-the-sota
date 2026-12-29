@@ -17,6 +17,7 @@ consensus_note: >-
   implementation rather than its geometry (LIT-513) — which does not
   resolve the dispute and does not join either side of it.
 title: 'Widen the residual stream into several streams mixed by doubly-stochastic matrices (manifold-constrained hyper-connections)'
+short_label: "mHC residual streams"
 version: 4
 history:
 - version: 2

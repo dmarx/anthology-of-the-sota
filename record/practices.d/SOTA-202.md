@@ -9,6 +9,7 @@ consensus_note: >-
   form — bound what a model feeds back to itself — is not stated anywhere the
   record can find.
 title: "Clamp the prediction to the training range at every step when sampling from a model's own output"
+short_label: "Dynamic thresholding"
 version: 2
 history:
 - version: 2

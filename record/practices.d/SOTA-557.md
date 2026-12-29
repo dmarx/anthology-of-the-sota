@@ -21,6 +21,7 @@ consensus_note: >-
   record that was run against Engram, OverEncoding (LIT-872), differs in
   placement and in every other component as well.
 title: 'Gate an n-gram memory read with the hidden state it is added to'
+short_label: "Gate n-gram memory"
 version: 1
 tags:
 - model-architecture

@@ -2,6 +2,7 @@
 number: 105
 status: 'Active'
 title: 'PagedAttention to accelerate batch inference for LLM sampling'
+short_label: "PagedAttention"
 version: 1
 tags:
 - inference-optimization

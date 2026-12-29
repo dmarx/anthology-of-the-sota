@@ -18,6 +18,7 @@ consensus_note: >-
   auto-generated content out of the crawl "to mitigate the risk of model
   collapse" — but neither measures the effect this paper measures.
 title: 'Build synthetic pretraining data by editing human text at the token level, not by generating from scratch'
+short_label: "Token-level data editing"
 version: 2
 history:
 - version: 2

@@ -2,6 +2,7 @@
 number: 11
 status: 'Active'
 title: 'Map the Hessian ratio |lambda_min / lambda_max| to find where the loss surface is non-convex'
+short_label: "Hessian nonconvexity map"
 version: 3
 history:
 - version: 2

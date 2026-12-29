@@ -4,6 +4,7 @@ status: Active
 formerly:
 - SOTA-tmphjeso
 title: 'Isolate the emergent outlier feature dimensions into 16-bit and quantize the rest to int8'
+short_label: "Int8 + 16-bit outliers"
 version: 2
 history:
 - version: 2

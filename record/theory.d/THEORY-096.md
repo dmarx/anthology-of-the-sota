@@ -12,6 +12,7 @@ promote_when: >-
   Gaussian-independence assumption, which is the assumption being questioned
   rather than evidence about it.
 title: 'A Pre-LN residual stream''s per-layer change decays as one over root k, so deep blocks cannot refine the representation'
+short_label: "Pre-LN mutes deep blocks"
 version: 1
 tags:
 - model-stability

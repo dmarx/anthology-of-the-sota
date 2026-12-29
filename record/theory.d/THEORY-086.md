@@ -12,6 +12,7 @@ promote_when: >-
   the source's two. The source compares whole models, so the multi-topic
   claim and the prior are confounded.
 title: 'A text document is better modelled as a mixture of several topics, each a distribution over words, than as a draw from a single topic'
+short_label: "Documents mix topics"
 version: 2
 history:
 - version: 2

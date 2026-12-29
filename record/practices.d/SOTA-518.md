@@ -17,6 +17,7 @@ consensus_note: >-
   adopter, Gemma 3 (LIT-868), is the same lab and names only an "improved
   version". No other group in the record uses it or disputes it.
 title: 'Distil the best-of-N distribution into the policy during RLHF instead of sampling N responses at inference'
+short_label: "Best-of-N distillation"
 version: 1
 tags:
 - adaptation-and-tuning

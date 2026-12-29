@@ -12,6 +12,7 @@ promote_when: >-
   the form that ships. A model report that adopts the tying and compares
   itself with its previous generation does not count.
 title: 'Once the KV heads are cut as far as they go, tie the values to the keys to halve the cache again, and cut the heads first'
+short_label: "Tie keys and values"
 version: 1
 tags:
 - attention-techniques

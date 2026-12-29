@@ -18,6 +18,7 @@ promote_when: >-
   one model would be consistent with a fixed optimum of 40% and would not
   settle it.
 title: 'Scale the masked-language-modelling rate with model size rather than holding it at 15%'
+short_label: "BERT mask rate by size"
 version: 1
 tags:
 - representation-learning

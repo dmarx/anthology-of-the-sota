@@ -13,6 +13,7 @@ consensus_note: >-
   having settled looks like. What is *not* settled is where the optimum sits —
   16, 8 and 3 on the three — so the rule is still "shrink it and sweep".
 title: "Factorize the codebook: look up in a low-dimensional normalized space, embed in a high-dimensional one, and report utilization alongside reconstruction quality"
+short_label: "Factorized VQ codebook"
 version: 2
 history:
 - version: 2

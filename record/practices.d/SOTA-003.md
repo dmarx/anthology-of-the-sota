@@ -2,6 +2,7 @@
 number: 3
 status: 'Active'
 title: 'Learning rate typically 1e-4 to 1e-3 for most tasks'
+short_label: "Adam LR 1e-4 to 1e-3"
 version: 1
 tags:
 - training-optimization

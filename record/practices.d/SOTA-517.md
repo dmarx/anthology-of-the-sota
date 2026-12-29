@@ -16,6 +16,7 @@ consensus_note: >-
   The record holds the authors' assertion and no measurement (LIT-895,
   §6.3 and §6.6). Not assessed.
 title: 'Damp each Kronecker factor separately, weighted by the ratio of their mean eigenvalues, with a strength adapted apart from the trust-region λ'
+short_label: "Factored K-FAC damping"
 version: 1
 tags:
 - training-optimization

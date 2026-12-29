@@ -21,6 +21,7 @@ consensus_note: >-
   registered from their abstracts and unread. PaCoRe (arXiv 2601.05593), also not in the record, bounds
   the aggregation context another way. Not assessed beyond that.
 title: 'For test-time compute, aggregate candidate solutions over rounds while carrying forward only a fixed-length tail of each, and train the model on aggregation prompts'
+short_label: "Aggregate solution tails"
 version: 1
 tags:
 - inference-optimization

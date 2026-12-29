@@ -10,6 +10,7 @@ consensus_note: >-
   The record holds no work recovering a usable latent from a stochastic
   sampler.
 title: 'Use the deterministic sampler when the noise input has to mean something'
+short_label: "Deterministic DDIM"
 version: 1
 tags:
 - generative-modeling

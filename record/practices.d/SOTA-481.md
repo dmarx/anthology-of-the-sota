@@ -15,6 +15,7 @@ consensus_note: >-
   Streaming engines keeping sink entries is adoption, not evidence
   (DP-005).
 title: 'In a model trained with plain softmax attention, keep its attention-sink positions out of anything that evicts, zeroes or projects away cache or activation content, and test those positions separately'
+short_label: "Protect attention sinks"
 version: 1
 tags:
 - inference-optimization

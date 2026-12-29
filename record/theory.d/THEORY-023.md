@@ -13,6 +13,7 @@ promote_when: >-
   framework exists to interpret; or a new metric whose profile is read off as
   agreeing with stage boundaries drawn after the fact.
 title: 'Depth-dependent computation in a transformer falls into four stages, of which detokenization is the first'
+short_label: "Four stages of inference"
 version: 1
 tags:
 - analysis-and-evaluation

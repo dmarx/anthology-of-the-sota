@@ -15,6 +15,7 @@ contested_by:
 - LIT-200
 - LIT-709
 title: 'Use SwiGLU activation for transformers'
+short_label: "SwiGLU activation"
 version: 6
 history:
 - version: 2

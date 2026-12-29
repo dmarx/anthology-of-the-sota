@@ -17,6 +17,7 @@ consensus_note: >-
   curated to the subject, rank-weighted exposure, and a within-experiment
   balanced baseline.
 title: 'To measure what a deployed recommender does, use sock-puppets that never interact, follow sets curated to your question, and exposure weighted by rank'
+short_label: "Sock-puppet feed audit"
 version: 1
 tags:
 - deployment-and-society

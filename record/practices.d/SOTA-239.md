@@ -4,6 +4,7 @@ status: 'Proposed'
 formerly:
 - SOTA-tmp7wadj
 title: 'Order training data by skill prerequisite: teach the prerequisite and the dependent skill costs less data'
+short_label: "Prerequisite-first data"
 version: 1
 tags:
 - data-pipeline

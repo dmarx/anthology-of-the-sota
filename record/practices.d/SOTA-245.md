@@ -12,6 +12,7 @@ promote_when: >-
   not move it: another influence-attribution study showing the same asymmetry,
   which restates the mechanism without testing the consequence.
 title: 'State a relation in both orders in the training corpus if you want it usable in both directions'
+short_label: "State facts both ways"
 version: 1
 consensus: unassessed
 consensus_note: >-

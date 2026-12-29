@@ -18,6 +18,7 @@ consensus_note: >-
   uses these heuristics as the baseline to beat, which is adoption
   (DP-005).
 title: "When you change a model's tokenizer and will keep training it, initialize each new token's embedding from the old model's embeddings, not at random"
+short_label: "Init new tokens from old"
 version: 2
 history:
 - version: 2

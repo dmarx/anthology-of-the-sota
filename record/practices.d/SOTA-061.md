@@ -2,6 +2,7 @@
 number: 61
 status: 'Active'
 title: 'Use largest batch that maintains >80% sample efficiency'
+short_label: "Batch at 80% efficiency"
 version: 3
 history:
 # because it carried the identical mis-tag from the identical source

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjr84g
 title: 'A large trained ViT repurposes redundant patch tokens as scratch space for global information, which is what its feature-map artifacts are'
+short_label: "ViT patch scratch space"
 version: 1
 tags:
 - representation-and-encoding

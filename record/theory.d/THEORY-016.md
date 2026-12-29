@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpm49yp
 title: 'Test-time weight scaling computes a geometric-mean average over the dropout ensemble, exactly for logistic units and to second order elsewhere'
+short_label: "Dropout = geometric mean"
 version: 1
 tags:
 - model-stability

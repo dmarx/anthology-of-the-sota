@@ -9,6 +9,7 @@ consensus_note: >-
   rates, freezing an encoder — and rarely stated as a decision with a measured
   optimum.
 title: 'Give each pretrained component its own learning rate when fine-tuning a composite model'
+short_label: "Per-component LR"
 version: 1
 tags:
 - adaptation-and-tuning

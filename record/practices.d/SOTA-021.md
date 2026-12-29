@@ -9,6 +9,7 @@ status_note: >-
   explanation of why batch normalization works, which is a fact about the
   technique rather than an instruction
 title: 'Monitor loss landscape smoothness during training'
+short_label: "Loss smoothness monitor"
 version: 1
 tags:
 - model-stability

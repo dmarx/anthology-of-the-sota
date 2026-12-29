@@ -11,6 +11,7 @@ promote_when: >-
   single runs, with most placement differences under a point. A second paper
   that adopts one early table without ablating it does not count.
 title: 'Add n-gram embedding memory as one table read early in the network, on top of the expert budget rather than in place of experts'
+short_label: "Early n-gram memory"
 version: 2
 history:
 - version: 2

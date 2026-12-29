@@ -14,6 +14,7 @@ promote_when: >-
   FID at one, two, four and eight steps for each. Rows copied between
   papers, which is what every current cross-method table holds, would not.
 title: "Consistency, shortcut, MeanFlow and progressive-distillation models all estimate the two-time flow map of the probability-flow ODE, and differ in which identity of that map they train on"
+short_label: "Few-step learns flow map"
 version: 1
 tags:
 - generative-modeling

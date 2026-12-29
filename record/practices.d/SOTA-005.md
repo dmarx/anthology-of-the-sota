@@ -2,6 +2,7 @@
 number: 5
 status: 'Active'
 title: 'Use running statistics for inference'
+short_label: "BatchNorm running stats"
 version: 1
 tags:
 - inference-optimization

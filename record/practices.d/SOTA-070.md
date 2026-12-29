@@ -2,6 +2,7 @@
 number: 70
 status: 'Active'
 title: 'Track gradient norm ratios between layers'
+short_label: "Layer gradient ratios"
 version: 1
 tags:
 - model-stability

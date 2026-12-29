@@ -2,6 +2,7 @@
 number: 24
 status: 'Superseded'
 title: 'Keep key/value projections shared across heads while query projections remain separate'
+short_label: "Shared KV across heads"
 version: 2
 history:
 - version: 2

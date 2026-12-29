@@ -2,6 +2,7 @@
 number: 50
 status: 'Active'
 title: 'Scale attention weights by 1/sqrt(head_dim)'
+short_label: "Scaled dot-product"
 version: 2
 history:
 - version: 2

@@ -2,6 +2,7 @@
 number: 23
 status: 'Superseded'
 title: 'Use multi-query attention for decoder-only models to reduce memory bandwidth'
+short_label: "Multi-query attention"
 version: 2
 history:
 - version: 2

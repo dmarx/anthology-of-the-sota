@@ -21,6 +21,7 @@ consensus_note: >-
   Nobody in the record disagrees, and how far the wider field mixes long
   reasoning traces into pretraining has not been looked at here.
 title: 'Mix long chain-of-thought traces into every pretraining phase, rising to most of the midtraining mix'
+short_label: "CoT in pretraining"
 version: 1
 tags:
 - data-pipeline

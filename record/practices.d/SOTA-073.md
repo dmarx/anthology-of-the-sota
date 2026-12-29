@@ -8,6 +8,7 @@ status_note: >-
   achieved and peak bandwidth during the overlap window tells you the
   fusion buffer is sized wrong
 title: 'Monitor network utilization during training'
+short_label: "Network use monitoring"
 version: 1
 tags:
 - distributed-optimization

@@ -16,6 +16,7 @@ consensus_note: >-
   static-topology literature it would displace largely predates it and has
   not answered.
 title: 'Do not keep the gossip topology static: sample a fresh random neighbourhood every round'
+short_label: "Randomized gossip peers"
 version: 1
 tags:
 - distributed-optimization

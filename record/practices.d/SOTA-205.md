@@ -12,6 +12,7 @@ consensus_note: >-
   is recorded as "the third explicit-structure replacement for a large
   coordinate network", and NeuS2 as inheriting the line.
 title: 'Replace a large coordinate network with a compact explicit structure and a small decoder'
+short_label: "Compact explicit fields"
 version: 2
 history:
 - version: 2

@@ -15,6 +15,7 @@ consensus_note: >-
   chosen rather than inherited has not been made (`DP-005`). Read as of
   2026-09.
 title: 'Subsample frequent tokens: it is faster and it improves the rare ones'
+short_label: "Token subsampling (dup)"
 version: 3
 history:
 - version: 2

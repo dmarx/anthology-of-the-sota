@@ -2,6 +2,7 @@
 number: 69
 status: 'Active'
 title: 'Monitor exp(loss) for stability'
+short_label: "Monitor perplexity"
 version: 1
 tags:
 - model-stability

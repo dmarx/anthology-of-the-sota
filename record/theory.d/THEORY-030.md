@@ -12,6 +12,7 @@ promote_when: >-
   stability exists, which is established and is the premise rather than the
   claim.
 title: 'Adaptive optimizers work by shaping the curvature they adapt to, and oscillation is how a first-order method sees curvature at all'
+short_label: "Adam shapes curvature"
 version: 1
 tags:
 - training-optimization

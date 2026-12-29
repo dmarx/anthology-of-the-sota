@@ -26,6 +26,7 @@ consensus_note: >-
   a scope of that rule and not as a novelty. The opposite protocol, fixed
   hyperparameters on purpose, has its own defenders (LIT-711).
 title: 'When comparing attention variants of a language model, sweep the learning rate for each arm, because at one shared rate their ordering can reverse'
+short_label: "Tune LR per attention"
 version: 1
 tags:
 - analysis-and-evaluation

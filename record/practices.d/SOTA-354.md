@@ -10,6 +10,7 @@ promote_when: >-
   with the confidence filter ablated. AlphaFold's own evidence is one
   ablation shown as a plot.
 title: 'When unlabelled inputs vastly outnumber labelled ones, retrain from scratch on the labelled data mixed with the model''s own high-confidence predictions for unlabelled inputs, under augmentation that stops it copying them'
+short_label: "Confident pseudo-labels"
 version: 1
 tags:
 - data-pipeline

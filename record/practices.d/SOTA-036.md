@@ -2,6 +2,7 @@
 number: 36
 status: 'Active'
 title: 'Train a decoder-only transformer on a broad web corpus with a fixed context and a single next-token objective'
+short_label: "Decoder-only pretraining"
 version: 2
 history:
 - version: 1

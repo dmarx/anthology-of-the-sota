@@ -2,6 +2,7 @@
 number: 19
 status: 'Active'
 title: 'Choose pipeline chunks based on memory vs. compute trade-off'
+short_label: "Pipeline chunk count"
 version: 2
 history:
 - version: 2

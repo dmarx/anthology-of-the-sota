@@ -22,6 +22,7 @@ consensus_note: >-
   Michel et al. (2019), cited by IOI for redundant heads, is not in the
   record either. Nobody in the record disputes it. Read as of 2026-12.
 title: 'Do not call a component unimportant because knocking it out alone changes little: knock out what could stand in for it, together, and measure again'
+short_label: "Joint component knockout"
 version: 1
 tags:
 - analysis-and-evaluation

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplxq36
 title: 'A message-passing GNN can distinguish no more graphs than the 1-WL test, and reaches that limit only if its neighbor aggregation is injective on multisets, as a sum followed by an MLP is and a mean or max is not'
+short_label: "GNNs capped at 1-WL"
 version: 1
 tags:
 - graphs-and-networks

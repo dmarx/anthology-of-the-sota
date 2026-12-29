@@ -11,6 +11,7 @@ consensus_note: >-
   implementation at 9M parameters, and because the field's default remains
   to read the curve.
 title: 'Do not read a smooth loss curve as evidence of smooth training; decompose it when the answer matters'
+short_label: "Decompose the loss curve"
 version: 1
 tags:
 - analysis-and-evaluation

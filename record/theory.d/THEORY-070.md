@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmplnntp
 title: 'Grokking is the transition from lazy to rich training dynamics'
+short_label: "Grokking is lazy-to-rich"
 version: 2
 history:
 - version: 2

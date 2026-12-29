@@ -21,6 +21,7 @@ consensus_note: >-
   and have not been checked for whether they ablate it rather than inherit it.
   Read as of 2026-09.
 title: 'When you merge and reinitialise a low-rank adapter mid-training, prune the optimizer state and re-warm the learning rate from zero — both, not either'
+short_label: "Reset and re-warm ReLoRA"
 version: 1
 tags:
 - training-optimization

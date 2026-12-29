@@ -17,6 +17,7 @@ consensus_note: >-
   SOTA-233, but that is a different domain and a different objective. It is
   an analogy, not a replication. Read as of 2026-09.
 title: 'Post-train an autoregressive video generator on its own rollouts, and score the whole rollout'
+short_label: "Self Forcing"
 version: 1
 tags:
 - generative-modeling

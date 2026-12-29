@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SOTA-tmpnp2m8
 title: 'When the training loss has saturated and runs still differ, measure loss-landscape degeneracy rather than curvature'
+short_label: "Measure loss degeneracy"
 version: 1
 tags:
 - analysis-and-evaluation

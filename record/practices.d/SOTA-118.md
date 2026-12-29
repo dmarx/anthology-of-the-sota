@@ -2,6 +2,7 @@
 number: 118
 status: 'Active'
 title: 'Employ mixed precision to reduce memory usage'
+short_label: "Mixed precision"
 version: 1
 tags:
 - numerics-and-precision

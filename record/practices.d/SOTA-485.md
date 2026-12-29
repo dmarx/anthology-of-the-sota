@@ -18,6 +18,7 @@ consensus_note: >-
   FOBOS is Xiao's (2010) argument, which is not in the record. Nobody in
   the record disputes either.
 title: 'For a sparse online linear model, apply the ℓ1 penalty inside adaptive dual averaging (AdaGrad-RDA), not adaptive mirror descent'
+short_label: "AdaGrad-RDA for sparsity"
 version: 1
 tags:
 - training-optimization

@@ -20,6 +20,7 @@ consensus_note: >-
   checked the eigenvalue statistic against inspection beyond the one model
   the framework paper reports. Read as of 2026-12.
 title: 'Read a weight-based head statistic, such as a composition score or the sign balance of OV eigenvalues, against its value for random matrices of the same shapes, and confirm it by inspecting the weights'
+short_label: "Head scores vs random"
 version: 1
 tags:
 - analysis-and-evaluation

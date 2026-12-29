@@ -13,6 +13,7 @@ promote_when: >-
   comparison against DeepSpeed's or Accelerate's FP16 defaults does not
   count: that is the unmatched comparison this paper already made.
 title: 'For latency-insensitive batch generation with a model larger than the GPU, offload the KV cache as well as the weights and reuse each loaded layer across a block of batches'
+short_label: "Offload KV and weights"
 version: 1
 tags:
 - inference-optimization

@@ -2,6 +2,7 @@
 number: 60
 status: 'Active'
 title: 'Initialize weights from N(0, 0.02) and scale the residual-output projections by 1/sqrt(2N)'
+short_label: "GPT-2 residual init"
 version: 4
 history:
 - version: 2

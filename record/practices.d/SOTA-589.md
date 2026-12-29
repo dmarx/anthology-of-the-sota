@@ -17,6 +17,7 @@ consensus_note: >-
   authors present it as a sanity check, "not an evaluation benchmark", and
   no other paper in the record uses it.
 title: 'Check a trained MoE for expert redundancy by the within-layer overlap of its experts'' weight subspaces, read against the random baseline and against other public MoEs'
+short_label: "MoE expert overlap check"
 version: 1
 tags:
 - analysis-and-evaluation

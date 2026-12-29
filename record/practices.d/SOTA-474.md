@@ -12,6 +12,7 @@ promote_when: >-
   including at effort values not used in training. A sweep of one model's
   own knob, which is what the source has, does not count a second time.
 title: 'Train reasoning effort as a scalar in the prompt, with a length penalty that weakens exponentially as the requested effort rises'
+short_label: "Scalar reasoning effort"
 version: 1
 tags:
 - adaptation-and-tuning

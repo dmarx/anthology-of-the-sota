@@ -23,6 +23,7 @@ consensus_note: >-
   from its abstract and not read. Nobody has timed it against a deletion of the kind the
   depth-pruning papers recommend.
 title: "If a frozen decoder's sequential depth must be cut with no retraining, run a block of its middle layers in parallel and loop that block two or three times, rather than skipping the block"
+short_label: "Loop parallel mid layers"
 version: 1
 tags:
 - inference-optimization

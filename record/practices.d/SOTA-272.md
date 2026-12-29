@@ -18,6 +18,7 @@ promote_when: >-
   not settle it: another full-batch demonstration of the edge of stability,
   which is the premise here rather than the claim.
 title: 'Expect the loss to be non-monotone at the step size that trains fastest, and do not set the step size from a curvature bound'
+short_label: "Edge-of-stability LR"
 version: 1
 tags:
 - training-optimization

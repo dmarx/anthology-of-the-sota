@@ -17,6 +17,7 @@ consensus_note: >-
   cautions cost nothing to follow and the alternative is a comparison nobody
   can reproduce. Read as of 2026-09.
 title: 'Never rank attribution methods by a single faithfulness or stability score, and report the perturbation distribution when you report infidelity'
+short_label: "No single saliency score"
 version: 2
 history:
 - version: 2

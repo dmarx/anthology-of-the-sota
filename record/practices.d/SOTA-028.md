@@ -2,6 +2,7 @@
 number: 28
 status: 'Active'
 title: 'Stage optimizer states across data parallel ranks (ZeRO-1)'
+short_label: "ZeRO-1 sharded optimizer"
 version: 1
 tags:
 - distributed-optimization

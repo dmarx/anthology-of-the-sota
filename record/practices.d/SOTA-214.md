@@ -9,6 +9,7 @@ consensus_note: >-
   ships in PyTorch's DistributedDataParallel, which is adoption evidence as
   well as measurement; DGC and 1-bit Adam each report the failure directly.
 title: 'Pair any gradient compressor with error feedback, and correct the momentum it is applied under'
+short_label: "Gradient error feedback"
 version: 1
 tags:
 - distributed-optimization

@@ -17,6 +17,7 @@ consensus_note: >-
   has run it, and its accuracy against a known ground truth has not been
   established by anyone including its authors.
 title: 'To find a model that generalizes badly where its outputs look fine, measure how much of parameter space behaves the way it does'
+short_label: "Measure basin volume"
 version: 1
 tags:
 - analysis-and-evaluation

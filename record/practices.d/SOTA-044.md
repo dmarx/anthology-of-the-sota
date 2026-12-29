@@ -2,6 +2,7 @@
 number: 44
 status: 'Active'
 title: 'Pin memory for CPU-GPU transfers'
+short_label: "Pin host memory"
 version: 1
 tags:
 - data-pipeline

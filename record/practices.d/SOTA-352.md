@@ -10,6 +10,7 @@ promote_when: >-
   benchmark. The source's evidence is an Extended Data figure not read here
   and the phrase "greatly reduced".
 title: 'When a structure predictor is made generative, add a regression model''s predictions to the training data so disordered regions are learned as disorder rather than invented structure'
+short_label: "Cross-distill disorder"
 version: 1
 tags:
 - generative-modeling

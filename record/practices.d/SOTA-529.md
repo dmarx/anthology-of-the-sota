@@ -16,6 +16,7 @@ consensus_note: >-
   Nobody in the record has measured it, including the paper that states it
   (LIT-894), which never varies δ. Not assessed.
 title: "In diagonal AdaGrad's mirror-descent form, add δ outside the root of the accumulator and keep it small or zero"
+short_label: "AdaGrad delta near zero"
 version: 1
 tags:
 - training-optimization

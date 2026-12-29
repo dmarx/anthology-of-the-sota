@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdlyut
 title: 'Grokking is a regime rather than a property of algorithmic data, and at least three knobs move it'
+short_label: "Grokking is a regime"
 version: 2
 history:
 - version: 2

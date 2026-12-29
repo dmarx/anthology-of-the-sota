@@ -2,6 +2,7 @@
 number: 84
 status: 'Active'
 title: 'Profile-guided optimization for hot paths'
+short_label: "Profile-guided hot paths"
 version: 1
 tags:
 - systems-optimization

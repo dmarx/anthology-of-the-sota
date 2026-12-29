@@ -13,6 +13,7 @@ consensus_note: >-
   metrics in a different field, which is why this is `emerging` rather than
   `unreplicated` — what recurs is the pattern, not the numbers.
 title: 'When a retrieval change raises recall, measure relevance and the end-task metric before calling it an improvement'
+short_label: "Check RAG beyond recall"
 version: 1
 tags:
 - in-context-learning

@@ -19,6 +19,7 @@ consensus_note: >-
   the one the field picked up, and the account behind it is disputed by
   LIT-521.
 title: 'Reparameterize every linear layer by its spectral norm with a learned scalar'
+short_label: "Learned spectral norm"
 version: 1
 tags:
 - model-stability

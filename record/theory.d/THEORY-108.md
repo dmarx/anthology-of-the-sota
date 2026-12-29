@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9y82q
 title: "Kaplan's and Chinchilla's compute-optimal exponents differ because of how small-scale runs were counted, warmed up and tuned, not because of the learning-rate decay"
+short_label: "Small runs skewed Kaplan"
 version: 1
 tags:
 - training-optimization

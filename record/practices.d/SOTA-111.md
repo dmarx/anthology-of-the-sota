@@ -2,6 +2,7 @@
 number: 111
 status: 'Active'
 title: "Use Monarch Mixer where attention's quadratic cost is what bottlenecks training"
+short_label: "Monarch Mixer training"
 version: 4
 history:
 - version: 1

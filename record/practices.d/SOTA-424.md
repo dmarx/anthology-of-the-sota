@@ -13,6 +13,7 @@ consensus_note: >-
   acceptable is that the paper's own sweep is the thing being adopted, not a
   headline. Read as of 2026-09.
 title: 'Train one network for both conditional and unconditional scores by dropping the condition on 10% of examples, then pick the guidance weight by which metric you are willing to lose'
+short_label: "Classifier-free guidance"
 version: 4
 history:
 - version: 2

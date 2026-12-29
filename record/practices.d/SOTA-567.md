@@ -20,6 +20,7 @@ consensus_note: >-
   one-pass diffusion drafters beside an unchanged target (SOTA-577) are
   different arrangements, not replications.
 title: 'Without a separate drafter, convert the model by continual pretraining into a causal-and-diffusion hybrid that drafts and checks in one forward pass, if you can accept that the served model changes'
+short_label: "AR-diffusion self-draft"
 version: 1
 tags:
 - inference-optimization

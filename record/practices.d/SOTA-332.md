@@ -11,6 +11,7 @@ promote_when: >-
   source paper compares against ReLU with positional encoding only on an
   image fit, and never against Fourier features.
 title: 'When an implicit representation will be supervised through its derivatives, use sine activations with the SIREN initialization rather than a ReLU network'
+short_label: "SIREN sine activations"
 version: 1
 tags:
 - model-architecture

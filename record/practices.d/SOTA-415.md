@@ -18,6 +18,7 @@ promote_when: >-
   against an unannealed checkpoint does not count, because that is the
   premise, not the claim.
 title: 'During a warmup-stable-decay run, estimate the annealed score from a uniform average of recent stable-phase checkpoints instead of launching a decay branch'
+short_label: "Averaged WSD decay proxy"
 version: 3
 history:
 - version: 2

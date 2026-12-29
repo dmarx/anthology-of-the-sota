@@ -10,6 +10,7 @@ promote_when: >-
   preference study. FID or KID alone cannot settle it, because the
   discriminator's ImageNet pretraining is what distorts them.
 title: 'Train the GAN discriminator on frozen multi-scale pretrained features with fixed random channel and scale mixing'
+short_label: "Projected discriminator"
 version: 2
 history:
 - version: 2

@@ -16,6 +16,7 @@ consensus_note: >-
   recipes supports the stronger reading, and this note is here so that the
   `converged` above is not read as covering it.
 title: 'Apply dropout where the model can memorize what it is shown, and not where it cannot'
+short_label: "When to use dropout"
 version: 4
 history:
 - version: 2

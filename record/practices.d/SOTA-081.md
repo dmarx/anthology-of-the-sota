@@ -2,6 +2,7 @@
 number: 81
 status: 'Active'
 title: 'Use operator fusion for small operations'
+short_label: "Operator fusion"
 version: 1
 tags:
 - systems-optimization

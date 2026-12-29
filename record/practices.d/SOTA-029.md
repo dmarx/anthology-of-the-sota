@@ -2,6 +2,7 @@
 number: 29
 status: 'Active'
 title: 'Partition gradients and optimizer states (ZeRO-2) for larger models'
+short_label: "ZeRO-2 sharded gradients"
 version: 1
 tags:
 - distributed-optimization

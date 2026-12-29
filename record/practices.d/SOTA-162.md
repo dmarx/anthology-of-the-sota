@@ -19,6 +19,7 @@ consensus_note: >-
   adopter in the record to drop it: it omits MTP from backbone pretraining
   and drafts with a separately trained module, and gives no reason.
 title: 'Train with auxiliary multi-token-prediction heads alongside next-token prediction'
+short_label: "Auxiliary MTP heads"
 version: 2
 history:
 - version: 2

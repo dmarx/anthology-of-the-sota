@@ -2,6 +2,7 @@
 number: 134
 status: Active
 title: 'Gate each attention head''s output with a sigmoid after the scaled dot-product'
+short_label: "Gated attention"
 version: 2
 history:
 - version: 2

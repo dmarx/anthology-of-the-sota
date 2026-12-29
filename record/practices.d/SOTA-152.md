@@ -15,6 +15,7 @@ consensus_note: >-
   without reporting a comparison of their own, which is where nearly every
   data-plumbing decision sits — done once, never measured again.
 title: 'Pack training documents by best fit instead of concatenating and splitting'
+short_label: "Best-fit packing"
 version: 1
 tags:
 - data-pipeline

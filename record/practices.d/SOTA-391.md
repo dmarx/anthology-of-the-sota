@@ -13,6 +13,7 @@ promote_when: >-
   paper reporting its own resolution as higher than the baselines', which is
   the metric being used as an advertisement rather than as an instrument.
 title: 'Estimate attention resolution before training when choosing a position encoding, and measure it across the extrapolation boundary'
+short_label: "Attention resolution"
 version: 1
 tags:
 - analysis-and-evaluation

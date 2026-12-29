@@ -21,6 +21,7 @@ consensus_note: >-
   an average and the baselines as released has not been counted; the record
   holds one instance, OpenELM (LIT-865), Table 4.
 title: 'Score every model in a comparison under the same checkpoint treatment, or report the final and the averaged checkpoint side by side'
+short_label: "Compare like checkpoints"
 version: 1
 tags:
 - analysis-and-evaluation

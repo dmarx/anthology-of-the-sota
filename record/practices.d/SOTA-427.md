@@ -20,6 +20,7 @@ promote_when: >-
   its classifier would not count, and neither would a result on a
   LayerNorm network, where the mechanism does not exist.
 title: 'In a batch-normalized network, put dropout after the last batch-norm layer, not upstream of one'
+short_label: "Dropout after BatchNorm"
 version: 1
 tags:
 - model-stability

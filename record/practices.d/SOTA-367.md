@@ -14,6 +14,7 @@ consensus_note: >-
   on those grounds, and the reading is about the loss-side family, not about
   either paper's rank.
 title: 'Or put the anti-collapse constraint in the loss, as a variance floor and a decorrelation term'
+short_label: "Anti-collapse loss term"
 version: 1
 tags:
 - representation-learning

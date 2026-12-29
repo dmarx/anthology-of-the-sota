@@ -17,6 +17,7 @@ consensus_note: >-
   (LIT-893). No group in the record has audited the practice or
   reported a second case. Read as of 2026-12.
 title: 'Check every shortcut identity in the code that computes an interpretability statistic against the direct computation before reading its result'
+short_label: "Check circuit-score code"
 version: 1
 tags:
 - analysis-and-evaluation

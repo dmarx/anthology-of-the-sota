@@ -14,6 +14,7 @@ promote_when: >-
   where the transformer already fails at n = 4 would not count, because
   depth is not the binding limit at four swaps.
 title: 'Interleaving attention with a negative-eigenvalue delta-rule recurrence expresses problems neither layer type can express alone, because state tracking and recall come from different layers and one alternation composes them'
+short_label: "Hybrids track and recall"
 version: 1
 tags:
 - model-architecture

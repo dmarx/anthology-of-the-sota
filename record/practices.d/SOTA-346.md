@@ -10,6 +10,7 @@ promote_when: >-
   changing materially relative to a shared schedule. The source is one
   lab's report, single runs, on ImageNet 256² with DiT-XL.
 title: 'Retune the training timestep shift for each autoencoder latent space, and never rank latent spaces for generation under one shared schedule'
+short_label: "Timestep shift by latent"
 version: 1
 tags:
 - generative-modeling

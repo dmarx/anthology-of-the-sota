@@ -22,6 +22,7 @@ consensus_note: >-
   would not be evidence for this. Nothing else in the record measures what a
   model is computing as distinct from how well it predicts.
 title: 'To tell whether a model is doing non-trivial in-context computation, measure how well it predicts its own hidden states, not its next-token loss'
+short_label: "Hidden-state ICL measure"
 version: 1
 tags:
 - analysis-and-evaluation

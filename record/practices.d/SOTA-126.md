@@ -2,6 +2,7 @@
 number: 126
 status: Active
 title: 'Run DPO on tiny models for one epoch only'
+short_label: "One DPO epoch if tiny"
 version: 1
 tags:
 - adaptation-and-tuning

@@ -2,6 +2,7 @@
 number: 9
 status: 'Active'
 title: 'warmup to a large early lr, anneal throughout training to small final lr'
+short_label: "One-cycle LR schedule"
 version: 2
 history:
 - version: 2

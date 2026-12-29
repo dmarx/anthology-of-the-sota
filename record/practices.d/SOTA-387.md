@@ -12,6 +12,7 @@ promote_when: >-
   more papers adopting the convention, which is adoption rather than evidence
   (`DP-005`).
 title: 'Hold out a slice of the training set for model selection instead of selecting on the validation split'
+short_label: "Minival from train split"
 version: 1
 tags:
 - analysis-and-evaluation

@@ -9,6 +9,7 @@ consensus_note: >-
   most practitioners inherit a batch size from a scaling law or a predecessor
   run rather than measuring their own.
 title: 'Measure the gradient noise scale instead of sweeping batch size, and expect it to grow during the run'
+short_label: "Batch by gradient noise"
 version: 2
 history:
 - version: 2

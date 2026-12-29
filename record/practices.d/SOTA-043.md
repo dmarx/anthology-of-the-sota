@@ -2,6 +2,7 @@
 number: 43
 status: 'Active'
 title: 'Use mixed precision during data loading'
+short_label: "Mixed-precision loading"
 version: 1
 tags:
 - data-pipeline

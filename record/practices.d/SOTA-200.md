@@ -14,6 +14,7 @@ consensus_note: >-
   `emerging` rather than `converged` on the grounds that nobody has measured
   where the field now stands.
 title: 'Check whether an emergent capability is a metric artefact before believing it'
+short_label: "Emergence metric check"
 version: 3
 history:
 - version: 2

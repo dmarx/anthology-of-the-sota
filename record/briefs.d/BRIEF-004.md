@@ -2,6 +2,7 @@
 number: 4
 status: Active
 title: Register an origin paper as a Deferred note
+short_label: "Register an origin paper"
 slug: register-origin
 summary: >-
   seeding a Deferred note from a cited paper's abstract and wiring it into

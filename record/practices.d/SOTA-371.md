@@ -10,6 +10,7 @@ promote_when: >-
   do. It should compare against a single annotator's agreement with the
   rest, not a group mean. The source scored LDA topics only.
 title: 'Score topic coherence automatically as the average pointwise mutual information of a topic''s top-word pairs, estimated on a large external reference corpus'
+short_label: "Topic coherence score"
 version: 1
 tags:
 - analysis-and-evaluation

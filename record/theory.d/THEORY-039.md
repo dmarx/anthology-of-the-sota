@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptybdn
 title: 'A measured capability is the capability minus whatever the evaluation itself demands, and the gap is widest for the weakest model'
+short_label: "Task demands mask skill"
 version: 1
 tags:
 - analysis-and-evaluation

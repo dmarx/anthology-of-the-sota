@@ -2,6 +2,7 @@
 number: 30
 status: 'Active'
 title: 'Use ZeRO-3 only when other strategies insufficient'
+short_label: "ZeRO-3 as a last resort"
 version: 1
 tags:
 - distributed-optimization

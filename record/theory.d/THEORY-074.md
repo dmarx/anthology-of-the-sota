@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpzq41c
 title: 'A phase transition of the Bayesian posterior and a transition in the training trajectory are different events, and only the first is well defined'
+short_label: "Bayes vs SGD transitions"
 version: 1
 tags:
 - analysis-and-evaluation

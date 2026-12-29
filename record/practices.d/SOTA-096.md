@@ -2,6 +2,7 @@
 number: 96
 status: 'Active'
 title: '`num_tokens ~ 20 * num_params`'
+short_label: "20 tokens per parameter"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7jm1a
 title: 'Layer importance is not uniform with depth: middle layers tolerate deletion and reordering, the first and last do not'
+short_label: "Middle layers are robust"
 version: 1
 tags:
 - model-architecture

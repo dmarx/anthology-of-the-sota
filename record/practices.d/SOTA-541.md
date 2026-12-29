@@ -18,6 +18,7 @@ consensus_note: >-
   record, Gemma 2 (LIT-883) and Gemma 3 (LIT-868), are the same lab; neither
   ablates it. No other group in the record uses or disputes it.
 title: 'In RLHF, merge policies in weight space: anchor the KL to a moving average of the policy, merge independently trained policies, and interpolate the merge back toward the initialization'
+short_label: "Merge policies in RLHF"
 version: 1
 tags:
 - adaptation-and-tuning

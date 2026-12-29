@@ -21,6 +21,7 @@ consensus_note: >-
   common; that is adoption, and nobody in the record has run the comparison
   twice.
 title: 'To build a base-size model for a language with little text, start from a pretrained model in another language with a new tokenizer and its inner weights copied, rather than training from scratch'
+short_label: "Cross-lingual LM init"
 version: 1
 tags:
 - adaptation-and-tuning

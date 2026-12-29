@@ -2,6 +2,7 @@
 number: 128
 status: Active
 title: 'Train fill-in-the-middle data without masking the loss on non-FIM tokens'
+short_label: "FIM loss on all tokens"
 version: 1
 tags:
 - data-pipeline

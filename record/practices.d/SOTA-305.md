@@ -12,6 +12,7 @@ consensus_note: >-
   unquantized floats each. The practice is `Active` because the measurement
   supporting it is unambiguous, not because anyone has counted who complies.
 title: 'State the token count and input resolution beside any reconstruction FID, and compare tokenizers only at equal rate'
+short_label: "rFID at equal token rate"
 version: 2
 history:
 - version: 2

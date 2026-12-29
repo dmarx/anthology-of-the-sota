@@ -8,6 +8,7 @@ status_note: >-
   SOTA-048, which now carries Horovod's attributable 64 MB default; the
   transport half is a claim about networks with no source here
 title: 'Set buffer size to network bandwidth-delay product'
+short_label: "Bandwidth-delay buffers"
 version: 1
 tags:
 - distributed-optimization

@@ -2,6 +2,7 @@
 number: 116
 status: 'Active'
 title: 'Use FSDP over DDP when model size exceeds single GPU memory'
+short_label: "FSDP for large models"
 version: 1
 tags:
 - distributed-optimization

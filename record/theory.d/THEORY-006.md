@@ -11,6 +11,7 @@ promote_when: >-
   is read back as evidence for the account, which is the direction this
   document is most likely to be misused in.
 title: 'Task-improving weight perturbations are dense around pretrained weights, and denser the larger the model'
+short_label: "Task experts are dense"
 version: 1
 tags:
 - analysis-and-evaluation

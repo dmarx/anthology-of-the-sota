@@ -16,6 +16,7 @@ consensus_note: >-
   recommendation is free and the downside is bounded at 0.3 pp. Read as of
   2026-09.
 title: 'Interpolate the zero-shot and fine-tuned weights at about half way rather than shipping the fine-tuned model'
+short_label: "WiSE-FT interpolation"
 version: 2
 history:
 - version: 2

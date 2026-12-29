@@ -12,6 +12,7 @@ promote_when: >-
   worsening at high BNR does not settle it. That is the observation the
   account was built to explain, not a test of its mechanism.
 title: 'A diffusion process needs noise to keep its intermediate states on the data manifold, and blur helps only while noise still dominates the bands it removes'
+short_label: "Diffusion needs noise"
 version: 2
 history:
 - version: 2

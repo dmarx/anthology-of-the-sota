@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - THEORY-tmp0a1gz
 title: 'The SGD noise scale g = eps*N/B sets generalization, so the optimal batch size grows with the training set'
+short_label: "SGD noise scale"
 version: 1
 tags:
 - training-optimization

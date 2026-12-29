@@ -2,6 +2,7 @@
 number: 25
 status: 'Active'
 title: 'Initialize the LayerNorm gain to 1'
+short_label: "LayerNorm gain at 1"
 version: 2
 history:
 - version: 2

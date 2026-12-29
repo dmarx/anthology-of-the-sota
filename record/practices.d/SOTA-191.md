@@ -19,6 +19,7 @@ consensus_note: >-
   the QKV and LayerNorm biases for 3% accelerator utilisation with no
   quality loss, and deliberately KEEPS the MLP dense-layer biases.
 title: "Consider removing LayerNorm's learnable gain and bias rather than tuning them"
+short_label: "LayerNorm without gain"
 version: 2
 history:
 - version: 2

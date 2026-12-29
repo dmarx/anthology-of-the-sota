@@ -16,6 +16,7 @@ consensus_note: >-
   is unusually strong for an unreplicated result, and it reproduces two
   previously published hyperparameter-scaling relations as special cases.
 title: 'Set AdamW''s weight decay by targeting a timescale that follows a power law in tokens-per-parameter'
+short_label: "Weight decay power law"
 version: 1
 tags:
 - training-optimization

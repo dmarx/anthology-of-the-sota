@@ -14,6 +14,7 @@ promote_when: >-
   paper reporting that a parallel or inference-time method helps more on
   maths and code, which is the observation rather than the explanation.
 title: 'Parameters carry memorization and parallel computation carries reasoning'
+short_label: "Parallel compute reasons"
 version: 1
 tags:
 - analysis-and-evaluation

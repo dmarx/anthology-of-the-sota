@@ -20,6 +20,7 @@ consensus_note: >-
   methods they cite act on rollouts at inference or in RL, not on
   training data. Not assessed beyond that.
 title: 'When a reasoning trace is longer than the training context, cut the tail of the reasoning and keep the answer, rather than dropping the sample or truncating the end'
+short_label: "Trim CoT, keep answer"
 version: 1
 tags:
 - data-pipeline

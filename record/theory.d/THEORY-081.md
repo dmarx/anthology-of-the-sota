@@ -11,6 +11,7 @@ promote_when: >-
   distribution in the direction its vocabulary projection predicts, on
   inputs that trigger its key.
 title: 'A transformer''s feed-forward layers work as key-value memories: each hidden unit''s input weights match input patterns, and its output weights promote the tokens that follow them'
+short_label: "FFN is key-value memory"
 version: 1
 tags:
 - analysis-and-evaluation

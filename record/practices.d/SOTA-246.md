@@ -12,6 +12,7 @@ promote_when: >-
   which is the regime this is already established in and the easiest kind of
   error to find.
 title: 'Find mislabelled training data by self-influence, not by training loss'
+short_label: "Self-influence cleaning"
 version: 1
 consensus: emerging
 consensus_note: >-

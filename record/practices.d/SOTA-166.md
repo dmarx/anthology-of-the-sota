@@ -19,6 +19,7 @@ consensus_note: >-
   reproduced it; the frontier reports in this record either say their
   proportions came from small-scale ablations or say nothing at all.
 title: 'Set the pretraining data proportions by fitting a mixing law on small runs, not by argument'
+short_label: "Fit a data mixing law"
 version: 2
 history:
 - version: 2

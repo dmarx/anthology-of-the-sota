@@ -19,6 +19,7 @@ consensus_note: >-
   is genuinely unreplicated is the part this practice turns on: that the
   absolute term's sign depends on the downstream task. Read as of 2026-09.
 title: 'In a vision backbone, carry position with a relative bias inside the attention window and do not add an absolute position embedding on top'
+short_label: "Relative bias for vision"
 version: 1
 tags:
 - representation-and-encoding

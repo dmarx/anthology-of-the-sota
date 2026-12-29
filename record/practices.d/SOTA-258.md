@@ -11,6 +11,7 @@ consensus_note: >-
   Neither ran the other's protocol, which is why the agreement carries
   weight: it is two ways of asking with one answer, not a re-run.
 title: 'Scale batch size with the token budget, not with compute or model size'
+short_label: "Batch size by tokens"
 version: 1
 tags:
 - training-optimization

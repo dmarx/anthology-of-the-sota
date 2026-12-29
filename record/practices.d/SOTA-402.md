@@ -19,6 +19,7 @@ promote_when: >-
   nothing: the effect is already clean there, and the open question is whether
   a real corpus has a ratio you can move.
 title: 'To teach a model to reason over facts it holds, spend added data on facts derived from other facts rather than on more atomic facts'
+short_label: "Train on inferred facts"
 version: 1
 tags:
 - data-pipeline

@@ -17,6 +17,7 @@ promote_when: >-
   with the comparison — the whole problem with this rule is that it spread
   without one.
 title: "Replace every masked token with [MASK]; drop BERT's 80-10-10 substitution rule"
+short_label: "[MASK] only, no 80-10-10"
 version: 1
 tags:
 - representation-learning

@@ -2,6 +2,7 @@
 number: 54
 status: 'Active'
 title: 'Derive the checkpoint interval from online profiling and adapt it at runtime against an overhead bound'
+short_label: "Adaptive checkpoint rate"
 version: 2
 history:
 - version: 1

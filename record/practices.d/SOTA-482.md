@@ -21,6 +21,7 @@ consensus_note: >-
   in the record) that tied queries to keys at ViT-B size with no loss,
   built on the first author's earlier version of the idea.
 title: 'To save attention parameters in a small vision transformer for image classification, tie the query, key and value projections; no tying cost measurable accuracy there'
+short_label: "QKV sharing in small ViT"
 version: 1
 tags:
 - vision-and-graphics

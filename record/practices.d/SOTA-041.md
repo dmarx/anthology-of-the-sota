@@ -7,6 +7,7 @@ status_note: >-
   explicit size-dependent rule LR(N) because the right rate is not
   size-independent
 title: 'lr tuning less important for larger models'
+short_label: "LR sensitivity vs size"
 version: 2
 history:
 - version: 2

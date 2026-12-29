@@ -2,6 +2,7 @@
 number: 138
 status: Active
 title: 'Train sparse attention natively with a learned top-k indexer, warmed up under dense attention'
+short_label: "Learned sparse attention"
 version: 3
 history:
 - version: 2

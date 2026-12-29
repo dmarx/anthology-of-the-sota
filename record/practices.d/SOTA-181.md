@@ -11,6 +11,7 @@ consensus_note: >-
   context-parallelism material to compare it against, and adoption is
   partly dictated by cluster shape rather than by the argument.
 title: 'Shard the sequence across devices in a ring and overlap the key-value exchange with the attention it feeds'
+short_label: "Ring Attention"
 version: 1
 tags:
 - distributed-optimization

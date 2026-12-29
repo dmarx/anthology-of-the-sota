@@ -13,6 +13,7 @@ promote_when: >-
   not it: the mechanism is a least-squares fit and was never in doubt; what is
   unreplicated is that the choice it frees you to make matters.
 title: 'Choose the EMA length after training: store two power-function averages at snapshots and reconstruct any length by least squares'
+short_label: "Post-hoc EMA length"
 version: 1
 tags:
 - training-optimization

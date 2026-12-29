@@ -12,6 +12,7 @@ promote_when: >-
   between sink mass and long-context score would not count, because the
   QK-norm models differ in several things at once.
 title: 'QK normalization costs long-context extension because bounding the logits raises attention entropy and removes the sink a head uses to discard mass'
+short_label: "QK-norm limits context"
 version: 1
 tags:
 - attention-techniques

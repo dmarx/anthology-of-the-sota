@@ -2,6 +2,7 @@
 number: 7
 status: 'Active'
 title: 'BPE tokenization for open vocabulary tasks'
+short_label: "BPE tokenization"
 version: 2
 history:
 - version: 2

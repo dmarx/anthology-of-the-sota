@@ -13,6 +13,7 @@ consensus_note: >-
   Read as of 2026-09; the `#304` units still to file are where it would be
   falsified.
 title: 'Compose augmentations so the shortcut dies, and tune them for the contrastive objective rather than the supervised one'
+short_label: "Contrastive augmentation"
 version: 1
 tags:
 - data-pipeline

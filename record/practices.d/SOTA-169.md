@@ -22,6 +22,7 @@ consensus_note: >-
   this trunk. Not `converged`: one production deployment is not the field,
   and Llama, Qwen and Mistral ship a single residual stream.
 title: 'Widen the residual stream into several streams and constrain the mixing between them'
+short_label: "Multi-stream residuals"
 version: 1
 tags:
 - model-architecture

@@ -11,6 +11,7 @@ promote_when: >-
   the trained length and more than one seed. A comparison against a full
   Transformer does not count, because it changes the lower half too.
 title: 'Compute the global KV cache once, from the middle of the network, and let the upper half cross-attend to it; stop prefill there'
+short_label: "One mid-network KV cache"
 version: 1
 tags:
 - attention-techniques

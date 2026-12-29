@@ -6,6 +6,7 @@ status_note: >-
   sourced monitoring practices are SOTA-069 and SOTA-099, which do not depend
   on a step count
 title: 'Monitor loss specifically during first ~5000 steps for instabilities'
+short_label: "Early loss monitoring"
 version: 2
 history:
 - version: 2

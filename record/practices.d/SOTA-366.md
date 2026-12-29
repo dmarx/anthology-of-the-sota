@@ -12,6 +12,7 @@ consensus_note: >-
   A value invented to fill this column would be worse than the admission
   (`luria.yaml`, `consensus`).
 title: 'Monitor the standard deviation of the l2-normalized embedding; healthy is one over root d and collapsed is zero'
+short_label: "Watch embedding collapse"
 version: 1
 tags:
 - analysis-and-evaluation

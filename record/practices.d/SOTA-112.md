@@ -6,6 +6,7 @@ status_note: >-
   combination. "hybrid" occurs zero times in it; the hybrid argument
   belongs to the attention/SSM literature elsewhere in this record
 title: 'Combine Monarch Mixer layers with standard attention rather than replacing it wholesale'
+short_label: "Monarch-attention hybrid"
 version: 4
 history:
 - version: 1

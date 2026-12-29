@@ -14,6 +14,7 @@ promote_when: >-
   NOT meet it: further components of the transformer reinterpreted in SDM
   terms, which extends the mapping rather than testing it.
 title: 'Attention is an approximation of Kanerva''s sparse distributed memory, which is why it needs normalized vectors and a fitted temperature'
+short_label: "Attention ≈ Kanerva SDM"
 version: 1
 tags:
 - attention-techniques

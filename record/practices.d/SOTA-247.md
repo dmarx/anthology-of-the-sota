@@ -23,6 +23,7 @@ consensus_note: >-
   against a baseline rather than against a field position. Nobody has
   disagreed because nobody has tried it.
 title: "Add a multi-token word to a frozen model's vocabulary from the model's own detokenized representation of it"
+short_label: "Inner-lexicon word init"
 version: 1
 tags:
 - representation-and-encoding

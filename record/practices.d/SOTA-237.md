@@ -4,6 +4,7 @@ status: 'Active'
 formerly:
 - SOTA-tmp8nruj
 title: 'Match densely without a keypoint detector, because the detector fails where matching is hardest'
+short_label: "Detector-free matching"
 version: 1
 tags:
 - vision-and-graphics

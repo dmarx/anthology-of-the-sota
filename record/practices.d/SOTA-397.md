@@ -18,6 +18,7 @@ consensus_note: >-
   Video LIT-635, SVD LIT-625). So this is a practice for when retraining is
   not an option. Read as of 2026-09.
 title: 'To condition an unconditionally trained diffusion model on known frames, use reconstruction guidance, not replacement'
+short_label: "Reconstruction guidance"
 version: 2
 history:
 - version: 2

@@ -17,6 +17,7 @@ consensus_note: >-
   One report uses it (LIT-867) and reports no measurement of it. Not
   assessed beyond that.
 title: 'In RL, zero the reward of any rollout containing a chunk of token IDs that compresses below about 0.05 of its size under windowed zlib'
+short_label: "RL zlib repetition check"
 version: 1
 tags:
 - adaptation-and-tuning

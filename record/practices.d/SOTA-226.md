@@ -9,6 +9,7 @@ consensus_note: >-
   graph rather than a measurement: a directed exponential graph reaches exact
   consensus in log2(n) rounds, and that is checkable rather than reported.
 title: 'If the gossip topology is static, make it a directed exponential graph, not a ring'
+short_label: "Exponential gossip graph"
 version: 1
 tags:
 - distributed-optimization

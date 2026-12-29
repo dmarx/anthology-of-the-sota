@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpptbj9
 title: 'InfoNCE maximizes a lower bound on mutual information that cannot exceed log N'
+short_label: "InfoNCE capped at log N"
 version: 1
 tags:
 - analysis-and-evaluation

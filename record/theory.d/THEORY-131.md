@@ -12,6 +12,7 @@ promote_when: >-
   invariant one, which is the confounded comparison this account
   re-explains.
 title: 'The steeper learning curves of equivariant interatomic potentials come from the higher body order of their local features, not from equivariance as such'
+short_label: "Body order, not symmetry"
 version: 1
 tags:
 - physical-sciences

@@ -21,6 +21,7 @@ consensus_note: >-
   comparison with other row- and column-normalized updates "as a future
   direction".
 title: 'Update the token embedding, output head and n-gram tables with a Sinkhorn-balanced momentum update instead of Adam, keeping one optimizer buffer instead of two'
+short_label: "Sinkhorn embedding step"
 version: 1
 tags:
 - training-optimization

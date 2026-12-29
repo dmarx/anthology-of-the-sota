@@ -16,6 +16,7 @@ consensus_note: >-
   evaluation of the first (SOTA-154), which is corroboration of the paradigm
   rather than of this method.
 title: 'Post-train by scoring many random weight perturbations in one parallel pass and majority-voting the best of them'
+short_label: "RandOpt weight voting"
 version: 1
 tags:
 - adaptation-and-tuning

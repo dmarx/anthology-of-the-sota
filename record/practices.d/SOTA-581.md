@@ -20,6 +20,7 @@ consensus_note: >-
   saved attention parameters went to larger experts. The same group ships
   it in ZAYA1-8B (LIT-867), which is adoption (DP-005).
 title: 'Run attention inside a compressed latent: down-project queries, keys and values, convolve queries and keys along the sequence, and share key-value heads within the latent'
+short_label: "CCGQA latent attention"
 version: 1
 tags:
 - attention-techniques

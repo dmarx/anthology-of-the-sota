@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8a4gm
 title: 'The plateau before factual recall is the formation of the attention circuit that recall needs'
+short_label: "Recall waits for circuit"
 version: 2
 history:
 - version: 2

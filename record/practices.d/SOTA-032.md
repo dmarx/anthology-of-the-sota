@@ -2,6 +2,7 @@
 number: 32
 status: Active
 title: 'Put the layer normalization inside the residual block, before the sublayer'
+short_label: "Pre-LayerNorm"
 version: 5
 history:
 - version: 1

@@ -39,7 +39,8 @@
 # (its decision 198), so a change there needs no pull request here. A fault on
 # mantle's main can therefore fail docs-check on every open pull request; the
 # remedy is to fix mantle, or to put a commit in place of `main` in both
-# workflows. luria is pinned to a release.
+# workflows. luria is unpinned the same way: its latest release, with its
+# actions and luria-sources at `main` (mantle's ADR-034).
 #
 # One caution for maintainers, and it is stricter than this file used to say:
 # GitHub skips a workflow run when the head commit message carries its skip
@@ -97,9 +98,9 @@ jobs:
         with:
           python-version: "3.12"
       - id: generate
-        uses: dmarx/luria/actions/generate@3.2.0
+        uses: dmarx/luria/actions/generate@main
         with:
-          pip-spec: luria==3.2.0
+          pip-spec: luria
           # Assign real numbers to merge-allocated temporary codes
           # (LU-ADR-049) — only where merges serialize, which is this job.
           # Concretizing on a branch is the premature number claim the
@@ -144,12 +145,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/lint@3.2.0
+      - uses: dmarx/luria/actions/lint@main
         with:
           # The identifier check is the `luria-sources` extension since luria
           # 2.1.0 (LU-ADR-164), and luria.yaml names it, so the lint fails
           # without it. It is not on PyPI; this installs it from the same tag.
-          pip-spec: "luria==3.2.0 git+https://github.com/dmarx/luria@3.2.0#subdirectory=extensions/luria-sources"
+          pip-spec: "luria git+https://github.com/dmarx/luria@main#subdirectory=extensions/luria-sources"
 
   # The pull-request shape: repair the sources, push the repair onto the
   # branch, and lint the sources in the same job. No view is committed, so
@@ -172,9 +173,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/generate@3.2.0
+      - uses: dmarx/luria/actions/generate@main
         with:
-          pip-spec: luria==3.2.0
+          pip-spec: luria
           views: "false"
       # Lays out every page, so a views.yaml binding, a passage or a query that
       # no longer works fails here rather than on `main`. Then discards them.
@@ -182,11 +183,11 @@ jobs:
         with:
           mode: write
       - run: git checkout -- docs && git clean -fdq -- docs
-      - uses: dmarx/luria/actions/lint@3.2.0
+      - uses: dmarx/luria/actions/lint@main
         with:
           # luria came with the generate step; the extension did not, because
           # that step does not resolve on a pull request (see docs-lint).
-          pip-spec: "git+https://github.com/dmarx/luria@3.2.0#subdirectory=extensions/luria-sources"
+          pip-spec: "git+https://github.com/dmarx/luria@main#subdirectory=extensions/luria-sources"
 
   collect:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
@@ -198,7 +199,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install luria==3.2.0
+      - run: pip install luria
       - run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

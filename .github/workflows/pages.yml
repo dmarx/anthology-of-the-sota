@@ -79,8 +79,8 @@ jobs:
       - id: site
         uses: dmarx/mantle@main
         with:
-          # The luria the Docs workflow runs, not the one mantle pins.
-          luria: luria==3.2.0
+          # The luria the Docs workflow runs: its latest release.
+          luria: luria
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.site.outputs.path }}

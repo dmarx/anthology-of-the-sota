@@ -42,7 +42,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install luria==3.2.0 "git+https://github.com/dmarx/luria@3.2.0#subdirectory=extensions/luria-sources"
+      - run: pip install luria "git+https://github.com/dmarx/luria@main#subdirectory=extensions/luria-sources"
       # Unquoted on purpose: each word of `only` is one argument. `set -f`
       # keeps the shell from expanding a pattern in it.
       - env:
